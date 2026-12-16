@@ -55,7 +55,6 @@ def supabase_request(path, method="GET", payload=None):
     body = json.dumps(payload).encode("utf-8") if payload is not None else None
     req = urllib.request.Request(url, data=body, method=method)
     req.add_header("apikey", SERVICE_KEY)
-    req.add_header("Authorization", f"Bearer {SERVICE_KEY}")
     req.add_header("Content-Type", "application/json")
     if method in ("POST", "PATCH"):
         req.add_header("Prefer", "resolution=merge-duplicates,return=minimal")

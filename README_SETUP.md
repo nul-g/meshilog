@@ -27,6 +27,6 @@
 2. リポジトリの **Settings ＞ Pages** から公開ブランチを設定し、GitHub Pagesを有効化。
 3. リポジトリの **Settings ＞ Secrets and variables ＞ Actions** に以下3つを登録：
    - `SUPABASE_URL`
-   - `SUPABASE_ANON_KEY`
-   - `SUPABASE_SERVICE_ROLE_KEY`（店舗マスタ同期用）
+   - `SUPABASE_ANON_KEY`（`sb_publishable_...` キー）
+   - `SUPABASE_SERVICE_ROLE_KEY`（`sb_secret_...` キー・店舗マスタ同期用）
 4. **Actions** タブから `Sync OSM Places` を手動実行（Run workflow）すると、初回分の飲食店データが `master_places` に取り込まれ、以降は毎週自動で新店・閉店差分が蓄積されます。
