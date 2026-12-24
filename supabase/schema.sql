@@ -87,6 +87,19 @@ as $$
   );
 $$;
 
+create or replace function public.is_review_author(target_review_id uuid)
+returns boolean
+language sql
+security definer
+stable
+as $$
+  select exists (
+    select 1 from public.spot_reviews
+    where id = target_review_id
+      and author_id = auth.uid()
+  );
+$$;
+
 alter table public.users enable row level security;
 alter table public.groups enable row level security;
 alter table public.group_members enable row level security;
@@ -155,16 +168,19 @@ create policy "reviews_delete_own" on public.spot_reviews
 create policy "shares_select_member" on public.review_group_shares
   for select using (
     public.is_group_member(group_id)
-    or exists (
-      select 1 from public.spot_reviews r
-      where r.id = review_id and r.author_id = auth.uid()
-    )
+    or public.is_review_author(review_id)
   );
 
 create policy "shares_manage_own_review" on public.review_group_shares
   for all using (
-    exists (
-      select 1 from public.spot_reviews r
-      where r.id = review_id and r.author_id = auth.uid()
-    )
+    public.is_review_author(review_id)
   );
+
+-- Keep-Alive用（RLS有効のため未ログイン時は空配列[]のみ返りデータ漏洩なし）
+grant select on public.spot_reviews to anon;
+grant select on public.review_group_shares to anon;
+grant select on public.groups to anon;
+
+-- service_role（line-auth Edge Function / OSM同期用）と authenticated（ログイン済みユーザー用）の権限付与
+grant all on public.users, public.groups, public.group_members, public.master_places, public.spot_reviews, public.review_group_shares to service_role;
+grant select, insert, update, delete on public.users, public.groups, public.group_members, public.master_places, public.spot_reviews, public.review_group_shares to authenticated;
