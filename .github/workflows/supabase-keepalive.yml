@@ -2,7 +2,8 @@ name: Supabase Keep-Alive
 
 on:
   schedule:
-    - cron: '0 18 */3 * *'
+    # 毎日 日本時間 午前3:00 頃（UTC 18:00）に自動実行
+    - cron: '0 18 * * *'
   workflow_dispatch:
 
 jobs:
@@ -14,12 +15,17 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
         run: |
-          HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
+            echo "ERROR: SUPABASE_URL or SUPABASE_ANON_KEY secret is not set."
+            exit 1
+          fi
+          HTTP_STATUS=$(curl -s -o /tmp/sb_resp.txt -w "%{http_code}" \
             -H "apikey: $SUPABASE_ANON_KEY" \
-            -H "Authorization: Bearer $SUPABASE_ANON_KEY" \
-            "$SUPABASE_URL/rest/v1/spot_reviews?select=id&limit=1")
+            "${SUPABASE_URL%/}/rest/v1/spot_reviews?select=id&limit=1")
           echo "Supabase response status: $HTTP_STATUS"
-          if [ "$HTTP_STATUS" -ge 400 ]; then
+          cat /tmp/sb_resp.txt || true
+          echo ""
+          if [ "$HTTP_STATUS" -ge 400 ] || [ "$HTTP_STATUS" -eq 000 ]; then
             echo "Error pinging Supabase"
             exit 1
           fi
