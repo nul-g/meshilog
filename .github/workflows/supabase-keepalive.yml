@@ -15,39 +15,17 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
         run: |
-          # 余計な空白・改行・引用符を除去
-          CLEAN_URL=$(printf '%s' "$SUPABASE_URL" | tr -d '[:space:]"'\''')
-          CLEAN_KEY=$(printf '%s' "$SUPABASE_ANON_KEY" | tr -d '[:space:]"'\''')
-
-          if [ -z "$CLEAN_URL" ] || [ -z "$CLEAN_KEY" ]; then
-            echo "ERROR: Secret is empty."
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
+            echo "ERROR: SUPABASE_URL or SUPABASE_ANON_KEY secret is not set."
             exit 1
           fi
-
-          # URL形式だけ確認（秘密の値は出しません）
-          [[ "$CLEAN_URL" == https://* ]] && echo "Check: starts with https://" || echo "Check NG: does NOT start with https://"
-          [[ "$CLEAN_URL" == *.supabase.co ]] && echo "Check: ends with .supabase.co" || echo "Check NG: does NOT end with .supabase.co"
-          echo "Check: URL length = ${#CLEAN_URL}"
-
-          set +e
-          HTTP_STATUS=$(curl -sS -o /tmp/sb_resp.txt -w "%{http_code}" \
-            -H "apikey: $CLEAN_KEY" \
-            "${CLEAN_URL%/}/rest/v1/spot_reviews?select=id&limit=1" 2>/tmp/curl_err.txt)
-          CURL_RC=$?
-          set -e
-
-          echo "curl exit code: $CURL_RC"
-          echo "HTTP status: $HTTP_STATUS"
-          if [ -s /tmp/curl_err.txt ]; then
-            echo "curl error:"
-            cat /tmp/curl_err.txt
-          fi
-          if [ -s /tmp/sb_resp.txt ]; then
-            echo "response:"
-            cat /tmp/sb_resp.txt
-            echo ""
-          fi
-
-          if [ "$CURL_RC" -ne 0 ] || [ "$HTTP_STATUS" -ge 400 ] || [ "$HTTP_STATUS" -eq 000 ]; then
+          HTTP_STATUS=$(curl -s -o /tmp/sb_resp.txt -w "%{http_code}" \
+            -H "apikey: $SUPABASE_ANON_KEY" \
+            "${SUPABASE_URL%/}/rest/v1/spot_reviews?select=id&limit=1")
+          echo "Supabase response status: $HTTP_STATUS"
+          cat /tmp/sb_resp.txt || true
+          echo ""
+          if [ "$HTTP_STATUS" -ge 400 ] || [ "$HTTP_STATUS" -eq 000 ]; then
+            echo "Error pinging Supabase"
             exit 1
           fi
