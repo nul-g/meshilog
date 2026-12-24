@@ -43,9 +43,9 @@ jobs:
               sys.exit(1)
 
           html = open("index.html", "r", encoding="utf-8").read()
-          html = html.replace("YOUR_LIFF_ID", liff_id)
-          html = html.replace("https://YOUR_PROJECT_ID.supabase.co", sb_url)
-          html = html.replace("YOUR_SUPABASE_ANON_KEY", sb_key)
+          html = html.replace("LIFF_ID: 'YOUR_LIFF_ID'", f"LIFF_ID: '{liff_id}'", 1)
+          html = html.replace("SUPABASE_URL: 'https://YOUR_PROJECT_ID.supabase.co'", f"SUPABASE_URL: '{sb_url}'", 1)
+          html = html.replace("SUPABASE_ANON_KEY: 'YOUR_SUPABASE_ANON_KEY'", f"SUPABASE_ANON_KEY: '{sb_key}'", 1)
           open("_site/index.html", "w", encoding="utf-8").write(html)
           print("Injected secrets into _site/index.html")
           PY
