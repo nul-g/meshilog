@@ -209,7 +209,7 @@
       }
 
       async function initApp() {
-        if (APP_CONFIG.LIFF_ID === 'YOUR_LIFF_ID' || APP_CONFIG.SUPABASE_URL.includes('YOUR_PROJECT_ID')) {
+        if (APP_CONFIG.LIFF_ID === ('YOUR_' + 'LIFF_ID') || APP_CONFIG.SUPABASE_URL.includes('YOUR_' + 'PROJECT_ID')) {
           document.getElementById('main-content').innerHTML = `
             <div class="bg-white rounded-2xl p-5 border border-amber-300 shadow-sm space-y-2.5 text-xs leading-relaxed">
               <h2 class="text-sm font-bold text-amber-800">初期設定が必要です</h2>
