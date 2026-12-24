@@ -12,20 +12,37 @@ Deno.serve(async (req) => {
     return new Response("ok", { headers: corsHeaders });
   }
 
+  let step = "init";
   try {
+    step = "parse_body";
     const { idToken, inviteToken } = await req.json();
     if (!idToken) {
-      return new Response(JSON.stringify({ error: "idToken is required" }), {
+      return new Response(JSON.stringify({ error: "idToken is required", step }), {
         status: 400,
         headers: { ...corsHeaders, "Content-Type": "application/json" },
       });
     }
 
-    const lineChannelId = Deno.env.get("LINE_CHANNEL_ID")!;
-    const supabaseUrl = Deno.env.get("SUPABASE_URL")!;
-    const serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
-    const jwtSecret = Deno.env.get("APP_JWT_SECRET")!;
+    step = "read_env";
+    const lineChannelId = Deno.env.get("LINE_CHANNEL_ID");
+    const supabaseUrl = Deno.env.get("SUPABASE_URL");
+    const serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
+    const jwtSecret = Deno.env.get("APP_JWT_SECRET");
 
+    if (!lineChannelId || !supabaseUrl || !serviceRoleKey || !jwtSecret) {
+      throw new Error(
+        `Missing env: ${[
+          !lineChannelId && "LINE_CHANNEL_ID",
+          !supabaseUrl && "SUPABASE_URL",
+          !serviceRoleKey && "SUPABASE_SERVICE_ROLE_KEY",
+          !jwtSecret && "APP_JWT_SECRET",
+        ]
+          .filter(Boolean)
+          .join(", ")}`
+      );
+    }
+
+    step = "verify_line_token";
     const verifyRes = await fetch("https://api.line.me/oauth2/v2.1/verify", {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
@@ -37,10 +54,14 @@ Deno.serve(async (req) => {
 
     if (!verifyRes.ok) {
       const errText = await verifyRes.text();
-      return new Response(JSON.stringify({ error: "Invalid LINE token", detail: errText }), {
-        status: 401,
-        headers: { ...corsHeaders, "Content-Type": "application/json" },
-      });
+      console.error(`line-auth failed at ${step}:`, errText);
+      return new Response(
+        JSON.stringify({ error: "Invalid LINE token", step, detail: errText }),
+        {
+          status: 401,
+          headers: { ...corsHeaders, "Content-Type": "application/json" },
+        }
+      );
     }
 
     const lineProfile = await verifyRes.json();
@@ -48,16 +69,20 @@ Deno.serve(async (req) => {
     const lineDisplayName: string = lineProfile.name || "LINEユーザー";
     const avatarUrl: string | null = lineProfile.picture || null;
 
+    step = "init_supabase_admin";
     const supabaseAdmin = createClient(supabaseUrl, serviceRoleKey);
 
-    const { data: existingUser } = await supabaseAdmin
+    step = "db_select_user";
+    const { data: existingUser, error: selectErr } = await supabaseAdmin
       .from("users")
       .select("*")
       .eq("line_user_id", lineUserId)
       .maybeSingle();
+    if (selectErr) throw new Error(`${step}: ${selectErr.message}`);
 
     let appUser = existingUser;
     if (!appUser) {
+      step = "db_insert_user";
       const { data: created, error: insertErr } = await supabaseAdmin
         .from("users")
         .insert({
@@ -69,9 +94,10 @@ Deno.serve(async (req) => {
         })
         .select()
         .single();
-      if (insertErr) throw insertErr;
+      if (insertErr) throw new Error(`${step}: ${insertErr.message}`);
       appUser = created;
     } else {
+      step = "db_update_user";
       const { data: updated, error: updateErr } = await supabaseAdmin
         .from("users")
         .update({
@@ -83,29 +109,34 @@ Deno.serve(async (req) => {
         .eq("id", appUser.id)
         .select()
         .single();
-      if (updateErr) throw updateErr;
+      if (updateErr) throw new Error(`${step}: ${updateErr.message}`);
       appUser = updated;
     }
 
     let joinedGroupId: string | null = null;
     if (inviteToken) {
-      const { data: group } = await supabaseAdmin
+      step = "db_select_group";
+      const { data: group, error: groupErr } = await supabaseAdmin
         .from("groups")
         .select("id")
         .eq("invite_token", inviteToken)
         .maybeSingle();
+      if (groupErr) throw new Error(`${step}: ${groupErr.message}`);
 
       if (group) {
-        await supabaseAdmin
+        step = "db_upsert_group_member";
+        const { error: memberErr } = await supabaseAdmin
           .from("group_members")
           .upsert(
             { group_id: group.id, user_id: appUser.id, role: "member" },
             { onConflict: "group_id,user_id" }
           );
+        if (memberErr) throw new Error(`${step}: ${memberErr.message}`);
         joinedGroupId = group.id;
       }
     }
 
+    step = "sign_jwt";
     const secretKey = new TextEncoder().encode(jwtSecret);
     const accessToken = await new SignJWT({
       sub: appUser.id,
@@ -125,7 +156,9 @@ Deno.serve(async (req) => {
       }
     );
   } catch (err) {
-    return new Response(JSON.stringify({ error: String(err) }), {
+    const message = err instanceof Error ? err.message : String(err);
+    console.error(`line-auth error at ${step}`, message);
+    return new Response(JSON.stringify({ error: message, step }), {
       status: 500,
       headers: { ...corsHeaders, "Content-Type": "application/json" },
     });
