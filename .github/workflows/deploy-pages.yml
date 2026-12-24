@@ -1,0 +1,63 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Inject Secrets into index.html
+        env:
+          LIFF_ID: ${{ secrets.LIFF_ID }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          mkdir -p _site
+          python3 - << 'PY'
+          import os, sys
+
+          liff_id = os.environ.get("LIFF_ID", "").strip()
+          sb_url = os.environ.get("SUPABASE_URL", "").strip()
+          sb_key = os.environ.get("SUPABASE_ANON_KEY", "").strip()
+
+          if not liff_id or not sb_url or not sb_key:
+              print("ERROR: LIFF_ID, SUPABASE_URL, or SUPABASE_ANON_KEY secret is empty.")
+              sys.exit(1)
+
+          html = open("index.html", "r", encoding="utf-8").read()
+          html = html.replace("YOUR_LIFF_ID", liff_id)
+          html = html.replace("https://YOUR_PROJECT_ID.supabase.co", sb_url)
+          html = html.replace("YOUR_SUPABASE_ANON_KEY", sb_key)
+          open("_site/index.html", "w", encoding="utf-8").write(html)
+          print("Injected secrets into _site/index.html")
+          PY
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
