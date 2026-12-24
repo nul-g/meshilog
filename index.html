@@ -7,7 +7,7 @@
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="https://static.line-cdn.net/liff/edge/2/sdk.js"></script>
+  <script charset="utf-8" src="https://static.line-cdn.net/liff/edge/2/sdk.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -221,7 +221,28 @@
         }
 
         try {
-          await liff.init({ liffId: APP_CONFIG.LIFF_ID });
+          if (typeof window.liff === 'undefined') {
+            const fallbackUrls = [
+              'https://static.line-cdn.net/liff/edge/2.24.0/sdk.js',
+              'https://cdn.jsdelivr.net/npm/@line/liff@2.24.0/dist/liff.js'
+            ];
+            for (const url of fallbackUrls) {
+              try {
+                await new Promise((resolve, reject) => {
+                  const sc = document.createElement('script');
+                  sc.src = url;
+                  sc.onload = resolve;
+                  sc.onerror = reject;
+                  document.head.appendChild(sc);
+                });
+                if (typeof window.liff !== 'undefined') break;
+              } catch (_) {}
+            }
+          }
+          if (typeof window.liff === 'undefined') {
+            throw new Error('LIFF SDKの読み込みに失敗しました。通信環境や広告ブロッカーを確認して再読み込みしてください。');
+          }
+          await window.liff.init({ liffId: APP_CONFIG.LIFF_ID });
           if (!liff.isLoggedIn()) {
             liff.login({ redirectUri: window.location.href });
             return;
