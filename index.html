@@ -9,6 +9,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -44,12 +45,28 @@
         </div>
       </div>
 
-      <button id="btn-account" type="button" class="flex items-center gap-1.5 bg-white border border-stone-200 rounded-full pl-1.5 pr-2.5 py-1 shadow-sm hover:bg-stone-50 transition">
-        <span class="w-6 h-6 rounded-full bg-[#06C755] text-white text-xs font-bold flex items-center justify-center" id="header-avatar">…</span>
-        <span class="text-xs font-medium text-stone-700 max-w-[90px] truncate" id="header-username">読込中</span>
-        <span class="w-2 h-2 rounded-full bg-[#06C755]" title="LINE連携"></span>
-      </button>
+      <div class="flex items-center gap-1.5">
+        <button id="btn-account" type="button" class="flex items-center gap-1.5 bg-white border border-stone-200 rounded-full pl-1.5 pr-2.5 py-1 shadow-sm hover:bg-stone-50 transition">
+          <span class="w-6 h-6 rounded-full bg-[#06C755] text-white text-xs font-bold flex items-center justify-center" id="header-avatar">…</span>
+          <span class="text-xs font-medium text-stone-700 max-w-[82px] truncate" id="header-username">読込中</span>
+          <span class="w-2 h-2 rounded-full bg-[#06C755]" title="LINE連携"></span>
+        </button>
+        <button id="btn-settings" type="button" title="設定・エクスポート" aria-label="設定メニュー" class="w-8 h-8 rounded-full bg-white border border-stone-200 text-stone-600 flex items-center justify-center shadow-sm hover:bg-stone-50 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </button>
+      </div>
     </header>
+
+    <div id="retention-banner" class="hidden mx-4 mt-3 bg-amber-50 border border-amber-300 rounded-2xl p-3 text-xs text-amber-900 space-y-2 shadow-sm">
+      <p id="retention-banner-text" class="leading-relaxed"></p>
+      <div class="flex items-center gap-2">
+        <button type="button" id="btn-retention-backup" class="px-3 py-1.5 rounded-lg bg-amber-600 text-white font-bold text-[11px]">設定・バックアップを開く</button>
+        <button type="button" id="btn-retention-dismiss" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 text-amber-800 text-[11px]">閉じる</button>
+      </div>
+    </div>
 
     <main id="main-content" class="flex-1 px-4 py-3.5 space-y-3.5 overflow-y-auto">
       <div class="bg-white rounded-2xl p-8 text-center border border-stone-200 text-xs text-stone-500">
@@ -118,8 +135,11 @@
       let leafletMap = null;
       let markerLayer = null;
 
+      const RETENTION_DAYS = 180;
+      const WARN_DAYS_LEFT = 30;
       const state = {
         currentUser: null,
+        previousLastLoginAt: null,
         activeTab: 'map',
         mapSearchQuery: '',
         mapCategoryFilters: [...POST_CATEGORIES],
@@ -249,6 +269,9 @@
           }
 
           const idToken = liff.getIDToken();
+          if (!idToken) {
+            throw new Error('IDトークンを取得できませんでした。LINE DevelopersのLIFF設定で Scope の「openid」にチェックが入っているか確認してください。');
+          }
           const params = new URLSearchParams(window.location.search);
           const inviteToken = params.get('invite');
 
@@ -262,11 +285,14 @@
           });
 
           if (!authRes.ok) {
-            throw new Error('LINE認証に失敗しました');
+            const errBody = await authRes.text().catch(() => '');
+            throw new Error(`LINE認証に失敗しました (HTTP ${authRes.status}): ${errBody}`);
           }
 
           const authData = await authRes.json();
           state.currentUser = authData.user;
+          state.previousLastLoginAt = authData.previousLastLoginAt || null;
+          updateRetentionBanner();
 
           sb = window.supabase.createClient(APP_CONFIG.SUPABASE_URL, APP_CONFIG.SUPABASE_ANON_KEY, {
             global: { headers: { Authorization: `Bearer ${authData.accessToken}` } }
@@ -967,29 +993,385 @@
         });
       }
 
+      function calcDaysSince(isoStr) {
+        if (!isoStr) return 0;
+        const ms = Date.now() - new Date(isoStr).getTime();
+        return Math.max(0, Math.floor(ms / 86400000));
+      }
+
+      function updateRetentionBanner() {
+        const banner = document.getElementById('retention-banner');
+        const textEl = document.getElementById('retention-banner-text');
+        if (!banner || !textEl || !state.currentUser) return;
+        if (state.currentUser.is_owner) {
+          banner.classList.add('hidden');
+          return;
+        }
+        const refDate = state.previousLastLoginAt || state.currentUser.last_login_at;
+        if (!refDate) return;
+        const daysSince = calcDaysSince(refDate);
+        const daysLeft = RETENTION_DAYS - daysSince;
+        if (daysLeft <= WARN_DAYS_LEFT) {
+          const shownLeft = Math.max(0, daysLeft);
+          textEl.innerHTML = `前回ログインから <strong>${daysSince}日</strong> 経過していたため、自動削除の期限（あと${shownLeft}日）に近づいていました。今回ログインしたことで期限は <strong>本日から${RETENTION_DAYS}日後</strong> に延長されました。念のためデータのバックアップも可能です。`;
+          banner.classList.remove('hidden');
+        } else {
+          banner.classList.add('hidden');
+        }
+      }
+
+      function escapeXml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+      }
+
+      function safeFileName(str) {
+        return String(str || 'spot')
+          .replace(/[\\/:*?"<>|\s]+/g, '_')
+          .slice(0, 30) || 'spot';
+      }
+
+      function csvCell(val) {
+        const s = String(val ?? '').replace(/"/g, '""');
+        return `"${s}"`;
+      }
+
+      async function saveOrShareBlob(blob, filename) {
+        try {
+          const file = new File([blob], filename, { type: blob.type || 'application/octet-stream' });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            await navigator.share({ files: [file], title: filename });
+            return true;
+          }
+        } catch (err) {
+          if (err && err.name === 'AbortError') return false;
+        }
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 5000);
+        return true;
+      }
+
+      async function buildExportArtifacts(myPosts, onProgress) {
+        if (typeof JSZip === 'undefined') {
+          throw new Error('圧縮ライブラリの読み込みに失敗しました。通信環境を確認して再読み込みしてください。');
+        }
+        const dateStr = new Date().toISOString().slice(0, 10);
+        const kmzZip = new JSZip();
+        const imagesMeta = [];
+        const imageBlobs = [];
+
+        for (let i = 0; i < myPosts.length; i++) {
+          const p = myPosts[i];
+          let localImgPath = '';
+          if (p.imageUrl) {
+            if (onProgress) onProgress(`画像を収集中… (${i + 1}/${myPosts.length})`);
+            try {
+              const res = await fetch(p.imageUrl);
+              if (res.ok) {
+                const blob = await res.blob();
+                const ext = (blob.type && blob.type.includes('png')) ? 'png' : 'jpg';
+                const imgName = `${String(i + 1).padStart(3, '0')}_${safeFileName(p.shopName)}.${ext}`;
+                localImgPath = `images/${imgName}`;
+                kmzZip.file(localImgPath, blob);
+                imageBlobs.push({ path: localImgPath, blob });
+              }
+            } catch (_) {}
+          }
+          imagesMeta.push({ post: p, localImgPath });
+        }
+
+        const kmlPlacemarks = imagesMeta.map(({ post: p, localImgPath }) => {
+          const stars = '★'.repeat(Number(p.rating) || 0) + '☆'.repeat(Math.max(0, 5 - (Number(p.rating) || 0)));
+          const descLines = [
+            `カテゴリー: ${escapeHtml(p.category)}`,
+            `評価: ${stars} (${p.rating}/5)`,
+            `訪問日: ${escapeHtml(p.visitDate || '')}`,
+            p.address ? `住所: ${escapeHtml(p.address)}` : '',
+            p.comment ? `<br/>${escapeHtml(p.comment).replace(/\n/g, '<br/>')}` : '',
+            localImgPath ? `<br/><img src="${localImgPath}" width="320" />` : '',
+            `<br/><a href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}">Googleマップでこの場所を開く</a>`
+          ].filter(Boolean).join('<br/>');
+          return `    <Placemark>
+      <name>${escapeXml(p.shopName)}</name>
+      <description><![CDATA[${descLines}]]></description>
+      <ExtendedData>
+        <Data name="category"><value>${escapeXml(p.category)}</value></Data>
+        <Data name="rating"><value>${escapeXml(p.rating)}</value></Data>
+        <Data name="visit_date"><value>${escapeXml(p.visitDate || '')}</value></Data>
+        <Data name="address"><value>${escapeXml(p.address || '')}</value></Data>
+        <Data name="image_file"><value>${escapeXml(localImgPath)}</value></Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>${p.lng},${p.lat},0</coordinates>
+      </Point>
+    </Placemark>`;
+        }).join('\n');
+
+        const kmlText = `<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>メシログ記録 (${dateStr})</name>
+${kmlPlacemarks}
+  </Document>
+</kml>`;
+
+        kmzZip.file('doc.kml', kmlText);
+        const kmzBlob = await kmzZip.generateAsync({ type: 'blob' });
+
+        const csvHeader = ['店名', 'カテゴリー', '評価', '訪問日', '住所', '緯度', '経度', 'コメント', '画像ファイル', 'GoogleマップURL'];
+        const csvRows = imagesMeta.map(({ post: p, localImgPath }) => [
+          p.shopName,
+          p.category,
+          p.rating,
+          p.visitDate || '',
+          p.address || '',
+          p.lat,
+          p.lng,
+          p.comment || '',
+          localImgPath,
+          `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}`
+        ].map(csvCell).join(','));
+        const csvText = '\uFEFF' + [csvHeader.map(csvCell).join(','), ...csvRows].join('\r\n');
+
+        const geojson = {
+          type: 'FeatureCollection',
+          features: imagesMeta.map(({ post: p, localImgPath }) => ({
+            type: 'Feature',
+            geometry: { type: 'Point', coordinates: [Number(p.lng), Number(p.lat)] },
+            properties: {
+              id: p.id,
+              shop_name: p.shopName,
+              category: p.category,
+              rating: p.rating,
+              visit_date: p.visitDate || '',
+              address: p.address || '',
+              comment: p.comment || '',
+              image_file: localImgPath,
+              google_maps_url: `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}`
+            }
+          }))
+        };
+
+        const backupJson = {
+          exported_at: new Date().toISOString(),
+          user: {
+            id: state.currentUser.id,
+            line_display_name: state.currentUser.line_display_name,
+            app_nickname: state.currentUser.app_nickname
+          },
+          count: imagesMeta.length,
+          reviews: imagesMeta.map(({ post: p, localImgPath }) => ({
+            id: p.id,
+            shop_name: p.shopName,
+            category: p.category,
+            address: p.address || '',
+            lat: p.lat,
+            lng: p.lng,
+            rating: p.rating,
+            comment: p.comment || '',
+            visit_date: p.visitDate || '',
+            image_file: localImgPath,
+            original_image_path: p.imagePath || ''
+          }))
+        };
+
+        const readmeText = [
+          `メシログ バックアップデータ (${dateStr})`,
+          `記録件数: ${imagesMeta.length}件 / 写真: ${imageBlobs.length}枚`,
+          '',
+          '【同封ファイルの見方】',
+          '1. meshilog_map.kmz',
+          '   位置情報と写真を1つにまとめた地図ファイルです。',
+          '   Google Earth で開くと、各ピンに写真・評価・コメントが紐付いたままオフラインで見られます。',
+          '2. meshilog_map.kml / meshilog_list.csv',
+          '   Google マイマップ（https://www.google.com/mymaps）にインポートしてピン表示できます。',
+          '   ※Google マイマップの仕様上、ローカル画像ファイルは直接表示されないため、対応写真は images/ フォルダでご確認ください（画像ファイル列で紐付いています）。',
+          '3. meshilog_data.geojson',
+          '   QGIS や他の Web 地図アプリで読み込める標準データです。',
+          '4. meshilog_backup.json',
+          '   将来の復元・データ移行用の完全控えです。',
+          '5. images/',
+          '   投稿した写真データ本体（001_店名.jpg 等）です。'
+        ].join('\n');
+
+        const bundleZip = new JSZip();
+        bundleZip.file('README_見方.txt', readmeText);
+        bundleZip.file('meshilog_map.kmz', kmzBlob);
+        bundleZip.file('meshilog_map.kml', kmlText);
+        bundleZip.file('meshilog_list.csv', csvText);
+        bundleZip.file('meshilog_data.geojson', JSON.stringify(geojson, null, 2));
+        bundleZip.file('meshilog_backup.json', JSON.stringify(backupJson, null, 2));
+        imageBlobs.forEach(item => bundleZip.file(item.path, item.blob));
+
+        if (onProgress) onProgress('ZIPファイルを作成中…');
+        const bundleBlob = await bundleZip.generateAsync({ type: 'blob' });
+
+        return { dateStr, kmzBlob, bundleBlob, imageCount: imageBlobs.length };
+      }
+
       function openAccountModal() {
         if (!state.currentUser) return;
-        openModal('アカウント管理', `
-          <div class="space-y-3">
-            <div class="bg-stone-50 p-3 rounded-xl text-xs space-y-1">
-              <div>LINE名: ${escapeHtml(state.currentUser.line_display_name)}</div>
-              <div class="text-stone-400 font-mono text-[10px]">ID: ${escapeHtml(state.currentUser.id)}</div>
-            </div>
-            <form id="acc-form" class="flex gap-2">
-              <input id="acc-nick" type="text" value="${escapeHtml(state.currentUser.app_nickname || '')}" class="flex-1 border rounded-xl px-3 py-2 text-xs" />
-              <button type="submit" class="px-4 py-2 rounded-xl bg-stone-900 text-white text-xs font-bold">更新</button>
-            </form>
+        const myPosts = state.posts.filter(p => p.authorId === state.currentUser.id);
+        const myPhotoCount = myPosts.filter(p => !!p.imageUrl).length;
+
+        openModal('設定・バックアップ', `
+          <div class="space-y-4">
+            <section class="space-y-2.5">
+              <h4 class="text-xs font-bold text-stone-800">アカウント情報</h4>
+              <div class="bg-stone-50 p-3 rounded-xl text-xs space-y-1 border border-stone-200/70">
+                <div>LINE名: <span class="font-medium">${escapeHtml(state.currentUser.line_display_name)}</span></div>
+                <div class="text-stone-400 font-mono text-[10px] break-all">ID: ${escapeHtml(state.currentUser.id)}</div>
+                <div class="text-[11px] pt-1 text-stone-600">
+                  データ保持: ${state.currentUser.is_owner ? '<span class="font-semibold text-emerald-700">無期限（オーナー保護）</span>' : `最終ログインから${RETENTION_DAYS}日間（あと${Math.max(0, RETENTION_DAYS - calcDaysSince(state.currentUser.last_login_at))}日）`}
+                </div>
+              </div>
+              <form id="acc-form" class="flex gap-2">
+                <input id="acc-nick" type="text" value="${escapeHtml(state.currentUser.app_nickname || '')}" placeholder="アプリ内の表示名" class="flex-1 border border-stone-200 rounded-xl px-3 py-2 text-xs" />
+                <button type="submit" class="px-4 py-2 rounded-xl bg-stone-900 text-white text-xs font-bold">更新</button>
+              </form>
+            </section>
+
+            <section class="space-y-2.5 pt-3 border-t border-stone-200">
+              <div class="flex items-center justify-between">
+                <h4 class="text-xs font-bold text-stone-800">データ書き出し（写真・位置情報）</h4>
+                <span class="text-[11px] text-stone-500">${myPosts.length}件 / 写真${myPhotoCount}枚</span>
+              </div>
+              <p class="text-[11px] text-stone-600 leading-relaxed">
+                お店の位置情報と写真を紐付けたまま手元に保存できます。<strong>KMZ</strong>はGoogle Earthでピン＋写真をオフライン閲覧でき、<strong>CSV / KML</strong>はGoogleマイマップに取り込めます。
+              </p>
+              <button type="button" id="btn-export-zip" ${myPosts.length === 0 ? 'disabled' : ''} class="w-full py-2.5 rounded-xl bg-amber-600 text-white text-xs font-bold disabled:opacity-40">
+                完全バックアップZIPを保存（写真＋地図一式）
+              </button>
+              <button type="button" id="btn-export-kmz" ${myPosts.length === 0 ? 'disabled' : ''} class="w-full py-2 rounded-xl bg-white border border-stone-300 text-stone-700 text-xs font-semibold disabled:opacity-40">
+                KMZのみ保存（Google Earth用）
+              </button>
+              <p id="export-status" class="text-[11px] text-amber-700 hidden"></p>
+            </section>
+
+            <section class="space-y-2.5 pt-3 border-t border-red-200">
+              <div class="bg-red-50 border border-red-200 rounded-xl p-3 space-y-2.5">
+                <h4 class="text-xs font-bold text-red-700">サーバーデータ削除・退会</h4>
+                <p class="text-[11px] text-red-700/90 leading-relaxed">
+                  ご自身の投稿・写真をサーバーから完全削除し、アカウントを退会状態（論理削除）にします。<strong>元に戻せません</strong>ので、先に上のバックアップを保存してください。
+                </p>
+                <label class="flex items-start gap-2 text-[11px] text-red-800">
+                  <input id="chk-backup-done" type="checkbox" class="mt-0.5 accent-red-600" />
+                  <span>バックアップ（写真含む）を手元に保存済みであることを確認しました</span>
+                </label>
+                <button type="button" id="btn-delete-withdraw" disabled class="w-full py-2.5 rounded-xl bg-red-600 text-white text-xs font-bold disabled:opacity-40">
+                  投稿・画像を削除して退会する
+                </button>
+              </div>
+            </section>
           </div>
         `);
+
         document.getElementById('acc-form').addEventListener('submit', async (e) => {
           e.preventDefault();
           const nick = document.getElementById('acc-nick').value.trim();
           if (!nick) return;
-          await sb.from('users').update({ app_nickname: nick }).eq('id', state.currentUser.id);
+          const { error } = await sb.from('users').update({ app_nickname: nick }).eq('id', state.currentUser.id);
+          if (error) return showToast('更新エラー: ' + error.message);
           state.currentUser.app_nickname = nick;
           await fetchAllData();
           closeModal();
           render();
+          showToast('表示名を更新しました');
+        });
+
+        const statusEl = document.getElementById('export-status');
+        const setExportStatus = (msg) => {
+          statusEl.textContent = msg;
+          statusEl.classList.remove('hidden');
+        };
+
+        document.getElementById('btn-export-zip').addEventListener('click', async () => {
+          try {
+            setExportStatus('バックアップを準備中…');
+            const { dateStr, bundleBlob, imageCount } = await buildExportArtifacts(myPosts, setExportStatus);
+            const filename = `meshilog_backup_${dateStr}.zip`;
+            const ok = await saveOrShareBlob(bundleBlob, filename);
+            if (ok) {
+              setExportStatus(`完了：${myPosts.length}件・写真${imageCount}枚をまとめました（${filename}）`);
+              showToast('バックアップを書き出しました');
+            }
+          } catch (err) {
+            setExportStatus('書き出しエラー: ' + (err.message || String(err)));
+            showToast('書き出しに失敗しました');
+          }
+        });
+
+        document.getElementById('btn-export-kmz').addEventListener('click', async () => {
+          try {
+            setExportStatus('KMZを作成中…');
+            const { dateStr, kmzBlob, imageCount } = await buildExportArtifacts(myPosts, setExportStatus);
+            const filename = `meshilog_map_${dateStr}.kmz`;
+            const ok = await saveOrShareBlob(kmzBlob, filename);
+            if (ok) {
+              setExportStatus(`完了：KMZ（${myPosts.length}件・写真${imageCount}枚）を作成しました`);
+              showToast('KMZを書き出しました');
+            }
+          } catch (err) {
+            setExportStatus('書き出しエラー: ' + (err.message || String(err)));
+            showToast('KMZ作成に失敗しました');
+          }
+        });
+
+        const chkBackup = document.getElementById('chk-backup-done');
+        const btnWithdraw = document.getElementById('btn-delete-withdraw');
+        chkBackup.addEventListener('change', () => {
+          btnWithdraw.disabled = !chkBackup.checked;
+        });
+
+        btnWithdraw.addEventListener('click', async () => {
+          if (!chkBackup.checked) return;
+          if (!confirm(`本当にサーバー上の自分の投稿（${myPosts.length}件）と写真（${myPhotoCount}枚）を削除して退会しますか？\nこの操作は取り消せません。`)) return;
+          btnWithdraw.disabled = true;
+          btnWithdraw.textContent = '削除処理中…';
+          try {
+            // 1. Storage画像削除
+            const storagePaths = myPosts
+              .map(p => p.imagePath)
+              .filter(path => path && !path.startsWith('http') && !path.startsWith('data:'));
+            if (storagePaths.length > 0) {
+              for (let i = 0; i < storagePaths.length; i += 50) {
+                const chunk = storagePaths.slice(i, i + 50);
+                const { error: rmErr } = await sb.storage.from(APP_CONFIG.STORAGE_BUCKET).remove(chunk);
+                if (rmErr) console.warn('storage remove warning:', rmErr.message);
+              }
+            }
+            // 2. 自分の投稿削除（review_group_sharesはON DELETE CASCADEで削除）
+            const { error: revErr } = await sb.from('spot_reviews').delete().eq('author_id', state.currentUser.id);
+            if (revErr) throw revErr;
+            // 3. ユーザー論理削除（UUIDは残し、既存グループ構造を壊さない）
+            const { error: usrErr } = await sb.from('users').update({
+              status: 'inactive',
+              avatar_url: null,
+              updated_at: new Date().toISOString()
+            }).eq('id', state.currentUser.id);
+            if (usrErr) throw usrErr;
+
+            state.posts = [];
+            showToast('データを削除し、退会処理が完了しました');
+            closeModal();
+            document.getElementById('main-content').innerHTML = `
+              <div class="bg-white rounded-2xl p-6 text-center border border-stone-200 space-y-2 text-xs">
+                <h2 class="text-sm font-bold text-stone-800">退会処理が完了しました</h2>
+                <p class="text-stone-600">サーバー上の投稿データと画像を削除しました。ご利用ありがとうございました。</p>
+              </div>
+            `;
+          } catch (err) {
+            btnWithdraw.disabled = false;
+            btnWithdraw.textContent = '投稿・画像を削除して退会する';
+            showToast('削除エラー: ' + (err.message || String(err)));
+          }
         });
       }
 
@@ -1002,6 +1384,9 @@
 
       document.querySelectorAll('.nav-btn').forEach(b => b.addEventListener('click', () => { state.activeTab = b.dataset.tab; render(); }));
       document.getElementById('btn-account').addEventListener('click', openAccountModal);
+      document.getElementById('btn-settings').addEventListener('click', openAccountModal);
+      document.getElementById('btn-retention-backup').addEventListener('click', openAccountModal);
+      document.getElementById('btn-retention-dismiss').addEventListener('click', () => document.getElementById('retention-banner').classList.add('hidden'));
       document.getElementById('modal-close').addEventListener('click', closeModal);
       document.getElementById('modal-backdrop').addEventListener('click', (e) => { if (e.target === document.getElementById('modal-backdrop')) closeModal(); });
 
