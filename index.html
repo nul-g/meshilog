@@ -125,7 +125,8 @@
         LIFF_ID: 'YOUR_LIFF_ID',
         SUPABASE_URL: 'https://YOUR_PROJECT_ID.supabase.co',
         SUPABASE_ANON_KEY: 'YOUR_SUPABASE_ANON_KEY',
-        STORAGE_BUCKET: 'review-images'
+        STORAGE_BUCKET: 'review-images',
+        GOOGLE_MAPS_API_KEY: 'YOUR_GOOGLE_MAPS_API_KEY'
       };
 
       const POST_CATEGORIES = ['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他'];
@@ -134,6 +135,12 @@
       let sb = null;
       let leafletMap = null;
       let markerLayer = null;
+      let googleMap = null;
+      let gmapMarkers = [];
+      let gmapLoadPromise = null;
+      let autoOsmTimer = null;
+      let lastOsmBboxKey = '';
+      let isFetchingOsm = false;
 
       const RETENTION_DAYS = 180;
       const WARN_DAYS_LEFT = 30;
@@ -191,6 +198,19 @@
 
       function getCategoryDotColor(cat) {
         return CATEGORY_COLORS[cat] || '#6B7280';
+      }
+
+      function getCategoryPillStyle(cat, isActive = true) {
+        const col = getCategoryDotColor(cat);
+        if (isActive) {
+          return `background-color:${col};border-color:${col};color:#FFFFFF;`;
+        }
+        return `background-color:#FFFFFF;border-color:${col};color:${col};opacity:0.62;`;
+      }
+
+      function getShopNameBgStyle(cat, isClosed = false) {
+        const col = isClosed ? '#6B7280' : getCategoryDotColor(cat);
+        return `background-color:${col};color:#FFFFFF;`;
       }
 
       function formatSlashDate(isoStr) {
@@ -402,6 +422,8 @@
             ? `${formatSlashDate(mp.first_seen_at) || '時期不明'} 〜 ${formatSlashDate(mp.closed_at) || '時期不明'}`
             : `${formatSlashDate(mp.first_seen_at) || '記録日不明'} 〜 営業中`,
           sourceUrl: mp.source_url || '',
+          rating: mp.rating != null ? Number(mp.rating) : null,
+          isFeatured: Boolean(mp.is_featured),
           statusLabel: mp.status === 'closed'
             ? `閉店 (${formatSlashDate(mp.first_seen_at) || '不明'}〜${formatSlashDate(mp.closed_at) || '不明'})`
             : `${String(mp.first_seen_at || '').slice(0, 4)}年〜 営業中`
@@ -482,10 +504,17 @@
         updateHeader();
         updateNav();
         const container = document.getElementById('main-content');
-        if (state.activeTab !== 'map' && leafletMap) {
-          leafletMap.remove();
-          leafletMap = null;
-          markerLayer = null;
+        if (state.activeTab !== 'map') {
+          if (leafletMap) {
+            leafletMap.remove();
+            leafletMap = null;
+            markerLayer = null;
+          }
+          if (googleMap) {
+            gmapMarkers.forEach(mk => mk.setMap(null));
+            gmapMarkers = [];
+            googleMap = null;
+          }
         }
         if (state.activeTab === 'map') renderMapTab(container);
         else if (state.activeTab === 'mylogs') renderMyLogs(container);
@@ -512,9 +541,8 @@
                   const checked = activeCats.includes(cat);
                   const dot = getCategoryDotColor(cat);
                   return `
-                    <label class="inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-medium cursor-pointer transition ${checked ? 'bg-white border-stone-400 text-stone-900 shadow-2xs' : 'bg-stone-50 border-stone-200 text-stone-400 opacity-70'}">
-                      <input type="checkbox" value="${cat}" class="map-cat-chk w-3 h-3 accent-blue-600" ${checked ? 'checked' : ''} />
-                      <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background-color:${dot}"></span>
+                    <label class="inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-bold cursor-pointer transition ${checked ? 'shadow-2xs' : ''}" style="${getCategoryPillStyle(cat, checked)}">
+                      <input type="checkbox" value="${cat}" class="map-cat-chk w-3 h-3 accent-white" ${checked ? 'checked' : ''} />
                       <span>${cat}</span>
                     </label>
                   `;
@@ -534,7 +562,7 @@
 
             <div class="relative rounded-2xl overflow-hidden border border-stone-200 shadow-sm bg-stone-100">
               <div id="leaflet-map" style="height: 360px; width: 100%;"></div>
-              <button type="button" id="btn-fetch-live-osm" class="absolute bottom-2.5 left-2.5 z-[400] bg-white/95 text-stone-800 border border-stone-300 text-[11px] font-bold px-3 py-1.5 rounded-full shadow-sm hover:bg-amber-50">この範囲の店を表示（全国）</button>
+              <div id="map-auto-status" class="absolute bottom-2.5 left-2.5 z-[400] bg-white/92 backdrop-blur-xs text-stone-700 border border-stone-200 text-[10px] font-semibold px-2.5 py-1 rounded-full shadow-xs pointer-events-none">拡大すると店舗が自動で増えます</div>
               ${grays.length > 0 ? `<button type="button" id="btn-clear-grays" class="absolute top-2.5 right-2.5 z-[400] bg-white/95 text-stone-700 border border-stone-200 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-sm">グレー●を消す</button>` : ''}
             </div>
 
@@ -581,11 +609,6 @@
           runPlaceSearch(document.getElementById('input-map-search').value.trim());
         });
 
-        const liveBtn = document.getElementById('btn-fetch-live-osm');
-        if (liveBtn) {
-          liveBtn.addEventListener('click', () => fetchLiveOsmInBounds(liveBtn));
-        }
-
         const clearBtn = document.getElementById('btn-clear-grays');
         if (clearBtn) {
           clearBtn.addEventListener('click', () => {
@@ -608,9 +631,92 @@
         });
       }
 
-      function initLeafletMap() {
+      function hasGoogleMapsKey() {
+        const k = String(APP_CONFIG.GOOGLE_MAPS_API_KEY || '').trim();
+        return Boolean(k && k !== ('YOUR_' + 'GOOGLE_MAPS_API_KEY'));
+      }
+
+      function loadGoogleMapsSdk() {
+        if (window.google && window.google.maps) return Promise.resolve();
+        if (gmapLoadPromise) return gmapLoadPromise;
+        gmapLoadPromise = new Promise((resolve, reject) => {
+          const sc = document.createElement('script');
+          sc.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(APP_CONFIG.GOOGLE_MAPS_API_KEY)}&language=ja&region=JP`;
+          sc.async = true;
+          sc.defer = true;
+          sc.onload = () => resolve();
+          sc.onerror = () => reject(new Error('Google Maps APIの読み込みに失敗しました'));
+          document.head.appendChild(sc);
+        });
+        return gmapLoadPromise;
+      }
+
+      function handleMapTap(lat, lng) {
+        if (state.editingPost) {
+          showToast('編集中の内容があります。先に「キャンセル」または「保存」してください');
+          return;
+        }
+        const gray = {
+          id: 'gray_tap_' + Date.now(),
+          name: state.mapSearchQuery.trim() || '新しいお店',
+          address: `選択地点 (${lat.toFixed(4)}, ${lng.toFixed(4)})`,
+          lat: Number(lat.toFixed(6)),
+          lng: Number(lng.toFixed(6))
+        };
+        state.grayCandidates = state.grayCandidates.filter(c => !String(c.id).startsWith('gray_tap_'));
+        state.grayCandidates.unshift(gray);
+        state.activeTapGrayId = gray.id;
+        refreshMapMarkers();
+        openPostEditModal({ mode: 'create_from_gray', grayCandidate: gray });
+      }
+
+      function makeSvgMarkerIcon(svgText, size = 28) {
+        return {
+          url: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgText),
+          scaledSize: new window.google.maps.Size(size, size),
+          anchor: new window.google.maps.Point(size / 2, size / 2)
+        };
+      }
+
+      async function initLeafletMap() {
         const mapEl = document.getElementById('leaflet-map');
-        if (!mapEl || typeof L === 'undefined') return;
+        if (!mapEl) return;
+
+        if (hasGoogleMapsKey()) {
+          try {
+            await loadGoogleMapsSdk();
+            if (leafletMap) { leafletMap.remove(); leafletMap = null; markerLayer = null; }
+            googleMap = new window.google.maps.Map(mapEl, {
+              center: { lat: 33.5898, lng: 130.4080 },
+              zoom: 13,
+              mapTypeControl: true,
+              streetViewControl: false,
+              fullscreenControl: false
+            });
+            googleMap.addListener('click', (e) => {
+              if (!e.latLng) return;
+              handleMapTap(e.latLng.lat(), e.latLng.lng());
+            });
+            let gmapFirstIdle = true;
+            googleMap.addListener('idle', () => {
+              refreshMapMarkers();
+              if (gmapFirstIdle) {
+                gmapFirstIdle = false;
+                scheduleAutoOsmFetch(0);
+              } else {
+                scheduleAutoOsmFetch(450);
+              }
+            });
+            refreshMapMarkers();
+            scheduleAutoOsmFetch(150);
+            return;
+          } catch (err) {
+            console.warn('Google Maps fallback to Leaflet:', err);
+            showToast('Googleマップ読込に失敗したため地理院地図で表示します');
+          }
+        }
+
+        if (typeof L === 'undefined') return;
         if (leafletMap) { leafletMap.remove(); leafletMap = null; }
 
         leafletMap = L.map(mapEl).setView([33.5898, 130.4080], 13);
@@ -623,26 +729,21 @@
         refreshMapMarkers();
 
         leafletMap.on('click', (e) => {
-          if (state.editingPost) {
-            showToast('編集中の内容があります。先に「キャンセル」または「保存」してください');
-            return;
-          }
-          const lat = Number(e.latlng.lat.toFixed(6));
-          const lng = Number(e.latlng.lng.toFixed(6));
-          const gray = {
-            id: 'gray_tap_' + Date.now(),
-            name: state.mapSearchQuery.trim() || '新しいお店',
-            address: `選択地点 (${lat.toFixed(4)}, ${lng.toFixed(4)})`,
-            lat, lng
-          };
-          state.grayCandidates = state.grayCandidates.filter(c => !String(c.id).startsWith('gray_tap_'));
-          state.grayCandidates.unshift(gray);
-          state.activeTapGrayId = gray.id;
+          handleMapTap(e.latlng.lat, e.latlng.lng);
+        });
+        leafletMap.on('moveend zoomend', () => {
           refreshMapMarkers();
-          openPostEditModal({ mode: 'create_from_gray', grayCandidate: gray });
+          scheduleAutoOsmFetch(450);
         });
 
-        setTimeout(() => { if (leafletMap) leafletMap.invalidateSize(); }, 120);
+        // 初期表示エリアを読み取って即座にお店を取得・描画
+        scheduleAutoOsmFetch(0);
+        setTimeout(() => {
+          if (leafletMap) {
+            leafletMap.invalidateSize();
+            refreshMapMarkers();
+          }
+        }, 180);
       }
 
       function classifyOsmCategory(tags) {
@@ -667,39 +768,110 @@
         return 'その他';
       }
 
-      async function fetchLiveOsmInBounds(btnEl) {
-        if (!leafletMap) return;
-        const zoom = leafletMap.getZoom();
-        if (zoom < 13) {
-          showToast(`もう少し地図を拡大してから押してください（現在ズーム${zoom}／13以上）`);
+      function setMapAutoStatus(msg) {
+        const el = document.getElementById('map-auto-status');
+        if (el) el.textContent = msg;
+      }
+
+      function getCurrentZoom() {
+        if (googleMap) return googleMap.getZoom();
+        if (leafletMap) return leafletMap.getZoom();
+        return 13;
+      }
+
+      function getVisibleBounds(padRatio = 0.12) {
+        if (googleMap && googleMap.getBounds()) {
+          const b = googleMap.getBounds();
+          const sw = b.getSouthWest();
+          const ne = b.getNorthEast();
+          const dLat = (ne.lat() - sw.lat()) * padRatio;
+          const dLng = (ne.lng() - sw.lng()) * padRatio;
+          return { s: sw.lat() - dLat, w: sw.lng() - dLng, n: ne.lat() + dLat, e: ne.lng() + dLng };
+        }
+        if (leafletMap) {
+          const b = leafletMap.getBounds();
+          const dLat = (b.getNorth() - b.getSouth()) * padRatio;
+          const dLng = (b.getEast() - b.getWest()) * padRatio;
+          return { s: b.getSouth() - dLat, w: b.getWest() - dLng, n: b.getNorth() + dLat, e: b.getEast() + dLng };
+        }
+        return null;
+      }
+
+      function scheduleAutoOsmFetch(delayMs = 450) {
+        clearTimeout(autoOsmTimer);
+        const z = getCurrentZoom();
+        if (z < 12) {
+          setMapAutoStatus(`厳選店を優先表示中（拡大で自動増加）`);
           return;
         }
-        const b = leafletMap.getBounds();
-        const s = b.getSouth().toFixed(5);
-        const w = b.getWest().toFixed(5);
-        const n = b.getNorth().toFixed(5);
-        const e = b.getEast().toFixed(5);
-        const query = `[out:json][timeout:25];(node["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e});way["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e}););out center tags 300;`;
+        if (delayMs <= 0) {
+          fetchLiveOsmInBounds(true);
+          return;
+        }
+        autoOsmTimer = setTimeout(() => {
+          fetchLiveOsmInBounds(true);
+        }, delayMs);
+      }
+
+      async function fetchLiveOsmInBounds(isAuto) {
+        let zoom, s, w, n, e;
+        if (googleMap && googleMap.getBounds()) {
+          zoom = googleMap.getZoom();
+          if (zoom < 12) {
+            if (!isAuto) showToast(`もう少し地図を拡大してからお試しください（現在ズーム${zoom}／12以上）`);
+            return;
+          }
+          const b = googleMap.getBounds();
+          const sw = b.getSouthWest();
+          const ne = b.getNorthEast();
+          s = sw.lat().toFixed(5);
+          w = sw.lng().toFixed(5);
+          n = ne.lat().toFixed(5);
+          e = ne.lng().toFixed(5);
+        } else if (leafletMap) {
+          zoom = leafletMap.getZoom();
+          if (zoom < 12) {
+            if (!isAuto) showToast(`もう少し地図を拡大してからお試しください（現在ズーム${zoom}／12以上）`);
+            return;
+          }
+          const b = leafletMap.getBounds();
+          s = b.getSouth().toFixed(5);
+          w = b.getWest().toFixed(5);
+          n = b.getNorth().toFixed(5);
+          e = b.getEast().toFixed(5);
+        } else {
+          return;
+        }
+        const query = `[out:json][timeout:18];(node["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e});way["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e}););out center tags 300;`;
         const endpoints = [
           'https://overpass-api.de/api/interpreter',
+          'https://lz4.overpass-api.de/api/interpreter',
           'https://overpass.kumi.systems/api/interpreter'
         ];
-        const origLabel = btnEl ? btnEl.textContent : '';
-        if (btnEl) { btnEl.disabled = true; btnEl.textContent = '取得中…'; }
+        const bboxKey = `${zoom}_${Number(s).toFixed(2)}_${Number(w).toFixed(2)}_${Number(n).toFixed(2)}_${Number(e).toFixed(2)}`;
+        if (isAuto && (isFetchingOsm || bboxKey === lastOsmBboxKey)) return;
+        isFetchingOsm = true;
+        setMapAutoStatus('表示エリアのお店を読み込み中…');
         try {
           let data = null;
           for (const ep of endpoints) {
+            const ctrl = new AbortController();
+            const tid = setTimeout(() => ctrl.abort(), 10000);
             try {
               const res = await fetch(ep, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-                body: new URLSearchParams({ data: query })
+                body: new URLSearchParams({ data: query }),
+                signal: ctrl.signal
               });
+              clearTimeout(tid);
               if (res.ok) {
                 data = await res.json();
                 break;
               }
-            } catch (_) {}
+            } catch (_) {
+              clearTimeout(tid);
+            }
           }
           if (!data) throw new Error('混雑中です。少し待って再度お試しください');
           const elements = data.elements || [];
@@ -726,19 +898,29 @@
               sourceUrl: `https://www.openstreetmap.org/${el.type}/${el.id}`
             });
           }
-          state.liveOsmPlaces = list;
+          lastOsmBboxKey = bboxKey;
+          const mergedMap = new Map((state.liveOsmPlaces || []).map(p => [p.id, p]));
+          list.forEach(p => mergedMap.set(p.id, p));
+          state.liveOsmPlaces = Array.from(mergedMap.values()).slice(-600);
           refreshMapMarkers();
-          showToast(`この範囲の飲食店 ${list.length}件 を表示しました`);
+          setMapAutoStatus(`表示エリア読み込み完了（ズーム${zoom}）`);
         } catch (err) {
-          showToast('取得エラー: ' + (err.message || String(err)));
+          setMapAutoStatus('取得待機中（少し動かすと再取得）');
+          if (!isAuto) showToast('取得エラー: ' + (err.message || String(err)));
         } finally {
-          if (btnEl) { btnEl.disabled = false; btnEl.textContent = origLabel || 'この範囲の店を表示（全国）'; }
+          isFetchingOsm = false;
         }
       }
 
       function refreshMapMarkers() {
-        if (!leafletMap || !markerLayer) return;
-        markerLayer.clearLayers();
+        const useGmap = Boolean(googleMap && window.google && window.google.maps);
+        if (!useGmap && (!leafletMap || !markerLayer)) return;
+        if (useGmap) {
+          gmapMarkers.forEach(mk => mk.setMap(null));
+          gmapMarkers = [];
+        } else {
+          markerLayer.clearLayers();
+        }
 
         const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
         const masterKeys = new Set((state.masterPlaces || []).map(mp => `${Number(mp.lat).toFixed(4)}_${Number(mp.lng).toFixed(4)}_${mp.name}`));
@@ -755,7 +937,42 @@
           grayGroups[key].push(g);
         });
 
-        Object.values(grayGroups).forEach(group => {
+        const currentZoom = getCurrentZoom();
+        const viewBounds = getVisibleBounds(0.15);
+        const maxGroupsByZoom = currentZoom <= 10 ? 30 : currentZoom <= 12 ? 80 : currentZoom === 13 ? 140 : currentZoom === 14 ? 220 : 350;
+        const rankedGroups = Object.values(grayGroups).map(group => {
+          group.sort((a, b) => {
+            if (a.isClosed !== b.isClosed) return a.isClosed ? 1 : -1;
+            const dateA = String(a.closedAt || a.firstSeenAt || '');
+            const dateB = String(b.closedAt || b.firstSeenAt || '');
+            return dateB.localeCompare(dateA);
+          });
+          const head = group[0];
+          const lat = Number(head.lat), lng = Number(head.lng);
+          const inView = !viewBounds || (lat >= viewBounds.s && lat <= viewBounds.n && lng >= viewBounds.w && lng <= viewBounds.e);
+          const isUserTap = String(head.id || '').startsWith('gray_tap_') || String(head.id || '').startsWith('gray_gsi_');
+          const score =
+            (isUserTap ? 5000 : 0) +
+            (inView ? 2000 : 0) +
+            (head.isFeatured ? 500 : 0) +
+            (head.rating != null ? head.rating * 40 : 0) +
+            (group.length > 1 ? 30 : 0) +
+            (head.masterPlaceId ? 15 : 0) +
+            (head.isClosed ? -10 : 0);
+          return { group, score, inView };
+        });
+        rankedGroups.sort((a, b) => b.score - a.score);
+        const inViewRanked = rankedGroups.filter(x => x.inView);
+        const visibleGroups = (inViewRanked.length > 0 ? inViewRanked : rankedGroups).slice(0, maxGroupsByZoom).map(x => x.group);
+        if (visibleGroups.length === 0 && !isFetchingOsm) {
+          setMapAutoStatus(`この範囲のお店データを探索中（少し動かすか拡大で再取得）`);
+        } else if (currentZoom <= 12) {
+          setMapAutoStatus(`エリア内 ${visibleGroups.length}地点を表示中（厳選優先・拡大で増加）`);
+        } else if (!isFetchingOsm) {
+          setMapAutoStatus(`エリア内 ${visibleGroups.length}地点を表示中（ズーム${currentZoom}）`);
+        }
+
+        visibleGroups.forEach(group => {
           group.sort((a, b) => {
             if (a.isClosed !== b.isClosed) return a.isClosed ? 1 : -1;
             const dateA = String(a.closedAt || a.firstSeenAt || '');
@@ -765,56 +982,96 @@
           const first = group[0];
           const isMulti = group.length > 1;
           const catColor = getCategoryDotColor(first.category);
-          let m;
-          if (isMulti) {
-            const icon = L.divIcon({
-              className: 'meshilog-multi-marker',
-              html: `<div style="position:relative;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;">
-                <div style="width:24px;height:24px;background:${catColor};border:2.5px solid #F59E0B;border-radius:7px;transform:rotate(45deg);box-shadow:0 2px 6px rgba(0,0,0,0.28);"></div>
-                <span style="position:absolute;color:#FFFFFF;font-size:10px;font-weight:800;line-height:1;text-shadow:0 1px 2px rgba(0,0,0,0.45);">◆${group.length}</span>
-              </div>`,
-              iconSize: [30, 30],
-              iconAnchor: [15, 15]
+          const tipText = isMulti
+            ? `${first.address || 'この場所'}（歴代 ${group.length}店舗・居抜き）`
+            : `${first.name}${first.category ? ' [' + first.category + ']' : ''}`;
+          if (useGmap) {
+            const svg = isMulti
+              ? `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><rect x="7" y="7" width="18" height="18" rx="4" transform="rotate(45 16 16)" fill="${catColor}" stroke="#F59E0B" stroke-width="2.5"/><text x="16" y="19.5" text-anchor="middle" font-size="9" font-weight="bold" fill="#FFFFFF">◆${group.length}</text></svg>`
+              : `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="8" fill="${first.isClosed ? '#9CA3AF' : catColor}" fill-opacity="${first.isClosed ? '0.65' : '0.92'}" stroke="#FFFFFF" stroke-width="2"/></svg>`;
+            const gm = new window.google.maps.Marker({
+              position: { lat: Number(first.lat), lng: Number(first.lng) },
+              map: googleMap,
+              title: tipText,
+              icon: makeSvgMarkerIcon(svg, isMulti ? 32 : 22)
             });
-            m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
+            gm.addListener('click', () => {
+              if (isMulti || first.masterPlaceId || first.isLiveOsm) openInukiHistoryModal(group);
+              else openPostEditModal({ mode: 'create_from_gray', grayCandidate: first });
+            });
+            gmapMarkers.push(gm);
           } else {
-            m = L.circleMarker([first.lat, first.lng], {
-              radius: 9,
-              fillColor: first.isClosed ? '#9CA3AF' : catColor,
-              color: '#FFFFFF',
-              weight: 2,
-              fillOpacity: first.isClosed ? 0.65 : 0.88
-            }).addTo(markerLayer);
+            let m;
+            if (isMulti) {
+              const icon = L.divIcon({
+                className: 'meshilog-multi-marker',
+                html: `<div style="position:relative;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;">
+                  <div style="width:24px;height:24px;background:${catColor};border:2.5px solid #F59E0B;border-radius:7px;transform:rotate(45deg);box-shadow:0 2px 6px rgba(0,0,0,0.28);"></div>
+                  <span style="position:absolute;color:#FFFFFF;font-size:10px;font-weight:800;line-height:1;text-shadow:0 1px 2px rgba(0,0,0,0.45);">◆${group.length}</span>
+                </div>`,
+                iconSize: [30, 30],
+                iconAnchor: [15, 15]
+              });
+              m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
+            } else {
+              m = L.circleMarker([first.lat, first.lng], {
+                radius: 9,
+                fillColor: first.isClosed ? '#9CA3AF' : catColor,
+                color: '#FFFFFF',
+                weight: 2,
+                fillOpacity: first.isClosed ? 0.65 : 0.88
+              }).addTo(markerLayer);
+            }
+            m.bindTooltip(escapeHtml(tipText), { direction: 'top', offset: [0, -8] });
+            m.on('click', (ev) => {
+              L.DomEvent.stopPropagation(ev);
+              if (isMulti || first.masterPlaceId || first.isLiveOsm) openInukiHistoryModal(group);
+              else openPostEditModal({ mode: 'create_from_gray', grayCandidate: first });
+            });
           }
-          m.bindTooltip(
-            isMulti
-              ? `${escapeHtml(first.address || 'この場所')}（歴代 ${group.length}店舗・居抜き）`
-              : `${escapeHtml(first.name)}${first.category ? ' [' + escapeHtml(first.category) + ']' : ''}`,
-            { direction: 'top', offset: [0, -8] }
-          );
-          m.on('click', (ev) => {
-            L.DomEvent.stopPropagation(ev);
-            if (isMulti || first.masterPlaceId || first.isLiveOsm) openInukiHistoryModal(group);
-            else openPostEditModal({ mode: 'create_from_gray', grayCandidate: first });
-          });
         });
 
         const myPosts = state.posts.filter(p => p.authorId === state.currentUser.id && p.lat && p.lng && activeCats.includes(p.category));
         myPosts.forEach(p => {
           const catColor = getCategoryDotColor(p.category);
-          const m = L.circleMarker([p.lat, p.lng], {
-            radius: 13,
-            fillColor: catColor,
-            color: '#2563EB',
-            weight: 3.5,
-            fillOpacity: 0.96
-          }).addTo(markerLayer);
-          m.bindTooltip(`${escapeHtml(p.shopName)} [${escapeHtml(p.category)}] ★${p.rating}`, { direction: 'top', offset: [0, -8] });
-          m.on('click', (ev) => { L.DomEvent.stopPropagation(ev); openSavedPostDetailModal(p.id); });
+          const tip = `${p.shopName} [${p.category}] ★${p.rating}`;
+          if (useGmap) {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="11" fill="${catColor}" stroke="#2563EB" stroke-width="3.5"/></svg>`;
+            const gm = new window.google.maps.Marker({
+              position: { lat: Number(p.lat), lng: Number(p.lng) },
+              map: googleMap,
+              title: tip,
+              zIndex: 50,
+              icon: makeSvgMarkerIcon(svg, 30)
+            });
+            gm.addListener('click', () => openSavedPostDetailModal(p.id));
+            gmapMarkers.push(gm);
+          } else {
+            const m = L.circleMarker([p.lat, p.lng], {
+              radius: 13,
+              fillColor: catColor,
+              color: '#2563EB',
+              weight: 3.5,
+              fillOpacity: 0.96
+            }).addTo(markerLayer);
+            m.bindTooltip(escapeHtml(tip), { direction: 'top', offset: [0, -8] });
+            m.on('click', (ev) => { L.DomEvent.stopPropagation(ev); openSavedPostDetailModal(p.id); });
+          }
         });
 
         if (state.grayCandidates.length > 0) {
-          leafletMap.fitBounds(state.grayCandidates.map(g => [g.lat, g.lng]), { padding: [45, 45], maxZoom: 15 });
+          if (useGmap) {
+            const bounds = new window.google.maps.LatLngBounds();
+            state.grayCandidates.forEach(g => bounds.extend({ lat: Number(g.lat), lng: Number(g.lng) }));
+            if (state.grayCandidates.length === 1) {
+              googleMap.setCenter({ lat: Number(state.grayCandidates[0].lat), lng: Number(state.grayCandidates[0].lng) });
+              if (googleMap.getZoom() < 15) googleMap.setZoom(15);
+            } else {
+              googleMap.fitBounds(bounds, 45);
+            }
+          } else if (leafletMap) {
+            leafletMap.fitBounds(state.grayCandidates.map(g => [g.lat, g.lng]), { padding: [45, 45], maxZoom: 15 });
+          }
         }
       }
 
@@ -841,7 +1098,7 @@
         } catch (e) {}
 
         if (results.length === 0) {
-          const c = leafletMap ? leafletMap.getCenter() : { lat: 33.5898, lng: 130.4080 };
+          const c = googleMap ? { lat: googleMap.getCenter().lat(), lng: googleMap.getCenter().lng() } : (leafletMap ? leafletMap.getCenter() : { lat: 33.5898, lng: 130.4080 });
           results.push({
             id: 'gray_custom_' + Date.now(),
             name: query,
@@ -873,9 +1130,12 @@
           <div class="bg-white border ${isCurrentTop && !g.isClosed ? 'border-emerald-300 shadow-xs' : 'border-stone-200'} rounded-xl p-3 space-y-1.5 relative">
             <div class="flex flex-wrap items-center gap-1.5">
               <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${g.isClosed ? 'bg-stone-100 text-stone-600' : 'bg-emerald-100 text-emerald-800'}">${g.isClosed ? '閉店（過去）' : (isCurrentTop ? '現在・営業中' : '営業中')}</span>
-              ${g.category ? `<span class="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full border ${getCategoryBadgeClass(g.category)}"><span class="w-2 h-2 rounded-full" style="background-color:${getCategoryDotColor(g.category)}"></span>${escapeHtml(g.category)}</span>` : ''}
+              ${g.category ? `<span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border" style="${getCategoryPillStyle(g.category, !g.isClosed)}">${escapeHtml(g.category)}</span>` : ''}
             </div>
-            <h4 class="text-sm font-bold text-stone-900">${escapeHtml(g.name)}</h4>
+            <div class="flex items-start justify-between gap-2">
+              <h4 class="text-sm font-bold px-2.5 py-1 rounded-lg leading-snug" style="${getShopNameBgStyle(g.category, g.isClosed)}">${escapeHtml(g.name)}</h4>
+              ${g.rating != null ? `<span class="shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700">★${g.rating}</span>` : ''}
+            </div>
             <p class="text-[11px] text-stone-600">営業期間: ${escapeHtml(g.periodLabel || g.statusLabel || '確認中')}</p>
             ${g.sourceUrl ? `<a href="${escapeHtml(g.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block text-[10px] text-blue-600 underline">公式・出典リンクを見る</a>` : ''}
             <button type="button" data-inuki-idx="${idx}" class="btn-pick-inuki w-full py-2 rounded-lg bg-blue-600 text-white text-xs font-bold">このお店を記録する →</button>
@@ -1209,8 +1469,8 @@
             ${renderPostGallery(post)}
             <div class="flex items-start justify-between gap-2">
               <div>
-                <span class="inline-block text-[10px] font-semibold px-2 py-0.5 rounded-full border mb-1 ${getCategoryBadgeClass(post.category)}">${escapeHtml(post.category)}</span>
-                <h4 class="text-base font-bold text-stone-900">${escapeHtml(post.shopName)}</h4>
+                <span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full border mb-1" style="${getCategoryPillStyle(post.category, true)}">${escapeHtml(post.category)}</span>
+                <h4 class="text-base font-bold px-2.5 py-1 rounded-lg inline-block leading-snug" style="${getShopNameBgStyle(post.category, false)}">${escapeHtml(post.shopName)}</h4>
               </div>
               <div class="bg-amber-50 px-2 py-1 rounded-lg">${renderStars(post.rating)}</div>
             </div>
@@ -1251,7 +1511,13 @@
               </select>
             </div>
             <div class="flex gap-1.5 overflow-x-auto no-scrollbar">
-              ${CATEGORIES.map(cat => `<button type="button" data-cat="${cat}" class="cat-pill shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium border ${state.myCategoryFilter === cat ? 'bg-stone-900 text-white border-stone-900' : 'bg-white text-stone-600 border-stone-200'}">${cat !== 'すべて' ? `<span class="w-2 h-2 rounded-full shrink-0" style="background-color:${getCategoryDotColor(cat)}"></span>` : ''}${cat}</button>`).join('')}
+              ${CATEGORIES.map(cat => {
+                const isSel = state.myCategoryFilter === cat;
+                if (cat === 'すべて') {
+                  return `<button type="button" data-cat="${cat}" class="cat-pill shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold border ${isSel ? 'bg-stone-900 text-white border-stone-900' : 'bg-white text-stone-600 border-stone-200'}">${cat}</button>`;
+                }
+                return `<button type="button" data-cat="${cat}" class="cat-pill shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold border" style="${getCategoryPillStyle(cat, isSel)}">${cat}</button>`;
+              }).join('')}
             </div>
             <div class="space-y-3">
               ${filtered.map(p => renderPostCard(p, true)).join('') || '<p class="text-xs text-stone-400 text-center py-8">記録がありません</p>'}
@@ -1275,8 +1541,8 @@
             <div class="p-3.5 space-y-2">
               <div class="flex items-start justify-between gap-2">
                 <div>
-                  <span class="inline-block text-[10px] font-semibold px-2 py-0.5 rounded-full border mb-1 ${getCategoryBadgeClass(post.category)}">${escapeHtml(post.category)}</span>
-                  <h3 class="text-sm font-bold text-stone-900">${escapeHtml(post.shopName)}</h3>
+                  <span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full border mb-1" style="${getCategoryPillStyle(post.category, true)}">${escapeHtml(post.category)}</span>
+                  <h3 class="text-sm font-bold px-2.5 py-0.5 rounded-lg inline-block leading-snug" style="${getShopNameBgStyle(post.category, false)}">${escapeHtml(post.shopName)}</h3>
                 </div>
                 <div>${renderStars(post.rating)}</div>
               </div>
