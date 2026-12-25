@@ -24,14 +24,35 @@ def classify_category(tags: dict) -> str:
     name = (tags.get("name") or "").lower()
     amenity = (tags.get("amenity") or "").lower()
 
-    if "ramen" in cuisine or "ラーメン" in name or "らーめん" in name or "中華そば" in name:
+    if "ramen" in cuisine or any(k in name for k in ("ラーメン", "らーめん", "中華そば", "拉麺", "麺屋")):
         return "ラーメン"
-    if any(k in cuisine for k in ("udon", "soba", "noodle")) or "うどん" in name or "そば" in name or "蕎麦" in name:
-        return "うどん・そば"
-    if amenity in ("pub", "bar", "izakaya", "biergarten") or "居酒屋" in name or "焼鳥" in name or "やきとり" in name:
+    if "udon" in cuisine or "うどん" in name or "烏龍" in name:
+        return "うどん"
+    if "soba" in cuisine or "そば" in name or "蕎麦" in name:
+        return "そば"
+    if amenity in ("cafe", "ice_cream") or any(k in cuisine for k in ("coffee", "cafe", "tea")) or any(k in name for k in ("カフェ", "喫茶", "珈琲", "コーヒー")):
+        return "カフェ・喫茶"
+    if any(k in cuisine for k in ("bakery", "dessert", "cake", "pastry", "crepe")) or any(k in name for k in ("パン", "ベーカリー", "ケーキ", "スイーツ", "ドーナツ", "タルト")):
+        return "スイーツ・パン"
+    if any(k in cuisine for k in ("yakiniku", "bbq", "steak", "teppanyaki", "okonomiyaki")) or any(k in name for k in ("焼肉", "ホルモン", "鉄板", "お好み焼", "ステーキ")):
+        return "焼肉・鉄板"
+    if any(k in cuisine for k in ("sushi", "seafood", "fish")) or any(k in name for k in ("寿司", "すし", "鮨", "海鮮", "鮮魚")):
+        return "寿司・海鮮"
+    if any(k in cuisine for k in ("curry", "indian", "thai", "vietnamese", "korean", "ethnic", "nepalese")) or any(k in name for k in ("カレー", "インド", "タイ料理", "韓国", "ベトナム")):
+        return "カレー・エスニック"
+    if "chinese" in cuisine or any(k in name for k in ("中華", "餃子", "ぎょうざ", "天津", "担々")):
+        return "中華"
+    if any(k in cuisine for k in ("italian", "french", "pizza", "pasta", "western")) or any(k in name for k in ("イタリアン", "パスタ", "ピザ", "ピッツァ", "洋食", "フレンチ", "ビストロ")):
+        return "洋食・イタリアン"
+    if amenity == "fast_food" or any(k in cuisine for k in ("burger", "sandwich", "chicken", "kebab")) or any(k in name for k in ("バーガー", "マクドナルド", "モスバーガー", "ケンタッキー")):
+        return "ファストフード"
+    if amenity in ("pub", "bar", "izakaya", "biergarten") or any(k in name for k in ("居酒屋", "焼鳥", "やきとり", "もつ鍋", "酒場", "バル")):
         return "居酒屋"
-    return "レストラン"
-
+    if "japanese" in cuisine or any(k in name for k in ("定食", "食堂", "和食", "とんかつ", "天ぷら", "丼")):
+        return "和食・定食"
+    if amenity == "restaurant":
+        return "レストラン"
+    return "その他"
 
 def fetch_overpass(bbox):
     s, w, n, e = bbox
