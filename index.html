@@ -144,6 +144,7 @@
         mapSearchQuery: '',
         mapCategoryFilters: [...POST_CATEGORIES],
         masterPlaces: [],
+        liveOsmPlaces: [],
         grayCandidates: [],
         editingPost: false,
         activeTapGrayId: null,
@@ -377,6 +378,7 @@
           periodLabel: mp.status === 'closed'
             ? `${formatSlashDate(mp.first_seen_at) || '時期不明'} 〜 ${formatSlashDate(mp.closed_at) || '時期不明'}`
             : `${formatSlashDate(mp.first_seen_at) || '記録日不明'} 〜 営業中`,
+          sourceUrl: mp.source_url || '',
           statusLabel: mp.status === 'closed'
             ? `閉店 (${formatSlashDate(mp.first_seen_at) || '不明'}〜${formatSlashDate(mp.closed_at) || '不明'})`
             : `${String(mp.first_seen_at || '').slice(0, 4)}年〜 営業中`
@@ -507,6 +509,7 @@
 
             <div class="relative rounded-2xl overflow-hidden border border-stone-200 shadow-sm bg-stone-100">
               <div id="leaflet-map" style="height: 360px; width: 100%;"></div>
+              <button type="button" id="btn-fetch-live-osm" class="absolute bottom-2.5 left-2.5 z-[400] bg-white/95 text-stone-800 border border-stone-300 text-[11px] font-bold px-3 py-1.5 rounded-full shadow-sm hover:bg-amber-50">この範囲の店を表示（全国）</button>
               ${grays.length > 0 ? `<button type="button" id="btn-clear-grays" class="absolute top-2.5 right-2.5 z-[400] bg-white/95 text-stone-700 border border-stone-200 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-sm">グレー●を消す</button>` : ''}
             </div>
 
@@ -552,6 +555,11 @@
           e.preventDefault();
           runPlaceSearch(document.getElementById('input-map-search').value.trim());
         });
+
+        const liveBtn = document.getElementById('btn-fetch-live-osm');
+        if (liveBtn) {
+          liveBtn.addEventListener('click', () => fetchLiveOsmInBounds(liveBtn));
+        }
 
         const clearBtn = document.getElementById('btn-clear-grays');
         if (clearBtn) {
@@ -612,12 +620,108 @@
         setTimeout(() => { if (leafletMap) leafletMap.invalidateSize(); }, 120);
       }
 
+      function classifyOsmCategory(tags) {
+        const cuisine = String((tags && tags.cuisine) || '').toLowerCase();
+        const name = String((tags && tags.name) || '').toLowerCase();
+        const amenity = String((tags && tags.amenity) || '').toLowerCase();
+
+        if (cuisine.includes('ramen') || ['ラーメン', 'らーめん', '中華そば', '拉麺', '麺屋'].some(k => name.includes(k))) return 'ラーメン';
+        if (cuisine.includes('udon') || ['うどん', '烏龍'].some(k => name.includes(k))) return 'うどん';
+        if (cuisine.includes('soba') || ['そば', '蕎麦'].some(k => name.includes(k))) return 'そば';
+        if (['cafe', 'ice_cream'].includes(amenity) || ['coffee', 'cafe', 'tea'].some(k => cuisine.includes(k)) || ['カフェ', '喫茶', '珈琲', 'コーヒー'].some(k => name.includes(k))) return 'カフェ・喫茶';
+        if (['bakery', 'dessert', 'cake', 'pastry', 'crepe'].some(k => cuisine.includes(k)) || ['パン', 'ベーカリー', 'ケーキ', 'スイーツ', 'ドーナツ', 'タルト'].some(k => name.includes(k))) return 'スイーツ・パン';
+        if (['yakiniku', 'bbq', 'steak', 'teppanyaki', 'okonomiyaki'].some(k => cuisine.includes(k)) || ['焼肉', 'ホルモン', '鉄板', 'お好み焼', 'ステーキ'].some(k => name.includes(k))) return '焼肉・鉄板';
+        if (['sushi', 'seafood', 'fish'].some(k => cuisine.includes(k)) || ['寿司', 'すし', '鮨', '海鮮', '鮮魚'].some(k => name.includes(k))) return '寿司・海鮮';
+        if (['curry', 'indian', 'thai', 'vietnamese', 'korean', 'ethnic', 'nepalese'].some(k => cuisine.includes(k)) || ['カレー', 'インド', 'タイ料理', '韓国', 'ベトナム'].some(k => name.includes(k))) return 'カレー・エスニック';
+        if (cuisine.includes('chinese') || ['中華', '餃子', 'ぎょうざ', '天津', '担々'].some(k => name.includes(k))) return '中華';
+        if (['italian', 'french', 'pizza', 'pasta', 'western'].some(k => cuisine.includes(k)) || ['イタリアン', 'パスタ', 'ピザ', 'ピッツァ', '洋食', 'フレンチ', 'ビストロ'].some(k => name.includes(k))) return '洋食・イタリアン';
+        if (amenity === 'fast_food' || ['burger', 'sandwich', 'chicken', 'kebab'].some(k => cuisine.includes(k)) || ['バーガー', 'マクドナルド', 'モスバーガー', 'ケンタッキー'].some(k => name.includes(k))) return 'ファストフード';
+        if (['pub', 'bar', 'izakaya', 'biergarten'].includes(amenity) || ['居酒屋', '焼鳥', 'やきとり', 'もつ鍋', '酒場', 'バル'].some(k => name.includes(k))) return '居酒屋';
+        if (cuisine.includes('japanese') || ['定食', '食堂', '和食', 'とんかつ', '天ぷら', '丼'].some(k => name.includes(k))) return '和食・定食';
+        if (amenity === 'restaurant') return 'レストラン';
+        return 'その他';
+      }
+
+      async function fetchLiveOsmInBounds(btnEl) {
+        if (!leafletMap) return;
+        const zoom = leafletMap.getZoom();
+        if (zoom < 13) {
+          showToast(`もう少し地図を拡大してから押してください（現在ズーム${zoom}／13以上）`);
+          return;
+        }
+        const b = leafletMap.getBounds();
+        const s = b.getSouth().toFixed(5);
+        const w = b.getWest().toFixed(5);
+        const n = b.getNorth().toFixed(5);
+        const e = b.getEast().toFixed(5);
+        const query = `[out:json][timeout:25];(node["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e});way["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e}););out center tags 300;`;
+        const endpoints = [
+          'https://overpass-api.de/api/interpreter',
+          'https://overpass.kumi.systems/api/interpreter'
+        ];
+        const origLabel = btnEl ? btnEl.textContent : '';
+        if (btnEl) { btnEl.disabled = true; btnEl.textContent = '取得中…'; }
+        try {
+          let data = null;
+          for (const ep of endpoints) {
+            try {
+              const res = await fetch(ep, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+                body: new URLSearchParams({ data: query })
+              });
+              if (res.ok) {
+                data = await res.json();
+                break;
+              }
+            } catch (_) {}
+          }
+          if (!data) throw new Error('混雑中です。少し待って再度お試しください');
+          const elements = data.elements || [];
+          const list = [];
+          for (const el of elements) {
+            const tags = el.tags || {};
+            if (!tags.name) continue;
+            const lat = el.lat != null ? el.lat : (el.center ? el.center.lat : null);
+            const lng = el.lon != null ? el.lon : (el.center ? el.center.lon : null);
+            if (lat == null || lng == null) continue;
+            const addr = [tags['addr:city'], tags['addr:suburb'], tags['addr:quarter'], tags['addr:housenumber']].filter(Boolean).join('');
+            list.push({
+              id: `osm_${el.type}_${el.id}`,
+              isLiveOsm: true,
+              name: tags.name,
+              category: classifyOsmCategory(tags),
+              address: addr || '住所未登録（地図上の地点）',
+              lat: Number(lat),
+              lng: Number(lng),
+              isClosed: false,
+              firstSeenAt: '',
+              closedAt: '',
+              periodLabel: '営業中（OpenStreetMap取得）',
+              sourceUrl: `https://www.openstreetmap.org/${el.type}/${el.id}`
+            });
+          }
+          state.liveOsmPlaces = list;
+          refreshMapMarkers();
+          showToast(`この範囲の飲食店 ${list.length}件 を表示しました`);
+        } catch (err) {
+          showToast('取得エラー: ' + (err.message || String(err)));
+        } finally {
+          if (btnEl) { btnEl.disabled = false; btnEl.textContent = origLabel || 'この範囲の店を表示（全国）'; }
+        }
+      }
+
       function refreshMapMarkers() {
         if (!leafletMap || !markerLayer) return;
         markerLayer.clearLayers();
 
         const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
-        const filteredMaster = (state.masterPlaces || []).filter(mp => !mp.category || activeCats.includes(mp.category));
+        const masterKeys = new Set((state.masterPlaces || []).map(mp => `${Number(mp.lat).toFixed(4)}_${Number(mp.lng).toFixed(4)}_${mp.name}`));
+        const combinedPlaces = [
+          ...(state.masterPlaces || []),
+          ...(state.liveOsmPlaces || []).filter(lp => !masterKeys.has(`${Number(lp.lat).toFixed(4)}_${Number(lp.lng).toFixed(4)}_${lp.name}`))
+        ];
+        const filteredMaster = combinedPlaces.filter(mp => !mp.category || activeCats.includes(mp.category));
         const allGrays = [...filteredMaster, ...(state.grayCandidates || [])];
         const grayGroups = {};
         allGrays.forEach(g => {
@@ -629,7 +733,9 @@
         Object.values(grayGroups).forEach(group => {
           group.sort((a, b) => {
             if (a.isClosed !== b.isClosed) return a.isClosed ? 1 : -1;
-            return String(b.firstSeenAt || '').localeCompare(String(a.firstSeenAt || ''));
+            const dateA = String(a.closedAt || a.firstSeenAt || '');
+            const dateB = String(b.closedAt || b.firstSeenAt || '');
+            return dateB.localeCompare(dateA);
           });
           const first = group[0];
           const isMulti = group.length > 1;
@@ -663,7 +769,7 @@
           );
           m.on('click', (ev) => {
             L.DomEvent.stopPropagation(ev);
-            if (isMulti) openInukiHistoryModal(group);
+            if (isMulti || first.masterPlaceId || first.isLiveOsm) openInukiHistoryModal(group);
             else openPostEditModal({ mode: 'create_from_gray', grayCandidate: first });
           });
         });
@@ -727,30 +833,51 @@
       }
 
       function openInukiHistoryModal(group) {
-        const addr = group[0].address || '選択された場所';
-        openModal(`◆ 複数候補・歴代店舗（${group.length}件）`, `
+        const sorted = [...group].sort((a, b) => {
+          if (a.isClosed !== b.isClosed) return a.isClosed ? 1 : -1;
+          const dateA = String(a.closedAt || a.firstSeenAt || '');
+          const dateB = String(b.closedAt || b.firstSeenAt || '');
+          return dateB.localeCompare(dateA);
+        });
+        const head = sorted[0];
+        const past = sorted.slice(1);
+        const addr = head.address || '選択された場所';
+        const title = sorted.length > 1 ? `◆ 店舗詳細・過去の居抜き履歴（${sorted.length}件）` : `● 店舗詳細`;
+
+        const renderShopCard = (g, idx, isCurrentTop) => `
+          <div class="bg-white border ${isCurrentTop && !g.isClosed ? 'border-emerald-300 shadow-xs' : 'border-stone-200'} rounded-xl p-3 space-y-1.5 relative">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${g.isClosed ? 'bg-stone-100 text-stone-600' : 'bg-emerald-100 text-emerald-800'}">${g.isClosed ? '閉店（過去）' : (isCurrentTop ? '現在・営業中' : '営業中')}</span>
+              ${g.category ? `<span class="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full border ${getCategoryBadgeClass(g.category)}"><span class="w-2 h-2 rounded-full" style="background-color:${getCategoryDotColor(g.category)}"></span>${escapeHtml(g.category)}</span>` : ''}
+            </div>
+            <h4 class="text-sm font-bold text-stone-900">${escapeHtml(g.name)}</h4>
+            <p class="text-[11px] text-stone-600">営業期間: ${escapeHtml(g.periodLabel || g.statusLabel || '確認中')}</p>
+            ${g.sourceUrl ? `<a href="${escapeHtml(g.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block text-[10px] text-blue-600 underline">公式・出典リンクを見る</a>` : ''}
+            <button type="button" data-inuki-idx="${idx}" class="btn-pick-inuki w-full py-2 rounded-lg bg-blue-600 text-white text-xs font-bold">このお店を記録する →</button>
+          </div>
+        `;
+
+        openModal(title, `
           <div class="space-y-3">
             <div class="flex items-center justify-between gap-2">
               <p class="text-[11px] text-stone-500 truncate">📍 ${escapeHtml(addr)}</p>
-              <a href="${buildGoogleMapsUrl(group[0].lat, group[0].lng)}" target="_blank" rel="noopener noreferrer" class="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-semibold">Googleマップで開く</a>
+              <a href="${buildGoogleMapsUrl(head.lat, head.lng)}" target="_blank" rel="noopener noreferrer" class="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-semibold">Googleマップで開く</a>
             </div>
-            <div class="space-y-2 relative pl-3 border-l-2 border-stone-200">
-              ${group.map((g, idx) => `
-                <div class="bg-white border border-stone-200 rounded-xl p-3 space-y-1.5 relative">
-                  <div class="flex flex-wrap items-center gap-1.5">
-                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${g.isClosed ? 'bg-stone-100 text-stone-600' : 'bg-emerald-100 text-emerald-800'}">${g.isClosed ? '閉店' : '営業中'}</span>
-                    ${g.category ? `<span class="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full border ${getCategoryBadgeClass(g.category)}"><span class="w-2 h-2 rounded-full" style="background-color:${getCategoryDotColor(g.category)}"></span>${escapeHtml(g.category)}</span>` : ''}
-                  </div>
-                  <h4 class="text-sm font-bold text-stone-900">${escapeHtml(g.name)}</h4>
-                  <p class="text-[11px] text-stone-600">営業期間: ${escapeHtml(g.periodLabel || g.statusLabel || '確認中')}</p>
-                  <button type="button" data-inuki-idx="${idx}" class="btn-pick-inuki w-full py-2 rounded-lg bg-blue-600 text-white text-xs font-bold">このお店を記録する →</button>
+            <div class="space-y-2">
+              ${renderShopCard(head, 0, true)}
+            </div>
+            ${past.length > 0 ? `
+              <div class="space-y-2 pt-2 border-t border-stone-200">
+                <p class="text-[11px] font-bold text-stone-700">過去の居抜き・遍歴（新しい順）</p>
+                <div class="space-y-2 relative pl-3 border-l-2 border-amber-300">
+                  ${past.map((g, i) => renderShopCard(g, i + 1, false)).join('')}
                 </div>
-              `).join('')}
-            </div>
+              </div>
+            ` : ''}
           </div>
         `);
         document.querySelectorAll('.btn-pick-inuki').forEach(b => b.addEventListener('click', () => {
-          const picked = group[Number(b.dataset.inukiIdx)];
+          const picked = sorted[Number(b.dataset.inukiIdx)];
           if (picked) openPostEditModal({ mode: 'create_from_gray', grayCandidate: picked });
         }));
       }
