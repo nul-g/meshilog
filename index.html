@@ -262,6 +262,29 @@
         });
       }
 
+      const MAX_IMAGES = 8;
+
+      function parseImagePaths(raw) {
+        if (!raw) return [];
+        if (Array.isArray(raw)) return raw.filter(Boolean).slice(0, MAX_IMAGES);
+        const s = String(raw).trim();
+        if (!s) return [];
+        if (s.startsWith('[')) {
+          try {
+            const arr = JSON.parse(s);
+            if (Array.isArray(arr)) return arr.map(x => String(x || '').trim()).filter(Boolean).slice(0, MAX_IMAGES);
+          } catch (_) {}
+        }
+        return [s];
+      }
+
+      function serializeImagePaths(paths) {
+        const clean = (paths || []).map(x => String(x || '').trim()).filter(Boolean).slice(0, MAX_IMAGES);
+        if (clean.length === 0) return '';
+        if (clean.length === 1) return clean[0];
+        return JSON.stringify(clean);
+      }
+
       function getImagePublicUrl(path) {
         if (!path || !sb) return '';
         if (path.startsWith('http') || path.startsWith('data:')) return path;
@@ -427,7 +450,9 @@
             rating: r.rating,
             comment: r.comment || '',
             imagePath: r.image_path || '',
-            imageUrl: getImagePublicUrl(r.image_path),
+            imagePaths: parseImagePaths(r.image_path),
+            imageUrls: parseImagePaths(r.image_path).map(getImagePublicUrl).filter(Boolean),
+            imageUrl: (parseImagePaths(r.image_path).map(getImagePublicUrl).filter(Boolean)[0]) || '',
             visitDate: r.visit_date,
             sharedGroupIds: sharesMap[r.id] || []
           };
@@ -891,16 +916,22 @@
         const isEdit = opts.mode === 'edit';
         const gray = opts.grayCandidate;
         const post = opts.post;
-        let pendingFile = null;
+        let imageSlots = Array.from({ length: MAX_IMAGES }, () => null);
+        if (isEdit) {
+          const existingPaths = post.imagePaths && post.imagePaths.length > 0 ? post.imagePaths : parseImagePaths(post.imagePath);
+          existingPaths.slice(0, MAX_IMAGES).forEach((p, idx) => {
+            imageSlots[idx] = { existingPath: p, previewUrl: getImagePublicUrl(p), file: null };
+          });
+        }
 
         let formState = isEdit ? {
           shopName: post.shopName, category: post.category, rating: post.rating,
-          comment: post.comment, previewUrl: post.imageUrl || '', imagePath: post.imagePath || '',
+          comment: post.comment,
           visitDate: post.visitDate, address: post.address || '', lat: post.lat, lng: post.lng,
           sharedGroupIds: [...(post.sharedGroupIds || [])]
         } : {
           shopName: gray ? gray.name : '', category: 'ラーメン', rating: 5,
-          comment: '', previewUrl: '', imagePath: '',
+          comment: '',
           visitDate: new Date().toISOString().slice(0, 10),
           address: gray ? gray.address : '', lat: gray ? gray.lat : 33.5898, lng: gray ? gray.lng : 130.4080,
           sharedGroupIds: []
@@ -943,13 +974,31 @@
                 <label class="block text-xs font-semibold text-stone-700 mb-1">コメント・感想</label>
                 <textarea id="m-comment" rows="3" class="w-full border border-stone-200 rounded-xl px-3 py-2 text-xs">${escapeHtml(formState.comment)}</textarea>
               </div>
-              <div>
-                <label class="block text-xs font-semibold text-stone-700 mb-1">画像アップロード</label>
-                ${formState.previewUrl ? `<div class="rounded-xl overflow-hidden border aspect-[4/3] mb-2"><img src="${formState.previewUrl}" class="w-full h-full object-cover" /></div>` : ''}
-                <label class="flex items-center justify-center gap-2 w-full border border-dashed border-stone-300 rounded-xl py-2.5 text-xs font-medium text-stone-700 bg-stone-50 cursor-pointer">
-                  <span>写真フォルダから選択</span>
-                  <input id="m-image" type="file" accept="image/*" class="hidden" />
+              <div class="space-y-2">
+                <div class="flex items-center justify-between">
+                  <label class="block text-xs font-semibold text-stone-700">画像アップロード（最大8枚）</label>
+                  <span class="text-[11px] font-semibold text-stone-500">${imageSlots.filter(Boolean).length} / ${MAX_IMAGES}枚</span>
+                </div>
+                <div class="grid grid-cols-4 gap-2">
+                  ${imageSlots.map((slot, idx) => slot ? `
+                    <div class="relative aspect-square rounded-xl overflow-hidden border border-stone-300 bg-stone-100">
+                      <img src="${slot.previewUrl}" class="w-full h-full object-cover cursor-pointer slot-replace-trigger" data-slot-idx="${idx}" title="タップして差し替え" />
+                      <span class="absolute top-1 left-1 w-4 h-4 rounded-full bg-stone-900/80 text-white text-[10px] font-bold flex items-center justify-center">${idx + 1}</span>
+                      <button type="button" data-slot-del="${idx}" class="slot-del-btn absolute top-1 right-1 w-5 h-5 rounded-full bg-red-600 text-white text-xs font-bold flex items-center justify-center shadow-sm" aria-label="削除">×</button>
+                    </div>
+                  ` : `
+                    <label class="relative aspect-square rounded-xl border-2 border-dashed border-stone-300 bg-stone-50 hover:bg-amber-50/40 flex items-center justify-center cursor-pointer transition">
+                      <span class="text-lg font-bold text-stone-400">${idx + 1}</span>
+                      <input type="file" accept="image/*" class="hidden slot-single-input" data-slot-idx="${idx}" />
+                    </label>
+                  `).join('')}
+                </div>
+                <input id="m-slot-replace-input" type="file" accept="image/*" class="hidden" />
+                <label class="flex items-center justify-center gap-2 w-full border border-dashed border-amber-400 rounded-xl py-2 text-xs font-semibold text-amber-800 bg-amber-50/60 cursor-pointer">
+                  <span>複数まとめて選択（選んだ順に空枠へ）</span>
+                  <input id="m-image-multi" type="file" accept="image/*" multiple class="hidden" />
                 </label>
+                <p class="text-[10px] text-stone-500">※サムネイルをタップで単体差し替え、×で単体削除できます。8枚超過分は後ろから自動で弾きます。</p>
               </div>
               ${state.groups.length > 0 ? `
                 <div class="bg-stone-50 rounded-xl p-3 border border-stone-200 space-y-1.5">
@@ -979,12 +1028,67 @@
           document.querySelectorAll('.m-star-btn').forEach(b => b.addEventListener('click', () => {
             sync(); formState.rating = Number(b.dataset.mstar); renderModalForm();
           }));
-          document.getElementById('m-image').addEventListener('change', (e) => {
+          // 単体空枠から選択
+          document.querySelectorAll('.slot-single-input').forEach(inp => {
+            inp.addEventListener('change', (e) => {
+              const f = e.target.files && e.target.files[0];
+              if (!f) return;
+              const idx = Number(inp.dataset.slotIdx);
+              sync();
+              imageSlots[idx] = { existingPath: '', previewUrl: URL.createObjectURL(f), file: f };
+              renderModalForm();
+            });
+          });
+          // サムネイル削除
+          document.querySelectorAll('.slot-del-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+              e.stopPropagation();
+              const idx = Number(btn.dataset.slotDel);
+              sync();
+              imageSlots[idx] = null;
+              renderModalForm();
+            });
+          });
+          // サムネイルタップで単体差し替え
+          let replaceTargetIdx = -1;
+          const replaceInp = document.getElementById('m-slot-replace-input');
+          document.querySelectorAll('.slot-replace-trigger').forEach(img => {
+            img.addEventListener('click', () => {
+              replaceTargetIdx = Number(img.dataset.slotIdx);
+              replaceInp.value = '';
+              replaceInp.click();
+            });
+          });
+          replaceInp.addEventListener('change', (e) => {
             const f = e.target.files && e.target.files[0];
-            if (!f) return;
-            pendingFile = f;
+            if (!f || replaceTargetIdx < 0) return;
             sync();
-            formState.previewUrl = URL.createObjectURL(f);
+            imageSlots[replaceTargetIdx] = { existingPath: '', previewUrl: URL.createObjectURL(f), file: f };
+            replaceTargetIdx = -1;
+            renderModalForm();
+          });
+          // 複数まとめて選択（選んだ順番で空枠へ。超過時は最後の画像を弾く）
+          document.getElementById('m-image-multi').addEventListener('change', (e) => {
+            const files = Array.from(e.target.files || []);
+            if (files.length === 0) return;
+            sync();
+            const emptyIndices = [];
+            for (let i = 0; i < MAX_IMAGES; i++) {
+              if (!imageSlots[i]) emptyIndices.push(i);
+            }
+            if (emptyIndices.length === 0) {
+              showToast(`最大${MAX_IMAGES}枚までです。不要な枠を×で削除してから選んでください`);
+              return;
+            }
+            const toInsert = files.slice(0, emptyIndices.length);
+            const overflow = files.length - toInsert.length;
+            toInsert.forEach((f, i) => {
+              const targetIdx = emptyIndices[i];
+              imageSlots[targetIdx] = { existingPath: '', previewUrl: URL.createObjectURL(f), file: f };
+            });
+            if (overflow > 0) {
+              showToast(`最大${MAX_IMAGES}枚までのため、最後の${overflow}枚は除外しました`);
+            }
             renderModalForm();
           });
           document.querySelectorAll('.m-group-chk').forEach(chk => chk.addEventListener('change', () => {
@@ -1011,14 +1115,21 @@
             saveBtn.textContent = '保存中…';
 
             try {
-              let imagePath = formState.imagePath;
-              if (pendingFile) {
-                const blob = await compressImageToBlob(pendingFile);
-                const fileName = `${state.currentUser.id}/${Date.now()}.jpg`;
-                const { error: upErr } = await sb.storage.from(APP_CONFIG.STORAGE_BUCKET).upload(fileName, blob, { contentType: 'image/jpeg' });
-                if (upErr) throw upErr;
-                imagePath = fileName;
+              const finalPaths = [];
+              for (let i = 0; i < MAX_IMAGES; i++) {
+                const slot = imageSlots[i];
+                if (!slot) continue;
+                if (slot.file) {
+                  const blob = await compressImageToBlob(slot.file);
+                  const fileName = `${state.currentUser.id}/${Date.now()}_${i + 1}.jpg`;
+                  const { error: upErr } = await sb.storage.from(APP_CONFIG.STORAGE_BUCKET).upload(fileName, blob, { contentType: 'image/jpeg' });
+                  if (upErr) throw upErr;
+                  finalPaths.push(fileName);
+                } else if (slot.existingPath) {
+                  finalPaths.push(slot.existingPath);
+                }
               }
+              const imagePath = serializeImagePaths(finalPaths);
 
               let reviewId = isEdit ? post.id : null;
               if (isEdit) {
@@ -1074,12 +1185,28 @@
         renderModalForm();
       }
 
+      function renderPostGallery(post) {
+        const urls = (post.imageUrls && post.imageUrls.length > 0) ? post.imageUrls : (post.imageUrl ? [post.imageUrl] : []);
+        if (urls.length === 0) return '';
+        if (urls.length === 1) {
+          return `<div class="rounded-xl overflow-hidden border aspect-[4/3] bg-stone-100"><img src="${urls[0]}" class="w-full h-full object-cover" /></div>`;
+        }
+        return `<div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+          ${urls.map((u, idx) => `
+            <div class="relative shrink-0 w-[85%] rounded-xl overflow-hidden border aspect-[4/3] bg-stone-100">
+              <img src="${u}" class="w-full h-full object-cover" />
+              <span class="absolute bottom-1.5 right-1.5 px-2 py-0.5 rounded-full bg-stone-900/75 text-white text-[10px] font-bold">${idx + 1}/${urls.length}</span>
+            </div>
+          `).join('')}
+        </div>`;
+      }
+
       function openSavedPostDetailModal(postId) {
         const post = state.posts.find(p => p.id === postId);
         if (!post) return;
         openModal('保存済みの個人記録（青●）', `
           <div class="space-y-3">
-            ${post.imageUrl ? `<div class="rounded-xl overflow-hidden border aspect-[4/3]"><img src="${post.imageUrl}" class="w-full h-full object-cover" /></div>` : ''}
+            ${renderPostGallery(post)}
             <div class="flex items-start justify-between gap-2">
               <div>
                 <span class="inline-block text-[10px] font-semibold px-2 py-0.5 rounded-full border mb-1 ${getCategoryBadgeClass(post.category)}">${escapeHtml(post.category)}</span>
@@ -1144,7 +1271,7 @@
         const isMine = post.authorId === state.currentUser.id;
         return `
           <article class="bg-white rounded-2xl border border-stone-200/80 overflow-hidden shadow-xs">
-            ${post.imageUrl ? `<div class="aspect-[4/3] bg-stone-100"><img src="${post.imageUrl}" class="w-full h-full object-cover" /></div>` : ''}
+            ${renderPostGallery(post)}
             <div class="p-3.5 space-y-2">
               <div class="flex items-start justify-between gap-2">
                 <div>
@@ -1330,21 +1457,24 @@
 
         for (let i = 0; i < myPosts.length; i++) {
           const p = myPosts[i];
-          let localImgPath = '';
-          if (p.imageUrl) {
-            if (onProgress) onProgress(`画像を収集中… (${i + 1}/${myPosts.length})`);
+          const urls = (p.imageUrls && p.imageUrls.length > 0) ? p.imageUrls : (p.imageUrl ? [p.imageUrl] : []);
+          const localImgPaths = [];
+          for (let j = 0; j < urls.length; j++) {
+            if (onProgress) onProgress(`画像を収集中… (${i + 1}/${myPosts.length} 件目・${j + 1}/${urls.length})`);
             try {
-              const res = await fetch(p.imageUrl);
+              const res = await fetch(urls[j]);
               if (res.ok) {
                 const blob = await res.blob();
                 const ext = (blob.type && blob.type.includes('png')) ? 'png' : 'jpg';
-                const imgName = `${String(i + 1).padStart(3, '0')}_${safeFileName(p.shopName)}.${ext}`;
-                localImgPath = `images/${imgName}`;
-                kmzZip.file(localImgPath, blob);
-                imageBlobs.push({ path: localImgPath, blob });
+                const imgName = `${String(i + 1).padStart(3, '0')}_${j + 1}_${safeFileName(p.shopName)}.${ext}`;
+                const lp = `images/${imgName}`;
+                kmzZip.file(lp, blob);
+                imageBlobs.push({ path: lp, blob });
+                localImgPaths.push(lp);
               }
             } catch (_) {}
           }
+          const localImgPath = localImgPaths.join(' / ');
           imagesMeta.push({ post: p, localImgPath });
         }
 
@@ -1356,7 +1486,7 @@
             `訪問日: ${escapeHtml(p.visitDate || '')}`,
             p.address ? `住所: ${escapeHtml(p.address)}` : '',
             p.comment ? `<br/>${escapeHtml(p.comment).replace(/\n/g, '<br/>')}` : '',
-            localImgPath ? `<br/><img src="${localImgPath}" width="320" />` : '',
+            localImgPath ? localImgPath.split(' / ').filter(Boolean).map(lp => `<br/><img src="${lp}" width="320" />`).join('') : '',
             `<br/><a href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}">Googleマップでこの場所を開く</a>`
           ].filter(Boolean).join('<br/>');
           return `    <Placemark>
@@ -1480,7 +1610,7 @@ ${kmlPlacemarks}
       function openAccountModal() {
         if (!state.currentUser) return;
         const myPosts = state.posts.filter(p => p.authorId === state.currentUser.id);
-        const myPhotoCount = myPosts.filter(p => !!p.imageUrl).length;
+        const myPhotoCount = myPosts.reduce((sum, p) => sum + ((p.imageUrls && p.imageUrls.length) ? p.imageUrls.length : (p.imageUrl ? 1 : 0)), 0);
 
         openModal('設定・バックアップ', `
           <div class="space-y-4">
@@ -1599,7 +1729,7 @@ ${kmlPlacemarks}
           try {
             // 1. Storage画像削除
             const storagePaths = myPosts
-              .map(p => p.imagePath)
+              .flatMap(p => (p.imagePaths && p.imagePaths.length > 0) ? p.imagePaths : parseImagePaths(p.imagePath))
               .filter(path => path && !path.startsWith('http') && !path.startsWith('data:'));
             if (storagePaths.length > 0) {
               for (let i = 0; i < storagePaths.length; i += 50) {
