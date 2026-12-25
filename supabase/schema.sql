@@ -8,6 +8,8 @@ create table public.users (
   app_nickname text,
   avatar_url text,
   status text not null default 'active' check (status in ('active', 'inactive')),
+  is_owner boolean not null default false,
+  last_login_at timestamptz not null default now(),
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
