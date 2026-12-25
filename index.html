@@ -473,23 +473,30 @@
         container.innerHTML = `
           <div class="space-y-2.5">
             <div class="bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-xs space-y-1.5">
-              <div class="flex items-center justify-between">
-                <span class="text-[11px] font-bold text-stone-700">地図に表示するカテゴリー（個人情報）</span>
-                <div class="flex items-center gap-2 text-[10px] text-stone-500 shrink-0">
-                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-gray-500 inline-block"></span>候補</span>
-                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-blue-600 inline-block"></span>記録済(${myPosts.length})</span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-bold text-stone-700">表示カテゴリー（${activeCats.length}/${POST_CATEGORIES.length}）</span>
+                <div class="flex items-center gap-1.5 text-[10px] shrink-0">
+                  <button type="button" id="btn-cat-all" class="px-2 py-0.5 rounded bg-stone-100 text-stone-700 font-semibold border border-stone-200">全選択</button>
+                  <button type="button" id="btn-cat-none" class="px-2 py-0.5 rounded bg-stone-100 text-stone-500 border border-stone-200">全解除</button>
                 </div>
               </div>
-              <div class="flex flex-wrap gap-2">
+              <div class="flex flex-wrap gap-1.5">
                 ${POST_CATEGORIES.map(cat => {
                   const checked = activeCats.includes(cat);
+                  const dot = getCategoryDotColor(cat);
                   return `
-                    <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-[11px] font-medium cursor-pointer transition ${checked ? 'bg-blue-50 border-blue-300 text-blue-900' : 'bg-stone-50 border-stone-200 text-stone-500'}">
-                      <input type="checkbox" value="${cat}" class="map-cat-chk w-3.5 h-3.5 accent-blue-600" ${checked ? 'checked' : ''} />
+                    <label class="inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-medium cursor-pointer transition ${checked ? 'bg-white border-stone-400 text-stone-900 shadow-2xs' : 'bg-stone-50 border-stone-200 text-stone-400 opacity-70'}">
+                      <input type="checkbox" value="${cat}" class="map-cat-chk w-3 h-3 accent-blue-600" ${checked ? 'checked' : ''} />
+                      <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background-color:${dot}"></span>
                       <span>${cat}</span>
                     </label>
                   `;
                 }).join('')}
+              </div>
+              <div class="flex items-center gap-3 text-[10px] text-stone-500 pt-0.5">
+                <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-stone-400 inline-block"></span>候補(色連動)</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-orange-500 border-2 border-blue-600 inline-block"></span>記録済(${myPosts.length})</span>
+                <span class="inline-flex items-center gap-1"><span class="text-amber-600 font-bold">◆N</span>複数・居抜き</span>
               </div>
             </div>
 
@@ -526,6 +533,14 @@
 
         initLeafletMap();
 
+        document.getElementById('btn-cat-all').addEventListener('click', () => {
+          state.mapCategoryFilters = [...POST_CATEGORIES];
+          render();
+        });
+        document.getElementById('btn-cat-none').addEventListener('click', () => {
+          state.mapCategoryFilters = [];
+          render();
+        });
         document.querySelectorAll('.map-cat-chk').forEach(chk => {
           chk.addEventListener('change', () => {
             state.mapCategoryFilters = Array.from(document.querySelectorAll('.map-cat-chk:checked')).map(el => el.value);
