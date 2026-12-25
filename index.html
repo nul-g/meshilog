@@ -539,10 +539,9 @@
               <div class="flex flex-wrap gap-1.5">
                 ${POST_CATEGORIES.map(cat => {
                   const checked = activeCats.includes(cat);
-                  const dot = getCategoryDotColor(cat);
                   return `
-                    <label class="inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-bold cursor-pointer transition ${checked ? 'shadow-2xs' : ''}" style="${getCategoryPillStyle(cat, checked)}">
-                      <input type="checkbox" value="${cat}" class="map-cat-chk w-3 h-3 accent-white" ${checked ? 'checked' : ''} />
+                    <label class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border-2 text-[11px] font-bold cursor-pointer select-none transition ${checked ? 'shadow-xs' : 'line-through'}" style="${getCategoryPillStyle(cat, checked)}">
+                      <input type="checkbox" value="${cat}" class="map-cat-chk sr-only" ${checked ? 'checked' : ''} />
                       <span>${cat}</span>
                     </label>
                   `;
@@ -1022,7 +1021,8 @@
                 fillOpacity: first.isClosed ? 0.65 : 0.88
               }).addTo(markerLayer);
             }
-            m.bindTooltip(escapeHtml(tipText), { direction: 'top', offset: [0, -8] });
+            const tipBg = first.isClosed ? '#6B7280' : catColor;
+            m.bindTooltip(`<span style="display:inline-block;padding:2px 6px;border-radius:6px;background:${tipBg};color:#FFFFFF;font-weight:700;font-size:11px;">${escapeHtml(tipText)}</span>`, { direction: 'top', offset: [0, -8] });
             m.on('click', (ev) => {
               L.DomEvent.stopPropagation(ev);
               if (isMulti || first.masterPlaceId || first.isLiveOsm) openInukiHistoryModal(group);
@@ -1201,8 +1201,11 @@
           openModal(isEdit ? '記録を編集' : 'お店の詳細を入力', `
             <form id="modal-post-form" class="space-y-3">
               <div>
-                <label class="block text-xs font-semibold text-stone-700 mb-1">店名 *</label>
-                <input id="m-shop" type="text" required value="${escapeHtml(formState.shopName)}" class="w-full border border-stone-200 rounded-xl px-3 py-2 text-sm" />
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <label class="block text-xs font-semibold text-stone-700">店名 *</label>
+                  <span id="m-cat-color-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full" style="${getCategoryPillStyle(formState.category, true)}">${escapeHtml(formState.category)}</span>
+                </div>
+                <input id="m-shop" type="text" required value="${escapeHtml(formState.shopName)}" class="w-full border-2 rounded-xl px-3 py-2 text-sm font-bold" style="${getShopNameBgStyle(formState.category, false)};border-color:${getCategoryDotColor(formState.category)};" />
                 <a href="${buildGoogleMapsUrl(formState.lat, formState.lng)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 mt-1.5 text-[11px] font-semibold text-emerald-700 hover:underline">
                   <span>Googleマップでこの場所を確認する</span>
                   <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
@@ -1285,6 +1288,18 @@
             formState.comment = document.getElementById('m-comment').value;
           };
 
+          document.getElementById('m-cat').addEventListener('change', e => {
+            formState.category = e.target.value;
+            const badge = document.getElementById('m-cat-color-badge');
+            const shopInput = document.getElementById('m-shop');
+            if (badge) {
+              badge.textContent = formState.category;
+              badge.setAttribute('style', getCategoryPillStyle(formState.category, true));
+            }
+            if (shopInput) {
+              shopInput.setAttribute('style', `${getShopNameBgStyle(formState.category, false)};border-color:${getCategoryDotColor(formState.category)};`);
+            }
+          });
           document.querySelectorAll('.m-star-btn').forEach(b => b.addEventListener('click', () => {
             sync(); formState.rating = Number(b.dataset.mstar); renderModalForm();
           }));
@@ -1585,7 +1600,7 @@
               <div>
                 <h2 class="text-sm font-bold text-stone-900">${escapeHtml(activeGroup.name)}</h2>
                 <div class="flex flex-wrap gap-1 mt-1.5">
-                  ${allowedCats.map(c => `<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full border ${getCategoryBadgeClass(c)}">${escapeHtml(c)}</span>`).join('')}
+                  ${allowedCats.map(c => `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full border" style="${getCategoryPillStyle(c, true)}">${escapeHtml(c)}</span>`).join('')}
                 </div>
               </div>
               <div class="flex flex-wrap gap-1.5">
@@ -1622,12 +1637,18 @@
             <div>
               <p class="text-xs font-semibold text-stone-700 mb-1.5">公開カテゴリー</p>
               <div class="grid grid-cols-2 gap-2">
-                ${POST_CATEGORIES.map(c => `<label class="flex items-center gap-2 p-2 rounded-xl border bg-stone-50 text-xs"><input type="checkbox" value="${c}" class="new-group-cat-chk" checked />${c}</label>`).join('')}
+                ${POST_CATEGORIES.map(c => `<label class="new-group-cat-label flex items-center justify-center p-2 rounded-xl border-2 text-xs font-bold cursor-pointer select-none transition" data-cat="${c}" style="${getCategoryPillStyle(c, true)}"><input type="checkbox" value="${c}" class="new-group-cat-chk sr-only" checked />${c}</label>`).join('')}
               </div>
             </div>
             <button type="submit" class="w-full py-2.5 rounded-xl bg-amber-600 text-white text-xs font-bold">作成する</button>
           </form>
         `);
+        document.querySelectorAll('.new-group-cat-chk').forEach(chk => {
+          chk.addEventListener('change', () => {
+            const lbl = chk.closest('.new-group-cat-label');
+            if (lbl) lbl.setAttribute('style', getCategoryPillStyle(lbl.dataset.cat, chk.checked));
+          });
+        });
         document.getElementById('create-group-form').addEventListener('submit', async (e) => {
           e.preventDefault();
           const name = document.getElementById('new-group-name').value.trim();
