@@ -128,8 +128,8 @@
         STORAGE_BUCKET: 'review-images'
       };
 
-      const CATEGORIES = ['すべて', 'ラーメン', 'うどん・そば', 'レストラン', '居酒屋'];
-      const POST_CATEGORIES = ['ラーメン', 'うどん・そば', 'レストラン', '居酒屋'];
+      const POST_CATEGORIES = ['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他'];
+      const CATEGORIES = ['すべて', ...POST_CATEGORIES];
 
       let sb = null;
       let leafletMap = null;
@@ -145,6 +145,8 @@
         mapCategoryFilters: [...POST_CATEGORIES],
         masterPlaces: [],
         grayCandidates: [],
+        editingPost: false,
+        activeTapGrayId: null,
         myCategoryFilter: 'すべて',
         myVisibilityFilter: 'all',
         mySearchQuery: '',
@@ -168,12 +170,50 @@
           .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
       }
 
+      const CATEGORY_COLORS = {
+        'ラーメン': '#F97316',
+        'うどん': '#D97706',
+        'そば': '#78716C',
+        'レストラン': '#10B981',
+        '居酒屋': '#9333EA',
+        'カフェ・喫茶': '#CA8A04',
+        'スイーツ・パン': '#EC4899',
+        '和食・定食': '#65A30D',
+        '焼肉・鉄板': '#DC2626',
+        '寿司・海鮮': '#0891B2',
+        'カレー・エスニック': '#B45309',
+        '中華': '#E11D48',
+        '洋食・イタリアン': '#0D9488',
+        'ファストフード': '#0284C7',
+        'その他': '#6B7280'
+      };
+
+      function getCategoryDotColor(cat) {
+        return CATEGORY_COLORS[cat] || '#6B7280';
+      }
+
+      function formatSlashDate(isoStr) {
+        if (!isoStr) return '';
+        const d = String(isoStr).slice(0, 10);
+        return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d.replace(/-/g, '/') : d;
+      }
+
       function getCategoryBadgeClass(cat) {
         switch (cat) {
           case 'ラーメン': return 'bg-orange-100 text-orange-800 border-orange-200';
-          case 'うどん・そば': return 'bg-amber-100 text-amber-800 border-amber-200';
+          case 'うどん': return 'bg-amber-100 text-amber-800 border-amber-200';
+          case 'そば': return 'bg-stone-200 text-stone-800 border-stone-300';
           case 'レストラン': return 'bg-emerald-100 text-emerald-800 border-emerald-200';
           case '居酒屋': return 'bg-purple-100 text-purple-800 border-purple-200';
+          case 'カフェ・喫茶': return 'bg-yellow-100 text-yellow-800 border-yellow-200';
+          case 'スイーツ・パン': return 'bg-pink-100 text-pink-800 border-pink-200';
+          case '和食・定食': return 'bg-lime-100 text-lime-800 border-lime-200';
+          case '焼肉・鉄板': return 'bg-red-100 text-red-800 border-red-200';
+          case '寿司・海鮮': return 'bg-cyan-100 text-cyan-800 border-cyan-200';
+          case 'カレー・エスニック': return 'bg-amber-200 text-amber-900 border-amber-300';
+          case '中華': return 'bg-rose-100 text-rose-800 border-rose-200';
+          case '洋食・イタリアン': return 'bg-teal-100 text-teal-800 border-teal-200';
+          case 'ファストフード': return 'bg-sky-100 text-sky-800 border-sky-200';
           default: return 'bg-stone-100 text-stone-700 border-stone-200';
         }
       }
@@ -332,8 +372,13 @@
           lat: mp.lat,
           lng: mp.lng,
           isClosed: mp.status === 'closed',
+          firstSeenAt: mp.first_seen_at || '',
+          closedAt: mp.closed_at || '',
+          periodLabel: mp.status === 'closed'
+            ? `${formatSlashDate(mp.first_seen_at) || '時期不明'} 〜 ${formatSlashDate(mp.closed_at) || '時期不明'}`
+            : `${formatSlashDate(mp.first_seen_at) || '記録日不明'} 〜 営業中`,
           statusLabel: mp.status === 'closed'
-            ? `${String(mp.first_seen_at || '').slice(0, 4)}年〜${String(mp.closed_at || '').slice(0, 4)}年 閉店`
+            ? `閉店 (${formatSlashDate(mp.first_seen_at) || '不明'}〜${formatSlashDate(mp.closed_at) || '不明'})`
             : `${String(mp.first_seen_at || '').slice(0, 4)}年〜 営業中`
         }));
 
@@ -496,6 +541,11 @@
         const clearBtn = document.getElementById('btn-clear-grays');
         if (clearBtn) {
           clearBtn.addEventListener('click', () => {
+            if (state.editingPost) {
+              showToast('先に「キャンセル」または「保存」を押してください');
+              return;
+            }
+            state.activeTapGrayId = null;
             state.grayCandidates = [];
             state.mapSearchQuery = '';
             render();
@@ -525,6 +575,10 @@
         refreshMapMarkers();
 
         leafletMap.on('click', (e) => {
+          if (state.editingPost) {
+            showToast('編集中の内容があります。先に「キャンセル」または「保存」してください');
+            return;
+          }
           const lat = Number(e.latlng.lat.toFixed(6));
           const lng = Number(e.latlng.lng.toFixed(6));
           const gray = {
@@ -533,7 +587,9 @@
             address: `選択地点 (${lat.toFixed(4)}, ${lng.toFixed(4)})`,
             lat, lng
           };
+          state.grayCandidates = state.grayCandidates.filter(c => !String(c.id).startsWith('gray_tap_'));
           state.grayCandidates.unshift(gray);
+          state.activeTapGrayId = gray.id;
           refreshMapMarkers();
           openPostEditModal({ mode: 'create_from_gray', grayCandidate: gray });
         });
@@ -545,7 +601,9 @@
         if (!leafletMap || !markerLayer) return;
         markerLayer.clearLayers();
 
-        const allGrays = [...(state.masterPlaces || []), ...(state.grayCandidates || [])];
+        const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
+        const filteredMaster = (state.masterPlaces || []).filter(mp => !mp.category || activeCats.includes(mp.category));
+        const allGrays = [...filteredMaster, ...(state.grayCandidates || [])];
         const grayGroups = {};
         allGrays.forEach(g => {
           const key = `${Number(g.lat).toFixed(4)}_${Number(g.lng).toFixed(4)}`;
@@ -554,17 +612,38 @@
         });
 
         Object.values(grayGroups).forEach(group => {
+          group.sort((a, b) => {
+            if (a.isClosed !== b.isClosed) return a.isClosed ? 1 : -1;
+            return String(b.firstSeenAt || '').localeCompare(String(a.firstSeenAt || ''));
+          });
           const first = group[0];
           const isMulti = group.length > 1;
-          const m = L.circleMarker([first.lat, first.lng], {
-            radius: isMulti ? 13 : 11,
-            fillColor: '#6B7280',
-            color: isMulti ? '#F59E0B' : '#FFFFFF',
-            weight: 3,
-            fillOpacity: 0.95
-          }).addTo(markerLayer);
+          const catColor = getCategoryDotColor(first.category);
+          let m;
+          if (isMulti) {
+            const icon = L.divIcon({
+              className: 'meshilog-multi-marker',
+              html: `<div style="position:relative;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;">
+                <div style="width:24px;height:24px;background:${catColor};border:2.5px solid #F59E0B;border-radius:7px;transform:rotate(45deg);box-shadow:0 2px 6px rgba(0,0,0,0.28);"></div>
+                <span style="position:absolute;color:#FFFFFF;font-size:10px;font-weight:800;line-height:1;text-shadow:0 1px 2px rgba(0,0,0,0.45);">◆${group.length}</span>
+              </div>`,
+              iconSize: [30, 30],
+              iconAnchor: [15, 15]
+            });
+            m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
+          } else {
+            m = L.circleMarker([first.lat, first.lng], {
+              radius: 9,
+              fillColor: first.isClosed ? '#9CA3AF' : catColor,
+              color: '#FFFFFF',
+              weight: 2,
+              fillOpacity: first.isClosed ? 0.65 : 0.88
+            }).addTo(markerLayer);
+          }
           m.bindTooltip(
-            isMulti ? `${escapeHtml(first.address || 'この場所')}（歴代 ${group.length}店舗）` : escapeHtml(first.name),
+            isMulti
+              ? `${escapeHtml(first.address || 'この場所')}（歴代 ${group.length}店舗・居抜き）`
+              : `${escapeHtml(first.name)}${first.category ? ' [' + escapeHtml(first.category) + ']' : ''}`,
             { direction: 'top', offset: [0, -8] }
           );
           m.on('click', (ev) => {
@@ -574,11 +653,17 @@
           });
         });
 
-        const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
         const myPosts = state.posts.filter(p => p.authorId === state.currentUser.id && p.lat && p.lng && activeCats.includes(p.category));
         myPosts.forEach(p => {
-          const m = L.circleMarker([p.lat, p.lng], { radius: 12, fillColor: '#2563EB', color: '#FFFFFF', weight: 3, fillOpacity: 0.95 }).addTo(markerLayer);
-          m.bindTooltip(`${escapeHtml(p.shopName)} ★${p.rating}`, { direction: 'top', offset: [0, -8] });
+          const catColor = getCategoryDotColor(p.category);
+          const m = L.circleMarker([p.lat, p.lng], {
+            radius: 13,
+            fillColor: catColor,
+            color: '#2563EB',
+            weight: 3.5,
+            fillOpacity: 0.96
+          }).addTo(markerLayer);
+          m.bindTooltip(`${escapeHtml(p.shopName)} [${escapeHtml(p.category)}] ★${p.rating}`, { direction: 'top', offset: [0, -8] });
           m.on('click', (ev) => { L.DomEvent.stopPropagation(ev); openSavedPostDetailModal(p.id); });
         });
 
@@ -622,16 +707,27 @@
         render();
       }
 
+      function buildGoogleMapsUrl(lat, lng) {
+        return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${lat},${lng}`)}`;
+      }
+
       function openInukiHistoryModal(group) {
         const addr = group[0].address || '選択された場所';
-        openModal('歴代店舗を選択（居抜き・閉店含む）', `
+        openModal(`◆ 複数候補・歴代店舗（${group.length}件）`, `
           <div class="space-y-3">
-            <p class="text-[11px] text-stone-500">📍 ${escapeHtml(addr)}</p>
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-[11px] text-stone-500 truncate">📍 ${escapeHtml(addr)}</p>
+              <a href="${buildGoogleMapsUrl(group[0].lat, group[0].lng)}" target="_blank" rel="noopener noreferrer" class="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-semibold">Googleマップで開く</a>
+            </div>
             <div class="space-y-2 relative pl-3 border-l-2 border-stone-200">
               ${group.map((g, idx) => `
                 <div class="bg-white border border-stone-200 rounded-xl p-3 space-y-1.5 relative">
-                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${g.isClosed ? 'bg-stone-100 text-stone-600' : 'bg-emerald-100 text-emerald-800'}">${escapeHtml(g.statusLabel || (g.isClosed ? '閉店' : '営業中'))}</span>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${g.isClosed ? 'bg-stone-100 text-stone-600' : 'bg-emerald-100 text-emerald-800'}">${g.isClosed ? '閉店' : '営業中'}</span>
+                    ${g.category ? `<span class="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full border ${getCategoryBadgeClass(g.category)}"><span class="w-2 h-2 rounded-full" style="background-color:${getCategoryDotColor(g.category)}"></span>${escapeHtml(g.category)}</span>` : ''}
+                  </div>
                   <h4 class="text-sm font-bold text-stone-900">${escapeHtml(g.name)}</h4>
+                  <p class="text-[11px] text-stone-600">営業期間: ${escapeHtml(g.periodLabel || g.statusLabel || '確認中')}</p>
                   <button type="button" data-inuki-idx="${idx}" class="btn-pick-inuki w-full py-2 rounded-lg bg-blue-600 text-white text-xs font-bold">このお店を記録する →</button>
                 </div>
               `).join('')}
@@ -645,6 +741,11 @@
       }
 
       function openPostEditModal(opts) {
+        if (state.editingPost) {
+          showToast('編集中の内容があります。先に「キャンセル」または「保存」してください');
+          return;
+        }
+        state.editingPost = true;
         const isEdit = opts.mode === 'edit';
         const gray = opts.grayCandidate;
         const post = opts.post;
@@ -669,6 +770,10 @@
               <div>
                 <label class="block text-xs font-semibold text-stone-700 mb-1">店名 *</label>
                 <input id="m-shop" type="text" required value="${escapeHtml(formState.shopName)}" class="w-full border border-stone-200 rounded-xl px-3 py-2 text-sm" />
+                <a href="${buildGoogleMapsUrl(formState.lat, formState.lng)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 mt-1.5 text-[11px] font-semibold text-emerald-700 hover:underline">
+                  <span>Googleマップでこの場所を確認する</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
               </div>
               <div class="grid grid-cols-2 gap-2.5">
                 <div>
@@ -746,7 +851,15 @@
             else formState.sharedGroupIds = formState.sharedGroupIds.filter(id => id !== chk.value);
             renderModalForm();
           }));
-          document.getElementById('m-cancel').addEventListener('click', closeModal);
+          document.getElementById('m-cancel').addEventListener('click', () => {
+            if (gray && String(gray.id).startsWith('gray_tap_')) {
+              state.grayCandidates = state.grayCandidates.filter(c => c.id !== gray.id);
+              state.activeTapGrayId = null;
+              refreshMapMarkers();
+            }
+            state.editingPost = false;
+            closeModal();
+          });
 
           document.getElementById('modal-post-form').addEventListener('submit', async (e) => {
             e.preventDefault();
@@ -803,6 +916,8 @@
                 );
               }
 
+              state.editingPost = false;
+              state.activeTapGrayId = null;
               await fetchAllData();
               closeModal();
               showToast('保存しました');
@@ -831,6 +946,10 @@
               <div class="bg-amber-50 px-2 py-1 rounded-lg">${renderStars(post.rating)}</div>
             </div>
             <p class="text-xs text-stone-700 bg-stone-50 p-3 rounded-xl">${escapeHtml(post.comment)}</p>
+            <a href="${buildGoogleMapsUrl(post.lat, post.lng)}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>Googleマップで開く / 経路</span>
+            </a>
             <div class="flex gap-2">
               <button type="button" id="d-close" class="flex-1 py-2.5 rounded-xl bg-stone-100 text-xs font-bold">閉じる</button>
               <button type="button" id="d-edit" class="flex-1 py-2.5 rounded-xl bg-amber-600 text-white text-xs font-bold">編集する</button>
@@ -863,7 +982,7 @@
               </select>
             </div>
             <div class="flex gap-1.5 overflow-x-auto no-scrollbar">
-              ${CATEGORIES.map(cat => `<button type="button" data-cat="${cat}" class="cat-pill shrink-0 px-3 py-1.5 rounded-full text-xs font-medium border ${state.myCategoryFilter === cat ? 'bg-stone-900 text-white' : 'bg-white text-stone-600'}">${cat}</button>`).join('')}
+              ${CATEGORIES.map(cat => `<button type="button" data-cat="${cat}" class="cat-pill shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium border ${state.myCategoryFilter === cat ? 'bg-stone-900 text-white border-stone-900' : 'bg-white text-stone-600 border-stone-200'}">${cat !== 'すべて' ? `<span class="w-2 h-2 rounded-full shrink-0" style="background-color:${getCategoryDotColor(cat)}"></span>` : ''}${cat}</button>`).join('')}
             </div>
             <div class="space-y-3">
               ${filtered.map(p => renderPostCard(p, true)).join('') || '<p class="text-xs text-stone-400 text-center py-8">記録がありません</p>'}
@@ -1387,8 +1506,24 @@ ${kmlPlacemarks}
       document.getElementById('btn-settings').addEventListener('click', openAccountModal);
       document.getElementById('btn-retention-backup').addEventListener('click', openAccountModal);
       document.getElementById('btn-retention-dismiss').addEventListener('click', () => document.getElementById('retention-banner').classList.add('hidden'));
-      document.getElementById('modal-close').addEventListener('click', closeModal);
-      document.getElementById('modal-backdrop').addEventListener('click', (e) => { if (e.target === document.getElementById('modal-backdrop')) closeModal(); });
+      document.getElementById('modal-close').addEventListener('click', () => {
+        if (state.editingPost && state.activeTapGrayId) {
+          state.grayCandidates = state.grayCandidates.filter(c => c.id !== state.activeTapGrayId);
+          state.activeTapGrayId = null;
+          refreshMapMarkers();
+        }
+        state.editingPost = false;
+        closeModal();
+      });
+      document.getElementById('modal-backdrop').addEventListener('click', (e) => {
+        if (e.target === document.getElementById('modal-backdrop')) {
+          if (state.editingPost) {
+            showToast('先に「キャンセル」または「保存」を押してください');
+            return;
+          }
+          closeModal();
+        }
+      });
 
       initApp();
     })();
