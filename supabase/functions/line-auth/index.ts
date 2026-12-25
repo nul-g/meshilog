@@ -104,6 +104,7 @@ Deno.serve(async (req) => {
           line_display_name: lineDisplayName,
           avatar_url: avatarUrl,
           status: "active",
+          last_login_at: new Date().toISOString(),
           updated_at: new Date().toISOString(),
         })
         .eq("id", appUser.id)
@@ -149,7 +150,7 @@ Deno.serve(async (req) => {
       .sign(secretKey);
 
     return new Response(
-      JSON.stringify({ accessToken, user: appUser, joinedGroupId }),
+      JSON.stringify({ accessToken, user: appUser, joinedGroupId, previousLastLoginAt: existingUser?.last_login_at || null }),
       {
         status: 200,
         headers: { ...corsHeaders, "Content-Type": "application/json" },
