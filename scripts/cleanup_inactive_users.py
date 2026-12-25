@@ -75,11 +75,24 @@ def main():
             f"/rest/v1/spot_reviews?select=id,image_path&author_id=eq.{uid}",
         )
         reviews = reviews or []
-        storage_paths = [
-            r["image_path"]
-            for r in reviews
-            if r.get("image_path") and not str(r["image_path"]).startswith(("http", "data:"))
-        ]
+        storage_paths = []
+        for r in reviews:
+            raw = str(r.get("image_path") or "").strip()
+            if not raw:
+                continue
+            if raw.startswith("["):
+                try:
+                    parsed = json.loads(raw)
+                    if isinstance(parsed, list):
+                        for item in parsed:
+                            s = str(item or "").strip()
+                            if s and not s.startswith(("http", "data:")):
+                                storage_paths.append(s)
+                        continue
+                except Exception:
+                    pass
+            if not raw.startswith(("http", "data:")):
+                storage_paths.append(raw)
         print(f"  reviews={len(reviews)}, images={len(storage_paths)}")
 
         if DRY_RUN:
