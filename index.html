@@ -110,8 +110,8 @@
 </head>
 <body class="min-h-screen flex flex-col items-center justify-start">
 
-  <div id="app-shell" class="w-full max-w-md min-h-screen bg-[#FAF8F5] shadow-xl flex flex-col relative pb-20 border-x border-stone-200/70" style="padding-top: 112px;">
-    <!-- Top Fixed Shell (header + 自分/検索タブを完全固定) -->
+  <div id="app-shell" class="w-full max-w-md min-h-screen bg-[#FAF8F5] shadow-xl flex flex-col relative pb-20 border-x border-stone-200/70" style="padding-top: 56px;">
+    <!-- Top Fixed Shell (headerを固定) -->
     <div id="top-fixed-shell" class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-md z-40 bg-[#FAF8F5]/98 backdrop-blur border-b border-stone-200 shadow-xs">
     <header class="px-4 py-2.5 flex items-center justify-between">
       <div class="flex items-center gap-2">
@@ -143,7 +143,6 @@
         </button>
       </div>
     </header>
-    <div id="map-mode-sticky-bar" class="hidden border-t border-stone-200/70 px-4 py-2 space-y-1.5"></div>
     </div>
 
     <div id="retention-banner" class="hidden mx-4 mt-3 bg-amber-50 border border-amber-300 rounded-2xl p-3 text-xs text-amber-900 space-y-2 shadow-sm">
@@ -161,18 +160,18 @@
     </main>
 
     <nav class="fixed bottom-0 w-full max-w-md z-30 bg-white/95 backdrop-blur border-t border-stone-200 px-2 py-1.5 flex items-center justify-around">
-      <button type="button" data-tab="map" class="nav-btn flex flex-col items-center justify-center py-1 px-4 rounded-xl transition">
-        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
-        </svg>
-        <span class="text-[11px] font-semibold">地図</span>
-      </button>
-
       <button type="button" data-tab="mylogs" class="nav-btn flex flex-col items-center justify-center py-1 px-4 rounded-xl transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
         </svg>
         <span class="text-[11px] font-semibold">マイ記録</span>
+      </button>
+
+      <button type="button" data-tab="search" class="nav-btn flex flex-col items-center justify-center py-1 px-4 rounded-xl transition">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
+        </svg>
+        <span class="text-[11px] font-semibold">地図検索</span>
       </button>
 
       <button type="button" data-tab="groups" class="nav-btn flex flex-col items-center justify-center py-1 px-4 rounded-xl transition">
@@ -286,9 +285,10 @@
       const state = {
         currentUser: null,
         previousLastLoginAt: null,
-        activeTab: 'map',
+        activeTab: 'mylogs',
+        myLogsViewMode: 'map', // 'map' (自分の記録地図・デフォルト) | 'list' (一覧)
         mapSearchQuery: '',
-        mapViewMode: 'my_saved', // 'my_saved' (デフォルト) | 'search'
+        mapViewMode: 'my_saved', // 'my_saved' | 'search'
         mapCategoryFilters: [...POST_CATEGORIES],
         masterPlaces: [],
         liveOsmPlaces: [],
@@ -662,12 +662,20 @@
 
       function updateNav() {
         document.querySelectorAll('.nav-btn').forEach(btn => {
-          if (btn.dataset.tab === state.activeTab) {
-            btn.classList.add('text-amber-600');
-            btn.classList.remove('text-stone-400');
-          } else {
-            btn.classList.remove('text-amber-600');
+          const isActive = btn.dataset.tab === state.activeTab;
+          btn.classList.remove('text-amber-600', 'text-blue-600', 'text-stone-400');
+          btn.style.color = '';
+          btn.style.backgroundColor = '';
+          if (!isActive) {
             btn.classList.add('text-stone-400');
+          } else if (btn.dataset.tab === 'search') {
+            btn.style.color = '#D97706';
+            btn.style.backgroundColor = 'rgba(217, 119, 6, 0.12)';
+          } else if (btn.dataset.tab === 'mylogs') {
+            btn.classList.add('text-blue-600');
+            btn.style.backgroundColor = 'rgba(37, 99, 235, 0.10)';
+          } else {
+            btn.classList.add('text-amber-600');
           }
         });
       }
@@ -681,29 +689,40 @@
       }
       window.addEventListener('resize', syncTopPadding);
 
+      function destroyActiveMap() {
+        if (leafletMap) {
+          leafletMap.remove();
+          leafletMap = null;
+          markerLayer = null;
+        }
+        if (googleMap) {
+          gmapMarkers.forEach(mk => mk.setMap(null));
+          gmapMarkers = [];
+          googleMap = null;
+        }
+      }
+
       function render() {
         updateHeader();
         updateNav();
         const container = document.getElementById('main-content');
+        const showingMap = state.activeTab === 'search' || (state.activeTab === 'mylogs' && state.myLogsViewMode === 'map');
+        if (!showingMap) destroyActiveMap();
+        requestAnimationFrame(syncTopPadding);
 
-        const stickyBarEl = document.getElementById('map-mode-sticky-bar');
-        if (state.activeTab !== 'map') {
-          if (stickyBarEl) { stickyBarEl.classList.add('hidden'); stickyBarEl.innerHTML = ''; }
-          requestAnimationFrame(syncTopPadding);
-          if (leafletMap) {
-            leafletMap.remove();
-            leafletMap = null;
-            markerLayer = null;
+        if (state.activeTab === 'search') {
+          state.mapViewMode = 'search';
+          renderMapTab(container);
+        } else if (state.activeTab === 'mylogs') {
+          if (state.myLogsViewMode === 'map') {
+            state.mapViewMode = 'my_saved';
+            renderMapTab(container);
+          } else {
+            renderMyLogs(container);
           }
-          if (googleMap) {
-            gmapMarkers.forEach(mk => mk.setMap(null));
-            gmapMarkers = [];
-            googleMap = null;
-          }
+        } else if (state.activeTab === 'groups') {
+          renderGroups(container);
         }
-        if (state.activeTab === 'map') renderMapTab(container);
-        else if (state.activeTab === 'mylogs') renderMyLogs(container);
-        else if (state.activeTab === 'groups') renderGroups(container);
       }
 
       function renderMapTab(container) {
@@ -712,29 +731,27 @@
         const grays = state.grayCandidates || [];
         const isSearchMode = state.mapViewMode === 'search';
 
-        const stickyBar = document.getElementById('map-mode-sticky-bar');
-        if (stickyBar) {
-          stickyBar.classList.remove('hidden');
-          stickyBar.innerHTML = `
-            <div class="grid grid-cols-2 gap-1.5 bg-stone-100 p-1 rounded-xl border border-stone-200/80">
-              <button type="button" data-map-mode="my_saved" class="map-mode-btn py-2 px-2 rounded-lg text-xs font-bold transition ${!isSearchMode ? 'bg-blue-600 text-white shadow-xs' : 'text-stone-600 hover:bg-white/60'}">
-                1. 自分の記録のみ (${myPosts.length})
-              </button>
-              <button type="button" data-map-mode="search" class="map-mode-btn py-2 px-2 rounded-lg text-xs font-bold transition ${isSearchMode ? 'text-white shadow-xs' : 'text-stone-600 hover:bg-white/60'}" style="${isSearchMode ? 'background-color:#D97706;color:#FFFFFF;' : ''}">
-                2. お店を検索
-              </button>
-            </div>
-            ${isSearchMode ? `
-              <div class="search-mode-banner rounded-xl px-3 py-1 border text-[11px] font-extrabold flex items-center justify-between shadow-xs">
-                <span>🔍 検索モード中（周辺のお店・履歴を表示）</span>
-                <span class="text-[10px] opacity-90">保存済は青枠●</span>
-              </div>
-            ` : ''}
-          `;
-        }
+        const myLogsToggleHtml = `
+          <div class="grid grid-cols-2 gap-1.5 bg-stone-100 p-1 rounded-xl border border-stone-200/80">
+            <button type="button" data-mylogs-view="map" class="mylogs-view-btn py-1.5 px-2 rounded-lg text-xs font-bold transition bg-blue-600 text-white shadow-xs">
+              🗺 地図 (${myPosts.length})
+            </button>
+            <button type="button" data-mylogs-view="list" class="mylogs-view-btn py-1.5 px-2 rounded-lg text-xs font-bold transition text-stone-600 hover:bg-white/60">
+              📋 一覧 (${state.posts.filter(p => p.authorId === state.currentUser.id).length})
+            </button>
+          </div>
+        `;
+
+        const searchBannerHtml = `
+          <div class="search-mode-banner rounded-xl px-3 py-1.5 border text-[11px] font-extrabold flex items-center justify-between shadow-xs">
+            <span>🔍 地図検索モード（周辺のお店・履歴を表示）</span>
+            <span class="text-[10px] opacity-90">保存済は青枠●</span>
+          </div>
+        `;
 
         container.innerHTML = `
           <div class="space-y-2.5">
+            ${isSearchMode ? searchBannerHtml : myLogsToggleHtml}
             <div class="bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-xs space-y-1.5">
               <div class="flex items-center justify-between gap-2">
                 <span class="text-[11px] font-bold text-stone-700">表示カテゴリー（${activeCats.length}/${POST_CATEGORIES.length}）</span>
@@ -794,7 +811,7 @@
               <div class="bg-white rounded-2xl p-3.5 text-xs text-stone-600 leading-relaxed ${isSearchMode ? 'search-mode-panel' : 'border border-stone-200/80'}">
                 ${isSearchMode
                   ? '<strong>検索モード：</strong>住所や駅名を検索するか、地図上の候補店・任意の場所をタップして<strong>グレー●</strong>から詳細を保存できます。'
-                  : '<strong>自分の記録モード：</strong>あなたが保存したお店だけを表示しています。新しく追加したい場合は上の<strong>「2. お店を検索」</strong>に切り替えてください。'}
+                  : '<strong>マイ記録：</strong>あなたが保存したお店だけを表示しています。新しく追加したい場合は下の<strong>「地図検索」</strong>タブに切り替えてください。'}
               </div>
             `}
           </div>
@@ -819,11 +836,11 @@
           });
         });
 
-        document.querySelectorAll('.map-mode-btn').forEach(btn => {
+        document.querySelectorAll('.mylogs-view-btn').forEach(btn => {
           btn.addEventListener('click', () => {
-            const nextMode = btn.dataset.mapMode;
-            if (state.mapViewMode === nextMode) return;
-            state.mapViewMode = nextMode;
+            const nextView = btn.dataset.mylogsView;
+            if (state.myLogsViewMode === nextView) return;
+            state.myLogsViewMode = nextView;
             render();
           });
         });
@@ -1931,8 +1948,17 @@
           return true;
         });
 
+        const mapEligibleCount = myPosts.filter(p => p.lat && p.lng && (state.mapCategoryFilters || POST_CATEGORIES).includes(p.category)).length;
         container.innerHTML = `
           <div class="space-y-3">
+            <div class="grid grid-cols-2 gap-1.5 bg-stone-100 p-1 rounded-xl border border-stone-200/80">
+              <button type="button" data-mylogs-view="map" class="mylogs-view-btn py-1.5 px-2 rounded-lg text-xs font-bold transition text-stone-600 hover:bg-white/60">
+                🗺 地図 (${mapEligibleCount})
+              </button>
+              <button type="button" data-mylogs-view="list" class="mylogs-view-btn py-1.5 px-2 rounded-lg text-xs font-bold transition bg-blue-600 text-white shadow-xs">
+                📋 一覧 (${myPosts.length})
+              </button>
+            </div>
             <div class="flex gap-2">
               <input id="input-my-search" type="text" value="${escapeHtml(state.mySearchQuery)}" placeholder="店名で検索" class="flex-1 bg-white border border-stone-200 rounded-xl px-3 py-2 text-xs" />
               <select id="select-my-vis" class="bg-white border border-stone-200 rounded-xl px-2.5 py-2 text-xs">
@@ -1955,6 +1981,7 @@
             </div>
           </div>
         `;
+        document.querySelectorAll('.mylogs-view-btn').forEach(b => b.addEventListener('click', () => { state.myLogsViewMode = b.dataset.mylogsView; render(); }));
         document.getElementById('input-my-search').addEventListener('input', (e) => { state.mySearchQuery = e.target.value; render(); });
         document.getElementById('select-my-vis').addEventListener('change', (e) => { state.myVisibilityFilter = e.target.value; render(); });
         document.querySelectorAll('.cat-pill').forEach(b => b.addEventListener('click', () => { state.myCategoryFilter = b.dataset.cat; render(); }));
@@ -2476,7 +2503,12 @@ ${kmlPlacemarks}
       }
       function closeModal() { document.getElementById('modal-backdrop').classList.add('hidden'); }
 
-      document.querySelectorAll('.nav-btn').forEach(b => b.addEventListener('click', () => { state.activeTab = b.dataset.tab; render(); }));
+      document.querySelectorAll('.nav-btn').forEach(b => b.addEventListener('click', () => {
+        const nextTab = b.dataset.tab;
+        if (nextTab !== state.activeTab) destroyActiveMap();
+        state.activeTab = nextTab;
+        render();
+      }));
       document.getElementById('btn-account').addEventListener('click', openAccountModal);
       document.getElementById('btn-settings').addEventListener('click', openAccountModal);
       document.getElementById('btn-retention-backup').addEventListener('click', openAccountModal);
