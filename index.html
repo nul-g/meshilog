@@ -651,17 +651,20 @@
         });
       }
 
+      function syncTopPadding() {
+        const shell = document.getElementById('top-fixed-shell');
+        const appShell = document.getElementById('app-shell');
+        if (shell && appShell) {
+          appShell.style.paddingTop = `${shell.offsetHeight}px`;
+        }
+      }
+      window.addEventListener('resize', syncTopPadding);
+
       function render() {
         updateHeader();
         updateNav();
         const container = document.getElementById('main-content');
-        const syncTopPadding = () => {
-          const shell = document.getElementById('top-fixed-shell');
-          const appShell = document.getElementById('app-shell');
-          if (shell && appShell) {
-            appShell.style.paddingTop = `${shell.offsetHeight}px`;
-          }
-        };
+
         const stickyBarEl = document.getElementById('map-mode-sticky-bar');
         if (state.activeTab !== 'map') {
           if (stickyBarEl) { stickyBarEl.classList.add('hidden'); stickyBarEl.innerHTML = ''; }
