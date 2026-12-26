@@ -18,7 +18,7 @@ create table public.groups (
   id uuid primary key default gen_random_uuid(),
   name text not null,
   description text,
-  allowed_categories text[] not null default array['ラーメン', 'うどん・そば', 'レストラン', '居酒屋'],
+  allowed_categories text[] not null default array['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他'],
   invite_token text unique not null default encode(gen_random_bytes(12), 'hex'),
   created_by uuid not null references public.users(id),
   created_at timestamptz not null default now()
@@ -37,14 +37,17 @@ create table public.master_places (
   id uuid primary key default gen_random_uuid(),
   osm_id text unique not null,
   shop_name text not null,
-  category text not null check (category in ('ラーメン', 'うどん・そば', 'レストラン', '居酒屋')),
+  category text not null check (category in ('ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他')),
   address text,
   lat double precision not null,
   lng double precision not null,
   status text not null default 'open' check (status in ('open', 'closed')),
   first_seen_at timestamptz not null default now(),
   last_seen_at timestamptz not null default now(),
-  closed_at timestamptz
+  closed_at timestamptz,
+  source_url text,
+  rating numeric(2,1),
+  is_featured boolean not null default false
 );
 
 create table public.spot_reviews (
@@ -52,7 +55,7 @@ create table public.spot_reviews (
   author_id uuid not null references public.users(id),
   master_place_id uuid references public.master_places(id) on delete set null,
   shop_name text not null,
-  category text not null check (category in ('ラーメン', 'うどん・そば', 'レストラン', '居酒屋')),
+  category text not null check (category in ('ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他')),
   address text,
   lat double precision not null,
   lng double precision not null,
