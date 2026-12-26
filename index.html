@@ -74,6 +74,37 @@
       color: #94A3B8 !important;
     }
     html.dark .leaflet-control-attribution a { color: #60A5FA !important; }
+    /* === 検索モード専用カラー（デイ／ダーク共通） === */
+    .search-mode-banner,
+    html.dark .search-mode-banner {
+      background-color: #D97706 !important;
+      color: #FFFFFF !important;
+      border-color: #B45309 !important;
+    }
+    .search-mode-frame,
+    html.dark .search-mode-frame {
+      border: 3px solid #F59E0B !important;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.24) !important;
+    }
+    .search-mode-input,
+    html.dark .search-mode-input {
+      border: 2px solid #F59E0B !important;
+    }
+    .search-mode-submit,
+    html.dark .search-mode-submit {
+      background-color: #D97706 !important;
+      color: #FFFFFF !important;
+    }
+    .search-mode-status,
+    html.dark .search-mode-status {
+      background-color: #D97706 !important;
+      color: #FFFFFF !important;
+      border-color: #B45309 !important;
+    }
+    .search-mode-panel,
+    html.dark .search-mode-panel {
+      border: 2px solid #F59E0B !important;
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col items-center justify-start">
@@ -521,7 +552,7 @@
         const [{ data: groups }, { data: members }, { data: reviews }, { data: shares }, { data: masterPlaces }] = await Promise.all([
           sb.from('groups').select('*').order('created_at', { ascending: true }),
           sb.from('group_members').select('group_id, user_id, role, users(id, line_display_name, app_nickname, status)'),
-          sb.from('spot_reviews').select('*, users(id, line_display_name, app_nickname, status)').order('created_at', { ascending: false }),
+          sb.from('spot_reviews').select('*, users(id, line_display_name, app_nickname, status, avatar_url)').order('created_at', { ascending: false }),
           sb.from('review_group_shares').select('*'),
           sb.from('master_places').select('*').limit(1000)
         ]);
@@ -577,7 +608,9 @@
             id: r.id,
             authorId: r.author_id,
             authorName: u.status === 'inactive' ? `${u.app_nickname || u.line_display_name}（退会済み）` : (u.app_nickname || u.line_display_name || 'メンバー'),
+            authorAvatarUrl: u.avatar_url || '',
             authorStatus: u.status || 'active',
+            createdAt: r.created_at || '',
             shopName: r.shop_name,
             category: r.category,
             address: r.address || '',
@@ -647,10 +680,16 @@
               <button type="button" data-map-mode="my_saved" class="map-mode-btn py-2 px-2 rounded-lg text-xs font-bold transition ${!isSearchMode ? 'bg-blue-600 text-white shadow-xs' : 'text-stone-600 hover:bg-white/60'}">
                 1. 自分の記録のみ (${myPosts.length})
               </button>
-              <button type="button" data-map-mode="search" class="map-mode-btn py-2 px-2 rounded-lg text-xs font-bold transition ${isSearchMode ? 'bg-amber-600 text-white shadow-xs' : 'text-stone-600 hover:bg-white/60'}">
+              <button type="button" data-map-mode="search" class="map-mode-btn py-2 px-2 rounded-lg text-xs font-bold transition ${isSearchMode ? 'text-white shadow-xs' : 'text-stone-600 hover:bg-white/60'}" style="${isSearchMode ? 'background-color:#D97706;color:#FFFFFF;' : ''}">
                 2. お店を検索
               </button>
             </div>
+            ${isSearchMode ? `
+              <div class="search-mode-banner rounded-xl px-3 py-1.5 border text-[11px] font-extrabold flex items-center justify-between shadow-xs">
+                <span>🔍 検索モード中（周辺のお店・履歴を表示）</span>
+                <span class="text-[10px] opacity-90">保存済は青枠●</span>
+              </div>
+            ` : ''}
             <div class="bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-xs space-y-1.5">
               <div class="flex items-center justify-between gap-2">
                 <span class="text-[11px] font-bold text-stone-700">表示カテゴリー（${activeCats.length}/${POST_CATEGORIES.length}）</span>
@@ -682,14 +721,14 @@
 
             ${isSearchMode ? `
               <form id="map-search-form" class="flex gap-2">
-                <input id="input-map-search" type="text" value="${escapeHtml(state.mapSearchQuery)}" placeholder="住所・駅名・店名で移動（例：博多駅、天神）" class="flex-1 bg-white border border-stone-200 rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/30" />
-                <button type="submit" class="px-4 py-2 rounded-xl bg-stone-900 text-white text-xs font-bold hover:bg-stone-800 shrink-0">検索</button>
+                <input id="input-map-search" type="text" value="${escapeHtml(state.mapSearchQuery)}" placeholder="住所・駅名・店名で移動（例：博多駅、天神）" class="search-mode-input flex-1 bg-white rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/40" />
+                <button type="submit" class="search-mode-submit px-4 py-2 rounded-xl text-xs font-bold shrink-0 shadow-xs">検索</button>
               </form>
             ` : ''}
 
-            <div class="relative rounded-2xl overflow-hidden border border-stone-200 shadow-sm bg-stone-100">
+            <div class="relative rounded-2xl overflow-hidden shadow-sm bg-stone-100 ${isSearchMode ? 'search-mode-frame' : 'border border-stone-200'}">
               <div id="leaflet-map" style="height: 360px; width: 100%;"></div>
-              <div id="map-auto-status" class="absolute bottom-2.5 left-2.5 z-[400] bg-white/92 backdrop-blur-xs text-stone-700 border border-stone-200 text-[10px] font-semibold px-2.5 py-1 rounded-full shadow-xs pointer-events-none">${isSearchMode ? '表示エリアのお店を読み込み中…' : `自分の記録 ${myPosts.length}件を表示中`}</div>
+              <div id="map-auto-status" class="absolute bottom-2.5 left-2.5 z-[400] backdrop-blur-xs border text-[10px] font-bold px-2.5 py-1 rounded-full shadow-xs pointer-events-none ${isSearchMode ? 'search-mode-status' : 'bg-white/92 text-stone-700 border-stone-200'}">${isSearchMode ? '表示エリアのお店を読み込み中…' : `自分の記録 ${myPosts.length}件を表示中`}</div>
               ${grays.length > 0 ? `<button type="button" id="btn-clear-grays" class="absolute top-2.5 right-2.5 z-[400] bg-white/95 text-stone-700 border border-stone-200 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-sm">グレー●を消す</button>` : ''}
             </div>
 
@@ -707,7 +746,7 @@
                 `).join('')}
               </div>
             ` : `
-              <div class="bg-white rounded-2xl p-3.5 border border-stone-200/80 text-xs text-stone-600 leading-relaxed">
+              <div class="bg-white rounded-2xl p-3.5 text-xs text-stone-600 leading-relaxed ${isSearchMode ? 'search-mode-panel' : 'border border-stone-200/80'}">
                 ${isSearchMode
                   ? '<strong>検索モード：</strong>住所や駅名を検索するか、地図上の候補店・任意の場所をタップして<strong>グレー●</strong>から詳細を保存できます。'
                   : '<strong>自分の記録モード：</strong>あなたが保存したお店だけを表示しています。新しく追加したい場合は上の<strong>「2. お店を検索」</strong>に切り替えてください。'}
@@ -1142,16 +1181,17 @@
               ? `${first.address || 'この場所'}（歴代 ${group.length}店舗・居抜き）`
               : `${first.name}${first.category ? ' [' + first.category + ']' : ''}`;
           if (useGmap) {
+            // 見た目はスッキリ保ちつつ、スマホで押しやすい 40〜44px の透明タッチ判定を確保
             const svg = isBuildingMulti
-              ? `<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34"><rect x="4" y="4" width="26" height="26" rx="7" fill="#312E81" stroke="#818CF8" stroke-width="2.5"/><text x="17" y="15" text-anchor="middle" font-size="9" fill="#FFFFFF">🏢</text><text x="17" y="25" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">${openCount}店</text></svg>`
+              ? `<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="rgba(0,0,0,0)"/><rect x="8" y="8" width="28" height="28" rx="8" fill="#312E81" stroke="#818CF8" stroke-width="2.5"/><text x="22" y="20" text-anchor="middle" font-size="10" fill="#FFFFFF">🏢</text><text x="22" y="31" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">${openCount}店</text></svg>`
               : isMulti
-                ? `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><rect x="7" y="7" width="18" height="18" rx="4" transform="rotate(45 16 16)" fill="${catColor}" stroke="#F59E0B" stroke-width="2.5"/><text x="16" y="19.5" text-anchor="middle" font-size="9" font-weight="bold" fill="#FFFFFF">◆${group.length}</text></svg>`
-                : `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="8" fill="${first.isClosed ? '#9CA3AF' : catColor}" fill-opacity="${first.isClosed ? '0.65' : '0.92'}" stroke="#FFFFFF" stroke-width="2"/></svg>`;
+                ? `<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="rgba(0,0,0,0)"/><rect x="11" y="11" width="22" height="22" rx="5" transform="rotate(45 22 22)" fill="${catColor}" stroke="#F59E0B" stroke-width="2.5"/><text x="22" y="26" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">◆${group.length}</text></svg>`
+                : `<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="rgba(0,0,0,0)"/><circle cx="20" cy="20" r="9.5" fill="${first.isClosed ? '#9CA3AF' : catColor}" fill-opacity="${first.isClosed ? '0.68' : '0.94'}" stroke="#FFFFFF" stroke-width="2.2"/></svg>`;
             const gm = new window.google.maps.Marker({
               position: { lat: Number(first.lat), lng: Number(first.lng) },
               map: googleMap,
               title: tipText,
-              icon: makeSvgMarkerIcon(svg, isBuildingMulti ? 34 : isMulti ? 32 : 22)
+              icon: makeSvgMarkerIcon(svg, isBuildingMulti ? 44 : isMulti ? 44 : 40)
             });
             gm.addListener('click', () => {
               if (isMulti || first.masterPlaceId || first.isLiveOsm) openInukiHistoryModal(group);
@@ -1163,30 +1203,34 @@
             if (isBuildingMulti) {
               const icon = L.divIcon({
                 className: 'meshilog-building-marker',
-                html: `<div style="display:inline-flex;align-items:center;justify-content:center;gap:1px;padding:3px 6px;border-radius:8px;background:#312E81;border:2px solid #818CF8;color:#FFFFFF;font-size:10px;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,0.32);white-space:nowrap;">🏢${openCount}</div>`,
-                iconSize: [38, 24],
-                iconAnchor: [19, 12]
+                html: `<div style="display:flex;align-items:center;justify-content:center;width:46px;height:40px;cursor:pointer;">
+                  <div style="display:inline-flex;align-items:center;justify-content:center;gap:1px;padding:4px 7px;border-radius:8px;background:#312E81;border:2px solid #818CF8;color:#FFFFFF;font-size:10px;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,0.32);white-space:nowrap;">🏢${openCount}</div>
+                </div>`,
+                iconSize: [46, 40],
+                iconAnchor: [23, 20]
               });
               m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
             } else if (isMulti) {
               const icon = L.divIcon({
                 className: 'meshilog-multi-marker',
-                html: `<div style="position:relative;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;">
-                  <div style="width:24px;height:24px;background:${catColor};border:2.5px solid #F59E0B;border-radius:7px;transform:rotate(45deg);box-shadow:0 2px 6px rgba(0,0,0,0.28);"></div>
+                html: `<div style="position:relative;display:flex;align-items:center;justify-content:center;width:44px;height:44px;cursor:pointer;">
+                  <div style="width:26px;height:26px;background:${catColor};border:2.5px solid #F59E0B;border-radius:7px;transform:rotate(45deg);box-shadow:0 2px 6px rgba(0,0,0,0.28);"></div>
                   <span style="position:absolute;color:#FFFFFF;font-size:10px;font-weight:800;line-height:1;text-shadow:0 1px 2px rgba(0,0,0,0.45);">◆${group.length}</span>
                 </div>`,
-                iconSize: [30, 30],
-                iconAnchor: [15, 15]
+                iconSize: [44, 44],
+                iconAnchor: [22, 22]
               });
               m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
             } else {
-              m = L.circleMarker([first.lat, first.lng], {
-                radius: 9,
-                fillColor: first.isClosed ? '#9CA3AF' : catColor,
-                color: '#FFFFFF',
-                weight: 2,
-                fillOpacity: first.isClosed ? 0.65 : 0.88
-              }).addTo(markerLayer);
+              const icon = L.divIcon({
+                className: 'meshilog-dot-marker',
+                html: `<div style="display:flex;align-items:center;justify-content:center;width:40px;height:40px;cursor:pointer;">
+                  <div style="width:20px;height:20px;border-radius:9999px;background:${first.isClosed ? '#9CA3AF' : catColor};opacity:${first.isClosed ? '0.70' : '0.94'};border:2.2px solid #FFFFFF;box-shadow:0 1px 4px rgba(0,0,0,0.28);"></div>
+                </div>`,
+                iconSize: [40, 40],
+                iconAnchor: [20, 20]
+              });
+              m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
             }
             const tipBg = first.isClosed ? '#6B7280' : catColor;
             m.bindTooltip(`<span style="display:inline-block;padding:2px 6px;border-radius:6px;background:${tipBg};color:#FFFFFF;font-weight:700;font-size:11px;">${escapeHtml(tipText)}</span>`, { direction: 'top', offset: [0, -8] });
@@ -1198,31 +1242,109 @@
           }
         });
 
-        const myPosts = state.posts.filter(p => p.authorId === state.currentUser.id && p.lat && p.lng && activeCats.includes(p.category));
-        myPosts.forEach(p => {
-          const catColor = getCategoryDotColor(p.category);
-          const tip = `${p.shopName} [${p.category}] ★${p.rating}`;
+        // グループ共有判定：自分だけの投稿は何も付けない／グループ共有は最初の投稿者のLINEサムネ（2人以上は横に「+」）
+        const buildGroupAvatarBadgeHtml = (firstPost, uniqueAuthorCount) => {
+          const initial = escapeHtml((firstPost.authorName || '?').slice(0, 1));
+          const avatarHtml = firstPost.authorAvatarUrl
+            ? `<img src="${escapeHtml(firstPost.authorAvatarUrl)}" alt="${initial}" style="width:22px;height:22px;border-radius:9999px;object-fit:cover;border:2px solid #FFFFFF;box-shadow:0 1px 4px rgba(0,0,0,0.35);background:#06C755;" onerror="this.outerHTML='<span style=&quot;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:9999px;background:#06C755;color:#FFFFFF;font-size:10px;font-weight:800;border:2px solid #FFFFFF;box-shadow:0 1px 4px rgba(0,0,0,0.35);&quot;>${initial}</span>'" />`
+            : `<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:9999px;background:#06C755;color:#FFFFFF;font-size:10px;font-weight:800;border:2px solid #FFFFFF;box-shadow:0 1px 4px rgba(0,0,0,0.35);">${initial}</span>`;
+          const plusHtml = uniqueAuthorCount >= 2
+            ? `<span style="display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:9999px;background:#2563EB;color:#FFFFFF;font-size:11px;font-weight:900;line-height:1;border:1.5px solid #FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,0.35);margin-left:-4px;">+</span>`
+            : '';
+          return `<span style="display:inline-flex;align-items:center;margin-left:-5px;flex-shrink:0;">${avatarHtml}${plusHtml}</span>`;
+        };
+
+        const createGmapHtmlOverlay = (lat, lng, htmlContent, onClickFn, titleText) => {
+          class HtmlMarker extends window.google.maps.OverlayView {
+            constructor() { super(); this.div = null; }
+            onAdd() {
+              const div = document.createElement('div');
+              div.style.position = 'absolute';
+              div.style.transform = 'translate(-50%, -50%)';
+              div.style.cursor = 'pointer';
+              div.style.zIndex = '60';
+              if (titleText) div.title = titleText;
+              div.innerHTML = htmlContent;
+              div.addEventListener('click', (e) => {
+                e.stopPropagation();
+                onClickFn();
+              });
+              this.div = div;
+              this.getPanes().overlayMouseTarget.appendChild(div);
+            }
+            draw() {
+              if (!this.div) return;
+              const proj = this.getProjection();
+              const pt = proj.fromLatLngToDivPixel(new window.google.maps.LatLng(lat, lng));
+              if (pt) {
+                this.div.style.left = pt.x + 'px';
+                this.div.style.top = pt.y + 'px';
+              }
+            }
+            onRemove() {
+              if (this.div && this.div.parentNode) {
+                this.div.parentNode.removeChild(this.div);
+                this.div = null;
+              }
+            }
+          }
+          const ov = new HtmlMarker();
+          ov.setMap(googleMap);
+          return ov;
+        };
+
+        const visibleSavedPosts = state.posts.filter(p => p.lat && p.lng && activeCats.includes(p.category) && (p.authorId === state.currentUser.id || (p.sharedGroupIds && p.sharedGroupIds.length > 0)));
+        const savedGroups = {};
+        visibleSavedPosts.forEach(p => {
+          const key = `${Number(p.lat).toFixed(4)}_${Number(p.lng).toFixed(4)}`;
+          if (!savedGroups[key]) savedGroups[key] = [];
+          savedGroups[key].push(p);
+        });
+
+        Object.values(savedGroups).forEach(postsAtSpot => {
+          // 最初の書き込み者（createdAt 昇順）を先頭に
+          postsAtSpot.sort((a, b) => String(a.createdAt || a.visitDate || '').localeCompare(String(b.createdAt || b.visitDate || '')));
+          const firstPost = postsAtSpot[0];
+          const myOwnAtSpot = postsAtSpot.filter(x => x.authorId === state.currentUser.id);
+          const primaryPost = myOwnAtSpot[myOwnAtSpot.length - 1] || firstPost;
+          const uniqueAuthors = new Set(postsAtSpot.map(x => x.authorId));
+          const hasGroupShare = postsAtSpot.some(x => (x.sharedGroupIds && x.sharedGroupIds.length > 0) || x.authorId !== state.currentUser.id);
+          const catColor = getCategoryDotColor(primaryPost.category);
+          const tip = hasGroupShare
+            ? `${primaryPost.shopName} [${primaryPost.category}]${uniqueAuthors.size >= 2 ? `（${uniqueAuthors.size}人投稿）` : `（最初: ${firstPost.authorName}）`}`
+            : `${primaryPost.shopName} [${primaryPost.category}] ★${primaryPost.rating}`;
+
+          const badgeHtml = hasGroupShare ? buildGroupAvatarBadgeHtml(firstPost, uniqueAuthors.size) : '';
+          const dotHtml = `<div style="width:26px;height:26px;border-radius:9999px;background:${catColor};border:3.5px solid #2563EB;box-shadow:0 2px 6px rgba(0,0,0,0.30);flex-shrink:0;"></div>`;
+          const markerHtml = `<div style="display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 4px;cursor:pointer;">${dotHtml}${badgeHtml}</div>`;
+
           if (useGmap) {
-            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="11" fill="${catColor}" stroke="#2563EB" stroke-width="3.5"/></svg>`;
-            const gm = new window.google.maps.Marker({
-              position: { lat: Number(p.lat), lng: Number(p.lng) },
-              map: googleMap,
-              title: tip,
-              zIndex: 50,
-              icon: makeSvgMarkerIcon(svg, 30)
-            });
-            gm.addListener('click', () => openSavedPostDetailModal(p.id));
-            gmapMarkers.push(gm);
+            if (hasGroupShare) {
+              const ov = createGmapHtmlOverlay(Number(primaryPost.lat), Number(primaryPost.lng), markerHtml, () => openSavedPostDetailModal(primaryPost.id), tip);
+              gmapMarkers.push(ov);
+            } else {
+              const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="rgba(0,0,0,0)"/><circle cx="22" cy="22" r="12" fill="${catColor}" stroke="#2563EB" stroke-width="3.5"/></svg>`;
+              const gm = new window.google.maps.Marker({
+                position: { lat: Number(primaryPost.lat), lng: Number(primaryPost.lng) },
+                map: googleMap,
+                title: tip,
+                zIndex: 50,
+                icon: makeSvgMarkerIcon(svg, 44)
+              });
+              gm.addListener('click', () => openSavedPostDetailModal(primaryPost.id));
+              gmapMarkers.push(gm);
+            }
           } else {
-            const m = L.circleMarker([p.lat, p.lng], {
-              radius: 13,
-              fillColor: catColor,
-              color: '#2563EB',
-              weight: 3.5,
-              fillOpacity: 0.96
-            }).addTo(markerLayer);
-            m.bindTooltip(escapeHtml(tip), { direction: 'top', offset: [0, -8] });
-            m.on('click', (ev) => { L.DomEvent.stopPropagation(ev); openSavedPostDetailModal(p.id); });
+            const widthPx = hasGroupShare ? (uniqueAuthors.size >= 2 ? 72 : 58) : 44;
+            const icon = L.divIcon({
+              className: 'meshilog-saved-marker',
+              html: markerHtml,
+              iconSize: [widthPx, 44],
+              iconAnchor: [hasGroupShare ? 19 : 22, 22]
+            });
+            const m = L.marker([primaryPost.lat, primaryPost.lng], { icon, zIndexOffset: 500 }).addTo(markerLayer);
+            m.bindTooltip(`<span style="display:inline-block;padding:2px 6px;border-radius:6px;background:${catColor};color:#FFFFFF;font-weight:700;font-size:11px;">${escapeHtml(tip)}</span>`, { direction: 'top', offset: [0, -12] });
+            m.on('click', (ev) => { L.DomEvent.stopPropagation(ev); openSavedPostDetailModal(primaryPost.id); });
           }
         });
 
@@ -1394,50 +1516,96 @@
           sharedGroupIds: []
         };
 
+        let activeModalTab = 'details'; // 'details' | 'images'
+        const discardSelectedImages = () => {
+          imageSlots.forEach(s => {
+            if (s && s.file && s.previewUrl && String(s.previewUrl).startsWith('blob:')) {
+              try { URL.revokeObjectURL(s.previewUrl); } catch (_) {}
+            }
+          });
+          imageSlots = Array.from({ length: MAX_IMAGES }, () => null);
+        };
+        window.__meshilogCancelActiveEdit = () => {
+          discardSelectedImages();
+          if (gray && String(gray.id).startsWith('gray_tap_')) {
+            state.grayCandidates = state.grayCandidates.filter(c => c.id !== gray.id);
+            state.activeTapGrayId = null;
+            refreshMapMarkers();
+          }
+          state.editingPost = false;
+        };
+
         function renderModalForm() {
+          const imgCount = imageSlots.filter(Boolean).length;
           openModal(isEdit ? '記録を編集' : 'お店の詳細を入力', `
             <form id="modal-post-form" class="space-y-3">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-1">
-                  <label class="block text-xs font-semibold text-stone-700">店名 *</label>
-                  <span id="m-cat-color-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full" style="${getCategoryPillStyle(formState.category, true)}">${escapeHtml(formState.category)}</span>
-                </div>
-                <input id="m-shop" type="text" required value="${escapeHtml(formState.shopName)}" class="w-full border-2 rounded-xl px-3 py-2 text-sm font-bold" style="${getShopNameBgStyle(formState.category, false)};border-color:${getCategoryDotColor(formState.category)};" />
-                <a href="${buildGoogleMapsUrl(formState.lat, formState.lng)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 mt-1.5 text-[11px] font-semibold text-emerald-700 hover:underline">
-                  <span>Googleマップでこの場所を確認する</span>
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                </a>
+              <div class="grid grid-cols-2 gap-1.5 bg-stone-100 p-1 rounded-xl border border-stone-200">
+                <button type="button" data-modal-tab="details" class="m-tab-btn py-2 rounded-lg text-xs font-bold transition ${activeModalTab === 'details' ? 'bg-blue-600 text-white shadow-xs' : 'text-stone-600 hover:bg-white/60'}">
+                  📝 詳細入力
+                </button>
+                <button type="button" data-modal-tab="images" class="m-tab-btn py-2 rounded-lg text-xs font-bold transition ${activeModalTab === 'images' ? 'bg-amber-600 text-white shadow-xs' : 'text-stone-600 hover:bg-white/60'}">
+                  📷 画像 (${imgCount}/${MAX_IMAGES})
+                </button>
               </div>
-              <div class="grid grid-cols-2 gap-2.5">
+              <div class="space-y-3 ${activeModalTab === 'details' ? '' : 'hidden'}">
                 <div>
-                  <label class="block text-xs font-semibold text-stone-700 mb-1">ジャンル</label>
-                  <select id="m-cat" class="w-full border border-stone-200 rounded-xl px-2.5 py-2 text-xs bg-white">
-                    ${POST_CATEGORIES.map(c => `<option value="${c}" ${formState.category === c ? 'selected' : ''}>${c}</option>`).join('')}
-                  </select>
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <label class="block text-xs font-semibold text-stone-700">店名 *</label>
+                    <span id="m-cat-color-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full" style="${getCategoryPillStyle(formState.category, true)}">${escapeHtml(formState.category)}</span>
+                  </div>
+                  <input id="m-shop" type="text" required value="${escapeHtml(formState.shopName)}" class="w-full border-2 rounded-xl px-3 py-2 text-sm font-bold" style="${getShopNameBgStyle(formState.category, false)};border-color:${getCategoryDotColor(formState.category)};" />
+                  <a href="${buildGoogleMapsUrl(formState.lat, formState.lng)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 mt-1.5 text-[11px] font-semibold text-emerald-700 hover:underline">
+                    <span>Googleマップでこの場所を確認する</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                  </a>
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">ジャンル</label>
+                    <select id="m-cat" class="w-full border border-stone-200 rounded-xl px-2.5 py-2 text-xs bg-white">
+                      ${POST_CATEGORIES.map(c => `<option value="${c}" ${formState.category === c ? 'selected' : ''}>${c}</option>`).join('')}
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">訪問日</label>
+                    <input id="m-date" type="date" value="${escapeHtml(formState.visitDate)}" class="w-full border border-stone-200 rounded-xl px-2.5 py-2 text-xs" />
+                  </div>
                 </div>
                 <div>
-                  <label class="block text-xs font-semibold text-stone-700 mb-1">訪問日</label>
-                  <input id="m-date" type="date" value="${escapeHtml(formState.visitDate)}" class="w-full border border-stone-200 rounded-xl px-2.5 py-2 text-xs" />
+                  <label class="block text-xs font-semibold text-stone-700 mb-1">星5評価</label>
+                  <div class="flex items-center gap-1">
+                    ${[1, 2, 3, 4, 5].map(n => `
+                      <button type="button" data-mstar="${n}" class="m-star-btn p-1">
+                        <svg class="w-7 h-7 ${n <= formState.rating ? 'text-amber-500' : 'text-stone-300'} fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.173c.969 0 1.371 1.24.588 1.81l-3.376 2.453a1 1 0 00-.364 1.118l1.287 3.967c.3.921-.755 1.688-1.54 1.118l-3.376-2.453a1 1 0 00-1.175 0l-3.376 2.453c-.784.57-1.838-.197-1.539-1.118l1.287-3.967a1 1 0 00-.364-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.173a1 1 0 00.95-.69l1.288-3.967z"/></svg>
+                      </button>
+                    `).join('')}
+                  </div>
                 </div>
-              </div>
-              <div>
-                <label class="block text-xs font-semibold text-stone-700 mb-1">星5評価</label>
-                <div class="flex items-center gap-1">
-                  ${[1, 2, 3, 4, 5].map(n => `
-                    <button type="button" data-mstar="${n}" class="m-star-btn p-1">
-                      <svg class="w-7 h-7 ${n <= formState.rating ? 'text-amber-500' : 'text-stone-300'} fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.173c.969 0 1.371 1.24.588 1.81l-3.376 2.453a1 1 0 00-.364 1.118l1.287 3.967c.3.921-.755 1.688-1.54 1.118l-3.376-2.453a1 1 0 00-1.175 0l-3.376 2.453c-.784.57-1.838-.197-1.539-1.118l1.287-3.967a1 1 0 00-.364-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.173a1 1 0 00.95-.69l1.288-3.967z"/></svg>
-                    </button>
-                  `).join('')}
+                <div>
+                  <label class="block text-xs font-semibold text-stone-700 mb-1">コメント・感想</label>
+                  <textarea id="m-comment" rows="3" class="w-full border border-stone-200 rounded-xl px-3 py-2 text-xs">${escapeHtml(formState.comment)}</textarea>
                 </div>
+                <button type="button" id="btn-goto-image-tab" class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl border-2 border-dashed border-amber-400 bg-amber-50/60 text-xs font-bold text-amber-800">
+                  <span>📷 画像アップロードを開く（最大${MAX_IMAGES}枚）</span>
+                  <span class="px-2 py-0.5 rounded-full bg-amber-600 text-white text-[10px]">${imgCount}/${MAX_IMAGES} →</span>
+                </button>
+                ${state.groups.length > 0 ? `
+                  <div class="bg-stone-50 rounded-xl p-3 border border-stone-200 space-y-1.5">
+                    <p class="text-[11px] font-bold text-stone-700">グループ共有（任意・未選択なら自分のみ）</p>
+                    <div class="flex flex-wrap gap-1.5">
+                      ${state.groups.map(g => {
+                        const chk = formState.sharedGroupIds.includes(g.id);
+                        return `<label class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] border cursor-pointer ${chk ? 'bg-[#06C755] text-white border-[#06C755]' : 'bg-white text-stone-600 border-stone-200'}"><input type="checkbox" value="${g.id}" class="m-group-chk hidden" ${chk ? 'checked' : ''}/>${escapeHtml(g.name)}</label>`;
+                      }).join('')}
+                    </div>
+                  </div>
+                ` : ''}
               </div>
-              <div>
-                <label class="block text-xs font-semibold text-stone-700 mb-1">コメント・感想</label>
-                <textarea id="m-comment" rows="3" class="w-full border border-stone-200 rounded-xl px-3 py-2 text-xs">${escapeHtml(formState.comment)}</textarea>
-              </div>
-              <div class="space-y-2">
+
+              <div class="space-y-3 ${activeModalTab === 'images' ? '' : 'hidden'}">
                 <div class="flex items-center justify-between">
-                  <label class="block text-xs font-semibold text-stone-700">画像アップロード（最大8枚）</label>
-                  <span class="text-[11px] font-semibold text-stone-500">${imageSlots.filter(Boolean).length} / ${MAX_IMAGES}枚</span>
+                  <label class="block text-xs font-bold text-stone-700">画像アップロード画面（最大${MAX_IMAGES}枚）</label>
+                  <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">${imgCount} / ${MAX_IMAGES}枚</span>
                 </div>
                 <div class="grid grid-cols-4 gap-2">
                   ${imageSlots.map((slot, idx) => slot ? `
@@ -1454,23 +1622,13 @@
                   `).join('')}
                 </div>
                 <input id="m-slot-replace-input" type="file" accept="image/*" class="hidden" />
-                <label class="flex items-center justify-center gap-2 w-full border border-dashed border-amber-400 rounded-xl py-2 text-xs font-semibold text-amber-800 bg-amber-50/60 cursor-pointer">
+                <label class="flex items-center justify-center gap-2 w-full border border-dashed border-amber-400 rounded-xl py-2.5 text-xs font-bold text-amber-800 bg-amber-50/60 cursor-pointer">
                   <span>複数まとめて選択（選んだ順に空枠へ）</span>
                   <input id="m-image-multi" type="file" accept="image/*" multiple class="hidden" />
                 </label>
-                <p class="text-[10px] text-stone-500">※サムネイルをタップで単体差し替え、×で単体削除できます。8枚超過分は後ろから自動で弾きます。</p>
+                <p class="text-[10px] text-stone-500 leading-relaxed">※サムネイルをタップで単体差し替え、×で単体削除できます。8枚超過分は後ろから自動で弾きます。編集をキャンセルすると選択した画像もすべて破棄されます。</p>
+                <button type="button" id="btn-back-detail-tab" class="w-full py-2 rounded-xl bg-stone-100 border border-stone-200 text-stone-700 text-xs font-bold">← 詳細入力に戻る</button>
               </div>
-              ${state.groups.length > 0 ? `
-                <div class="bg-stone-50 rounded-xl p-3 border border-stone-200 space-y-1.5">
-                  <p class="text-[11px] font-bold text-stone-700">グループ共有（任意・未選択なら自分のみ）</p>
-                  <div class="flex flex-wrap gap-1.5">
-                    ${state.groups.map(g => {
-                      const chk = formState.sharedGroupIds.includes(g.id);
-                      return `<label class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] border cursor-pointer ${chk ? 'bg-[#06C755] text-white border-[#06C755]' : 'bg-white text-stone-600 border-stone-200'}"><input type="checkbox" value="${g.id}" class="m-group-chk hidden" ${chk ? 'checked' : ''}/>${escapeHtml(g.name)}</label>`;
-                    }).join('')}
-                  </div>
-                </div>
-              ` : ''}
               <div class="flex gap-2 pt-1">
                 <button type="button" id="m-cancel" class="flex-1 py-2.5 rounded-xl bg-stone-100 text-stone-700 text-xs font-bold">キャンセル</button>
                 <button type="submit" id="m-save" class="flex-1 py-2.5 rounded-xl bg-blue-600 text-white text-xs font-bold">保存（青●で記録）</button>
@@ -1479,11 +1637,27 @@
           `);
 
           const sync = () => {
-            formState.shopName = document.getElementById('m-shop').value;
-            formState.category = document.getElementById('m-cat').value;
-            formState.visitDate = document.getElementById('m-date').value;
-            formState.comment = document.getElementById('m-comment').value;
+            const elShop = document.getElementById('m-shop');
+            const elCat = document.getElementById('m-cat');
+            const elDate = document.getElementById('m-date');
+            const elComment = document.getElementById('m-comment');
+            if (elShop) formState.shopName = elShop.value;
+            if (elCat) formState.category = elCat.value;
+            if (elDate) formState.visitDate = elDate.value;
+            if (elComment) formState.comment = elComment.value;
           };
+
+          document.querySelectorAll('.m-tab-btn').forEach(b => b.addEventListener('click', () => {
+            sync(); activeModalTab = b.dataset.modalTab; renderModalForm();
+          }));
+          const gotoImgBtn = document.getElementById('btn-goto-image-tab');
+          if (gotoImgBtn) gotoImgBtn.addEventListener('click', () => {
+            sync(); activeModalTab = 'images'; renderModalForm();
+          });
+          const backDetailBtn = document.getElementById('btn-back-detail-tab');
+          if (backDetailBtn) backDetailBtn.addEventListener('click', () => {
+            sync(); activeModalTab = 'details'; renderModalForm();
+          });
 
           document.getElementById('m-cat').addEventListener('change', e => {
             formState.category = e.target.value;
@@ -1570,12 +1744,10 @@
             renderModalForm();
           }));
           document.getElementById('m-cancel').addEventListener('click', () => {
-            if (gray && String(gray.id).startsWith('gray_tap_')) {
-              state.grayCandidates = state.grayCandidates.filter(c => c.id !== gray.id);
-              state.activeTapGrayId = null;
-              refreshMapMarkers();
+            if (window.__meshilogCancelActiveEdit) {
+              window.__meshilogCancelActiveEdit();
+              window.__meshilogCancelActiveEdit = null;
             }
-            state.editingPost = false;
             closeModal();
           });
 
