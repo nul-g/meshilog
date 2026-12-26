@@ -112,7 +112,7 @@
 
   <div id="app-shell" class="w-full max-w-md min-h-screen bg-[#FAF8F5] shadow-xl flex flex-col relative pb-20 border-x border-stone-200/70" style="padding-top: 56px;">
     <!-- Top Fixed Shell (headerを固定) -->
-    <div id="top-fixed-shell" class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-md z-40 bg-[#FAF8F5]/98 backdrop-blur border-b border-stone-200 shadow-xs">
+    <div id="top-fixed-shell" class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-md z-[900] bg-[#FAF8F5]/98 backdrop-blur border-b border-stone-200 shadow-xs">
     <header class="px-4 py-2.5 flex items-center justify-between">
       <div class="flex items-center gap-2">
         <div class="w-8 h-8 rounded-xl bg-amber-600 text-white flex items-center justify-center shadow-sm">
@@ -159,7 +159,7 @@
       </div>
     </main>
 
-    <nav class="fixed bottom-0 w-full max-w-md z-30 bg-white/95 backdrop-blur border-t border-stone-200 px-2 py-1.5 flex items-center justify-around">
+    <nav class="fixed bottom-0 w-full max-w-md z-[800] bg-white/95 backdrop-blur border-t border-stone-200 px-2 py-1.5 flex items-center justify-around">
       <button type="button" data-tab="mylogs" class="nav-btn flex flex-col items-center justify-center py-1 px-4 rounded-xl transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
@@ -184,7 +184,7 @@
   </div>
 
   <!-- Modal -->
-  <div id="modal-backdrop" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+  <div id="modal-backdrop" class="hidden fixed inset-0 z-[1000] bg-black/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
     <div class="w-full max-w-md bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl max-h-[90vh] flex flex-col overflow-hidden">
       <div class="px-4 py-3 border-b border-stone-200 flex items-center justify-between">
         <h3 id="modal-title" class="text-sm font-bold text-stone-900"></h3>
@@ -199,7 +199,7 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="hidden fixed top-16 left-1/2 -translate-x-1/2 z-50 bg-stone-900 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg max-w-[90vw] text-center"></div>
+  <div id="toast" class="hidden fixed top-16 left-1/2 -translate-x-1/2 z-[1100] bg-stone-900 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg max-w-[90vw] text-center"></div>
 
   <script>
     (function() {
@@ -364,6 +364,35 @@
         const m = String(isoStr).match(/^(\d{4})-(\d{1,2})/);
         if (!m) return '';
         return `${m[1]}年${Number(m[2])}月`;
+      }
+
+      function getTodayJstYmd() {
+        const parts = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Asia/Tokyo',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit'
+        }).formatToParts(new Date());
+        const get = (t) => (parts.find(p => p.type === t) || {}).value || '';
+        return `${get('year')}-${get('month')}-${get('day')}`;
+      }
+
+      function isFutureOpenShop(firstSeenAt, isClosed) {
+        if (isClosed || !firstSeenAt) return false;
+        const s = String(firstSeenAt).trim().replace(/\//g, '-');
+        const today = getTodayJstYmd();
+        const ymDay = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+        if (ymDay) {
+          const d = `${ymDay[1]}-${ymDay[2].padStart(2, '0')}-${ymDay[3].padStart(2, '0')}`;
+          return d > today;
+        }
+        const ym = s.match(/^(\d{4})-(\d{1,2})/);
+        if (ym) {
+          const shopYm = `${ym[1]}-${ym[2].padStart(2, '0')}`;
+          const todayYm = today.slice(0, 7);
+          return shopYm > todayYm;
+        }
+        return false;
       }
 
       function formatBusinessPeriod(isClosed, firstSeenAt, closedAt) {
@@ -581,7 +610,7 @@
           sb.from('review_group_shares').select('*'),
           sb.from('master_places').select('*').limit(1000)
         ]);
-        state.masterPlaces = (masterPlaces || []).map(mp => ({
+        state.masterPlaces = (masterPlaces || []).filter(mp => !isFutureOpenShop(mp.first_seen_at, mp.status === 'closed')).map(mp => ({
           id: mp.id,
           masterPlaceId: mp.id,
           name: mp.shop_name,
@@ -788,10 +817,14 @@
               </form>
             ` : ''}
 
-            <div class="relative rounded-2xl overflow-hidden shadow-sm bg-stone-100 ${isSearchMode ? 'search-mode-frame' : 'border border-stone-200'}">
-              <div id="leaflet-map" style="height: 360px; width: 100%;"></div>
-              <div id="map-auto-status" class="absolute bottom-2.5 left-2.5 z-[400] backdrop-blur-xs border text-[10px] font-bold px-2.5 py-1 rounded-full shadow-xs pointer-events-none ${isSearchMode ? 'search-mode-status' : 'bg-white/92 text-stone-700 border-stone-200'}">${isSearchMode ? '表示エリアのお店を読み込み中…' : `自分の記録 ${myPosts.length}件を表示中`}</div>
-              ${grays.length > 0 ? `<button type="button" id="btn-clear-grays" class="absolute top-2.5 right-2.5 z-[400] bg-white/95 text-stone-700 border border-stone-200 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-sm">グレー●を消す</button>` : ''}
+            <div class="rounded-2xl overflow-hidden shadow-sm bg-stone-100 ${isSearchMode ? 'search-mode-frame' : 'border border-stone-200'}">
+              <div class="relative isolate z-0 overflow-hidden" style="isolation: isolate; z-index: 0;">
+                <div id="leaflet-map" style="height: 360px; width: 100%;"></div>
+              </div>
+              <div class="flex items-center justify-between gap-2 px-3 py-2 border-t ${isSearchMode ? 'search-mode-status border-amber-500' : 'border-stone-200 bg-white'}">
+                <div id="map-auto-status" class="text-[11px] font-bold leading-snug min-w-0 flex-1 ${isSearchMode ? 'text-white' : 'text-stone-700'}">${isSearchMode ? '表示エリアのお店を読み込み中…' : `自分の記録 ${myPosts.length}件を表示中`}</div>
+                ${grays.length > 0 ? `<button type="button" id="btn-clear-grays" class="shrink-0 bg-white text-stone-700 border border-stone-300 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-xs">グレー●を消す</button>` : ''}
+              </div>
             </div>
 
             ${grays.length > 0 ? `
