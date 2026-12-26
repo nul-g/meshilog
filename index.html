@@ -28,7 +28,8 @@
     /* === ダークモード === */
     html.dark body { background-color: #0B1120 !important; color: #E2E8F0 !important; }
     html.dark .bg-\[\#FAF8F5\],
-    html.dark .bg-\[\#FAF8F5\]\/95 { background-color: #0F172A !important; }
+    html.dark .bg-\[\#FAF8F5\]\/95,
+    html.dark .bg-\[\#FAF8F5\]\/98 { background-color: #0F172A !important; }
     html.dark .bg-white,
     html.dark .bg-white\/95,
     html.dark .bg-white\/92 { background-color: #1E293B !important; }
@@ -109,9 +110,10 @@
 </head>
 <body class="min-h-screen flex flex-col items-center justify-start">
 
-  <div class="w-full max-w-md min-h-screen bg-[#FAF8F5] shadow-xl flex flex-col relative pb-20 border-x border-stone-200/70">
-    <!-- Top Header -->
-    <header class="sticky top-0 z-30 bg-[#FAF8F5]/95 backdrop-blur border-b border-stone-200 px-4 py-3 flex items-center justify-between">
+  <div id="app-shell" class="w-full max-w-md min-h-screen bg-[#FAF8F5] shadow-xl flex flex-col relative pb-20 border-x border-stone-200/70" style="padding-top: 112px;">
+    <!-- Top Fixed Shell (header + 自分/検索タブを完全固定) -->
+    <div id="top-fixed-shell" class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-md z-40 bg-[#FAF8F5]/98 backdrop-blur border-b border-stone-200 shadow-xs">
+    <header class="px-4 py-2.5 flex items-center justify-between">
       <div class="flex items-center gap-2">
         <div class="w-8 h-8 rounded-xl bg-amber-600 text-white flex items-center justify-center shadow-sm">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -140,7 +142,8 @@
         </button>
       </div>
     </header>
-    <div id="map-mode-sticky-bar" class="hidden sticky top-[57px] z-20 bg-[#FAF8F5]/95 backdrop-blur border-b border-stone-200 px-4 py-2 space-y-1.5 shadow-2xs"></div>
+    <div id="map-mode-sticky-bar" class="hidden border-t border-stone-200/70 px-4 py-2 space-y-1.5"></div>
+    </div>
 
     <div id="retention-banner" class="hidden mx-4 mt-3 bg-amber-50 border border-amber-300 rounded-2xl p-3 text-xs text-amber-900 space-y-2 shadow-sm">
       <p id="retention-banner-text" class="leading-relaxed"></p>
@@ -652,9 +655,17 @@
         updateHeader();
         updateNav();
         const container = document.getElementById('main-content');
+        const syncTopPadding = () => {
+          const shell = document.getElementById('top-fixed-shell');
+          const appShell = document.getElementById('app-shell');
+          if (shell && appShell) {
+            appShell.style.paddingTop = `${shell.offsetHeight}px`;
+          }
+        };
         const stickyBarEl = document.getElementById('map-mode-sticky-bar');
         if (state.activeTab !== 'map') {
           if (stickyBarEl) { stickyBarEl.classList.add('hidden'); stickyBarEl.innerHTML = ''; }
+          requestAnimationFrame(syncTopPadding);
           if (leafletMap) {
             leafletMap.remove();
             leafletMap = null;
@@ -765,8 +776,8 @@
           </div>
         `;
 
-        const hdrEl = document.querySelector('header');
-        if (hdrEl && stickyBar) stickyBar.style.top = `${hdrEl.offsetHeight}px`;
+        syncTopPadding();
+        requestAnimationFrame(syncTopPadding);
         initLeafletMap();
 
         document.getElementById('btn-cat-all').addEventListener('click', () => {
