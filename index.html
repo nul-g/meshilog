@@ -25,6 +25,55 @@
     .line-green { background-color: #06C755; }
     .line-green:hover { background-color: #05B34C; }
     .leaflet-container { font-family: 'Inter', 'Noto Sans JP', sans-serif; z-index: 10; }
+    /* === ダークモード === */
+    html.dark body { background-color: #0B1120 !important; color: #E2E8F0 !important; }
+    html.dark .bg-\[\#FAF8F5\],
+    html.dark .bg-\[\#FAF8F5\]\/95 { background-color: #0F172A !important; }
+    html.dark .bg-white,
+    html.dark .bg-white\/95,
+    html.dark .bg-white\/92 { background-color: #1E293B !important; }
+    html.dark .bg-stone-50 { background-color: #0F172A !important; }
+    html.dark .bg-stone-100 { background-color: #334155 !important; }
+    html.dark .border-stone-200,
+    html.dark .border-stone-200\/80,
+    html.dark .border-stone-200\/70,
+    html.dark .border-stone-300 { border-color: #334155 !important; }
+    html.dark .text-stone-900,
+    html.dark .text-stone-800 { color: #F1F5F9 !important; }
+    html.dark .text-stone-700 { color: #E2E8F0 !important; }
+    html.dark .text-stone-600 { color: #CBD5E1 !important; }
+    html.dark .text-stone-500 { color: #94A3B8 !important; }
+    html.dark .text-stone-400 { color: #64748B !important; }
+    html.dark input:not([type="checkbox"]):not(#m-shop),
+    html.dark select,
+    html.dark textarea {
+      background-color: #0F172A !important;
+      color: #F1F5F9 !important;
+      border-color: #475569 !important;
+    }
+    html.dark input::placeholder,
+    html.dark textarea::placeholder { color: #64748B !important; }
+    html.dark .bg-amber-50 { background-color: #451A03 !important; }
+    html.dark .border-amber-200,
+    html.dark .border-amber-300 { border-color: #92400E !important; }
+    html.dark .text-amber-900,
+    html.dark .text-amber-800,
+    html.dark .text-amber-700 { color: #FCD34D !important; }
+    html.dark .bg-emerald-50 { background-color: #064E3B !important; }
+    html.dark .border-emerald-200 { border-color: #047857 !important; }
+    html.dark .text-emerald-700,
+    html.dark .text-emerald-800 { color: #6EE7B7 !important; }
+    html.dark .leaflet-tile-pane { filter: brightness(0.80) contrast(1.06) saturate(0.92); }
+    html.dark .leaflet-control-zoom a {
+      background-color: #1E293B !important;
+      color: #F1F5F9 !important;
+      border-color: #334155 !important;
+    }
+    html.dark .leaflet-control-attribution {
+      background-color: rgba(15, 23, 42, 0.85) !important;
+      color: #94A3B8 !important;
+    }
+    html.dark .leaflet-control-attribution a { color: #60A5FA !important; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col items-center justify-start">
@@ -51,6 +100,7 @@
           <span class="text-xs font-medium text-stone-700 max-w-[82px] truncate" id="header-username">読込中</span>
           <span class="w-2 h-2 rounded-full bg-[#06C755]" title="LINE連携"></span>
         </button>
+        <button id="btn-theme-toggle" type="button" title="ダークモード切替" aria-label="ダークモード切替" class="w-8 h-8 rounded-full bg-white border border-stone-200 text-stone-600 flex items-center justify-center shadow-sm hover:bg-stone-50 transition text-sm leading-none">🌙</button>
         <button id="btn-settings" type="button" title="設定・エクスポート" aria-label="設定メニュー" class="w-8 h-8 rounded-full bg-white border border-stone-200 text-stone-600 flex items-center justify-center shadow-sm hover:bg-stone-50 transition">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
@@ -118,6 +168,39 @@
 
   <script>
     (function() {
+      const GOOGLE_MAP_DARK_STYLES = [
+        { elementType: 'geometry', stylers: [{ color: '#1e293b' }] },
+        { elementType: 'labels.text.fill', stylers: [{ color: '#cbd5e1' }] },
+        { elementType: 'labels.text.stroke', stylers: [{ color: '#0f172a' }] },
+        { featureType: 'road', elementType: 'geometry', stylers: [{ color: '#334155' }] },
+        { featureType: 'road.highway', elementType: 'geometry', stylers: [{ color: '#475569' }] },
+        { featureType: 'water', elementType: 'geometry', stylers: [{ color: '#0b192c' }] },
+        { featureType: 'poi.park', elementType: 'geometry', stylers: [{ color: '#14332a' }] }
+      ];
+      function isDarkMode() {
+        return document.documentElement.classList.contains('dark');
+      }
+      function applyTheme(mode) {
+        const dark = mode === 'dark';
+        document.documentElement.classList.toggle('dark', dark);
+        try { localStorage.setItem('meshilog_theme', dark ? 'dark' : 'light'); } catch (_) {}
+        const btn = document.getElementById('btn-theme-toggle');
+        if (btn) {
+          btn.textContent = dark ? '☀️' : '🌙';
+          btn.title = dark ? 'ライトモードに切替' : 'ダークモードに切替';
+        }
+        if (typeof googleMap !== 'undefined' && googleMap) {
+          googleMap.setOptions({ styles: dark ? GOOGLE_MAP_DARK_STYLES : [] });
+        }
+      }
+      try {
+        const savedTheme = localStorage.getItem('meshilog_theme');
+        if (savedTheme === 'dark') applyTheme('dark');
+      } catch (_) {}
+      const themeBtnInit = document.getElementById('btn-theme-toggle');
+      if (themeBtnInit) {
+        themeBtnInit.addEventListener('click', () => applyTheme(isDarkMode() ? 'light' : 'dark'));
+      }
       // ============================================================
       // 本番設定：ご自身のLINE Developers / Supabaseの値を設定してください
       // ============================================================
@@ -149,6 +232,7 @@
         previousLastLoginAt: null,
         activeTab: 'map',
         mapSearchQuery: '',
+        mapViewMode: 'my_saved', // 'my_saved' (デフォルト) | 'search'
         mapCategoryFilters: [...POST_CATEGORIES],
         masterPlaces: [],
         liveOsmPlaces: [],
@@ -217,6 +301,40 @@
         if (!isoStr) return '';
         const d = String(isoStr).slice(0, 10);
         return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d.replace(/-/g, '/') : d;
+      }
+
+      function formatYearMonth(isoStr) {
+        if (!isoStr) return '';
+        const m = String(isoStr).match(/^(\d{4})-(\d{1,2})/);
+        if (!m) return '';
+        return `${m[1]}年${Number(m[2])}月`;
+      }
+
+      function formatBusinessPeriod(isClosed, firstSeenAt, closedAt) {
+        const start = formatYearMonth(firstSeenAt);
+        const end = formatYearMonth(closedAt);
+        if (isClosed) {
+          if (start && end) return `${start}〜${end}`;
+          if (end) return `〜${end}（閉店）`;
+          if (start) return `${start}〜（閉店時期不明）`;
+          return '閉店（時期不明）';
+        }
+        return start ? `${start}〜` : '営業中（開始時期不明）';
+      }
+
+      function extractFloorInfo(shopName, address) {
+        const text = `${address || ''} ${shopName || ''}`;
+        const bm = text.match(/(?:B|地下)\s*(\d{1,2})\s*(?:F|階)?/i);
+        if (bm) {
+          const n = Number(bm[1]);
+          return { label: `B${n}F`, rank: -n };
+        }
+        const fm = text.match(/(\d{1,2})\s*(?:F|階)(?![a-zA-Z0-9])/i);
+        if (fm) {
+          const n = Number(fm[1]);
+          return { label: `${n}F`, rank: n };
+        }
+        return { label: '', rank: 0 };
       }
 
       function getCategoryBadgeClass(cat) {
@@ -418,15 +536,11 @@
           isClosed: mp.status === 'closed',
           firstSeenAt: mp.first_seen_at || '',
           closedAt: mp.closed_at || '',
-          periodLabel: mp.status === 'closed'
-            ? `${formatSlashDate(mp.first_seen_at) || '時期不明'} 〜 ${formatSlashDate(mp.closed_at) || '時期不明'}`
-            : `${formatSlashDate(mp.first_seen_at) || '記録日不明'} 〜 営業中`,
+          periodLabel: formatBusinessPeriod(mp.status === 'closed', mp.first_seen_at, mp.closed_at),
           sourceUrl: mp.source_url || '',
           rating: mp.rating != null ? Number(mp.rating) : null,
           isFeatured: Boolean(mp.is_featured),
-          statusLabel: mp.status === 'closed'
-            ? `閉店 (${formatSlashDate(mp.first_seen_at) || '不明'}〜${formatSlashDate(mp.closed_at) || '不明'})`
-            : `${String(mp.first_seen_at || '').slice(0, 4)}年〜 営業中`
+          statusLabel: formatBusinessPeriod(mp.status === 'closed', mp.first_seen_at, mp.closed_at)
         }));
 
         const membersByGroup = {};
@@ -525,9 +639,18 @@
         const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
         const myPosts = state.posts.filter(p => p.authorId === state.currentUser.id && p.lat && p.lng && activeCats.includes(p.category));
         const grays = state.grayCandidates || [];
+        const isSearchMode = state.mapViewMode === 'search';
 
         container.innerHTML = `
           <div class="space-y-2.5">
+            <div class="grid grid-cols-2 gap-1.5 bg-stone-100 p-1 rounded-xl border border-stone-200/80">
+              <button type="button" data-map-mode="my_saved" class="map-mode-btn py-2 px-2 rounded-lg text-xs font-bold transition ${!isSearchMode ? 'bg-blue-600 text-white shadow-xs' : 'text-stone-600 hover:bg-white/60'}">
+                1. 自分の記録のみ (${myPosts.length})
+              </button>
+              <button type="button" data-map-mode="search" class="map-mode-btn py-2 px-2 rounded-lg text-xs font-bold transition ${isSearchMode ? 'bg-amber-600 text-white shadow-xs' : 'text-stone-600 hover:bg-white/60'}">
+                2. お店を検索
+              </button>
+            </div>
             <div class="bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-xs space-y-1.5">
               <div class="flex items-center justify-between gap-2">
                 <span class="text-[11px] font-bold text-stone-700">表示カテゴリー（${activeCats.length}/${POST_CATEGORIES.length}）</span>
@@ -548,20 +671,25 @@
                 }).join('')}
               </div>
               <div class="flex items-center gap-3 text-[10px] text-stone-500 pt-0.5">
-                <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-stone-400 inline-block"></span>候補(色連動)</span>
-                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-orange-500 border-2 border-blue-600 inline-block"></span>記録済(${myPosts.length})</span>
-                <span class="inline-flex items-center gap-1"><span class="text-amber-600 font-bold">◆N</span>複数・居抜き</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-orange-500 border-2 border-blue-600 inline-block"></span>自分の記録(${myPosts.length})</span>
+                ${isSearchMode ? `
+                  <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-stone-400 inline-block"></span>候補店(色連動)</span>
+                  <span class="inline-flex items-center gap-1"><span class="text-indigo-600 font-bold">🏢N</span>同ビル複数</span>
+                  <span class="inline-flex items-center gap-1"><span class="text-amber-600 font-bold">◆N</span>居抜き履歴</span>
+                ` : `<span class="text-blue-600 font-semibold">保存したお店だけ表示中</span>`}
               </div>
             </div>
 
-            <form id="map-search-form" class="flex gap-2">
-              <input id="input-map-search" type="text" value="${escapeHtml(state.mapSearchQuery)}" placeholder="住所・駅名・店名で移動（例：博多駅、天神）" class="flex-1 bg-white border border-stone-200 rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/30" />
-              <button type="submit" class="px-4 py-2 rounded-xl bg-stone-900 text-white text-xs font-bold hover:bg-stone-800 shrink-0">検索</button>
-            </form>
+            ${isSearchMode ? `
+              <form id="map-search-form" class="flex gap-2">
+                <input id="input-map-search" type="text" value="${escapeHtml(state.mapSearchQuery)}" placeholder="住所・駅名・店名で移動（例：博多駅、天神）" class="flex-1 bg-white border border-stone-200 rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/30" />
+                <button type="submit" class="px-4 py-2 rounded-xl bg-stone-900 text-white text-xs font-bold hover:bg-stone-800 shrink-0">検索</button>
+              </form>
+            ` : ''}
 
             <div class="relative rounded-2xl overflow-hidden border border-stone-200 shadow-sm bg-stone-100">
               <div id="leaflet-map" style="height: 360px; width: 100%;"></div>
-              <div id="map-auto-status" class="absolute bottom-2.5 left-2.5 z-[400] bg-white/92 backdrop-blur-xs text-stone-700 border border-stone-200 text-[10px] font-semibold px-2.5 py-1 rounded-full shadow-xs pointer-events-none">拡大すると店舗が自動で増えます</div>
+              <div id="map-auto-status" class="absolute bottom-2.5 left-2.5 z-[400] bg-white/92 backdrop-blur-xs text-stone-700 border border-stone-200 text-[10px] font-semibold px-2.5 py-1 rounded-full shadow-xs pointer-events-none">${isSearchMode ? '表示エリアのお店を読み込み中…' : `自分の記録 ${myPosts.length}件を表示中`}</div>
               ${grays.length > 0 ? `<button type="button" id="btn-clear-grays" class="absolute top-2.5 right-2.5 z-[400] bg-white/95 text-stone-700 border border-stone-200 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-sm">グレー●を消す</button>` : ''}
             </div>
 
@@ -580,7 +708,9 @@
               </div>
             ` : `
               <div class="bg-white rounded-2xl p-3.5 border border-stone-200/80 text-xs text-stone-600 leading-relaxed">
-                <strong>使い方：</strong>住所や駅名を検索するか、地図上の任意の場所をタップして<strong>グレー●</strong>を置き、詳細を保存すると<strong>青●</strong>で記録されます。
+                ${isSearchMode
+                  ? '<strong>検索モード：</strong>住所や駅名を検索するか、地図上の候補店・任意の場所をタップして<strong>グレー●</strong>から詳細を保存できます。'
+                  : '<strong>自分の記録モード：</strong>あなたが保存したお店だけを表示しています。新しく追加したい場合は上の<strong>「2. お店を検索」</strong>に切り替えてください。'}
               </div>
             `}
           </div>
@@ -603,10 +733,22 @@
           });
         });
 
-        document.getElementById('map-search-form').addEventListener('submit', (e) => {
-          e.preventDefault();
-          runPlaceSearch(document.getElementById('input-map-search').value.trim());
+        document.querySelectorAll('.map-mode-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const nextMode = btn.dataset.mapMode;
+            if (state.mapViewMode === nextMode) return;
+            state.mapViewMode = nextMode;
+            render();
+          });
         });
+
+        const searchForm = document.getElementById('map-search-form');
+        if (searchForm) {
+          searchForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            runPlaceSearch(document.getElementById('input-map-search').value.trim());
+          });
+        }
 
         const clearBtn = document.getElementById('btn-clear-grays');
         if (clearBtn) {
@@ -690,7 +832,8 @@
               zoom: 13,
               mapTypeControl: true,
               streetViewControl: false,
-              fullscreenControl: false
+              fullscreenControl: false,
+              styles: isDarkMode() ? GOOGLE_MAP_DARK_STYLES : []
             });
             googleMap.addListener('click', (e) => {
               if (!e.latLng) return;
@@ -798,6 +941,9 @@
 
       function scheduleAutoOsmFetch(delayMs = 450) {
         clearTimeout(autoOsmTimer);
+        if (state.mapViewMode !== 'search') {
+          return;
+        }
         const z = getCurrentZoom();
         if (z < 12) {
           setMapAutoStatus(`厳選店を優先表示中（拡大で自動増加）`);
@@ -922,13 +1068,17 @@
         }
 
         const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
-        const masterKeys = new Set((state.masterPlaces || []).map(mp => `${Number(mp.lat).toFixed(4)}_${Number(mp.lng).toFixed(4)}_${mp.name}`));
-        const combinedPlaces = [
-          ...(state.masterPlaces || []),
-          ...(state.liveOsmPlaces || []).filter(lp => !masterKeys.has(`${Number(lp.lat).toFixed(4)}_${Number(lp.lng).toFixed(4)}_${lp.name}`))
-        ];
-        const filteredMaster = combinedPlaces.filter(mp => !mp.category || activeCats.includes(mp.category));
-        const allGrays = [...filteredMaster, ...(state.grayCandidates || [])];
+        const isSearchMode = state.mapViewMode === 'search';
+        let allGrays = [...(state.grayCandidates || [])];
+        if (isSearchMode) {
+          const masterKeys = new Set((state.masterPlaces || []).map(mp => `${Number(mp.lat).toFixed(4)}_${Number(mp.lng).toFixed(4)}_${mp.name}`));
+          const combinedPlaces = [
+            ...(state.masterPlaces || []),
+            ...(state.liveOsmPlaces || []).filter(lp => !masterKeys.has(`${Number(lp.lat).toFixed(4)}_${Number(lp.lng).toFixed(4)}_${lp.name}`))
+          ];
+          const filteredMaster = combinedPlaces.filter(mp => !mp.category || activeCats.includes(mp.category));
+          allGrays = [...filteredMaster, ...allGrays];
+        }
         const grayGroups = {};
         allGrays.forEach(g => {
           const key = `${Number(g.lat).toFixed(4)}_${Number(g.lng).toFixed(4)}`;
@@ -963,7 +1113,10 @@
         rankedGroups.sort((a, b) => b.score - a.score);
         const inViewRanked = rankedGroups.filter(x => x.inView);
         const visibleGroups = (inViewRanked.length > 0 ? inViewRanked : rankedGroups).slice(0, maxGroupsByZoom).map(x => x.group);
-        if (visibleGroups.length === 0 && !isFetchingOsm) {
+        if (!isSearchMode) {
+          const myCount = state.posts.filter(p => p.authorId === state.currentUser.id && p.lat && p.lng && activeCats.includes(p.category)).length;
+          setMapAutoStatus(myCount > 0 ? `自分の記録 ${myCount}件を表示中` : `保存済みの記録はまだありません`);
+        } else if (visibleGroups.length === 0 && !isFetchingOsm) {
           setMapAutoStatus(`この範囲のお店データを探索中（少し動かすか拡大で再取得）`);
         } else if (currentZoom <= 12) {
           setMapAutoStatus(`エリア内 ${visibleGroups.length}地点を表示中（厳選優先・拡大で増加）`);
@@ -979,20 +1132,26 @@
             return dateB.localeCompare(dateA);
           });
           const first = group[0];
+          const openCount = group.filter(x => !x.isClosed).length;
+          const isBuildingMulti = openCount >= 2;
           const isMulti = group.length > 1;
           const catColor = getCategoryDotColor(first.category);
-          const tipText = isMulti
-            ? `${first.address || 'この場所'}（歴代 ${group.length}店舗・居抜き）`
-            : `${first.name}${first.category ? ' [' + first.category + ']' : ''}`;
+          const tipText = isBuildingMulti
+            ? `${first.address || '同ビル'}（営業中 ${openCount}店${group.length > openCount ? '／過去' + (group.length - openCount) + '店' : ''}）`
+            : isMulti
+              ? `${first.address || 'この場所'}（歴代 ${group.length}店舗・居抜き）`
+              : `${first.name}${first.category ? ' [' + first.category + ']' : ''}`;
           if (useGmap) {
-            const svg = isMulti
-              ? `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><rect x="7" y="7" width="18" height="18" rx="4" transform="rotate(45 16 16)" fill="${catColor}" stroke="#F59E0B" stroke-width="2.5"/><text x="16" y="19.5" text-anchor="middle" font-size="9" font-weight="bold" fill="#FFFFFF">◆${group.length}</text></svg>`
-              : `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="8" fill="${first.isClosed ? '#9CA3AF' : catColor}" fill-opacity="${first.isClosed ? '0.65' : '0.92'}" stroke="#FFFFFF" stroke-width="2"/></svg>`;
+            const svg = isBuildingMulti
+              ? `<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34"><rect x="4" y="4" width="26" height="26" rx="7" fill="#312E81" stroke="#818CF8" stroke-width="2.5"/><text x="17" y="15" text-anchor="middle" font-size="9" fill="#FFFFFF">🏢</text><text x="17" y="25" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">${openCount}店</text></svg>`
+              : isMulti
+                ? `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><rect x="7" y="7" width="18" height="18" rx="4" transform="rotate(45 16 16)" fill="${catColor}" stroke="#F59E0B" stroke-width="2.5"/><text x="16" y="19.5" text-anchor="middle" font-size="9" font-weight="bold" fill="#FFFFFF">◆${group.length}</text></svg>`
+                : `<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="8" fill="${first.isClosed ? '#9CA3AF' : catColor}" fill-opacity="${first.isClosed ? '0.65' : '0.92'}" stroke="#FFFFFF" stroke-width="2"/></svg>`;
             const gm = new window.google.maps.Marker({
               position: { lat: Number(first.lat), lng: Number(first.lng) },
               map: googleMap,
               title: tipText,
-              icon: makeSvgMarkerIcon(svg, isMulti ? 32 : 22)
+              icon: makeSvgMarkerIcon(svg, isBuildingMulti ? 34 : isMulti ? 32 : 22)
             });
             gm.addListener('click', () => {
               if (isMulti || first.masterPlaceId || first.isLiveOsm) openInukiHistoryModal(group);
@@ -1001,7 +1160,15 @@
             gmapMarkers.push(gm);
           } else {
             let m;
-            if (isMulti) {
+            if (isBuildingMulti) {
+              const icon = L.divIcon({
+                className: 'meshilog-building-marker',
+                html: `<div style="display:inline-flex;align-items:center;justify-content:center;gap:1px;padding:3px 6px;border-radius:8px;background:#312E81;border:2px solid #818CF8;color:#FFFFFF;font-size:10px;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,0.32);white-space:nowrap;">🏢${openCount}</div>`,
+                iconSize: [38, 24],
+                iconAnchor: [19, 12]
+              });
+              m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
+            } else if (isMulti) {
               const icon = L.divIcon({
                 className: 'meshilog-multi-marker',
                 html: `<div style="position:relative;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;">
@@ -1115,32 +1282,50 @@
       }
 
       function openInukiHistoryModal(group) {
-        const sorted = [...group].sort((a, b) => {
-          if (a.isClosed !== b.isClosed) return a.isClosed ? 1 : -1;
+        const openShops = group.filter(g => !g.isClosed).map(g => ({
+          ...g,
+          _floor: extractFloorInfo(g.name, g.address)
+        })).sort((a, b) => {
+          if (a._floor.rank !== b._floor.rank) return b._floor.rank - a._floor.rank; // 上層階が上
+          return String(b.firstSeenAt || '').localeCompare(String(a.firstSeenAt || ''));
+        });
+        const closedShops = group.filter(g => g.isClosed).sort((a, b) => {
           const dateA = String(a.closedAt || a.firstSeenAt || '');
           const dateB = String(b.closedAt || b.firstSeenAt || '');
-          return dateB.localeCompare(dateA);
+          return dateB.localeCompare(dateA); // 新しい順
         });
-        const head = sorted[0];
-        const past = sorted.slice(1);
+        const ordered = [...openShops, ...closedShops];
+        const head = ordered[0];
+        const isBuilding = openShops.length >= 2;
         const addr = head.address || '選択された場所';
-        const title = sorted.length > 1 ? `◆ 店舗詳細・過去の居抜き履歴（${sorted.length}件）` : `● 店舗詳細`;
+        const title = isBuilding
+          ? `🏢 同じビル内のお店（営業中 ${openShops.length}店${closedShops.length > 0 ? '・履歴' + closedShops.length + '件' : ''}）`
+          : ordered.length > 1
+            ? `◆ 店舗詳細・居抜き変更履歴（${ordered.length}件）`
+            : `● 店舗詳細`;
 
-        const renderShopCard = (g, idx, isCurrentTop) => `
-          <div class="bg-white border ${isCurrentTop && !g.isClosed ? 'border-emerald-300 shadow-xs' : 'border-stone-200'} rounded-xl p-3 space-y-1.5 relative">
-            <div class="flex flex-wrap items-center gap-1.5">
-              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${g.isClosed ? 'bg-stone-100 text-stone-600' : 'bg-emerald-100 text-emerald-800'}">${g.isClosed ? '閉店（過去）' : (isCurrentTop ? '現在・営業中' : '営業中')}</span>
-              ${g.category ? `<span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border" style="${getCategoryPillStyle(g.category, !g.isClosed)}">${escapeHtml(g.category)}</span>` : ''}
+        const renderShopCard = (g, idx, isFloorStyle) => {
+          const floorTag = isFloorStyle
+            ? `<span class="shrink-0 w-11 text-center text-[11px] font-extrabold py-1 rounded-lg bg-indigo-900 text-white">${escapeHtml(g._floor && g._floor.label ? g._floor.label : '同階')}</span>`
+            : '';
+          const period = g.periodLabel || formatBusinessPeriod(g.isClosed, g.firstSeenAt, g.closedAt);
+          return `
+            <div class="bg-white border ${!g.isClosed ? 'border-emerald-300 shadow-xs' : 'border-stone-200'} rounded-xl p-3 space-y-1.5 relative">
+              <div class="flex flex-wrap items-center gap-1.5">
+                ${floorTag}
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${g.isClosed ? 'bg-stone-100 text-stone-600' : 'bg-emerald-100 text-emerald-800'}">${g.isClosed ? '閉店（過去）' : '営業中'}</span>
+                ${g.category ? `<span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border" style="${getCategoryPillStyle(g.category, !g.isClosed)}">${escapeHtml(g.category)}</span>` : ''}
+              </div>
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="text-sm font-bold px-2.5 py-1 rounded-lg leading-snug" style="${getShopNameBgStyle(g.category, g.isClosed)}">${escapeHtml(g.name)}</h4>
+                ${g.rating != null ? `<span class="shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700">★${g.rating}</span>` : ''}
+              </div>
+              <p class="text-[11px] text-stone-600 font-medium">営業期間：${escapeHtml(period)}</p>
+              ${g.sourceUrl ? `<a href="${escapeHtml(g.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block text-[10px] text-blue-600 underline">公式・出典リンクを見る</a>` : ''}
+              <button type="button" data-inuki-idx="${idx}" class="btn-pick-inuki w-full py-2 rounded-lg bg-blue-600 text-white text-xs font-bold">このお店を記録する →</button>
             </div>
-            <div class="flex items-start justify-between gap-2">
-              <h4 class="text-sm font-bold px-2.5 py-1 rounded-lg leading-snug" style="${getShopNameBgStyle(g.category, g.isClosed)}">${escapeHtml(g.name)}</h4>
-              ${g.rating != null ? `<span class="shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700">★${g.rating}</span>` : ''}
-            </div>
-            <p class="text-[11px] text-stone-600">営業期間: ${escapeHtml(g.periodLabel || g.statusLabel || '確認中')}</p>
-            ${g.sourceUrl ? `<a href="${escapeHtml(g.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block text-[10px] text-blue-600 underline">公式・出典リンクを見る</a>` : ''}
-            <button type="button" data-inuki-idx="${idx}" class="btn-pick-inuki w-full py-2 rounded-lg bg-blue-600 text-white text-xs font-bold">このお店を記録する →</button>
-          </div>
-        `;
+          `;
+        };
 
         openModal(title, `
           <div class="space-y-3">
@@ -1148,21 +1333,33 @@
               <p class="text-[11px] text-stone-500 truncate">📍 ${escapeHtml(addr)}</p>
               <a href="${buildGoogleMapsUrl(head.lat, head.lng)}" target="_blank" rel="noopener noreferrer" class="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-semibold">Googleマップで開く</a>
             </div>
-            <div class="space-y-2">
-              ${renderShopCard(head, 0, true)}
-            </div>
-            ${past.length > 0 ? `
+            ${openShops.length > 0 ? (isBuilding ? `
+              <div class="rounded-2xl border-2 border-indigo-300 bg-indigo-50/40 p-2.5 space-y-2">
+                <div class="flex items-center justify-between px-1">
+                  <span class="text-[11px] font-extrabold text-indigo-800">🏢 ビルの階層イメージ（上階 → 下階）</span>
+                  <span class="text-[10px] font-semibold text-indigo-600">${openShops.length}店舗入居中</span>
+                </div>
+                <div class="space-y-2">
+                  ${openShops.map((g, i) => renderShopCard(g, i, true)).join('')}
+                </div>
+              </div>
+            ` : `
+              <div class="space-y-2">
+                ${openShops.map((g, i) => renderShopCard(g, i, false)).join('')}
+              </div>
+            `) : ''}
+            ${closedShops.length > 0 ? `
               <div class="space-y-2 pt-2 border-t border-stone-200">
-                <p class="text-[11px] font-bold text-stone-700">過去の居抜き・遍歴（新しい順）</p>
+                <p class="text-[11px] font-bold text-stone-700">過去の居抜き・変更履歴（新しい順）</p>
                 <div class="space-y-2 relative pl-3 border-l-2 border-amber-300">
-                  ${past.map((g, i) => renderShopCard(g, i + 1, false)).join('')}
+                  ${closedShops.map((g, i) => renderShopCard(g, openShops.length + i, false)).join('')}
                 </div>
               </div>
             ` : ''}
           </div>
         `);
         document.querySelectorAll('.btn-pick-inuki').forEach(b => b.addEventListener('click', () => {
-          const picked = sorted[Number(b.dataset.inukiIdx)];
+          const picked = ordered[Number(b.dataset.inukiIdx)];
           if (picked) openPostEditModal({ mode: 'create_from_gray', grayCandidate: picked });
         }));
       }
