@@ -1,0 +1,30 @@
+name: Cleanup Inactive Users
+
+on:
+  schedule:
+    # 毎週日曜 日本時間 午前4:00 頃（土曜 UTC 19:00）に自動実行
+    - cron: '0 19 * * 6'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'テスト実行（trueにすると削除せず対象者だけログ表示）'
+        required: false
+        default: 'true'
+        type: choice
+        options:
+          - 'true'
+          - 'false'
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run inactive user cleanup
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          RETENTION_DAYS: '180'
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python3 scripts/cleanup_inactive_users.py

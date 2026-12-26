@@ -16,10 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -29,6 +26,7 @@ jobs:
           LIFF_ID: ${{ secrets.LIFF_ID }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+          GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
         run: |
           mkdir -p _site
           python3 - << 'PY'
@@ -37,6 +35,7 @@ jobs:
           liff_id = os.environ.get("LIFF_ID", "").strip()
           sb_url = os.environ.get("SUPABASE_URL", "").strip()
           sb_key = os.environ.get("SUPABASE_ANON_KEY", "").strip()
+          gmap_key = os.environ.get("GOOGLE_MAPS_API_KEY", "").strip()
 
           if not liff_id or not sb_url or not sb_key:
               print("ERROR: LIFF_ID, SUPABASE_URL, or SUPABASE_ANON_KEY secret is empty.")
@@ -46,6 +45,8 @@ jobs:
           html = html.replace("LIFF_ID: 'YOUR_LIFF_ID'", f"LIFF_ID: '{liff_id}'", 1)
           html = html.replace("SUPABASE_URL: 'https://YOUR_PROJECT_ID.supabase.co'", f"SUPABASE_URL: '{sb_url}'", 1)
           html = html.replace("SUPABASE_ANON_KEY: 'YOUR_SUPABASE_ANON_KEY'", f"SUPABASE_ANON_KEY: '{sb_key}'", 1)
+          if gmap_key:
+              html = html.replace("GOOGLE_MAPS_API_KEY: 'YOUR_GOOGLE_MAPS_API_KEY'", f"GOOGLE_MAPS_API_KEY: '{gmap_key}'", 1)
           open("_site/index.html", "w", encoding="utf-8").write(html)
           print("Injected secrets into _site/index.html")
           PY
@@ -57,6 +58,16 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: "_site"
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for artifact listing
+        run: sleep 10
 
       - name: Deploy to GitHub Pages
         id: deployment
