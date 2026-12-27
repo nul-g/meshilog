@@ -364,6 +364,7 @@
         masterPlaces: [],
         liveOsmPlaces: [],
         grayCandidates: [],
+        shouldFocusSearchResults: false,
         editingPost: false,
         activeTapGrayId: null,
         myCategoryFilter: 'すべて',
@@ -909,8 +910,8 @@
             </div>
 
             ${grays.length > 0 ? `
-              <div class="bg-white rounded-2xl p-3 border border-stone-200/80 space-y-1.5">
-                <p class="text-xs font-bold text-stone-800">検索結果（グレー●を押して詳細入力）</p>
+              <div id="map-search-results" tabindex="-1" class="bg-white rounded-2xl p-3 border border-amber-300 shadow-xs space-y-1.5 focus:outline-none focus:ring-2 focus:ring-amber-500/50">
+                <p class="text-xs font-bold text-stone-800">検索結果（${grays.length}件・タップして詳細入力）</p>
                 ${grays.map(g => `
                   <button type="button" data-gray-id="${g.id}" class="gray-result-btn w-full text-left flex items-center justify-between p-2.5 rounded-xl border border-stone-200 hover:bg-blue-50/40">
                     <div class="min-w-0">
@@ -934,6 +935,21 @@
         syncTopPadding();
         requestAnimationFrame(syncTopPadding);
         initLeafletMap();
+        if (state.shouldFocusSearchResults) {
+          state.shouldFocusSearchResults = false;
+          const resEl = document.getElementById('map-search-results');
+          if (resEl) {
+            setTimeout(() => {
+              const shell = document.getElementById('top-fixed-shell');
+              const offset = shell ? shell.offsetHeight + 10 : 66;
+              const y = resEl.getBoundingClientRect().top + window.scrollY - offset;
+              if (window.innerWidth < 1024) {
+                window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+              }
+              try { resEl.focus({ preventScroll: true }); } catch (_) {}
+            }, 180);
+          }
+        }
 
         document.getElementById('btn-cat-all').addEventListener('click', () => {
           state.mapCategoryFilters = [...POST_CATEGORIES];
@@ -1106,24 +1122,131 @@
       }
 
       function classifyOsmCategory(tags) {
-        const cuisine = String((tags && tags.cuisine) || '').toLowerCase();
-        const name = String((tags && tags.name) || '').toLowerCase();
-        const amenity = String((tags && tags.amenity) || '').toLowerCase();
+        const t = tags || {};
+        const cuisine = String(t.cuisine || '').toLowerCase();
+        const cuisineSet = new Set(cuisine.split(';').map(s => s.trim()).filter(Boolean));
+        const hasCuisine = (arr) => arr.some(k => cuisineSet.has(k) || cuisine.includes(k));
+        const nameRaw = String(t.name || '');
+        const name = nameRaw.toLowerCase();
+        const amenity = String(t.amenity || '').toLowerCase();
+        const shop = String(t.shop || '').toLowerCase();
+        const hasAny = (arr) => arr.some(k => name.includes(k));
 
-        if (cuisine.includes('ramen') || ['ラーメン', 'らーめん', '中華そば', '拉麺', '麺屋'].some(k => name.includes(k))) return 'ラーメン';
-        if (cuisine.includes('udon') || ['うどん', '烏龍'].some(k => name.includes(k))) return 'うどん';
-        if (cuisine.includes('soba') || ['そば', '蕎麦'].some(k => name.includes(k))) return 'そば';
-        if (['cafe', 'ice_cream'].includes(amenity) || ['coffee', 'cafe', 'tea'].some(k => cuisine.includes(k)) || ['カフェ', '喫茶', '珈琲', 'コーヒー'].some(k => name.includes(k))) return 'カフェ・喫茶';
-        if (['bakery', 'dessert', 'cake', 'pastry', 'crepe'].some(k => cuisine.includes(k)) || ['パン', 'ベーカリー', 'ケーキ', 'スイーツ', 'ドーナツ', 'タルト'].some(k => name.includes(k))) return 'スイーツ・パン';
-        if (['yakiniku', 'bbq', 'steak', 'teppanyaki', 'okonomiyaki'].some(k => cuisine.includes(k)) || ['焼肉', 'ホルモン', '鉄板', 'お好み焼', 'ステーキ'].some(k => name.includes(k))) return '焼肉・鉄板';
-        if (['sushi', 'seafood', 'fish'].some(k => cuisine.includes(k)) || ['寿司', 'すし', '鮨', '海鮮', '鮮魚'].some(k => name.includes(k))) return '寿司・海鮮';
-        if (['curry', 'indian', 'thai', 'vietnamese', 'korean', 'ethnic', 'nepalese'].some(k => cuisine.includes(k)) || ['カレー', 'インド', 'タイ料理', '韓国', 'ベトナム'].some(k => name.includes(k))) return 'カレー・エスニック';
-        if (cuisine.includes('chinese') || ['中華', '餃子', 'ぎょうざ', '天津', '担々'].some(k => name.includes(k))) return '中華';
-        if (['italian', 'french', 'pizza', 'pasta', 'western'].some(k => cuisine.includes(k)) || ['イタリアン', 'パスタ', 'ピザ', 'ピッツァ', '洋食', 'フレンチ', 'ビストロ'].some(k => name.includes(k))) return '洋食・イタリアン';
-        if (amenity === 'fast_food' || ['burger', 'sandwich', 'chicken', 'kebab'].some(k => cuisine.includes(k)) || ['バーガー', 'マクドナルド', 'モスバーガー', 'ケンタッキー'].some(k => name.includes(k))) return 'ファストフード';
-        if (['pub', 'bar', 'izakaya', 'biergarten'].includes(amenity) || ['居酒屋', '焼鳥', 'やきとり', 'もつ鍋', '酒場', 'バル'].some(k => name.includes(k))) return '居酒屋';
-        if (cuisine.includes('japanese') || ['定食', '食堂', '和食', 'とんかつ', '天ぷら', '丼'].some(k => name.includes(k))) return '和食・定食';
-        if (amenity === 'restaurant') return 'レストラン';
+        // 0) 飲食店以外の小売・製造専用チェック（念のため）
+        if (!amenity && ['seafood', 'butcher', 'supermarket', 'convenience', 'greengrocer'].includes(shop)) return 'その他';
+
+        // 1) 主要チェーン・業態誤分類の先行オーバーライド
+        if (hasAny(['丸亀製麺', 'はなまるうどん', 'こがね製麺所', '日の出製麺所', '資さんうどん', '牧のうどん'])) return 'うどん';
+        if (hasAny(['ロイヤルホスト', 'ガスト', 'サイゼリヤ', 'ジョイフル', 'デニーズ', 'ココス', 'びっくりドンキー', '炭焼きレストランさわやか', 'ジョリーパスタ', 'バーミヤン'])) return 'レストラン';
+        if (hasAny(['吉野家', 'すき家', '松屋', 'なか卯', 'ほっともっと', 'ほっかほっか亭', 'オリジン弁当', 'とよ唐亭', '鶏笑', 'マクドナルド', 'モスバーガー', 'ケンタッキー', 'バーガーキング', 'サブウェイ', 'ドミノ・ピザ', 'ドミノピザ', 'ピザーラ', 'ピザハット'])) return 'ファストフード';
+        if (amenity === 'fast_food' && hasCuisine(['pizza'])) return 'ファストフード';
+
+        // 2) スイーツ・パン（カレーパン・ベーカリーカフェを誤分類させない）
+        if (amenity === 'ice_cream' || ['bakery', 'pastry', 'confectionery', 'chocolate', 'ice_cream'].includes(shop)
+          || hasCuisine(['bakery', 'pastry', 'cake', 'dessert', 'donut', 'crepe', 'ice_cream'])
+          || hasAny(['ベーカリー', 'bakery', 'ブーランジェリー', 'boulangerie', 'パティスリー', 'patisserie', 'ケーキ', 'スイーツ', '洋菓子', '菓子司', '菓匠', '和菓子', '甘味処', 'あんみつ', 'きんつば', 'たい焼き', '鯛焼', 'ジェラート', 'アイスクリーム', 'かき氷', 'ドーナツ', 'タルト', 'クレープ', 'チョコレート', 'ショコラ', 'ドルチェ', 'パン屋'])
+          || /(?:^|[\s・])パン(?:屋|工房|店|$)/.test(nameRaw)
+          || /カレーパン/.test(nameRaw)) {
+          return 'スイーツ・パン';
+        }
+
+        // 3) カフェ・喫茶（喫茶店カレー・純喫茶ナポリタンを保護）
+        if (amenity === 'cafe'
+          || hasCuisine(['coffee_shop', 'tea', 'teahouse', 'bubble_tea'])
+          || hasAny(['カフェ', 'cafe', 'café', 'コーヒー', '珈琲', '珈琲館', '珈琲店', '純喫茶', '喫茶', '喫茶室', 'ロースタリー', 'roastery', '自家焙煎', 'エスプレッソ', '茶寮', '茶房', '和カフェ', 'ティールーム'])) {
+          return 'カフェ・喫茶';
+        }
+
+        // 4) 麺類3区分（うどん / ラーメン / そば を厳密分離）
+        const isSaraUdon = name.includes('皿うどん');
+        if (!isSaraUdon && (cuisineSet.has('udon') || hasAny(['うどん', 'ウドン', '饂飩', 'おうどん', '讃岐', 'さぬき', 'きしめん', 'ほうとう', 'ひもかわ', 'カレーうどん', '味噌煮込みうどん', '釜揚げ']))) {
+          return 'うどん';
+        }
+
+        const isChineseSobaLike = hasAny(['中華そば', '中華蕎麦', '支那そば', '鶏そば', '煮干そば', '塩そば', '醤油そば', '味噌そば', '油そば', 'まぜそば', '台湾まぜそば', 'つけそば']);
+        const isYakisoba = hasAny(['焼きそば', 'やきそば', 'ヤキソバ', 'そばめし']);
+        const RAMEN_KEYWORDS = [
+          'ラーメン', 'らーめん', 'らぁ麺', 'らぁめん', 'らあめん', 'らぅめん', '拉麺', '蘭州拉麺',
+          'つけ麺', 'つけめん', '油そば', 'まぜそば', '台湾まぜそば', '担々麺', '担担麺', '坦々麺', '坦坦麺', '汁なし',
+          '中華そば', '中華蕎麦', '支那そば', '鶏そば', '煮干', '白湯',
+          'ちゃんぽん', 'チャンポン', '皿うどん',
+          '麺屋', '麵屋', '麪屋', '麺家', '麺道', '麺匠', '麺房', '麺場', '麺酒場', '麺食堂',
+          '豚骨', 'とんこつ', 'トンコツ', '家系', '二郎', 'ヌードル'
+        ];
+        if (!hasAny(['四川料理', '中華料理', '飯店', '酒家', '菜館']) && (hasCuisine(['ramen', 'tsukemen']) || hasAny(RAMEN_KEYWORDS))) {
+          return 'ラーメン';
+        }
+
+        if (!isChineseSobaLike && !isYakisoba && ((cuisineSet.has('soba') && !cuisineSet.has('ramen'))
+          || hasAny(['そば', 'ソバ', '蕎麦', '蕎麥', '更科', 'さらしな', '藪そば', 'へぎそば', '出雲そば', '越前そば', 'わんこそば', '出石そば', '瓦そば', '戸隠そば', '信州そば', '沖縄そば', 'ソーキそば', '八重山そば', '宮古そば'])
+          && !/のそば/.test(nameRaw))) {
+          return 'そば';
+        }
+
+        if ((hasAny(['麺処', '麵処', '製麺', '製麺所'])) && !hasAny(['うどん', 'そば', '蕎麦'])) {
+          return 'ラーメン';
+        }
+
+        // 5) 中華（中華そば・中華街誤爆を除外）
+        const cleanChineseName = nameRaw.replace(/中華街/g, '');
+        if (hasCuisine(['chinese', 'sichuanese', 'cantonese', 'hunanese', 'taiwanese', 'dim_sum', 'dumplings', 'gyoza', 'hotpot'])
+          || /中華(?!そば)/.test(cleanChineseName)
+          || hasAny(['中国料理', '中国菜', '中国名菜', '町中華', '街中華', '四川', '広東', '北京', '上海', '香港', '台湾料理', '飲茶', '点心', '點心', '小籠包', '餃子', 'ギョーザ', 'ぎょうざ', '焼売', 'シュウマイ', '豚まん', '肉まん', '麻婆', 'マーボー', '麻辣湯', '麻辣烫', 'マーラータン', '刀削麺', '火鍋', '飯店', '菜館', '酒家'])) {
+          return '中華';
+        }
+
+        // 6) 居酒屋（海鮮居酒屋・鉄板居酒屋・ダイニングバー・もつ鍋を優先回収）
+        if (['pub', 'bar', 'biergarten', 'izakaya'].includes(amenity)
+          || (hasAny(['イタリアンバル']) ? false : hasAny(['居酒屋', '酒場', '酒亭', '大衆酒場', '立ち飲み', '立呑み', '角打ち', 'カクウチ', '炉端', '炉ばた', 'ろばた', '串カツ', '串かつ', '串揚げ', 'やきとん', 'もつ焼き', '焼鳥', '焼き鳥', 'やきとり', 'もつ鍋', 'モツ酒場', 'おでん', '横丁', 'ダイニングバー', '和ダイニング', 'ワインバル', '肉バル', 'バル']))) {
+          return '居酒屋';
+        }
+
+        // 7) 寿司・海鮮（単独「魚」誤爆を回避）
+        if (hasCuisine(['sushi', 'seafood', 'fish'])
+          || hasAny(['寿司', 'すし', '鮨', '寿し', '鮓', '回転寿司', '回転寿し', '立ち食い寿司', '江戸前', '海鮮丼', 'マグロ丼', 'うに丼', 'いくら丼', 'サーモン丼', '魚河岸', '活魚', '鮮魚', '海鮮', '浜焼き', '磯焼き', '牡蠣小屋', 'カキ小屋', 'かに道楽', 'ふぐ', '河豚', 'フグ', 'てっちり', '鮪', 'マグロ', 'しらす'])) {
+          return '寿司・海鮮';
+        }
+
+        // 8) 焼肉・鉄板（牛たん定食は和食・定食へ譲る）
+        const isGyutanTeishoku = hasAny(['牛タン', '牛たん', 'たん焼', 'たんや']) && !hasAny(['焼肉', 'ホルモン']);
+        if (!isGyutanTeishoku && (hasCuisine(['yakiniku', 'bbq', 'steak_house', 'teppanyaki', 'okonomiyaki', 'savory_pancakes'])
+          || hasAny(['焼肉', '焼き肉', 'ジンギスカン', '成吉思汗', 'サムギョプサル', '鉄板焼', '鉄板焼き', 'もんじゃ', 'お好み焼き', 'お好み焼', '広島焼', 'ねぎ焼き', 'ネギ焼き', 'たこ焼き', 'ステーキ', '炭火焼肉'])
+          || (name.includes('ホルモン') && !name.includes('鍋')))) {
+          return '焼肉・鉄板';
+        }
+
+        // 9) カレー・エスニック（ナン・フォー・タイの誤爆を回避）
+        if (hasCuisine(['curry', 'indian', 'south_indian', 'nepalese', 'sri_lankan', 'pakistani', 'bangladeshi', 'tibetan', 'thai', 'vietnamese', 'rice_noodle', 'pho', 'indonesian', 'malaysian', 'singaporean', 'filipino', 'korean', 'mexican', 'tex-mex', 'tacos', 'peruvian', 'turkish', 'kebab', 'middle_eastern', 'arab', 'falafel', 'ethnic'])
+          || hasAny(['カレー', 'カリー', 'curry', 'スープカレー', 'スープカリー', 'スパイスカレー', 'スリランカ', 'インド料理', 'インドカレー', 'ネパール料理', 'ネパール', 'ビリヤニ', 'ビリヤーニ', 'biryani', 'タンドリー', 'ミールス', 'ダルバート', 'チーズナン', 'エスニック', 'アジアン', 'アジア料理', 'タイ料理', 'ガパオ', 'カオマンガイ', 'グリーンカレー', 'ベトナム料理', 'バインミー', 'バインセオ', 'phở', 'インドネシア', 'ナシゴレン', 'マレーシア', 'シンガポール', '韓国料理', 'チゲ', 'スンドゥブ', 'メキシコ料理', 'メキシカン', 'タコス', 'タコライス', 'ブリトー', 'トルコ料理', 'ケバブ', '中東', 'ファラフェル', 'ペルー料理'])
+          || /\bpho\b/i.test(nameRaw)
+          || /(ベトナム|フォー専門|鶏フォー)/.test(nameRaw)) {
+          return 'カレー・エスニック';
+        }
+
+        // 10) 洋食・イタリアン
+        if (hasCuisine(['italian', 'pizza', 'pasta', 'french', 'western'])
+          || hasAny(['イタリアンバル', 'イタリアン', 'イタリア料理', 'トラットリア', 'オステリア', 'ピッツェリア', 'ピッツァ', 'ピザ', 'リストランテ', 'パスタ', 'スパゲッティ', 'スパゲティ', 'フレンチ', 'フランス料理', 'ビストロ', 'ブラッスリー', 'ガレット', 'クレープリー', '洋食', 'グリル', 'ハンバーグ', 'オムライス', 'グラタン', 'ドリア', 'カツレツ'])) {
+          return '洋食・イタリアン';
+        }
+
+        // 11) ファストフード（beef_bowl は amenity=restaurant でも昇格）
+        if (amenity === 'fast_food'
+          || hasCuisine(['burger', 'beef_bowl', 'kebab', 'tacos', 'hot_dog', 'sandwich'])
+          || hasAny(['ハンバーガー', 'バーガー', 'フライドチキン', '唐揚げ専門', 'からあげ専門', 'からあげ', '唐揚げ', '牛丼', '豚丼', '弁当', 'お弁当', 'おにぎり', 'おむすび', 'ホットドッグ', 'サンドイッチ', 'サンドウィッチ', 'ファストフード', 'テイクアウト専門'])) {
+          return 'ファストフード';
+        }
+
+        // 12) 和食・定食（うなぎ・牛たん定食・天ぷら・とんかつ・割烹）
+        if (hasCuisine(['japanese', 'kyo_ryouri', 'tonkatsu', 'unagi', 'tempura'])
+          || hasAny(['和食', '日本料理', '割烹', '小料理', '料亭', '会席', '懐石', '定食', '御膳', '食堂', 'とんかつ', 'トンカツ', '豚カツ', 'うなぎ', '鰻', 'ウナギ', 'ひつまぶし', '牛タン', '牛たん', 'たん焼', 'たんや', '天ぷら', '天麩羅', '天丼', '親子丼', 'しゃぶしゃぶ', 'すき焼き', '水炊き', '郷土料理', '丼'])) {
+          return '和食・定食';
+        }
+
+        // 13) レストラン（明示語 または amenity=restaurant のフォールバック）
+        if (amenity === 'restaurant' || hasAny(['ファミレス', 'ファミリーレストラン', 'レストラン', 'ビュッフェ', 'ブッフェ', 'バイキング', 'オールデイダイニング', 'ダイニング'])) {
+          return 'レストラン';
+        }
+
         return 'その他';
       }
 
@@ -1542,10 +1665,40 @@
         }
       }
 
+      function normalizeSearchKey(str) {
+        return String(str || '').toLowerCase().replace(/[\s\u3000・‐\-ー_]+/g, '');
+      }
+
       async function runPlaceSearch(query) {
         state.mapSearchQuery = query;
         if (!query) return showToast('検索キーワードを入力してください');
+        const normQ = normalizeSearchKey(query);
         const results = [];
+        const seenKeys = new Set();
+
+        const pushUnique = (item) => {
+          const key = `${Number(item.lat).toFixed(4)}_${Number(item.lng).toFixed(4)}_${normalizeSearchKey(item.name)}`;
+          if (seenKeys.has(key)) return;
+          seenKeys.add(key);
+          results.push(item);
+        };
+
+        // 1) 登録済みマスタ店舗 (master_places)・周辺取得済みOSM店舗から店名/住所で部分一致検索
+        [...(state.masterPlaces || []), ...(state.liveOsmPlaces || [])].forEach((mp, idx) => {
+          const hay = normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mp.category || ''}`);
+          if (hay.includes(normQ) && mp.lat && mp.lng) {
+            pushUnique({
+              id: 'gray_db_' + idx + '_' + Date.now(),
+              name: mp.name,
+              address: `${mp.address || '住所未登録'}${mp.category ? ' [' + mp.category + ']' : ''}${mp.isClosed ? '（閉店）' : ''}`,
+              lat: Number(mp.lat),
+              lng: Number(mp.lng),
+              masterPlaceId: mp.masterPlaceId || undefined
+            });
+          }
+        });
+
+        // 2) 国土地理院 住所・駅名検索
         try {
           const res = await fetch(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(query)}`);
           if (res.ok) {
@@ -1553,7 +1706,7 @@
             (data || []).slice(0, 5).forEach((item, idx) => {
               const coords = item.geometry && item.geometry.coordinates;
               if (coords && coords.length === 2) {
-                results.push({
+                pushUnique({
                   id: 'gray_gsi_' + idx + '_' + Date.now(),
                   name: query,
                   address: (item.properties && item.properties.title) || query,
@@ -1573,7 +1726,8 @@
             lat: Number(c.lat.toFixed(6)), lng: Number(c.lng.toFixed(6))
           });
         }
-        state.grayCandidates = results;
+        state.grayCandidates = results.slice(0, 12);
+        state.shouldFocusSearchResults = true;
         render();
       }
 
