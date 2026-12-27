@@ -106,13 +106,68 @@
     html.dark .search-mode-panel {
       border: 2px solid #F59E0B !important;
     }
+
+    /* Responsive Layout: Phone / Tablet Fullscreen / PC Resolution-Adaptive */
+    .meshilog-shell {
+      width: 100%;
+      max-width: 100%;
+    }
+    #leaflet-map {
+      height: 360px;
+      width: 100%;
+    }
+    .meshilog-modal-panel {
+      width: 100%;
+      max-width: 448px;
+    }
+    @media (min-width: 640px) and (max-width: 1279px) {
+      .meshilog-shell {
+        max-width: 100%;
+        border-left-width: 0;
+        border-right-width: 0;
+      }
+      #leaflet-map {
+        height: clamp(440px, 58vh, 720px);
+      }
+      .meshilog-modal-panel {
+        max-width: min(90vw, 640px);
+      }
+    }
+    @media (min-width: 1280px) {
+      .meshilog-shell {
+        max-width: min(94vw, 1440px);
+      }
+      #leaflet-map {
+        height: clamp(500px, 64vh, 780px);
+      }
+      .meshilog-modal-panel {
+        max-width: min(85vw, 720px);
+      }
+    }
+    @media (min-width: 1920px) {
+      .meshilog-shell {
+        max-width: min(90vw, 1680px);
+      }
+      #leaflet-map {
+        height: clamp(580px, 68vh, 900px);
+      }
+    }
   </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('meshilog_theme');
+        var useDark = saved === 'dark' || (saved !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (useDark) document.documentElement.classList.add('dark');
+      } catch (_) {}
+    })();
+  </script>
 </head>
 <body class="min-h-screen flex flex-col items-center justify-start">
 
-  <div id="app-shell" class="w-full max-w-md min-h-screen bg-[#FAF8F5] shadow-xl flex flex-col relative pb-20 border-x border-stone-200/70" style="padding-top: 56px;">
+  <div id="app-shell" class="meshilog-shell min-h-screen bg-[#FAF8F5] shadow-xl flex flex-col relative pb-20 border-x border-stone-200/70" style="padding-top: 56px;">
     <!-- Top Fixed Shell (headerを固定) -->
-    <div id="top-fixed-shell" class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-md z-[900] bg-[#FAF8F5]/98 backdrop-blur border-b border-stone-200 shadow-xs">
+    <div id="top-fixed-shell" class="meshilog-shell fixed top-0 left-1/2 -translate-x-1/2 z-[900] bg-[#FAF8F5]/98 backdrop-blur border-b border-stone-200 shadow-xs">
     <header class="px-4 py-2.5 flex items-center justify-between">
       <div class="flex items-center gap-2">
         <div class="w-8 h-8 rounded-xl bg-amber-600 text-white flex items-center justify-center shadow-sm">
@@ -159,7 +214,7 @@
       </div>
     </main>
 
-    <nav class="fixed bottom-0 w-full max-w-md z-[800] bg-white/95 backdrop-blur border-t border-stone-200 px-2 py-1.5 flex items-center justify-around">
+    <nav class="meshilog-shell fixed bottom-0 left-1/2 -translate-x-1/2 z-[800] bg-white/95 backdrop-blur border-t border-stone-200 px-2 py-1.5 flex items-center justify-around">
       <button type="button" data-tab="mylogs" class="nav-btn flex flex-col items-center justify-center py-1 px-4 rounded-xl transition">
         <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
@@ -185,7 +240,7 @@
 
   <!-- Modal -->
   <div id="modal-backdrop" class="hidden fixed inset-0 z-[1000] bg-black/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="w-full max-w-md bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl max-h-[90vh] flex flex-col overflow-hidden">
+    <div class="meshilog-modal-panel bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl max-h-[90vh] flex flex-col overflow-hidden">
       <div class="px-4 py-3 border-b border-stone-200 flex items-center justify-between">
         <h3 id="modal-title" class="text-sm font-bold text-stone-900"></h3>
         <button id="modal-close" type="button" class="p-1.5 rounded-lg text-stone-400 hover:text-stone-700 hover:bg-stone-100">
@@ -230,8 +285,16 @@
       }
       try {
         const savedTheme = localStorage.getItem('meshilog_theme');
-        if (savedTheme === 'dark') applyTheme('dark');
-      } catch (_) {}
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          applyTheme(savedTheme);
+        } else {
+          const osDark = Boolean(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          applyTheme(osDark ? 'dark' : 'light');
+        }
+      } catch (_) {
+        const osDark = Boolean(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        applyTheme(osDark ? 'dark' : 'light');
+      }
       const themeBtnInit = document.getElementById('btn-theme-toggle');
       if (themeBtnInit) {
         themeBtnInit.addEventListener('click', () => applyTheme(isDarkMode() ? 'light' : 'dark'));
@@ -716,7 +779,17 @@
           appShell.style.paddingTop = `${shell.offsetHeight}px`;
         }
       }
-      window.addEventListener('resize', syncTopPadding);
+      let __meshilogResizeTimer = null;
+      window.addEventListener('resize', () => {
+        syncTopPadding();
+        clearTimeout(__meshilogResizeTimer);
+        __meshilogResizeTimer = setTimeout(() => {
+          if (leafletMap) leafletMap.invalidateSize();
+          if (googleMap && window.google && window.google.maps && window.google.maps.event) {
+            window.google.maps.event.trigger(googleMap, 'resize');
+          }
+        }, 120);
+      });
 
       function destroyActiveMap() {
         if (leafletMap) {
@@ -819,7 +892,7 @@
 
             <div class="rounded-2xl overflow-hidden shadow-sm bg-stone-100 ${isSearchMode ? 'search-mode-frame' : 'border border-stone-200'}">
               <div class="relative isolate z-0 overflow-hidden" style="isolation: isolate; z-index: 0;">
-                <div id="leaflet-map" style="height: 360px; width: 100%;"></div>
+                <div id="leaflet-map"></div>
               </div>
               <div class="flex items-center justify-between gap-2 px-3 py-2 border-t ${isSearchMode ? 'search-mode-status border-amber-500' : 'border-stone-200 bg-white'}">
                 <div id="map-auto-status" class="text-[11px] font-bold leading-snug min-w-0 flex-1 ${isSearchMode ? 'text-white' : 'text-stone-700'}">${isSearchMode ? '表示エリアのお店を読み込み中…' : `自分の記録 ${myPosts.length}件を表示中`}</div>
@@ -2009,8 +2082,8 @@
                 return `<button type="button" data-cat="${cat}" class="cat-pill shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold border" style="${getCategoryPillStyle(cat, isSel)}">${cat}</button>`;
               }).join('')}
             </div>
-            <div class="space-y-3">
-              ${filtered.map(p => renderPostCard(p, true)).join('') || '<p class="text-xs text-stone-400 text-center py-8">記録がありません</p>'}
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
+              ${filtered.map(p => renderPostCard(p, true)).join('') || '<p class="text-xs text-stone-400 text-center py-8 col-span-full">記録がありません</p>'}
             </div>
           </div>
         `;
@@ -2085,8 +2158,8 @@
               <button type="button" id="btn-line-invite" class="w-full line-green text-white text-xs font-bold py-2.5 rounded-xl">LINEで友だちをこのグループに招待</button>
             </div>
 
-            <div class="space-y-3">
-              ${groupPosts.map(p => renderPostCard(p, false)).join('') || '<p class="text-xs text-stone-400 text-center py-6">共有されたお店はまだありません</p>'}
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
+              ${groupPosts.map(p => renderPostCard(p, false)).join('') || '<p class="text-xs text-stone-400 text-center py-6 col-span-full">共有されたお店はまだありません</p>'}
             </div>
           </div>
         `;
