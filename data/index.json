@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T22:11:57+09:00",
-  "total_count": 1047,
-  "open_count": 983,
+  "updated_at": "2026-12-28T04:29:22+09:00",
+  "total_count": 3349,
+  "open_count": 3285,
   "closed_count": 64,
   "blocks": [
     {
@@ -49,8 +49,8 @@
       "id": "kyushu_okinawa",
       "label": "九州・沖縄",
       "file": "data/places_kyushu_okinawa.json",
-      "count": 14,
-      "open_count": 8,
+      "count": 2316,
+      "open_count": 2310,
       "closed_count": 6
     }
   ]
