@@ -1,20 +1,28 @@
-import re
 #!/usr/bin/env python3
 """OpenStreetMap (Overpass API) から対象エリアの飲食店を取得し、
-Supabase の master_places テーブルへ新店舗登録・閉店差分更新を行うスクリプト。"""
+GitHub 管理の 6ブロック別 JSON (data/places_*.json / data/index.json) へ
+新店舗登録・閉店差分更新を行うスクリプト（Supabase 書き込み不要）。"""
+
+from __future__ import annotations
 
 import json
 import os
+import re
+import sys
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
 
-SUPABASE_URL = os.environ["SUPABASE_URL"].rstrip("/")
-SERVICE_KEY = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_places_json as store_json  # noqa: E402
 
-# 取得対象エリア（南緯, 西経, 北緯, 東経）必要に応じてエリアを追加可能
+JST = timezone(timedelta(hours=9))
+TODAY_JST = datetime.now(JST).date().isoformat()
+
+# 取得対象エリア（南緯, 西経, 北緯, 東経）と保存先ブロック
 TARGET_AREAS = [
-    {"name": "福岡市中心部（博多・天神）", "bbox": (33.54, 130.35, 33.63, 130.46)},
+    {"name": "福岡市中心部（博多・天神）", "block": "kyushu_okinawa", "bbox": (33.54, 130.35, 33.63, 130.46)},
 ]
 
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"
@@ -164,29 +172,17 @@ def fetch_overpass(bbox):
         return json.loads(resp.read().decode("utf-8")).get("elements", [])
 
 
-def supabase_request(path, method="GET", payload=None):
-    url = f"{SUPABASE_URL}/rest/v1/{path}"
-    body = json.dumps(payload).encode("utf-8") if payload is not None else None
-    req = urllib.request.Request(url, data=body, method=method)
-    req.add_header("apikey", SERVICE_KEY)
-    req.add_header("Content-Type", "application/json")
-    if method in ("POST", "PATCH"):
-        req.add_header("Prefer", "resolution=merge-duplicates,return=minimal")
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        raw = resp.read().decode("utf-8")
-        return json.loads(raw) if raw else None
-
-
-def sync_area(area):
+def sync_area(area, dry_run: bool = False):
     s, w, n, e = area["bbox"]
-    print(f"Syncing {area['name']}...")
+    block_id = area["block"]
+    print(f"Syncing {area['name']} -> data/places_{block_id}.json ...")
     elements = fetch_overpass(area["bbox"])
-    now_iso = datetime.now(timezone.utc).isoformat()
+    now_iso = datetime.now(JST).isoformat(timespec="seconds")
 
-    current_map = {}
+    current_map: dict[str, dict] = {}
     for el in elements:
         tags = el.get("tags") or {}
-        name = tags.get("name")
+        name = (tags.get("name") or "").strip()
         if not name:
             continue
         lat = el.get("lat") or (el.get("center") or {}).get("lat")
@@ -194,43 +190,61 @@ def sync_area(area):
         if lat is None or lng is None:
             continue
 
-        osm_id = f"{el['type']}/{el['id']}"
+        start_date = (tags.get("start_date") or tags.get("opening_date") or "")[:10]
+        if start_date and len(start_date) == 10 and start_date > TODAY_JST:
+            continue
+
+        osm_id = f"osm:{el['type']}/{el['id']}"
         addr = "".join(
-            filter(None, [tags.get("addr:city"), tags.get("addr:suburb"), tags.get("addr:quarter"), tags.get("addr:housenumber")])
+            filter(None, [tags.get("addr:province") or tags.get("addr:state"), tags.get("addr:city"), tags.get("addr:suburb"), tags.get("addr:quarter"), tags.get("addr:housenumber")])
         )
+        source_url = tags.get("website") or tags.get("contact:website") or f"https://www.openstreetmap.org/{el['type']}/{el['id']}"
         current_map[osm_id] = {
             "osm_id": osm_id,
             "shop_name": name,
             "category": classify_category(tags),
             "address": addr or None,
-            "lat": float(lat),
-            "lng": float(lng),
+            "lat": round(float(lat), 6),
+            "lng": round(float(lng), 6),
             "status": "open",
-            "last_seen_at": now_iso,
+            "first_seen_at": start_date or None,
             "closed_at": None,
+            "source_url": source_url,
+            "rating": None,
+            "is_featured": False,
         }
 
-    # Upsert current open places in batches
-    rows = list(current_map.values())
-    for i in range(0, len(rows), 200):
-        batch = rows[i : i + 200]
-        supabase_request("master_places?on_conflict=osm_id", method="POST", payload=batch)
+    # Detect closed OSM places (only osm:* IDs inside this bbox that disappeared; never touch imozuru:* curated rows)
+    existing = store_json.load_block_places(block_id)
+    newly_closed: list[dict] = []
+    for r in existing:
+        oid = str(r.get("osm_id") or "")
+        if not oid.startswith("osm:"):
+            continue
+        if r.get("status") != "open":
+            continue
+        rlat, rlng = r.get("lat"), r.get("lng")
+        if rlat is None or rlng is None:
+            continue
+        if s <= float(rlat) <= n and w <= float(rlng) <= e and oid not in current_map:
+            newly_closed.append({**r, "status": "closed", "closed_at": now_iso})
 
-    # Detect closed places (previously 'open' in this bbox, missing now)
-    existing = supabase_request(
-        f"master_places?select=id,osm_id&status=eq.open&lat=gte.{s}&lat=lte.{n}&lng=gte.{w}&lng=lte.{e}"
-    ) or []
-    closed_ids = [r["id"] for r in existing if r["osm_id"] not in current_map]
-    for cid in closed_ids:
-        supabase_request(
-            f"master_places?id=eq.{cid}",
-            method="PATCH",
-            payload={"status": "closed", "closed_at": now_iso},
-        )
+    rows = list(current_map.values()) + newly_closed
+    if not dry_run and rows:
+        added, updated = store_json.upsert_block_places(block_id, rows)
+        print(f"Done {area['name']}: fetched={len(current_map)}, added={added}, updated={updated}, newly_closed={len(newly_closed)}")
+    else:
+        print(f"DRY RUN {area['name']}: fetched={len(current_map)}, would_close={len(newly_closed)}")
 
-    print(f"Done {area['name']}: open={len(rows)}, newly_closed={len(closed_ids)}")
+
+def main() -> int:
+    dry_run = (os.environ.get("DRY_RUN") or "false").lower() == "true"
+    for area in TARGET_AREAS:
+        sync_area(area, dry_run=dry_run)
+    if not dry_run:
+        store_json.rebuild_manifest(strict=True)
+    return 0
 
 
 if __name__ == "__main__":
-    for area in TARGET_AREAS:
-        sync_area(area)
+    raise SystemExit(main())

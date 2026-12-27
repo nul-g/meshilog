@@ -1,8 +1,10 @@
+#!/usr/bin/env python3
 """
-メシログ: GitHub Actions 用 imozuru 式 自動調査・検証・Supabase 同期スクリプト
+メシログ: GitHub Actions 用 imozuru 式 自動調査・検証・GitHub JSON 更新スクリプト
 - 固定16カテゴリ（うなぎ分離・うどん/そば分離）を sync_osm_places.classify_category と共有
 - 実行日の日本時間 (Asia/Tokyo) を基準に、未来のオープン予定店舗は完全除外
-- public.master_places のみを on_conflict=osm_id で更新し、public.spot_reviews は一切変更・削除しない
+- Supabase ではなく GitHub 管理の data/places_<block>.json と data/index.json を直接更新
+- 既存の imozuru:* 手動検証済みデータ（closed判定・rating・source_url）は破壊しない
 - 6ブロック（北海道・東北 / 関東・甲信越 / 北陸・東海 / 近畿 / 中国・四国 / 九州・沖縄）を週次ローテーション
 """
 from __future__ import annotations
@@ -11,15 +13,14 @@ import json
 import os
 import re
 import sys
-import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-# 同じディレクトリにある sync_osm_places.py の 16カテゴリ判定ロジックを共有
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sync_osm_places as base_sync  # noqa: E402
+import build_places_json as store_json  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
 TODAY_JST = datetime.now(JST).date().isoformat()
@@ -140,7 +141,7 @@ out center 250;
             req = urllib.request.Request(
                 endpoint,
                 data=body,
-                headers={"User-Agent": "meshilog-imozuru-sync/1.0"},
+                headers={"User-Agent": "meshilog-imozuru-sync/2.0"},
                 method="POST",
             )
             with urllib.request.urlopen(req, timeout=30) as resp:
@@ -149,21 +150,6 @@ out center 250;
         except Exception as exc:
             print(f"[warn] Overpass failed ({endpoint}): {exc}")
     return []
-
-
-def supabase_request(url: str, key: str, path: str, method: str = "GET", payload=None, extra_headers=None):
-    headers = {
-        "apikey": key,
-        "Authorization": f"Bearer {key}",
-        "Content-Type": "application/json",
-    }
-    if extra_headers:
-        headers.update(extra_headers)
-    data = json.dumps(payload).encode("utf-8") if payload is not None else None
-    req = urllib.request.Request(f"{url}{path}", data=data, headers=headers, method=method)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        text = resp.read().decode("utf-8")
-        return json.loads(text) if text else None
 
 
 def transform_element(el: dict) -> tuple[dict | None, str]:
@@ -185,7 +171,6 @@ def transform_element(el: dict) -> tuple[dict | None, str]:
         or (end_date and not is_future_date(end_date))
     )
 
-    # 未来の開業予定店舗は登録しない（今行ってレビューを書ける開業済み店舗のみ）
     if not is_closed and is_future_date(start_date):
         return None, "skip_future"
 
@@ -196,12 +181,14 @@ def transform_element(el: dict) -> tuple[dict | None, str]:
         "osm_id": osm_id,
         "shop_name": name,
         "category": category,
-        "address": build_address(tags),
+        "address": build_address(tags) or None,
         "lat": round(float(lat), 6),
         "lng": round(float(lng), 6),
         "status": "closed" if is_closed else "open",
+        "first_seen_at": start_date if (start_date and not is_future_date(start_date)) else None,
         "closed_at": end_date if (is_closed and end_date) else None,
         "source_url": source_url,
+        "rating": None,
         "is_featured": False,
     }
     return row, ("closed" if is_closed else "open")
@@ -227,24 +214,21 @@ def write_summary(lines: list[str]) -> None:
 
 
 def main() -> int:
-    supabase_url = (os.environ.get("SUPABASE_URL") or "").rstrip("/")
-    service_key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY") or ""
     dry_run = (os.environ.get("DRY_RUN") or "false").lower() == "true"
     block_arg = os.environ.get("BLOCK_ID") or "auto"
-
-    if not dry_run and (not supabase_url or not service_key):
-        print("ERROR: SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are required unless DRY_RUN=true", file=sys.stderr)
-        return 1
 
     target_blocks = select_blocks(block_arg)
     upserted_open = 0
     upserted_closed = 0
     skipped_future = 0
     skipped_invalid = 0
-    rows_by_id: dict[str, dict] = {}
+    total_added = 0
+    total_updated = 0
+    total_unique = 0
 
     for bid in target_blocks:
         info = BLOCKS[bid]
+        rows_by_id: dict[str, dict] = {}
         print(f"=== 調査ブロック: {info['label']} ({bid}) ===")
         for city, bbox in info["areas"]:
             elements = fetch_overpass(bbox)
@@ -263,31 +247,32 @@ def main() -> int:
                 else:
                     upserted_open += 1
 
-    rows = list(rows_by_id.values())
-    if not dry_run and rows:
-        chunk_size = 200
-        for i in range(0, len(rows), chunk_size):
-            chunk = rows[i : i + chunk_size]
-            supabase_request(
-                supabase_url,
-                service_key,
-                "/rest/v1/master_places?on_conflict=osm_id",
-                method="POST",
-                payload=chunk,
-                extra_headers={"Prefer": "resolution=merge-duplicates,return=minimal"},
-            )
+        block_rows = list(rows_by_id.values())
+        total_unique += len(block_rows)
+        if not dry_run and block_rows:
+            added, updated = store_json.upsert_block_places(bid, block_rows)
+            total_added += added
+            total_updated += updated
+            print(f"  -> data/places_{bid}.json: +{added} 追加 / {updated} 更新")
+
+    manifest_total = None
+    if not dry_run:
+        manifest = store_json.rebuild_manifest(strict=True)
+        manifest_total = manifest["total_count"]
 
     summary_lines = [
-        "## メシログ imozuru 自動同期レポート",
+        "## メシログ imozuru GitHub JSON 自動同期レポート",
         f"- **基準日（日本時間）**: `{TODAY_JST}`",
         f"- **対象ブロック**: {', '.join(BLOCKS[b]['label'] for b in target_blocks)}",
-        f"- **実行モード**: {'DRY RUN（DB書き込みなし）' if dry_run else '本番同期（master_places のみ更新・spot_reviews 不変）'}",
-        f"- **営業中（検証・反映対象）**: {upserted_open}件",
+        f"- **実行モード**: {'DRY RUN（ファイル更新なし）' if dry_run else '本番更新（data/places_*.json・data/index.json のみ更新）'}",
+        f"- **営業中（取得対象）**: {upserted_open}件",
         f"- **閉店検知（closed 記録）**: {upserted_closed}件",
         f"- **未来情報として除外**: {skipped_future}件",
         f"- **座標/店名不足で除外**: {skipped_invalid}件",
-        f"- **ユニーク同期件数**: {len(rows)}件",
+        f"- **ユニーク処理件数**: {total_unique}件（新規 +{total_added} / 更新 {total_updated}）",
     ]
+    if manifest_total is not None:
+        summary_lines.append(f"- **全国JSON合計**: {manifest_total}件")
     write_summary(summary_lines)
     return 0
 
