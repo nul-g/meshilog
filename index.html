@@ -403,6 +403,10 @@
         mapAreaFilter: 'all',
         userGeo: null,
         masterPlaces: [],
+        supabaseMasterPlaces: [],
+        githubPlacesByBlock: {},
+        loadedPlaceBlocks: {},
+        placesManifest: null,
         liveOsmPlaces: [],
         grayCandidates: [],
         shouldFocusSearchResults: false,
@@ -717,6 +721,102 @@
         }
       }
 
+      const PLACE_BLOCK_IDS = ['hokkaido_tohoku', 'kanto_koshinetsu', 'hokuriku_tokai', 'kinki', 'chugoku_shikoku', 'kyushu_okinawa'];
+
+      function isValidUuid(val) {
+        return typeof val === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(val);
+      }
+
+      function normalizeMasterPlaceRecord(mp) {
+        const isClosed = mp.status === 'closed';
+        const periodLabel = formatBusinessPeriod(isClosed, mp.first_seen_at, mp.closed_at);
+        return {
+          id: mp.id || mp.osm_id,
+          osmId: mp.osm_id || '',
+          masterPlaceId: isValidUuid(mp.id) ? mp.id : undefined,
+          name: mp.shop_name,
+          category: mp.category,
+          address: mp.address || '',
+          lat: Number(mp.lat),
+          lng: Number(mp.lng),
+          isClosed,
+          firstSeenAt: mp.first_seen_at || '',
+          closedAt: mp.closed_at || '',
+          periodLabel,
+          sourceUrl: mp.source_url || '',
+          rating: mp.rating != null ? Number(mp.rating) : null,
+          isFeatured: Boolean(mp.is_featured),
+          statusLabel: periodLabel
+        };
+      }
+
+      function rebuildMergedMasterPlaces() {
+        const byKey = new Map();
+        const upsert = (raw) => {
+          if (!raw || raw.lat == null || raw.lng == null) return;
+          if (isFutureOpenShop(raw.first_seen_at, raw.status === 'closed')) return;
+          const item = normalizeMasterPlaceRecord(raw);
+          const key = item.osmId || `${item.lat.toFixed(4)}_${item.lng.toFixed(4)}_${normalizeSearchKey(item.name)}`;
+          const prev = byKey.get(key);
+          if (!prev) {
+            byKey.set(key, item);
+            return;
+          }
+          // closed情報・UUID・rating・sourceUrlを欠落させずにマージ（GitHub JSON優先でclosedを尊重）
+          byKey.set(key, {
+            ...prev,
+            ...item,
+            masterPlaceId: item.masterPlaceId || prev.masterPlaceId,
+            isClosed: item.isClosed || prev.isClosed,
+            closedAt: item.closedAt || prev.closedAt,
+            rating: item.rating != null ? item.rating : prev.rating,
+            sourceUrl: item.sourceUrl || prev.sourceUrl
+          });
+        };
+        // 先にSupabase由来を入れ、後勝ちでGitHub 6ブロックJSONを反映
+        (state.supabaseMasterPlaces || []).forEach(upsert);
+        Object.values(state.githubPlacesByBlock || {}).forEach(list => (list || []).forEach(upsert));
+        state.masterPlaces = Array.from(byKey.values());
+      }
+
+      async function loadPlacesManifest() {
+        try {
+          const res = await fetch(`./data/index.json?v=${Date.now()}`, { cache: 'no-store' });
+          if (res.ok) state.placesManifest = await res.json();
+        } catch (e) {
+          console.warn('data/index.json fetch skipped:', e);
+        }
+        return state.placesManifest;
+      }
+
+      async function loadPlaceBlock(blockId) {
+        if (!PLACE_BLOCK_IDS.includes(blockId)) return [];
+        if (state.loadedPlaceBlocks[blockId]) return state.githubPlacesByBlock[blockId] || [];
+        const ver = encodeURIComponent((state.placesManifest && state.placesManifest.updated_at) || String(Math.floor(Date.now() / 60000)));
+        try {
+          const res = await fetch(`./data/places_${blockId}.json?v=${ver}`);
+          if (!res.ok) return [];
+          const list = await res.json();
+          if (Array.isArray(list)) {
+            state.githubPlacesByBlock[blockId] = list;
+            state.loadedPlaceBlocks[blockId] = true;
+            return list;
+          }
+        } catch (e) {
+          console.warn(`data/places_${blockId}.json load error:`, e);
+        }
+        return [];
+      }
+
+      async function loadPlacesForArea(areaId) {
+        if (!areaId || areaId === 'all' || areaId === 'nearby') {
+          await Promise.all(PLACE_BLOCK_IDS.map(loadPlaceBlock));
+        } else {
+          await loadPlaceBlock(areaId);
+        }
+        rebuildMergedMasterPlaces();
+      }
+
       async function fetchAllMasterPlaces() {
         const pageSize = 1000;
         const maxPages = 20; // 安全上限: 最大20,000件
@@ -746,25 +846,11 @@
           sb.from('group_members').select('group_id, user_id, role, users(id, line_display_name, app_nickname, status)'),
           sb.from('spot_reviews').select('*, users(id, line_display_name, app_nickname, status, avatar_url)').order('created_at', { ascending: false }),
           sb.from('review_group_shares').select('*'),
-          fetchAllMasterPlaces().then(data => ({ data }))
+          fetchAllMasterPlaces().then(data => ({ data })).catch(() => ({ data: [] }))
         ]);
-        state.masterPlaces = (masterPlaces || []).filter(mp => !isFutureOpenShop(mp.first_seen_at, mp.status === 'closed')).map(mp => ({
-          id: mp.id,
-          masterPlaceId: mp.id,
-          name: mp.shop_name,
-          category: mp.category,
-          address: mp.address || '',
-          lat: mp.lat,
-          lng: mp.lng,
-          isClosed: mp.status === 'closed',
-          firstSeenAt: mp.first_seen_at || '',
-          closedAt: mp.closed_at || '',
-          periodLabel: formatBusinessPeriod(mp.status === 'closed', mp.first_seen_at, mp.closed_at),
-          sourceUrl: mp.source_url || '',
-          rating: mp.rating != null ? Number(mp.rating) : null,
-          isFeatured: Boolean(mp.is_featured),
-          statusLabel: formatBusinessPeriod(mp.status === 'closed', mp.first_seen_at, mp.closed_at)
-        }));
+        state.supabaseMasterPlaces = masterPlaces || [];
+        await loadPlacesManifest();
+        await loadPlacesForArea(state.mapAreaFilter || 'all');
 
         const membersByGroup = {};
         (members || []).forEach(m => {
@@ -1070,6 +1156,7 @@
             }
             state.mapAreaFilter = areaId;
             const area = AREA_FILTERS.find(a => a.id === areaId);
+            loadPlacesForArea(areaId).then(() => render());
             render();
             if (area) {
               setTimeout(() => {
@@ -1818,6 +1905,7 @@
           return showToast('カテゴリータグを1つ以上選択してください');
         }
         const isCategoryFiltered = activeCats.length < POST_CATEGORIES.length;
+        await loadPlacesForArea(state.mapAreaFilter || 'all');
         const normQ = normalizeSearchKey(query);
         const results = [];
         const seenKeys = new Set();
@@ -2281,7 +2369,7 @@
               } else {
                 const { data: inserted, error } = await sb.from('spot_reviews').insert({
                   author_id: state.currentUser.id,
-                  master_place_id: (gray && gray.masterPlaceId) ? gray.masterPlaceId : null,
+                  master_place_id: (gray && isValidUuid(gray.masterPlaceId)) ? gray.masterPlaceId : null,
                   shop_name: formState.shopName.trim(),
                   category: formState.category,
                   address: formState.address,

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-27T22:01:13+09:00",
+  "total_count": 71,
+  "open_count": 43,
+  "closed_count": 28,
+  "blocks": [
+    {
+      "id": "hokkaido_tohoku",
+      "label": "北海道・東北",
+      "file": "data/places_hokkaido_tohoku.json",
+      "count": 12,
+      "open_count": 7,
+      "closed_count": 5
+    },
+    {
+      "id": "kanto_koshinetsu",
+      "label": "関東・甲信越",
+      "file": "data/places_kanto_koshinetsu.json",
+      "count": 11,
+      "open_count": 8,
+      "closed_count": 3
+    },
+    {
+      "id": "hokuriku_tokai",
+      "label": "北陸・東海",
+      "file": "data/places_hokuriku_tokai.json",
+      "count": 12,
+      "open_count": 7,
+      "closed_count": 5
+    },
+    {
+      "id": "kinki",
+      "label": "近畿",
+      "file": "data/places_kinki.json",
+      "count": 10,
+      "open_count": 6,
+      "closed_count": 4
+    },
+    {
+      "id": "chugoku_shikoku",
+      "label": "中国・四国",
+      "file": "data/places_chugoku_shikoku.json",
+      "count": 12,
+      "open_count": 7,
+      "closed_count": 5
+    },
+    {
+      "id": "kyushu_okinawa",
+      "label": "九州・沖縄",
+      "file": "data/places_kyushu_okinawa.json",
+      "count": 14,
+      "open_count": 8,
+      "closed_count": 6
+    }
+  ]
+}
