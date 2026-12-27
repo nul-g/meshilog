@@ -717,13 +717,36 @@
         }
       }
 
+      async function fetchAllMasterPlaces() {
+        const pageSize = 1000;
+        const maxPages = 20; // 安全上限: 最大20,000件
+        const all = [];
+        for (let page = 0; page < maxPages; page++) {
+          const from = page * pageSize;
+          const to = from + pageSize - 1;
+          const { data, error } = await sb
+            .from('master_places')
+            .select('*')
+            .order('id', { ascending: true })
+            .range(from, to);
+          if (error) {
+            console.warn('master_places fetch error:', error);
+            break;
+          }
+          if (!data || data.length === 0) break;
+          all.push(...data);
+          if (data.length < pageSize) break;
+        }
+        return all;
+      }
+
       async function fetchAllData() {
         const [{ data: groups }, { data: members }, { data: reviews }, { data: shares }, { data: masterPlaces }] = await Promise.all([
           sb.from('groups').select('*').order('created_at', { ascending: true }),
           sb.from('group_members').select('group_id, user_id, role, users(id, line_display_name, app_nickname, status)'),
           sb.from('spot_reviews').select('*, users(id, line_display_name, app_nickname, status, avatar_url)').order('created_at', { ascending: false }),
           sb.from('review_group_shares').select('*'),
-          sb.from('master_places').select('*').limit(1000)
+          fetchAllMasterPlaces().then(data => ({ data }))
         ]);
         state.masterPlaces = (masterPlaces || []).filter(mp => !isFutureOpenShop(mp.first_seen_at, mp.status === 'closed')).map(mp => ({
           id: mp.id,
