@@ -1,0 +1,56 @@
+name: Imozuru Weekly Shop Sync
+
+on:
+  schedule:
+    # 毎週水曜 日本時間 午前4:00 頃（UTC 火曜 19:00）に6ブロックを順番に data/places_*.json へ自動反映
+    - cron: '0 19 * * 2'
+  workflow_dispatch:
+    inputs:
+      block:
+        description: '調査ブロック（auto=週次自動ローテーション）'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - all
+          - hokkaido_tohoku
+          - kanto_koshinetsu
+          - hokuriku_tokai
+          - kinki
+          - chugoku_shikoku
+          - kyushu_okinawa
+      dry_run:
+        description: 'ドライラン（true にするとファイルを更新・コミットしない）'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  imozuru-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run imozuru sync & update data/*.json
+        env:
+          BLOCK_ID: ${{ github.event.inputs.block || 'auto' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python3 scripts/imozuru_sync.py
+      - name: Commit & push updated JSON files
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes in data/."
+          else
+            git commit -m "chore(data): weekly imozuru sync ($(date -u +%Y-%m-%d))"
+            git push
+          fi

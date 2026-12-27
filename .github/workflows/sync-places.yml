@@ -2,9 +2,18 @@ name: Sync OSM Places (New & Closed)
 
 on:
   schedule:
-    # 毎週月曜 日本時間 午前4:00 頃に新店・閉店差分を同期
+    # 毎週月曜 日本時間 午前4:00 頃に新店・閉店差分を data/places_*.json へ自動反映
     - cron: '0 19 * * 0'
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'ドライラン（true にするとファイルを更新・コミットしない）'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
 
 jobs:
   sync-places:
@@ -14,8 +23,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Sync OpenStreetMap places to Supabase
+      - name: Update data/places_*.json from OpenStreetMap
         env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: python3 scripts/sync_osm_places.py
+      - name: Commit & push updated JSON files
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes in data/."
+          else
+            git commit -m "chore(data): sync OSM places JSON ($(date -u +%Y-%m-%d))"
+            git push
+          fi
