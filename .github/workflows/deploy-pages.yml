@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Inject Secrets into index.html
+      - name: Inject Secrets into index.html and copy data/
         env:
           LIFF_ID: ${{ secrets.LIFF_ID }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -29,6 +29,10 @@ jobs:
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
         run: |
           mkdir -p _site
+          if [ -d data ]; then
+            cp -r data _site/data
+            echo "Copied data/ directory into _site/data/"
+          fi
           python3 - << 'PY'
           import os, sys
 
