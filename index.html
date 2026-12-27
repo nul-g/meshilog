@@ -1788,6 +1788,13 @@
       async function runPlaceSearch(query) {
         state.mapSearchQuery = query;
         if (!query) return showToast('検索キーワードを入力してください');
+        const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
+        if (activeCats.length === 0) {
+          state.grayCandidates = [];
+          render();
+          return showToast('カテゴリータグを1つ以上選択してください');
+        }
+        const isCategoryFiltered = activeCats.length < POST_CATEGORIES.length;
         const normQ = normalizeSearchKey(query);
         const results = [];
         const seenKeys = new Set();
@@ -1799,11 +1806,16 @@
           results.push(item);
         };
 
-        // 1) 登録済みマスタ店舗 (master_places)・周辺取得済みOSM店舗から店名/住所で部分一致検索（選択中エリアで絞り込み）
+        // 1) 登録済みマスタ店舗 (master_places)・周辺取得済みOSM店舗から検索
+        //    カテゴリー絞り込み中は「該当カテゴリー」かつ「店舗名のみ」で厳密一致させる
         [...(state.masterPlaces || []), ...(state.liveOsmPlaces || [])].forEach((mp, idx) => {
+          if (!mp.lat || !mp.lng) return;
+          if (!activeCats.includes(mp.category)) return;
           if (!matchesAreaFilter(mp, state.mapAreaFilter)) return;
-          const hay = normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mp.category || ''}`);
-          if (hay.includes(normQ) && mp.lat && mp.lng) {
+          const hay = isCategoryFiltered
+            ? normalizeSearchKey(mp.name || '')
+            : normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mp.category || ''}`);
+          if (hay.includes(normQ)) {
             pushUnique({
               id: 'gray_db_' + idx + '_' + Date.now(),
               name: mp.name,
@@ -1815,33 +1827,40 @@
           }
         });
 
-        // 2) 国土地理院 住所・駅名検索
-        try {
-          const res = await fetch(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(query)}`);
-          if (res.ok) {
-            const data = await res.json();
-            (data || []).slice(0, 5).forEach((item, idx) => {
-              const coords = item.geometry && item.geometry.coordinates;
-              if (coords && coords.length === 2) {
-                pushUnique({
-                  id: 'gray_gsi_' + idx + '_' + Date.now(),
-                  name: query,
-                  address: (item.properties && item.properties.title) || query,
-                  lat: coords[1], lng: coords[0]
-                });
-              }
-            });
-          }
-        } catch (e) {}
+        // 2) 全カテゴリー選択時のみ、店舗が見つからなければ住所・駅名検索へフォールバック（峠等の地形名は明示検索以外除外）
+        if (!isCategoryFiltered && results.length === 0) {
+          try {
+            const res = await fetch(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(query)}`);
+            if (res.ok) {
+              const data = await res.json();
+              const allowTopo = /[峠岳峰山川湖海谷沼池]/.test(query);
+              (data || []).filter(item => {
+                const title = String((item.properties && item.properties.title) || '');
+                return allowTopo || !/[峠岳峰]$/.test(title.trim());
+              }).slice(0, 5).forEach((item, idx) => {
+                const coords = item.geometry && item.geometry.coordinates;
+                if (coords && coords.length === 2) {
+                  pushUnique({
+                    id: 'gray_gsi_' + idx + '_' + Date.now(),
+                    name: query,
+                    address: (item.properties && item.properties.title) || query,
+                    lat: coords[1], lng: coords[0]
+                  });
+                }
+              });
+            }
+          } catch (e) {}
+        }
 
         if (results.length === 0) {
-          const c = googleMap ? { lat: googleMap.getCenter().lat(), lng: googleMap.getCenter().lng() } : (leafletMap ? leafletMap.getCenter() : { lat: 33.5898, lng: 130.4080 });
-          results.push({
-            id: 'gray_custom_' + Date.now(),
-            name: query,
-            address: '地図中心付近（タップして位置微調整可）',
-            lat: Number(c.lat.toFixed(6)), lng: Number(c.lng.toFixed(6))
-          });
+          state.grayCandidates = [];
+          render();
+          if (isCategoryFiltered) {
+            showToast('選択カテゴリーに一致する店舗が見つかりませんでした');
+          } else {
+            showToast('該当する店舗・場所が見つかりませんでした');
+          }
+          return;
         }
         state.grayCandidates = results.slice(0, 12);
         state.shouldFocusSearchResults = true;
