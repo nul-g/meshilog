@@ -338,8 +338,47 @@
         GOOGLE_MAPS_API_KEY: 'YOUR_GOOGLE_MAPS_API_KEY'
       };
 
-      const POST_CATEGORIES = ['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他'];
+      const POST_CATEGORIES = ['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'うなぎ', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他'];
       const CATEGORIES = ['すべて', ...POST_CATEGORIES];
+
+      const AREA_FILTERS = [
+        { id: 'all', label: '全国', center: [36.2, 138.2], zoom: 5, bounds: null, prefs: [] },
+        { id: 'nearby', label: '現在地周辺', center: null, zoom: 14, bounds: null, prefs: [] },
+        { id: 'hokkaido_tohoku', label: '北海道・東北', center: [40.8, 141.0], zoom: 6, bounds: [36.8, 139.0, 45.6, 146.0], prefs: ['北海道','青森','岩手','宮城','秋田','山形','福島'] },
+        { id: 'kanto_koshinetsu', label: '関東・甲信越', center: [36.1, 139.3], zoom: 7, bounds: [34.8, 137.3, 38.6, 141.0], prefs: ['茨城','栃木','群馬','埼玉','千葉','東京','神奈川','新潟','山梨','長野'] },
+        { id: 'hokuriku_tokai', label: '北陸・東海', center: [35.5, 137.2], zoom: 7, bounds: [33.7, 135.4, 37.6, 139.2], prefs: ['富山','石川','福井','岐阜','静岡','愛知','三重'] },
+        { id: 'kinki', label: '近畿', center: [34.7, 135.5], zoom: 8, bounds: [33.4, 134.2, 35.8, 136.8], prefs: ['滋賀','京都','大阪','兵庫','奈良','和歌山'] },
+        { id: 'chugoku_shikoku', label: '中国・四国', center: [34.3, 133.2], zoom: 7, bounds: [32.7, 130.8, 35.7, 134.9], prefs: ['鳥取','島根','岡山','広島','山口','徳島','香川','愛媛','高知'] },
+        { id: 'kyushu_okinawa', label: '九州・沖縄', center: [32.5, 130.7], zoom: 7, bounds: [24.0, 122.9, 34.0, 132.1], prefs: ['福岡','佐賀','長崎','熊本','大分','宮崎','鹿児島','沖縄'] }
+      ];
+
+      function haversineKm(lat1, lng1, lat2, lng2) {
+        const R = 6371;
+        const dLat = (lat2 - lat1) * Math.PI / 180;
+        const dLng = (lng2 - lng1) * Math.PI / 180;
+        const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLng / 2) ** 2;
+        return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+      }
+
+      function matchesAreaFilter(item, areaId) {
+        if (!areaId || areaId === 'all') return true;
+        const lat = Number(item.lat);
+        const lng = Number(item.lng);
+        if (!Number.isFinite(lat) || !Number.isFinite(lng)) return false;
+        if (areaId === 'nearby') {
+          if (!state.userGeo) return true;
+          return haversineKm(state.userGeo.lat, state.userGeo.lng, lat, lng) <= 15;
+        }
+        const area = AREA_FILTERS.find(a => a.id === areaId);
+        if (!area) return true;
+        const addr = String(item.address || '');
+        if (area.prefs.length && area.prefs.some(p => addr.includes(p))) return true;
+        if (area.bounds) {
+          const [s, w, n, e] = area.bounds;
+          return lat >= s && lat <= n && lng >= w && lng <= e;
+        }
+        return true;
+      }
 
       let sb = null;
       let leafletMap = null;
@@ -361,6 +400,8 @@
         mapSearchQuery: '',
         mapViewMode: 'my_saved', // 'my_saved' | 'search'
         mapCategoryFilters: [...POST_CATEGORIES],
+        mapAreaFilter: 'all',
+        userGeo: null,
         masterPlaces: [],
         liveOsmPlaces: [],
         grayCandidates: [],
@@ -401,6 +442,7 @@
         '和食・定食': '#65A30D',
         '焼肉・鉄板': '#DC2626',
         '寿司・海鮮': '#0891B2',
+        'うなぎ': '#5B3A29',
         'カレー・エスニック': '#B45309',
         '中華': '#E11D48',
         '洋食・イタリアン': '#0D9488',
@@ -506,6 +548,7 @@
           case '和食・定食': return 'bg-lime-100 text-lime-800 border-lime-200';
           case '焼肉・鉄板': return 'bg-red-100 text-red-800 border-red-200';
           case '寿司・海鮮': return 'bg-cyan-100 text-cyan-800 border-cyan-200';
+          case 'うなぎ': return 'bg-amber-900/15 text-amber-950 border-amber-800/30';
           case 'カレー・エスニック': return 'bg-amber-200 text-amber-900 border-amber-300';
           case '中華': return 'bg-rose-100 text-rose-800 border-rose-200';
           case '洋食・イタリアン': return 'bg-teal-100 text-teal-800 border-teal-200';
@@ -894,9 +937,15 @@
 
             ${isSearchMode ? `
               <form id="map-search-form" class="flex gap-2">
-                <input id="input-map-search" type="text" value="${escapeHtml(state.mapSearchQuery)}" placeholder="住所・駅名・店名で移動（例：博多駅、天神）" class="search-mode-input flex-1 bg-white rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/40" />
+                <input id="input-map-search" type="text" value="${escapeHtml(state.mapSearchQuery)}" placeholder="住所・駅名・店名で移動（例：博多駅、中洲川端きりん）" class="search-mode-input flex-1 bg-white rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/40" />
                 <button type="submit" class="search-mode-submit px-4 py-2 rounded-xl text-xs font-bold shrink-0 shadow-xs">検索</button>
               </form>
+              <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" role="tablist" aria-label="エリア絞り込み">
+                ${AREA_FILTERS.map(area => {
+                  const isAct = state.mapAreaFilter === area.id;
+                  return `<button type="button" data-area-id="${area.id}" class="map-area-btn shrink-0 px-3 py-1 rounded-full border text-[11px] font-bold transition ${isAct ? 'text-white border-amber-600 shadow-xs' : 'bg-white text-stone-700 border-stone-200 hover:bg-amber-50'}" style="${isAct ? 'background-color:#D97706;border-color:#D97706;color:#FFFFFF;' : ''}">${area.id === 'nearby' ? '📍 ' : ''}${area.label}</button>`;
+                }).join('')}
+              </div>
             ` : ''}
 
             <div class="rounded-2xl overflow-hidden shadow-sm bg-stone-100 ${isSearchMode ? 'search-mode-frame' : 'border border-stone-200'}">
@@ -963,6 +1012,63 @@
           chk.addEventListener('change', () => {
             state.mapCategoryFilters = Array.from(document.querySelectorAll('.map-cat-chk:checked')).map(el => el.value);
             render();
+          });
+        });
+
+        document.querySelectorAll('.map-area-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const areaId = btn.dataset.areaId;
+            if (areaId === 'nearby') {
+              if (!navigator.geolocation) {
+                showToast('この端末では現在地を取得できません');
+                return;
+              }
+              showToast('現在地を取得しています…');
+              navigator.geolocation.getCurrentPosition(
+                (pos) => {
+                  state.userGeo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+                  state.mapAreaFilter = 'nearby';
+                  render();
+                  setTimeout(() => {
+                    if (googleMap) {
+                      googleMap.setCenter(state.userGeo);
+                      googleMap.setZoom(14);
+                    } else if (leafletMap) {
+                      leafletMap.setView([state.userGeo.lat, state.userGeo.lng], 14);
+                    }
+                  }, 80);
+                },
+                () => {
+                  showToast('現在地の取得が許可されませんでした');
+                },
+                { timeout: 8000 }
+              );
+              return;
+            }
+            state.mapAreaFilter = areaId;
+            const area = AREA_FILTERS.find(a => a.id === areaId);
+            render();
+            if (area) {
+              setTimeout(() => {
+                if (googleMap) {
+                  if (area.bounds && window.google && window.google.maps) {
+                    const [s, w, n, e] = area.bounds;
+                    const b = new window.google.maps.LatLngBounds({ lat: s, lng: w }, { lat: n, lng: e });
+                    googleMap.fitBounds(b);
+                  } else if (area.center) {
+                    googleMap.setCenter({ lat: area.center[0], lng: area.center[1] });
+                    googleMap.setZoom(area.zoom);
+                  }
+                } else if (leafletMap) {
+                  if (area.bounds) {
+                    const [s, w, n, e] = area.bounds;
+                    leafletMap.fitBounds([[s, w], [n, e]], { padding: [16, 16] });
+                  } else if (area.center) {
+                    leafletMap.setView(area.center, area.zoom);
+                  }
+                }
+              }, 80);
+            }
           });
         });
 
@@ -1201,6 +1307,12 @@
           return '居酒屋';
         }
 
+        // 6.5) うなぎ（炭火焼等で焼肉・和食へ流れるのを防止）
+        if (hasCuisine(['unagi', 'eel'])
+          || hasAny(['うなぎ', '鰻', 'ウナギ', 'ひつまぶし', 'うな重', 'うな丼', '蒲焼', '蒲焼き', '白焼', '白焼き', '鰻重', '鰻丼'])) {
+          return 'うなぎ';
+        }
+
         // 7) 寿司・海鮮（単独「魚」誤爆を回避）
         if (hasCuisine(['sushi', 'seafood', 'fish'])
           || hasAny(['寿司', 'すし', '鮨', '寿し', '鮓', '回転寿司', '回転寿し', '立ち食い寿司', '江戸前', '海鮮丼', 'マグロ丼', 'うに丼', 'いくら丼', 'サーモン丼', '魚河岸', '活魚', '鮮魚', '海鮮', '浜焼き', '磯焼き', '牡蠣小屋', 'カキ小屋', 'かに道楽', 'ふぐ', '河豚', 'フグ', 'てっちり', '鮪', 'マグロ', 'しらす'])) {
@@ -1237,8 +1349,8 @@
         }
 
         // 12) 和食・定食（うなぎ・牛たん定食・天ぷら・とんかつ・割烹）
-        if (hasCuisine(['japanese', 'kyo_ryouri', 'tonkatsu', 'unagi', 'tempura'])
-          || hasAny(['和食', '日本料理', '割烹', '小料理', '料亭', '会席', '懐石', '定食', '御膳', '食堂', 'とんかつ', 'トンカツ', '豚カツ', 'うなぎ', '鰻', 'ウナギ', 'ひつまぶし', '牛タン', '牛たん', 'たん焼', 'たんや', '天ぷら', '天麩羅', '天丼', '親子丼', 'しゃぶしゃぶ', 'すき焼き', '水炊き', '郷土料理', '丼'])) {
+        if (hasCuisine(['japanese', 'kyo_ryouri', 'tonkatsu', 'tempura'])
+          || hasAny(['和食', '日本料理', '割烹', '小料理', '料亭', '会席', '懐石', '定食', '御膳', '食堂', 'とんかつ', 'トンカツ', '豚カツ', '牛タン', '牛たん', 'たん焼', 'たんや', '天ぷら', '天麩羅', '天丼', '親子丼', 'しゃぶしゃぶ', 'すき焼き', '水炊き', '郷土料理', '丼'])) {
           return '和食・定食';
         }
 
@@ -1416,7 +1528,7 @@
             ...(state.masterPlaces || []),
             ...(state.liveOsmPlaces || []).filter(lp => !masterKeys.has(`${Number(lp.lat).toFixed(4)}_${Number(lp.lng).toFixed(4)}_${lp.name}`))
           ];
-          const filteredMaster = combinedPlaces.filter(mp => !mp.category || activeCats.includes(mp.category));
+          const filteredMaster = combinedPlaces.filter(mp => (!mp.category || activeCats.includes(mp.category)) && matchesAreaFilter(mp, state.mapAreaFilter));
           allGrays = [...filteredMaster, ...allGrays];
         }
         const grayGroups = {};
@@ -1459,9 +1571,13 @@
         } else if (visibleGroups.length === 0 && !isFetchingOsm) {
           setMapAutoStatus(`この範囲のお店データを探索中（少し動かすか拡大で再取得）`);
         } else if (currentZoom <= 12) {
-          setMapAutoStatus(`エリア内 ${visibleGroups.length}地点を表示中（厳選優先・拡大で増加）`);
+          const areaObj = AREA_FILTERS.find(a => a.id === state.mapAreaFilter);
+          const areaPrefix = areaObj && areaObj.id !== 'all' ? `${areaObj.label}：` : 'エリア内 ';
+          setMapAutoStatus(`${areaPrefix}${visibleGroups.length}地点を表示中（厳選優先・拡大で増加）`);
         } else if (!isFetchingOsm) {
-          setMapAutoStatus(`エリア内 ${visibleGroups.length}地点を表示中（ズーム${currentZoom}）`);
+          const areaObj = AREA_FILTERS.find(a => a.id === state.mapAreaFilter);
+          const areaPrefix = areaObj && areaObj.id !== 'all' ? `${areaObj.label}：` : 'エリア内 ';
+          setMapAutoStatus(`${areaPrefix}${visibleGroups.length}地点を表示中（ズーム${currentZoom}）`);
         }
 
         visibleGroups.forEach(group => {
@@ -1683,8 +1799,9 @@
           results.push(item);
         };
 
-        // 1) 登録済みマスタ店舗 (master_places)・周辺取得済みOSM店舗から店名/住所で部分一致検索
+        // 1) 登録済みマスタ店舗 (master_places)・周辺取得済みOSM店舗から店名/住所で部分一致検索（選択中エリアで絞り込み）
         [...(state.masterPlaces || []), ...(state.liveOsmPlaces || [])].forEach((mp, idx) => {
+          if (!matchesAreaFilter(mp, state.mapAreaFilter)) return;
           const hay = normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mp.category || ''}`);
           if (hay.includes(normQ) && mp.lat && mp.lng) {
             pushUnique({
