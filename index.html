@@ -279,22 +279,30 @@
           btn.textContent = dark ? '☀️' : '🌙';
           btn.title = dark ? 'ライトモードに切替' : 'ダークモードに切替';
         }
-        if (typeof googleMap !== 'undefined' && googleMap) {
-          googleMap.setOptions({ styles: dark ? GOOGLE_MAP_DARK_STYLES : [] });
-        }
+        try {
+          if (googleMap) {
+            googleMap.setOptions({ styles: dark ? GOOGLE_MAP_DARK_STYLES : [] });
+          }
+        } catch (_) {}
       }
-      try {
-        const savedTheme = localStorage.getItem('meshilog_theme');
-        if (savedTheme === 'dark' || savedTheme === 'light') {
-          applyTheme(savedTheme);
-        } else {
-          const osDark = Boolean(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-          applyTheme(osDark ? 'dark' : 'light');
+      (function initThemeSafe() {
+        let mode = 'light';
+        try {
+          const savedTheme = localStorage.getItem('meshilog_theme');
+          if (savedTheme === 'dark' || savedTheme === 'light') {
+            mode = savedTheme;
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            mode = 'dark';
+          }
+        } catch (_) {
+          try {
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+              mode = 'dark';
+            }
+          } catch (__) {}
         }
-      } catch (_) {
-        const osDark = Boolean(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-        applyTheme(osDark ? 'dark' : 'light');
-      }
+        applyTheme(mode);
+      })();
       const themeBtnInit = document.getElementById('btn-theme-toggle');
       if (themeBtnInit) {
         themeBtnInit.addEventListener('click', () => applyTheme(isDarkMode() ? 'light' : 'dark'));
