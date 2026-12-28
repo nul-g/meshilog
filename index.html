@@ -522,16 +522,33 @@
         return false;
       }
 
+      function formatClosedDateJa(val) {
+        if (!val) return '';
+        const s = String(val).trim().replace(/\//g, '-');
+        const ymd = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+        if (ymd) return `${ymd[1]}年${Number(ymd[2])}月${Number(ymd[3])}日`;
+        const ym = s.match(/^(\d{4})-(\d{1,2})/);
+        if (ym) return `${ym[1]}年${Number(ym[2])}月`;
+        const y = s.match(/^(\d{4})/);
+        if (y) return `${y[1]}年`;
+        return s;
+      }
+
+      function formatClosedBadgeLabel(closedAt) {
+        const d = formatClosedDateJa(closedAt);
+        return d ? `${d}閉業` : '閉業（時期不明）';
+      }
+
       function formatBusinessPeriod(isClosed, firstSeenAt, closedAt) {
-        const start = formatYearMonth(firstSeenAt);
-        const end = formatYearMonth(closedAt);
+        const start = formatClosedDateJa(firstSeenAt);
+        const end = formatClosedDateJa(closedAt);
         if (isClosed) {
-          if (start && end) return `${start}〜${end}`;
-          if (end) return `〜${end}（閉店）`;
-          if (start) return `${start}〜（閉店時期不明）`;
-          return '閉店（時期不明）';
+          if (start && end) return `${start}〜${end} 閉業`;
+          if (end) return `${end} 閉業`;
+          if (start) return `${start}〜（閉業時期不明）`;
+          return '閉業（時期不明）';
         }
-        return start ? `${start}〜` : '営業中（開始時期不明）';
+        return start ? `営業中（${start}〜）` : '営業中';
       }
 
       function extractFloorInfo(shopName, address) {
@@ -1201,15 +1218,25 @@
             ${grays.length > 0 ? `
               <div id="map-search-results" tabindex="-1" class="bg-white rounded-2xl p-3 border border-amber-300 shadow-xs space-y-1.5 focus:outline-none focus:ring-2 focus:ring-amber-500/50">
                 <p class="text-xs font-bold text-stone-800">検索結果（${grays.length}件・タップして詳細入力）</p>
-                ${grays.map(g => `
-                  <button type="button" data-gray-id="${g.id}" class="gray-result-btn w-full text-left flex items-center justify-between p-2.5 rounded-xl border border-stone-200 hover:bg-blue-50/40">
-                    <div class="min-w-0">
-                      <p class="text-xs font-bold text-stone-900 truncate">${escapeHtml(g.name)}</p>
-                      <p class="text-[10px] text-stone-500 truncate">${escapeHtml(g.address)}</p>
+                ${grays.map(g => {
+                  const hasStatus = g.isClosed !== undefined && g.isClosed !== null;
+                  const statusBadge = hasStatus
+                    ? (g.isClosed
+                        ? `<span class="shrink-0 text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-800 border border-rose-200">${escapeHtml(formatClosedBadgeLabel(g.closedAt))}</span>`
+                        : `<span class="shrink-0 text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">営業中</span>`)
+                    : '';
+                  return `
+                  <button type="button" data-gray-id="${g.id}" class="gray-result-btn w-full text-left flex items-center justify-between p-2.5 rounded-xl border ${g.isClosed ? 'border-rose-200 bg-stone-50/80' : 'border-stone-200'} hover:bg-blue-50/40">
+                    <div class="min-w-0 flex-1">
+                      <div class="flex items-center gap-1.5 flex-wrap">
+                        <p class="text-xs font-bold text-stone-900 truncate">${escapeHtml(g.name)}</p>
+                        ${statusBadge}
+                      </div>
+                      <p class="text-[10px] text-stone-500 truncate mt-0.5">${escapeHtml(g.address)}</p>
                     </div>
                     <span class="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2 py-1 rounded-lg shrink-0 ml-2">詳細入力 →</span>
-                  </button>
-                `).join('')}
+                  </button>`;
+                }).join('')}
               </div>
             ` : `
               <div class="bg-white rounded-2xl p-3.5 text-xs text-stone-600 leading-relaxed ${isSearchMode ? 'search-mode-panel' : 'border border-stone-200/80'}">
@@ -2298,7 +2325,12 @@
           const entry = {
             id: 'gray_db_' + idx + '_' + Date.now(),
             name: mp.name,
-            address: `${mp.address || '住所未登録'}${mpCats.length ? ' [' + mpCats.join(' / ') + ']' : ''}${mp.isClosed ? '（閉店）' : ''}`,
+            category: mp.category || mpCats[0] || '',
+            categories: mpCats,
+            isClosed: Boolean(mp.isClosed),
+            closedAt: mp.closedAt || '',
+            firstSeenAt: mp.firstSeenAt || '',
+            address: `${mp.address || '住所未登録'}${mpCats.length ? ' [' + mpCats.join(' / ') + ']' : ''}`,
             lat: Number(mp.lat),
             lng: Number(mp.lng),
             masterPlaceId: mp.masterPlaceId || undefined
@@ -2382,14 +2414,14 @@
             <div class="bg-white border ${!g.isClosed ? 'border-emerald-300 shadow-xs' : 'border-stone-200'} rounded-xl p-3 space-y-1.5 relative">
               <div class="flex flex-wrap items-center gap-1.5">
                 ${floorTag}
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${g.isClosed ? 'bg-stone-100 text-stone-600' : 'bg-emerald-100 text-emerald-800'}">${g.isClosed ? '閉店（過去）' : '営業中'}</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${g.isClosed ? 'bg-rose-100 text-rose-800 border-rose-200' : 'bg-emerald-100 text-emerald-800 border-emerald-200'}">${g.isClosed ? escapeHtml(formatClosedBadgeLabel(g.closedAt)) : '営業中'}</span>
                 ${g.category ? `<span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border" style="${getCategoryPillStyle(g.category, !g.isClosed)}">${escapeHtml(g.category)}</span>` : ''}
               </div>
               <div class="flex items-start justify-between gap-2">
                 <h4 class="text-sm font-bold px-2.5 py-1 rounded-lg leading-snug" style="${getShopNameBgStyle(g.category, g.isClosed)}">${escapeHtml(g.name)}</h4>
                 ${g.rating != null ? `<span class="shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700">★${g.rating}</span>` : ''}
               </div>
-              <p class="text-[11px] text-stone-600 font-medium">営業期間：${escapeHtml(period)}</p>
+              <p class="text-[11px] ${g.isClosed ? 'text-rose-700 font-bold' : 'text-emerald-700 font-semibold'}">営業状況：${escapeHtml(period)}</p>
               ${g.sourceUrl ? `<a href="${escapeHtml(g.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block text-[10px] text-blue-600 underline">公式・出典リンクを見る</a>` : ''}
               <button type="button" data-inuki-idx="${idx}" class="btn-pick-inuki w-full py-2 rounded-lg bg-blue-600 text-white text-xs font-bold">このお店を記録する →</button>
             </div>
@@ -2640,7 +2672,7 @@
                       <button type="button" data-verify-idx="${idx}" class="btn-pick-verify w-full text-left p-2 rounded-lg bg-white border border-amber-200 hover:border-amber-400 transition">
                         <div class="flex items-center justify-between gap-1.5">
                           <span class="text-xs font-bold text-stone-800 truncate">${escapeHtml(c.shopName)}</span>
-                          <span class="shrink-0 text-[9px] font-bold px-1.5 py-0.5 rounded-full ${c.status === 'closed' ? 'bg-stone-200 text-stone-700' : 'bg-emerald-100 text-emerald-800'}">${c.status === 'closed' ? `閉店${c.closedAt ? ` ${escapeHtml(c.closedAt)}` : ''}` : '営業中'}</span>
+                          <span class="shrink-0 text-[9px] font-bold px-1.5 py-0.5 rounded-full border ${c.status === 'closed' ? 'bg-rose-100 text-rose-800 border-rose-200' : 'bg-emerald-100 text-emerald-800 border-emerald-200'}">${c.status === 'closed' ? escapeHtml(formatClosedBadgeLabel(c.closedAt)) : '営業中'}</span>
                         </div>
                         <p class="text-[10px] text-stone-500 truncate mt-0.5">${escapeHtml(c.address || '住所未登録')}${c.distKm !== null ? ` ・ ${c.distKm < 1 ? `${Math.round(c.distKm * 1000)}m` : `${c.distKm.toFixed(1)}km`}` : ''}</p>
                       </button>
