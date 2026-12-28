@@ -353,5 +353,1072 @@
     "source_url": "https://gatachira.com/local/open-close/10198259/",
     "rating": null,
     "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-tokyo-matsuri-tokyo",
+    "shop_name": "駅弁屋 祭 グランスタ東京",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "東京都千代田区丸の内1-9-1 JR東京駅構内1F 中央通路エリア（改札内）",
+    "lat": 35.681238,
+    "lng": 139.76714,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f13280",
+    "rating": 4.1,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-tokyo-odori-tokyo",
+    "shop_name": "駅弁屋 踊 グランスタ東京",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "東京都千代田区丸の内1-9-1 JR東京駅構内 中央コンコース横 新幹線乗換口前（改札内）",
+    "lat": 35.681945,
+    "lng": 139.767099,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f23050",
+    "rating": 4.1,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-tokyo-takumi-ueno",
+    "shop_name": "駅弁屋 匠 エキュート上野",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "東京都台東区上野7-1-1 JR上野駅3F改札内 エキュート上野",
+    "lat": 35.713569,
+    "lng": 139.777257,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2025-05",
+    "source_url": "https://kfm.sakura.ne.jp/ekiben/ebstation.htm",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-tokyo-ueno-chuokaisatsu",
+    "shop_name": "駅弁屋 上野中央改札",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "東京都台東区上野7-1-1 JR上野駅1F 中央改札内正面",
+    "lat": 35.713569,
+    "lng": 139.777257,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f23440",
+    "rating": 3.7,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-tokyo-matsuri-select-shinjuku",
+    "shop_name": "駅弁屋 祭 セレクト 新宿南改札内",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "東京都新宿区新宿3-38-1 JR新宿駅2F 南口コンコース（改札内）",
+    "lat": 35.689416,
+    "lng": 139.700884,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f13611",
+    "rating": 3.8,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-tokyo-tokiwaken-shinagawa",
+    "shop_name": "常盤軒（品川駅 駅弁・旧売店／そば処）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都港区高輪3丁目 JR品川駅構内",
+    "lat": 35.628713,
+    "lng": 139.739745,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2021-03-25",
+    "source_url": "https://kfm.sakura.ne.jp/ekiben/13tokyo_sina.htm",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-kanagawa-kiyoken-honten",
+    "shop_name": "崎陽軒本店ショップ（横浜駅東口）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "神奈川県横浜市西区高島2-13-12 崎陽軒本店1F",
+    "lat": 35.464301,
+    "lng": 139.623011,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://kiyoken.com/shop/hontenshop.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-kanagawa-ofunaken-atre",
+    "shop_name": "大船軒 アトレ大船店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "神奈川県鎌倉市大船1-1-1 JR大船駅構内（アトレ大船）",
+    "lat": 35.353504,
+    "lng": 139.530826,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=20255-17",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-kanagawa-tokaken-honsya",
+    "shop_name": "株式会社東華軒 本社",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "神奈川県小田原市西酒匂1丁目3-54",
+    "lat": 35.265876,
+    "lng": 139.182306,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=00011-040210003",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-kanagawa-ekibenya-nagomi-odawara",
+    "shop_name": "駅弁屋 和 ラスカ小田原店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "神奈川県小田原市栄町1-1-9 ラスカ小田原 JR改札横",
+    "lat": 35.255663,
+    "lng": 139.155941,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-01-12",
+    "source_url": "https://odawara.goguynet.jp/2026/01/13/lusca/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-chiba-manyoken-perie",
+    "shop_name": "万葉軒 ペリエ千葉エキナカ店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "千葉県千葉市中央区新千葉1-1-1 ペリエ千葉エキナカ3F",
+    "lat": 35.613089,
+    "lng": 140.113989,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://riei-manyoken.jp/free/hanbai",
+    "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-chiba-hamaya-asahi",
+    "shop_name": "吟米亭浜屋 朝日店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "千葉県木更津市朝日3丁目",
+    "lat": 35.38547,
+    "lng": 139.93557,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.kisauma.jp/detail/index_168.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-saitama-matsuri-select-omiya",
+    "shop_name": "駅弁屋 祭 セレクト エキュート大宮",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "埼玉県さいたま市大宮区錦町630 JR大宮駅構内 中央改札（南）内",
+    "lat": 35.906058,
+    "lng": 139.623732,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f24400",
+    "rating": 3.8,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-gunma-oginoya-yokokawa",
+    "shop_name": "荻野屋 横川本店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "和食",
+      "定食"
+    ],
+    "address": "群馬県安中市松井田町横川399",
+    "lat": 36.336575,
+    "lng": 138.736959,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.oginoya.co.jp/tenpo/shop-list/%E6%A8%AA%E5%B7%9D%E6%9C%AC%E5%BA%97/",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-gunma-takaben-honsya",
+    "shop_name": "たかべん（高崎弁当株式会社）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "群馬県高崎市倉賀野町41",
+    "lat": 36.303223,
+    "lng": 139.029203,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.takaben.co.jp/obento/ekiben/daruma.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-tochigi-matsunoya-utsunomiya",
+    "shop_name": "松廼家（JR宇都宮駅売店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "栃木県宇都宮市川向町1-23 JR宇都宮駅構内",
+    "lat": 36.559056,
+    "lng": 139.898357,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?node=00000522",
+    "rating": 3.7,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-ibaraki-mannenya-oarai",
+    "shop_name": "お弁当の万年屋 本店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "茨城県東茨城郡大洗町磯浜町3666-2",
+    "lat": 36.320887,
+    "lng": 140.572649,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.o-bento.co.jp/",
+    "rating": 3.4,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-yamanashi-marumasa-kobuchizawa",
+    "shop_name": "丸政 小淵沢店（元気甲斐・丸政そば）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "そば",
+      "うどん"
+    ],
+    "address": "山梨県北杜市小淵沢町1024 JR小淵沢駅構内",
+    "lat": 35.863662,
+    "lng": 138.316253,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekibennomarumasa.com/%E5%85%83%E6%B0%97%E7%94%B2%E6%96%90",
+    "rating": 4.0,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-niigata-sanshinken-niitsu",
+    "shop_name": "株式会社新発田三新軒",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "新潟県新潟市秋葉区新津本町1-2-43",
+    "lat": 37.799023,
+    "lng": 139.122166,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://masaka.ekiben.or.jp/",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-niigata-kamio-niitsu",
+    "shop_name": "神尾商事株式会社 神尾弁当部",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "新潟県新潟市秋葉区新津本町1丁目1-1",
+    "lat": 37.800649,
+    "lng": 139.122129,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://bentou.net/about",
+    "rating": 4.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-niigata-heimat-naoetsu",
+    "shop_name": "ホテルハイマート（直江津駅前）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "新潟県上越市中央1-2-3",
+    "lat": 37.171384,
+    "lng": 138.242492,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.heimat.co.jp/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-nagano-shiojiri-kawakami",
+    "shop_name": "お弁当のカワカミ（塩尻支店・工場）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "長野県塩尻市大門八番町9-36",
+    "lat": 36.113047,
+    "lng": 137.949476,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ohtaki-gp.jp/brand/post_1/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-nagano-karuizawa-oginoya",
+    "shop_name": "峠の釜めし本舗おぎのや 軽井沢駅売店（しなのそば売店／しなの釜めし売店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "そば"
+    ],
+    "address": "長野県北佐久郡軽井沢町軽井沢1178 しなの鉄道・JR軽井沢駅3階（改札外）",
+    "lat": 36.342487,
+    "lng": 138.635211,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.oginoya.co.jp/tenpo/shop-list/stores/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-nagano-nagano-shinanoki-zairai",
+    "shop_name": "駅弁 科の木（信濃の風 長野在来線口店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "長野県長野市栗田北河原1038-4 JR長野駅 在来線改札内コンコース",
+    "lat": 36.643417,
+    "lng": 138.189156,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.eki-midori.com/corporate/business/management2.php",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-nagano-nagano-shinanoki-shinkansen",
+    "shop_name": "科の木 新幹線口店（信濃の風 長野新幹線口店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "長野県長野市栗田北河原1038-4 JR長野駅 新幹線改札内コンコース中央",
+    "lat": 36.643417,
+    "lng": 138.189156,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.eki-midori.com/corporate/business/management2.php",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-nagano-nagano-shinanoki-higashiguchi",
+    "shop_name": "科の木 東口店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "長野県長野市栗田北河原1038-4 JR長野駅東口1階（改札外）",
+    "lat": 36.643417,
+    "lng": 138.189156,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2022-11-20",
+    "source_url": "https://nagano.mypl.net/article/open-close_nagano/70843",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kanto-abiko-yayoiken-6",
+    "shop_name": "弥生軒 6号店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "千葉県我孫子市本町2丁目1-1 JR我孫子駅 改札内 1・2番ホーム（柏方）",
+    "lat": 35.872444,
+    "lng": 140.010833,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://otonano-shumatsu.com/articles/347687",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kanto-oyama-kisoba",
+    "shop_name": "小山駅きそば",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "栃木県小山市城山町3丁目3-22 JR小山駅 改札内 ホーム（宇都宮線・両毛線）",
+    "lat": 36.313608,
+    "lng": 139.806539,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2022-01-14",
+    "source_url": "https://nakazawa-seimen.com/?p=463",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiramen-kanto-nishiarai-ramen",
+    "shop_name": "西新井らーめん",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "東京都足立区西新井栄町2丁目1-1 東武スカイツリーライン 西新井駅 改札内ホーム",
+    "lat": 35.777222,
+    "lng": 139.790444,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-03-31",
+    "source_url": "https://www.tobu.co.jp/museum/information/2026/20260428.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiramen-kanto-kasukabe-toburamen",
+    "shop_name": "東武らーめん",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "埼玉県春日部市粕壁1丁目10-1 東武鉄道 春日部駅 改札内 野田線ホーム",
+    "lat": 35.979994,
+    "lng": 139.752386,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tobu.co.jp/museum/information/2026/20260428.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kanto-ikebukuro-sotei",
+    "shop_name": "爽亭 JR池袋駅中央口（改札内）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都豊島区南池袋1丁目28-2 JR池袋駅 中央口改札内",
+    "lat": 35.729722,
+    "lng": 139.710861,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://jt-s.net/shop_list/jr%E6%B1%A0%E8%A2%8B%E9%A7%85%E4%B8%AD%E5%A4%AE%E5%8F%A3%EF%BC%88%E6%94%B9%E6%9C%AD%E5%86%85%EF%BC%89-2/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kanto-ueno-sotei-78",
+    "shop_name": "爽亭 JR上野駅7・8番線ホーム",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "カレー"
+    ],
+    "address": "東京都台東区上野7丁目1-1 JR上野駅 改札内 7・8番線ホーム",
+    "lat": 35.713889,
+    "lng": 139.777222,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://jt-s.net/shop_list/jr-%E4%B8%8A%E9%87%8E%E9%A7%857%E3%83%BB8-%E7%95%AA%E7%B7%9A%E3%83%9B%E3%83%BC%E3%83%A0/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kanto-akihabara-shintagoto",
+    "shop_name": "そば処 新田毎",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "カレー",
+      "定食"
+    ],
+    "address": "東京都千代田区外神田1丁目17-6 JR秋葉原駅 改札内 4F 総武線下り6番ホーム中ほど",
+    "lat": 35.698333,
+    "lng": 139.773056,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://akibaru.jp/gourmet/shintagoto-toriten/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kanto-shibuya-shibusoba-old",
+    "shop_name": "本家しぶそば 渋谷店（旧店）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都渋谷区渋谷2丁目24-1 東急百貨店東横店 西館2F（渋谷駅直結）",
+    "lat": 35.658611,
+    "lng": 139.701111,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2020-09-13",
+    "source_url": "https://www.tokyu.co.jp/area/shibuya/article/arti-01K5EG5TF3MK7399WTVP7EP9ZB/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kanto-yokohama-hamasoba",
+    "shop_name": "駅そば 濱そば 横浜",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県横浜市西区高島2丁目16-1 JR横浜駅 南口改札内",
+    "lat": 35.466111,
+    "lng": 139.6225,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f15233",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kanto-ofuna-ofunaken-platform",
+    "shop_name": "大船軒（大船駅ホームそば店）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県鎌倉市大船1丁目1-1 JR大船駅 改札内 ホーム",
+    "lat": 35.353611,
+    "lng": 139.531111,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2018-03-30",
+    "source_url": "https://tetsudo-ch.com/37312.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-koshinetsu-nagano-nakajima",
+    "shop_name": "信州そば ナカジマ会館",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "長野県長野市南千歳1丁目22-6 MIDORI長野 2F（JR長野駅直結）",
+    "lat": 36.643083,
+    "lng": 138.188705,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.eki-midori.com/nagano/shop-list/shop/nakajima-kaikan/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-koshinetsu-matsumoto-iidayaken",
+    "shop_name": "信州松本 駅そば イイダヤ軒 松本駅前店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "駅弁"
+    ],
+    "address": "長野県松本市中央1丁目2-3 ホテル飯田屋 2F（松本駅前）",
+    "lat": 36.230667,
+    "lng": 137.963917,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.iidayaken.co.jp/post/%E6%9D%BE%E6%9C%AC%E9%A7%85%E5%89%8D%E5%BA%97%E5%96%B6%E6%A5%AD%E6%97%A5%E5%A4%89%E6%9B%B4%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-koshinetsu-niigata-yanagian",
+    "shop_name": "そば・うどん やなぎ庵",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "カレー"
+    ],
+    "address": "新潟県新潟市中央区花園1丁目1-1 新潟駅ビル CoCoLo新潟 2F（在来線西改札隣）",
+    "lat": 37.912,
+    "lng": 139.0619,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.andkomachi.com/article/1097343",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-keikyu-shinagawa-closed",
+    "shop_name": "えきめんや 品川店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都港区高輪3-26-27 京急品川駅構内（改札内・1番線ホーム上）",
+    "lat": 35.628222,
+    "lng": 139.738694,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2022-09-15",
+    "source_url": "https://www.keikyu-royalfoods.co.jp/news/archives/103",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-keikyu-kitakurihama-closed",
+    "shop_name": "えきめんや 北久里浜店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県横須賀市根岸町2-29-1 京急北久里浜駅構内",
+    "lat": 35.249444,
+    "lng": 139.686389,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2023-04-12",
+    "source_url": "https://www.keikyu-royalfoods.co.jp/news/archives/118",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-keikyu-yokohama",
+    "shop_name": "えきめんや 横浜店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県横浜市西区高島2-16-1 京急横浜駅 北改札内コンコース",
+    "lat": 35.466111,
+    "lng": 139.6225,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.keikyu-royalfoods.co.jp/stores/ekimenya/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-keikyu-kawasaki",
+    "shop_name": "えきめんや 京急川崎店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県川崎市川崎区砂子1-3-1 京急川崎駅 駅構内コンコース",
+    "lat": 35.532778,
+    "lng": 139.700833,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.keikyu-royalfoods.co.jp/stores/ekimenya/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-keikyu-yokosuka-chuo",
+    "shop_name": "えきめんや 横須賀中央店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県横須賀市若松町2-25 横須賀中央駅 東口改札外エスカレーター下1階",
+    "lat": 35.2785,
+    "lng": 139.670639,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.keikyu-royalfoods.co.jp/stores/ekimenya/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-odakyu-honjin-shinjuku-closed",
+    "shop_name": "箱根そば本陣（旧・新宿駅西口地下コンコース店）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都新宿区西新宿1-1-3 小田急線新宿駅 西口地下コンコース（改札外）",
+    "lat": 35.690833,
+    "lng": 139.700278,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2025-03-20",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000203.000042301.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-odakyu-honjin-ace-minami",
+    "shop_name": "箱根そば本陣 小田急エース南館店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都新宿区西新宿一丁目西口地下街1号 小田急エース南館（新宿駅西口改札外）",
+    "lat": 35.690833,
+    "lng": 139.700278,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.odakyu-restaurant.jp/shop/hakonesoba/hakonesoba-honjin/list.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-odakyu-shimokitazawa",
+    "shop_name": "箱根そば 下北沢店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都世田谷区北沢2-24-2 シモキタエキウエ1F（改札外）",
+    "lat": 35.661528,
+    "lng": 139.667361,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.odakyu-restaurant.jp/shop/hakonesoba/hakonesoba/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-odakyu-noborito",
+    "shop_name": "箱根そば 登戸店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県川崎市多摩区登戸2417 小田急線登戸駅 改札内",
+    "lat": 35.620833,
+    "lng": 139.57,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.odakyu-restaurant.jp/shop/hakonesoba/hakonesoba/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-odakyu-sagamiono",
+    "shop_name": "箱根そば 相模大野店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県相模原市南区相模大野3-8-1 相模大野駅 下りホーム（改札内）",
+    "lat": 35.531944,
+    "lng": 139.437778,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.odakyu-restaurant.jp/shop/hakonesoba/hakonesoba/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-odakyu-odawara",
+    "shop_name": "箱根そば 小田原店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県小田原市城山1-1-1 小田急線小田原駅 改札横（改札外）",
+    "lat": 35.256389,
+    "lng": 139.155417,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.odakyu-restaurant.jp/shop/shoplist.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tokyu-futakotamagawa",
+    "shop_name": "しぶそば 二子玉川店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都世田谷区玉川2-22-13 東急二子玉川駅 改札内",
+    "lat": 35.611667,
+    "lng": 139.626667,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.shibusoba.com/%E5%BA%97%E8%88%97%E4%B8%80%E8%A6%A7%E6%96%B0",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tokyu-musashikosugi",
+    "shop_name": "しぶそば 武蔵小杉店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県川崎市中原区小杉町3-472 東急武蔵小杉駅 改札内",
+    "lat": 35.575694,
+    "lng": 139.659722,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.shibusoba.com/%E5%BA%97%E8%88%97%E4%B8%80%E8%A6%A7%E6%96%B0",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tokyu-ikegami",
+    "shop_name": "しぶそば 池上店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都大田区池上6-3-10 エトモ池上2階（東急池上線池上駅直結・改札外）",
+    "lat": 35.572083,
+    "lng": 139.702861,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.shibusoba.com/%E5%BA%97%E8%88%97%E4%B8%80%E8%A6%A7%E6%96%B0",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tokyu-nagatsuta",
+    "shop_name": "しぶそば 長津田店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "神奈川県横浜市緑区長津田4-1-1 東急長津田駅 構内",
+    "lat": 35.531667,
+    "lng": 139.495278,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.shibusoba.com/%E5%BA%97%E8%88%97%E4%B8%80%E8%A6%A7%E6%96%B0",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tokyu-kamata-closed",
+    "shop_name": "しぶそば 蒲田店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都大田区西蒲田7-69-1 東急蒲田駅 改札内",
+    "lat": 35.561806,
+    "lng": 139.714667,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2025-09-30",
+    "source_url": "https://www.tokyu-gf.com/post/%E3%81%97%E3%81%B6%E3%81%9D%E3%81%B0%E8%92%B2%E7%94%B0%E5%BA%97%E5%96%B6%E6%A5%AD%E7%B5%82%E4%BA%86%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-keio-takahatafudo",
+    "shop_name": "高幡そば 高幡不動店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都日野市高幡128-5 京王線高幡不動駅 改札内",
+    "lat": 35.661389,
+    "lng": 139.415222,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.res-keio.co.jp/sobadokoro/takahata/index.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-seibu-sayama-tokorozawa",
+    "shop_name": "狭山そば 所沢店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "埼玉県所沢市くすのき台1-14-5 西武新宿線所沢駅 下り1番線ホーム（改札内）",
+    "lat": 35.786667,
+    "lng": 139.473333,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.wesco-k2.jp/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-seibu-sayama-kiyose-old-closed",
+    "shop_name": "狭山そば 清瀬店（旧店舗）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "東京都清瀬市元町1-2-4 西武池袋線清瀬駅 構内（移転前）",
+    "lat": 35.772111,
+    "lng": 139.519917,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2023-09-11",
+    "source_url": "https://www.wesco-k2.jp/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-chichibu-ohanabatake",
+    "shop_name": "秩父そば 御花畑駅そば店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "埼玉県秩父市東町21-3 秩父鉄道御花畑駅 改札外すぐ",
+    "lat": 35.992414,
+    "lng": 139.083614,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.bs4.jp/tachiguisoba_bs4/articles/g17o99e4qvma66yg.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-watetsu-seiryu",
+    "shop_name": "列車のレストラン清流",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "駅弁",
+      "和食"
+    ],
+    "address": "群馬県みどり市東町神戸891番地 わたらせ渓谷鐵道神戸駅 構内（無人駅・改札自由）",
+    "lat": 36.5375,
+    "lng": 139.356389,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.watetsu.com/sightseeing/seiryu.php",
+    "rating": null,
+    "is_featured": true
   }
 ]

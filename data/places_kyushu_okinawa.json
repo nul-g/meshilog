@@ -283,5 +283,445 @@
     "source_url": "https://retty.me/area/PRE40/ARE124/SUB12404/100001332638/",
     "rating": null,
     "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-fukuoka-hakata-hakataguchi",
+    "shop_name": "駅弁当 博多口店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "福岡県福岡市博多区博多駅中央街1-1",
+    "lat": 33.590188,
+    "lng": 130.420685,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tnc.co.jp/store/shop/archives/17447",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-fukuoka-hakata-chikushiguchi",
+    "shop_name": "駅弁当 筑紫口店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "福岡県福岡市博多区博多駅中央街1-1",
+    "lat": 33.589336,
+    "lng": 130.42121,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tnc.co.jp/store/shop/archives/17447",
+    "rating": 3.7,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-fukuoka-tochikuken-orio-honten",
+    "shop_name": "東筑軒 折尾本店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "福岡県北九州市八幡西区堀川町4-1",
+    "lat": 33.863009,
+    "lng": 130.711684,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tnc.co.jp/store/shop/archives/43646",
+    "rating": 4.1,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-fukuoka-tochikuken-orio-udon",
+    "shop_name": "東筑軒 折尾駅うどん店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "うどん"
+    ],
+    "address": "福岡県北九州市八幡西区折尾1-12-1",
+    "lat": 33.864258,
+    "lng": 130.712246,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.crossroadfukuoka.jp/spot/11604",
+    "rating": 4.1,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-saga-chuohken-tosu",
+    "shop_name": "中央軒 鳥栖駅店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "佐賀県鳥栖市京町729",
+    "lat": 33.373804,
+    "lng": 130.519772,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://chuohken.com/company/",
+    "rating": 4.1,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-saga-kairodo-takeo",
+    "shop_name": "武雄温泉駅カフェ カイロ堂",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "カフェ"
+    ],
+    "address": "佐賀県武雄市武雄町富岡294",
+    "lat": 33.196203,
+    "lng": 130.02271,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.takeo-kk.net/gourmet/001639.php",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-kumamoto-yamaguchi-hitoyoshi",
+    "shop_name": "人吉駅弁やまぐち",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "熊本県人吉市中青井町300",
+    "lat": 32.215886,
+    "lng": 130.754001,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://hitoyoshi-cci.or.jp/eat/hitoyoshiekiben/",
+    "rating": 4.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-miyazaki-ekibento-amu",
+    "shop_name": "宮崎駅弁当（アミュプラザみやざき ひむか きらめき市場）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "宮崎県宮崎市錦町1-8",
+    "lat": 31.915796,
+    "lng": 131.431885,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/miyazaki-shokudo/morning/miyazakiekibentou.html",
+    "rating": 4.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-miyazaki-ekibento-factory",
+    "shop_name": "名物椎茸めし 宮崎駅弁当株式会社 工場直売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "宮崎県宮崎市広島2-8-8",
+    "lat": 31.913531,
+    "lng": 131.428871,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://rurubu.jp/andmore/spot/80041263",
+    "rating": 4.1,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-kagoshima-shoeiken-izumi",
+    "shop_name": "株式会社松栄軒 本社",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "鹿児島県出水市上鯖渕532-5",
+    "lat": 32.092482,
+    "lng": 130.357301,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shoeiken.com/",
+    "rating": 3.6,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-kagoshima-meihingura-chuo",
+    "shop_name": "鹿児島銘品蔵（鹿児島中央駅）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "鹿児島県鹿児島市中央町1-1",
+    "lat": 31.584751,
+    "lng": 130.542771,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=20008-218",
+    "rating": 4.3,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-kyushu_okinawa-arita-terrace",
+    "shop_name": "有田テラス（有田銘品館）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "カレー"
+    ],
+    "address": "佐賀県西松浦郡有田町本町丙（JR有田駅構内・有田銘品館）",
+    "lat": 33.183744,
+    "lng": 129.881925,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://aritayakicurry.com/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-kyushu_okinawa-juraku",
+    "shop_name": "株式会社樹楽",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "鹿児島県姶良市加治木町木田2344-4（本社・工場）／主要販売駅：JR鹿児島中央駅（中央町1-1）",
+    "lat": 31.583659,
+    "lng": 130.541768,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2025-03-31",
+    "source_url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=2340001007140",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kyushu-kokura-purattopit-78",
+    "shop_name": "ぷらっとぴっと 7・8番ホーム",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば",
+      "駅弁"
+    ],
+    "address": "福岡県北九州市小倉北区浅野1-1-1 JR小倉駅 在来線7・8番ホーム",
+    "lat": 33.886904,
+    "lng": 130.882523,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://kitakyushuekibento.com/access",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kyushu-kokura-purattopit-12",
+    "shop_name": "ぷらっとぴっと 1・2番ホーム",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば",
+      "駅弁"
+    ],
+    "address": "福岡県北九州市小倉北区浅野1-1-1 JR小倉駅 在来線1・2番ホーム",
+    "lat": 33.886904,
+    "lng": 130.882523,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://kitakyushuekibento.com/access",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kyushu-kokura-genkaiudon",
+    "shop_name": "玄海うどん店",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "address": "福岡県北九州市小倉北区浅野1-1-1 JR小倉駅構内",
+    "lat": 33.886904,
+    "lng": 130.882523,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jrfs.co.jp/store?project=%E3%81%86%E3%81%A9%E3%82%93%E3%83%BB%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kyushu-kokura-purattoramen",
+    "shop_name": "ぷらっとラーメン 小倉駅店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "福岡県北九州市小倉北区浅野1-1-1 JR小倉駅 在来線5・6番ホーム",
+    "lat": 33.886904,
+    "lng": 130.882523,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2021-12-31",
+    "source_url": "https://www.jrfs.co.jp/news/123",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kyushu-hakata-maruuma-no1",
+    "shop_name": "まるうまラーメン ぷらっと博多No.1",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "福岡県福岡市博多区博多駅中央街1-1 JR博多駅 在来線1・2番のりば",
+    "lat": 33.589806,
+    "lng": 130.420652,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jrfs.co.jp/store?project=%E3%81%86%E3%81%A9%E3%82%93%E3%83%BB%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kyushu-hakata-maruuma-no3",
+    "shop_name": "まるうまラーメン ぷらっと博多No.3",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "福岡県福岡市博多区博多駅中央街1-1 JR博多駅 在来線5・6番のりば",
+    "lat": 33.589806,
+    "lng": 130.420652,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jrfs.co.jp/news/215",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kyushu-hakata-homeudon",
+    "shop_name": "博多ホームうどん店",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "address": "福岡県福岡市博多区博多駅中央街1-1 JR博多駅 在来線3・4番のりば",
+    "lat": 33.589806,
+    "lng": 130.420652,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jrfs.co.jp/store?project=%E3%81%86%E3%81%A9%E3%82%93%E3%83%BB%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kyushu-kumamoto-maruuma",
+    "shop_name": "まるうまうどん 熊本店",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "address": "熊本県熊本市西区春日3-15-40 JR熊本駅 新幹線構内（改札内）",
+    "lat": 32.790202,
+    "lng": 130.688728,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jrfs.co.jp/store?project=%E3%81%86%E3%81%A9%E3%82%93%E3%83%BB%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kyushu-kagoshimachuo-patio",
+    "shop_name": "パティオ 鹿児島店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば",
+      "駅弁"
+    ],
+    "address": "鹿児島県鹿児島市中央町1-1 さつまち鹿児島中央駅 2F 改札内コンコース",
+    "lat": 31.583803,
+    "lng": 130.541714,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jrkagoshimacity.com/floor/detail/?cd=000445",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-nishitetsu-fukuoka-yariudon",
+    "shop_name": "博多やりうどん 福岡店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば"
+    ],
+    "address": "福岡県福岡市中央区天神2丁目11-2-2 西鉄福岡（天神）駅構内2F（改札外すぐ）",
+    "lat": 33.588778,
+    "lng": 130.399889,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://nishitetsu-store.jp/hakata-yariudon/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-nishitetsu-kurume-yariudon",
+    "shop_name": "やりうどん 久留米店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば",
+      "その他"
+    ],
+    "address": "福岡県久留米市東町316-2 西鉄久留米駅バスセンター1F（改札外）",
+    "lat": 33.312369,
+    "lng": 130.521092,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://prtimes.com/main/html/rd/p/000000012.000100213.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-omuta-ekiudon",
+    "shop_name": "大牟田駅うどん店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば"
+    ],
+    "address": "福岡県大牟田市不知火町1-24 JR/西鉄大牟田駅隣接・JR大牟田駅構内（改札外）",
+    "lat": 33.029678,
+    "lng": 130.444108,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://syupo.com/archives/29455",
+    "rating": null,
+    "is_featured": false
   }
 ]

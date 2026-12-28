@@ -338,7 +338,7 @@
         GOOGLE_MAPS_API_KEY: 'YOUR_GOOGLE_MAPS_API_KEY'
       };
 
-      const POST_CATEGORIES = ['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ', '喫茶', 'スイーツ', 'パン', '和食', '定食', '焼肉', '鉄板', '寿司', '海鮮', 'うなぎ', 'カレー', 'エスニック', '中華', '洋食', 'イタリアン', 'ファストフード', 'その他'];
+      const POST_CATEGORIES = ['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ', '喫茶', 'スイーツ', 'パン', '和食', '定食', '焼肉', '鉄板', '寿司', '海鮮', 'うなぎ', 'カレー', 'エスニック', '中華', '洋食', 'イタリアン', 'ファストフード', '駅弁', 'その他'];
       const CATEGORIES = ['すべて', ...POST_CATEGORIES];
 
       const AREA_FILTERS = [
@@ -459,6 +459,7 @@
         '洋食': '#0D9488',
         'イタリアン': '#0F766E',
         'ファストフード': '#0284C7',
+        '駅弁': '#A21CAF',
         'その他': '#6B7280'
       };
 
@@ -572,6 +573,7 @@
           case '洋食': return 'bg-teal-100 text-teal-800 border-teal-200';
           case 'イタリアン': return 'bg-teal-200/70 text-teal-900 border-teal-300';
           case 'ファストフード': return 'bg-sky-100 text-sky-800 border-sky-200';
+          case '駅弁': return 'bg-fuchsia-100 text-fuchsia-900 border-fuchsia-300';
           default: return 'bg-stone-100 text-stone-700 border-stone-200';
         }
       }
@@ -1544,6 +1546,12 @@
         const shop = String(t.shop || '').toLowerCase();
         const hasAny = (arr) => arr.some(k => name.includes(k));
 
+        // 0) 駅弁（改札内・駅構内売り場・shop=bento 等を最優先回収）
+        if (hasAny(['駅弁', '駅弁当', '旅弁当', 'ekiben', '駅弁屋', '弁菜亭', 'あなごめし うえの', '峠の釜めし', 'いかめし阿部商店', 'かにめし本舗かなや', '氏家待合所', '崎陽軒本店ショップ', '東筑軒 折尾本店'])
+          || (shop === 'bento' && /駅|新幹線|ホーム|改札/.test(nameRaw))) {
+          return '駅弁';
+        }
+
         // 0) 飲食店以外の小売・製造専用チェック（念のため）
         if (!amenity && ['seafood', 'butcher', 'supermarket', 'convenience', 'greengrocer'].includes(shop)) return 'その他';
 
@@ -1882,7 +1890,7 @@
         } else {
           return;
         }
-        const query = `[out:json][timeout:18];(node["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e});way["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e}););out center tags 300;`;
+        const query = `[out:json][timeout:18];(node["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e});way["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe|ice_cream"](${s},${w},${n},${e});node["shop"="bento"](${s},${w},${n},${e});node["name"~"駅弁"](${s},${w},${n},${e}););out center tags 300;`;
         const endpoints = [
           'https://overpass-api.de/api/interpreter',
           'https://lz4.overpass-api.de/api/interpreter',
@@ -2296,16 +2304,18 @@
         });
         [...matchedCatHits, ...nameOnlyHits].forEach(pushUnique);
 
-        // 2) 店舗が見つからない場合は住所・駅名検索へフォールバック（峠等の地形名は明示検索以外除外）
-        if (results.length === 0) {
+        // 2) 住所・駅名検索へのフォールバック
+        //    カテゴリー選択中（全選択含む）は、駅・住所らしい入力でない限り地名・地形名を出さない
+        const isPlaceLikeQuery = /(駅|空港|港|IC|インター|公園|都|道|府|県|市|区|町|村|丁目|番地|\d+-\d+)/.test(query);
+        if (results.length === 0 && (selectedCats.length === 0 || isPlaceLikeQuery)) {
           try {
             const res = await fetch(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(query)}`);
             if (res.ok) {
               const data = await res.json();
-              const allowTopo = /[峠岳峰山川湖海谷沼池]/.test(query);
+              const allowTopo = /[峠岳峰山沢川湖海谷沼池滝渓森林原]/.test(query);
               (data || []).filter(item => {
-                const title = String((item.properties && item.properties.title) || '');
-                return allowTopo || !/[峠岳峰]$/.test(title.trim());
+                const title = String((item.properties && item.properties.title) || '').trim();
+                return allowTopo || !/[峠岳峰山沢川湖海谷沼池滝渓森林原]$/.test(title);
               }).slice(0, 5).forEach((item, idx) => {
                 const coords = item.geometry && item.geometry.coordinates;
                 if (coords && coords.length === 2) {
@@ -2324,7 +2334,7 @@
         if (results.length === 0) {
           state.grayCandidates = [];
           render();
-          showToast('該当する店舗・場所が見つかりませんでした');
+          showToast(selectedCats.length > 0 && !isPlaceLikeQuery ? '選択エリア・カテゴリーに該当する店舗が見つかりませんでした' : '該当する店舗・場所が見つかりませんでした');
           return;
         }
         state.grayCandidates = results.slice(0, 12);
