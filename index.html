@@ -2607,21 +2607,28 @@
           });
         }
 
+        const matchedMasterForEdit = isEdit ? findLocalVerifyCandidates(post.shopName, post.lat, post.lng)[0] : null;
+        const editClosedStatus = (matchedMasterForEdit && matchedMasterForEdit.score >= 0.8) ? (matchedMasterForEdit.status === 'closed') : null;
+        const editClosedAt = (matchedMasterForEdit && matchedMasterForEdit.score >= 0.8) ? (matchedMasterForEdit.closedAt || '') : '';
         let formState = isEdit ? {
           shopName: post.shopName, category: post.category, rating: post.rating,
           comment: post.comment,
           visitDate: post.visitDate, address: post.address || '', lat: post.lat, lng: post.lng,
+          isClosed: editClosedStatus, closedAt: editClosedAt,
           sharedGroupIds: [...(post.sharedGroupIds || [])]
         } : {
-          shopName: gray ? gray.name : '', category: 'ラーメン', rating: 5,
+          shopName: gray ? gray.name : '', category: (gray && gray.category && POST_CATEGORIES.includes(gray.category)) ? gray.category : 'ラーメン', rating: 5,
           comment: '',
           visitDate: new Date().toISOString().slice(0, 10),
           address: gray ? gray.address : '', lat: gray ? gray.lat : 33.5898, lng: gray ? gray.lng : 130.4080,
+          isClosed: (gray && gray.isClosed !== undefined && gray.isClosed !== null) ? Boolean(gray.isClosed) : null,
+          closedAt: (gray && gray.closedAt) ? gray.closedAt : '',
           sharedGroupIds: []
         };
         let verifyCandidates = [];
         let verifyAppliedFromCandidate = false;
         let verifyLoading = false;
+        let verifySearchedEmpty = false;
 
         let activeModalTab = 'details'; // 'details' | 'images'
         const discardSelectedImages = () => {
@@ -2658,16 +2665,25 @@
                 <div>
                   <div class="flex items-center justify-between gap-2 mb-1">
                     <label class="block text-xs font-semibold text-stone-700">店名 *</label>
-                    <span id="m-cat-color-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full" style="${getCategoryPillStyle(formState.category, true)}">${escapeHtml(formState.category)}</span>
+                    <div class="flex items-center gap-1.5">
+                      ${formState.isClosed !== null && formState.isClosed !== undefined ? (
+                        formState.isClosed
+                          ? `<span id="m-status-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800 border border-rose-200">${escapeHtml(formatClosedBadgeLabel(formState.closedAt))}</span>`
+                          : `<span id="m-status-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">営業中</span>`
+                      ) : ''}
+                      <span id="m-cat-color-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full" style="${getCategoryPillStyle(formState.category, true)}">${escapeHtml(formState.category)}</span>
+                    </div>
                   </div>
                   <div class="flex gap-1.5 items-center">
                     <input id="m-shop" type="text" required value="${escapeHtml(formState.shopName)}" class="flex-1 min-w-0 border-2 rounded-xl px-3 py-2 text-sm font-bold" style="${getShopNameBgStyle(formState.category, false)};border-color:${getCategoryDotColor(formState.category)};" />
-                    <button type="button" id="btn-verify-shop" class="shrink-0 px-2.5 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-800 text-[11px] font-bold hover:bg-amber-100 whitespace-nowrap" title="正式な店名・住所・閉店状況を照合">
-                      ${verifyLoading ? '照合中…' : '🔎 裏取り'}
+                    <button type="button" id="btn-verify-shop" class="shrink-0 px-2.5 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-800 text-[11px] font-bold hover:bg-amber-100 whitespace-nowrap" title="正式な店名・住所・営業状況を候補から確認します">
+                      ${verifyLoading ? '検索中…' : '🔎 正式名を確認'}
                     </button>
                   </div>
+                  <p class="mt-1 text-[10px] text-stone-500">※押すと登録済みデータや地図から店名・住所・営業中／閉業の候補を探します（勝手に書き換えることはありません）。</p>
+                  ${verifySearchedEmpty ? `<p class="mt-1.5 text-[10px] text-stone-600 bg-stone-50 border border-stone-200 rounded-lg px-2.5 py-1.5">一致する候補は見つかりませんでした。そのまま手入力で保存できます。</p>` : ''}
                   <div id="m-verify-box" class="${verifyCandidates.length > 0 ? 'mt-2 space-y-1.5 p-2.5 rounded-xl border border-amber-200 bg-amber-50/70' : 'hidden'}">
-                    <p class="text-[10px] font-bold text-amber-900">正式情報の候補（タップで反映）</p>
+                    <p class="text-[10px] font-bold text-amber-900">見つかった候補（タップすると店名・住所・営業状況を反映）</p>
                     ${verifyCandidates.map((c, idx) => `
                       <button type="button" data-verify-idx="${idx}" class="btn-pick-verify w-full text-left p-2 rounded-lg bg-white border border-amber-200 hover:border-amber-400 transition">
                         <div class="flex items-center justify-between gap-1.5">
@@ -2678,6 +2694,7 @@
                       </button>
                     `).join('')}
                   </div>
+                  ${formState.isClosed === true ? `<p class="mt-1.5 text-[11px] font-bold text-rose-700 bg-rose-50 border border-rose-200 rounded-lg px-2.5 py-1">営業状況：${escapeHtml(formatClosedBadgeLabel(formState.closedAt))}</p>` : ''}
                   <a href="${buildGoogleMapsUrl(formState.lat, formState.lng)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 mt-1.5 text-[11px] font-semibold text-emerald-700 hover:underline">
                     <span>Googleマップでこの場所を確認する</span>
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
@@ -2801,10 +2818,11 @@
               sync();
               const q = formState.shopName.trim();
               if (q.length < 2) {
-                showToast('2文字以上の店名を入力してから「裏取り」を押してください');
+                showToast('2文字以上の店名を入力してから「正式名を確認」を押してください');
                 return;
               }
               verifyLoading = true;
+              verifySearchedEmpty = false;
               renderModalForm();
               const localHits = findLocalVerifyCandidates(q, formState.lat, formState.lng);
               let combined = [...localHits];
@@ -2814,9 +2832,7 @@
               }
               verifyLoading = false;
               verifyCandidates = combined;
-              if (combined.length === 0) {
-                showToast('一致する正式情報候補が見つかりませんでした（登録後に週次裏取りも実行されます）');
-              }
+              verifySearchedEmpty = (combined.length === 0);
               renderModalForm();
             });
           }
@@ -2834,6 +2850,8 @@
               if (picked.category && POST_CATEGORIES.includes(picked.category)) {
                 formState.category = picked.category;
               }
+              formState.isClosed = (picked.status === 'closed');
+              formState.closedAt = picked.closedAt || '';
               verifyAppliedFromCandidate = true;
               verifyCandidates = [];
               showToast(`「${picked.shopName}」の正式情報を反映しました`);
@@ -3164,7 +3182,7 @@
                 return `
                   <div class="rounded-xl border border-amber-300 bg-amber-50/90 p-2.5 space-y-1.5">
                     <div class="flex items-center justify-between gap-2">
-                      <span class="text-[11px] font-bold text-amber-900">🔎 裏取りで修正候補が見つかりました</span>
+                      <span class="text-[11px] font-bold text-amber-900">🔎 正式な店名・場所の候補が見つかりました</span>
                       ${sg.source_url ? `<a href="${escapeHtml(sg.source_url)}" target="_blank" rel="noopener noreferrer" class="text-[10px] font-semibold text-amber-700 underline shrink-0">出典</a>` : ''}
                     </div>
                     <p class="text-[10px] text-amber-900/90 leading-relaxed">${diffLines.join('<br/>') || '座標・詳細情報の更新候補'}</p>
