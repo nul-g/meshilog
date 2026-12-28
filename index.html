@@ -584,8 +584,8 @@
         return html + '</span>';
       }
 
-      // 画像をブラウザ側でリサイズ圧縮（無料ストレージ節約のため長辺1000px JPEGへ）
-      function compressImageToBlob(file, maxSize = 1000, quality = 0.8) {
+      // 画像をブラウザ側でリサイズ圧縮（無料ストレージ節約のため長辺1280px JPEGへ）
+      function compressImageToBlob(file, maxSize = 1280, quality = 0.8) {
         return new Promise((resolve, reject) => {
           const reader = new FileReader();
           reader.onload = (e) => {
@@ -3074,7 +3074,7 @@
             } catch (_) {}
           }
           const localImgPath = localImgPaths.join(' / ');
-          imagesMeta.push({ post: p, localImgPath });
+          imagesMeta.push({ post: p, localImgPath, localImgPaths });
         }
 
         const kmlPlacemarks = imagesMeta.map(({ post: p, localImgPath }) => {
@@ -3150,6 +3150,8 @@ ${kmlPlacemarks}
         };
 
         const backupJson = {
+          app: 'meshilog',
+          schema_version: 2,
           exported_at: new Date().toISOString(),
           user: {
             id: state.currentUser.id,
@@ -3157,7 +3159,7 @@ ${kmlPlacemarks}
             app_nickname: state.currentUser.app_nickname
           },
           count: imagesMeta.length,
-          reviews: imagesMeta.map(({ post: p, localImgPath }) => ({
+          reviews: imagesMeta.map(({ post: p, localImgPath, localImgPaths }) => ({
             id: p.id,
             shop_name: p.shopName,
             category: p.category,
@@ -3168,6 +3170,7 @@ ${kmlPlacemarks}
             comment: p.comment || '',
             visit_date: p.visitDate || '',
             image_file: localImgPath,
+            image_files: localImgPaths || [],
             original_image_path: p.imagePath || ''
           }))
         };
@@ -3186,7 +3189,8 @@ ${kmlPlacemarks}
           '3. meshilog_data.geojson',
           '   QGIS や他の Web 地図アプリで読み込める標準データです。',
           '4. meshilog_backup.json',
-          '   将来の復元・データ移行用の完全控えです。',
+          '   新LINEアカウントへの復元・インポート用データです。',
+          '   「設定・バックアップ → バックアップから復元」にこのZIPまたはJSONを選ぶと戻せます。',
           '5. images/',
           '   投稿した写真データ本体（001_店名.jpg 等）です。'
         ].join('\n');
@@ -3203,7 +3207,134 @@ ${kmlPlacemarks}
         if (onProgress) onProgress('ZIPファイルを作成中…');
         const bundleBlob = await bundleZip.generateAsync({ type: 'blob' });
 
-        return { dateStr, kmzBlob, bundleBlob, imageCount: imageBlobs.length };
+        return { dateStr, kmzBlob, bundleBlob, backupJson, imageCount: imageBlobs.length };
+      }
+
+      const LEGACY_CATEGORY_MAP = {
+        'カフェ・喫茶': 'カフェ',
+        'スイーツ・パン': 'スイーツ',
+        '和食・定食': '定食',
+        '焼肉・鉄板': '焼肉',
+        '寿司・海鮮': '海鮮',
+        'カレー・エスニック': 'カレー',
+        '洋食・イタリアン': '洋食'
+      };
+
+      function normalizeImportCategory(raw) {
+        const mapped = LEGACY_CATEGORY_MAP[raw] || raw;
+        return POST_CATEGORIES.includes(mapped) ? mapped : 'その他';
+      }
+
+      function buildReviewDedupKey(shopName, visitDate, lat, lng) {
+        return `${normalizeSearchKey(shopName || '')}_${String(visitDate || '').slice(0, 10)}_${Number(lat || 0).toFixed(4)}_${Number(lng || 0).toFixed(4)}`;
+      }
+
+      async function importBackupFile(file, onProgress) {
+        if (!file || !state.currentUser || !sb) {
+          throw new Error('ログイン状態を確認してから復元してください。');
+        }
+        let backupObj = null;
+        let zipObj = null;
+        const lowerName = String(file.name || '').toLowerCase();
+
+        if (lowerName.endsWith('.zip')) {
+          if (typeof JSZip === 'undefined') {
+            throw new Error('解凍ライブラリの読み込みに失敗しました。再読み込みしてください。');
+          }
+          if (onProgress) onProgress('ZIPファイルを読み込み中…');
+          zipObj = await JSZip.loadAsync(file);
+          const jsonEntry = zipObj.file('meshilog_backup.json')
+            || Object.values(zipObj.files).find(f => !f.dir && f.name.endsWith('meshilog_backup.json'));
+          if (!jsonEntry) {
+            throw new Error('ZIP内に meshilog_backup.json が見つかりません。');
+          }
+          backupObj = JSON.parse(await jsonEntry.async('text'));
+        } else {
+          if (onProgress) onProgress('JSONファイルを読み込み中…');
+          backupObj = JSON.parse(await file.text());
+        }
+
+        const reviews = Array.isArray(backupObj && backupObj.reviews) ? backupObj.reviews : [];
+        if (reviews.length === 0) {
+          throw new Error('復元できる店舗記録が含まれていません。');
+        }
+
+        const existingKeys = new Set(
+          state.posts
+            .filter(p => p.authorId === state.currentUser.id)
+            .map(p => buildReviewDedupKey(p.shopName, p.visitDate, p.lat, p.lng))
+        );
+
+        let restored = 0;
+        let skipped = 0;
+        let restoredPhotos = 0;
+
+        for (let i = 0; i < reviews.length; i++) {
+          const r = reviews[i] || {};
+          const shopName = String(r.shop_name || '').trim();
+          const lat = Number(r.lat);
+          const lng = Number(r.lng);
+          if (!shopName || !Number.isFinite(lat) || !Number.isFinite(lng)) {
+            skipped++;
+            continue;
+          }
+          const visitDate = String(r.visit_date || '').slice(0, 10) || getTodayJstYmd();
+          const dedupKey = buildReviewDedupKey(shopName, visitDate, lat, lng);
+          if (existingKeys.has(dedupKey)) {
+            skipped++;
+            continue;
+          }
+          if (onProgress) onProgress(`復元中… (${i + 1}/${reviews.length} 件目)`);
+
+          const uploadedPaths = [];
+          if (zipObj) {
+            const imgList = Array.isArray(r.image_files) && r.image_files.length > 0
+              ? r.image_files
+              : String(r.image_file || '').split(' / ').map(s => s.trim()).filter(Boolean);
+            for (let j = 0; j < Math.min(3, imgList.length); j++) {
+              const targetPath = imgList[j];
+              const entry = zipObj.file(targetPath)
+                || Object.values(zipObj.files).find(f => !f.dir && f.name.endsWith(targetPath));
+              if (!entry) continue;
+              try {
+                const rawBlob = await entry.async('blob');
+                const isPng = targetPath.toLowerCase().endsWith('.png');
+                const mime = isPng ? 'image/png' : 'image/jpeg';
+                const ext = isPng ? 'png' : 'jpg';
+                const fileName = `${state.currentUser.id}/restore_${Date.now()}_${i + 1}_${j + 1}.${ext}`;
+                const { error: upErr } = await sb.storage.from(APP_CONFIG.STORAGE_BUCKET).upload(fileName, rawBlob, { contentType: mime });
+                if (!upErr) {
+                  uploadedPaths.push(fileName);
+                  restoredPhotos++;
+                }
+              } catch (_) {}
+            }
+          }
+
+          const ratingNum = Math.min(5, Math.max(1, Math.round(Number(r.rating) || 3)));
+          const payload = {
+            author_id: state.currentUser.id,
+            shop_name: shopName,
+            category: normalizeImportCategory(r.category),
+            address: r.address || null,
+            lat,
+            lng,
+            rating: ratingNum,
+            comment: r.comment || null,
+            image_path: serializeImagePaths(uploadedPaths) || null,
+            visit_date: visitDate
+          };
+          const { error: insErr } = await sb.from('spot_reviews').insert(payload);
+          if (!insErr) {
+            existingKeys.add(dedupKey);
+            restored++;
+          } else {
+            skipped++;
+          }
+        }
+
+        await loadInitialData();
+        return { restored, skipped, restoredPhotos };
       }
 
       function openAccountModal() {
@@ -3239,10 +3370,25 @@ ${kmlPlacemarks}
               <button type="button" id="btn-export-zip" ${myPosts.length === 0 ? 'disabled' : ''} class="w-full py-2.5 rounded-xl bg-amber-600 text-white text-xs font-bold disabled:opacity-40">
                 完全バックアップZIPを保存（写真＋地図一式）
               </button>
+              <button type="button" id="btn-export-json" ${myPosts.length === 0 ? 'disabled' : ''} class="w-full py-2 rounded-xl bg-white border border-stone-300 text-stone-700 text-xs font-semibold disabled:opacity-40">
+                復元用JSONのみ保存（文字・位置情報）
+              </button>
               <button type="button" id="btn-export-kmz" ${myPosts.length === 0 ? 'disabled' : ''} class="w-full py-2 rounded-xl bg-white border border-stone-300 text-stone-700 text-xs font-semibold disabled:opacity-40">
                 KMZのみ保存（Google Earth用）
               </button>
               <p id="export-status" class="text-[11px] text-amber-700 hidden"></p>
+            </section>
+
+            <section class="space-y-2.5 pt-3 border-t border-stone-200">
+              <h4 class="text-xs font-bold text-stone-800">バックアップから復元（再作成アカウント移行）</h4>
+              <p class="text-[11px] text-stone-600 leading-relaxed">
+                保存済みの <strong>meshilog_backup_*.zip</strong>（写真ごと復元）または <strong>meshilog_backup.json</strong>（文字・位置情報のみ復元）を読み込み、今の LINE アカウントへ引き継ぎます。同じ店・同じ訪問日の記録は自動で重複スキップします。
+              </p>
+              <input id="input-import-backup" type="file" accept=".zip,.json,application/zip,application/json" class="hidden" />
+              <button type="button" id="btn-import-backup" class="w-full py-2.5 rounded-xl bg-blue-600 text-white text-xs font-bold hover:bg-blue-700">
+                バックアップから復元する（ZIP / JSON）
+              </button>
+              <p id="import-status" class="text-[11px] text-blue-700 hidden"></p>
             </section>
 
             <section class="space-y-2.5 pt-3 border-t border-red-200">
@@ -3295,6 +3441,64 @@ ${kmlPlacemarks}
           } catch (err) {
             setExportStatus('書き出しエラー: ' + (err.message || String(err)));
             showToast('書き出しに失敗しました');
+          }
+        });
+
+        document.getElementById('btn-export-json').addEventListener('click', () => {
+          const dateStr = new Date().toISOString().slice(0, 10);
+          const jsonData = {
+            app: 'meshilog',
+            schema_version: 2,
+            exported_at: new Date().toISOString(),
+            user: {
+              id: state.currentUser.id,
+              line_display_name: state.currentUser.line_display_name,
+              app_nickname: state.currentUser.app_nickname
+            },
+            count: myPosts.length,
+            reviews: myPosts.map(p => ({
+              id: p.id,
+              shop_name: p.shopName,
+              category: p.category,
+              address: p.address || '',
+              lat: p.lat,
+              lng: p.lng,
+              rating: p.rating,
+              comment: p.comment || '',
+              visit_date: p.visitDate || '',
+              image_file: '',
+              image_files: [],
+              original_image_path: p.imagePath || ''
+            }))
+          };
+          const blob = new Blob([JSON.stringify(jsonData, null, 2)], { type: 'application/json' });
+          downloadBlob(blob, `meshilog_backup_${dateStr}.json`);
+          showToast('復元用JSONを書き出しました');
+        });
+
+        const importInput = document.getElementById('input-import-backup');
+        const importStatusEl = document.getElementById('import-status');
+        const setImportStatus = (msg) => {
+          if (!importStatusEl) return;
+          importStatusEl.textContent = msg;
+          importStatusEl.classList.remove('hidden');
+        };
+        document.getElementById('btn-import-backup').addEventListener('click', () => {
+          if (importInput) { importInput.value = ''; importInput.click(); }
+        });
+        importInput.addEventListener('change', async (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          try {
+            setImportStatus('復元を準備中…');
+            const res = await importBackupFile(file, setImportStatus);
+            const summary = `復元完了：${res.restored}件（写真${res.restoredPhotos}枚） / スキップ${res.skipped}件`;
+            setImportStatus(summary);
+            showToast(summary);
+            render();
+          } catch (err) {
+            setImportStatus('復元失敗: ' + (err && err.message ? err.message : '読み込みエラー'));
+            showToast('バックアップ復元に失敗しました');
           }
         });
 
