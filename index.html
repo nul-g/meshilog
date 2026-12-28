@@ -338,7 +338,7 @@
         GOOGLE_MAPS_API_KEY: 'YOUR_GOOGLE_MAPS_API_KEY'
       };
 
-      const POST_CATEGORIES = ['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'うなぎ', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他'];
+      const POST_CATEGORIES = ['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ', '喫茶', 'スイーツ', 'パン', '和食', '定食', '焼肉', '鉄板', '寿司', '海鮮', 'うなぎ', 'カレー', 'エスニック', '中華', '洋食', 'イタリアン', 'ファストフード', 'その他'];
       const CATEGORIES = ['すべて', ...POST_CATEGORIES];
 
       const AREA_FILTERS = [
@@ -399,9 +399,10 @@
         myLogsViewMode: 'map', // 'map' (自分の記録地図・デフォルト) | 'list' (一覧)
         mapSearchQuery: '',
         mapViewMode: 'my_saved', // 'my_saved' | 'search'
-        mapCategoryFilters: [...POST_CATEGORIES],
+        mapCategoryFilters: [], // 初期段階はカテゴリー選択なし（絞り込みなし＝全表示）
         mapAreaFilter: 'all',
         userGeo: null,
+        hasTriedAutoGeo: false,
         masterPlaces: [],
         supabaseMasterPlaces: [],
         githubPlacesByBlock: {},
@@ -441,15 +442,22 @@
         'そば': '#78716C',
         'レストラン': '#10B981',
         '居酒屋': '#9333EA',
-        'カフェ・喫茶': '#CA8A04',
-        'スイーツ・パン': '#EC4899',
-        '和食・定食': '#65A30D',
-        '焼肉・鉄板': '#DC2626',
-        '寿司・海鮮': '#0891B2',
+        'カフェ': '#CA8A04',
+        '喫茶': '#A16207',
+        'スイーツ': '#EC4899',
+        'パン': '#DB2777',
+        '和食': '#65A30D',
+        '定食': '#4D7C0F',
+        '焼肉': '#DC2626',
+        '鉄板': '#B91C1C',
+        '寿司': '#0891B2',
+        '海鮮': '#0E7490',
         'うなぎ': '#5B3A29',
-        'カレー・エスニック': '#B45309',
+        'カレー': '#B45309',
+        'エスニック': '#92400E',
         '中華': '#E11D48',
-        '洋食・イタリアン': '#0D9488',
+        '洋食': '#0D9488',
+        'イタリアン': '#0F766E',
         'ファストフード': '#0284C7',
         'その他': '#6B7280'
       };
@@ -547,15 +555,22 @@
           case 'そば': return 'bg-stone-200 text-stone-800 border-stone-300';
           case 'レストラン': return 'bg-emerald-100 text-emerald-800 border-emerald-200';
           case '居酒屋': return 'bg-purple-100 text-purple-800 border-purple-200';
-          case 'カフェ・喫茶': return 'bg-yellow-100 text-yellow-800 border-yellow-200';
-          case 'スイーツ・パン': return 'bg-pink-100 text-pink-800 border-pink-200';
-          case '和食・定食': return 'bg-lime-100 text-lime-800 border-lime-200';
-          case '焼肉・鉄板': return 'bg-red-100 text-red-800 border-red-200';
-          case '寿司・海鮮': return 'bg-cyan-100 text-cyan-800 border-cyan-200';
+          case 'カフェ': return 'bg-yellow-100 text-yellow-800 border-yellow-200';
+          case '喫茶': return 'bg-yellow-200/80 text-yellow-900 border-yellow-300';
+          case 'スイーツ': return 'bg-pink-100 text-pink-800 border-pink-200';
+          case 'パン': return 'bg-fuchsia-100 text-fuchsia-800 border-fuchsia-200';
+          case '和食': return 'bg-lime-100 text-lime-800 border-lime-200';
+          case '定食': return 'bg-lime-200/70 text-lime-900 border-lime-300';
+          case '焼肉': return 'bg-red-100 text-red-800 border-red-200';
+          case '鉄板': return 'bg-red-200/70 text-red-900 border-red-300';
+          case '寿司': return 'bg-cyan-100 text-cyan-800 border-cyan-200';
+          case '海鮮': return 'bg-cyan-200/70 text-cyan-900 border-cyan-300';
           case 'うなぎ': return 'bg-amber-900/15 text-amber-950 border-amber-800/30';
-          case 'カレー・エスニック': return 'bg-amber-200 text-amber-900 border-amber-300';
+          case 'カレー': return 'bg-amber-200 text-amber-900 border-amber-300';
+          case 'エスニック': return 'bg-amber-100 text-amber-900 border-amber-300';
           case '中華': return 'bg-rose-100 text-rose-800 border-rose-200';
-          case '洋食・イタリアン': return 'bg-teal-100 text-teal-800 border-teal-200';
+          case '洋食': return 'bg-teal-100 text-teal-800 border-teal-200';
+          case 'イタリアン': return 'bg-teal-200/70 text-teal-900 border-teal-300';
           case 'ファストフード': return 'bg-sky-100 text-sky-800 border-sky-200';
           default: return 'bg-stone-100 text-stone-700 border-stone-200';
         }
@@ -723,19 +738,123 @@
 
       const PLACE_BLOCK_IDS = ['hokkaido_tohoku', 'kanto_koshinetsu', 'hokuriku_tokai', 'kinki', 'chugoku_shikoku', 'kyushu_okinawa'];
 
+      function matchesCategoryFilter(catOrItem) {
+        const selected = state.mapCategoryFilters || [];
+        if (selected.length === 0) return true; // 選択なし＝絞り込みなし
+        if (typeof catOrItem === 'string') return selected.includes(catOrItem);
+        const cs = getItemCategories(catOrItem);
+        return cs.length === 0 || cs.some(c => selected.includes(c));
+      }
+
+      function openCategoryFilterModal() {
+        const existing = document.getElementById('category-filter-modal');
+        if (existing) existing.remove();
+        const draft = new Set(state.mapCategoryFilters || []);
+        const modal = document.createElement('div');
+        modal.id = 'category-filter-modal';
+        modal.className = 'fixed inset-0 z-[1100] bg-black/50 backdrop-blur-[1px] flex items-end sm:items-center justify-center p-3';
+        modal.innerHTML = `
+          <div class="bg-white rounded-2xl w-full max-w-md shadow-xl border border-stone-200 overflow-hidden flex flex-col max-h-[82vh]" role="dialog" aria-modal="true" aria-label="カテゴリー選択">
+            <div class="flex items-center justify-between px-4 py-3 border-b border-stone-200">
+              <div class="flex items-center gap-2">
+                <h3 class="text-sm font-extrabold text-stone-900">カテゴリーを選択</h3>
+                <span id="cat-modal-count" class="text-[11px] font-bold text-stone-500">${draft.size === 0 ? '未選択（すべて表示）' : `${draft.size}件選択中`}</span>
+              </div>
+              <button type="button" id="btn-cat-modal-close" class="w-8 h-8 rounded-full bg-stone-100 text-stone-600 font-bold text-sm hover:bg-stone-200" aria-label="閉じる">×</button>
+            </div>
+            <div class="p-4 overflow-y-auto space-y-3">
+              <div class="flex items-center gap-2">
+                <button type="button" id="btn-cat-modal-clear" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-stone-100 text-stone-600 border border-stone-200 hover:bg-stone-200">選択なしに戻す</button>
+                <button type="button" id="btn-cat-modal-all" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-stone-100 text-stone-700 border border-stone-200 hover:bg-stone-200">全選択</button>
+              </div>
+              <div id="cat-modal-chips" class="flex flex-wrap gap-2"></div>
+            </div>
+            <div class="px-4 py-3 border-t border-stone-200 bg-stone-50 flex items-center justify-end gap-2">
+              <button type="button" id="btn-cat-modal-cancel" class="px-3.5 py-2 rounded-xl text-xs font-bold text-stone-600 bg-white border border-stone-300">キャンセル</button>
+              <button type="button" id="btn-cat-modal-apply" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-amber-600 hover:bg-amber-700 shadow-xs">適用する</button>
+            </div>
+          </div>
+        `;
+        document.body.appendChild(modal);
+
+        const renderDraftChips = () => {
+          const countEl = modal.querySelector('#cat-modal-count');
+          if (countEl) countEl.textContent = draft.size === 0 ? '未選択（すべて表示）' : `${draft.size}件選択中`;
+          const wrap = modal.querySelector('#cat-modal-chips');
+          if (!wrap) return;
+          wrap.innerHTML = POST_CATEGORIES.map(cat => {
+            const active = draft.has(cat);
+            return `<button type="button" data-cat="${cat}" class="cat-modal-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full border-2 text-xs font-bold transition ${active ? 'shadow-xs' : ''}" style="${getCategoryPillStyle(cat, active)}">${active ? '✓ ' : ''}${cat}</button>`;
+          }).join('');
+          wrap.querySelectorAll('.cat-modal-chip').forEach(btn => {
+            btn.addEventListener('click', () => {
+              const cat = btn.dataset.cat;
+              if (draft.has(cat)) draft.delete(cat);
+              else draft.add(cat);
+              renderDraftChips();
+            });
+          });
+        };
+        renderDraftChips();
+
+        const close = () => {
+          document.removeEventListener('keydown', onKey);
+          modal.remove();
+        };
+        const onKey = (e) => { if (e.key === 'Escape') close(); };
+        document.addEventListener('keydown', onKey);
+
+        modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+        modal.querySelector('#btn-cat-modal-close').addEventListener('click', close);
+        modal.querySelector('#btn-cat-modal-cancel').addEventListener('click', close);
+        modal.querySelector('#btn-cat-modal-clear').addEventListener('click', () => {
+          draft.clear();
+          renderDraftChips();
+        });
+        modal.querySelector('#btn-cat-modal-all').addEventListener('click', () => {
+          POST_CATEGORIES.forEach(c => draft.add(c));
+          renderDraftChips();
+        });
+        modal.querySelector('#btn-cat-modal-apply').addEventListener('click', () => {
+          state.mapCategoryFilters = POST_CATEGORIES.filter(c => draft.has(c));
+          close();
+          render();
+        });
+      }
+
       function isValidUuid(val) {
         return typeof val === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(val);
+      }
+
+      function getItemCategories(item) {
+        if (!item) return [];
+        const list = [];
+        if (item.category) list.push(item.category);
+        if (Array.isArray(item.categories)) {
+          item.categories.forEach(c => {
+            if (c && !list.includes(c)) list.push(c);
+          });
+        }
+        return list;
       }
 
       function normalizeMasterPlaceRecord(mp) {
         const isClosed = mp.status === 'closed';
         const periodLabel = formatBusinessPeriod(isClosed, mp.first_seen_at, mp.closed_at);
+        const cats = [];
+        if (mp.category) cats.push(mp.category);
+        if (Array.isArray(mp.categories)) {
+          mp.categories.forEach(c => {
+            if (c && !cats.includes(c)) cats.push(c);
+          });
+        }
         return {
           id: mp.id || mp.osm_id,
           osmId: mp.osm_id || '',
           masterPlaceId: isValidUuid(mp.id) ? mp.id : undefined,
           name: mp.shop_name,
           category: mp.category,
+          categories: cats,
           address: mp.address || '',
           lat: Number(mp.lat),
           lng: Number(mp.lng),
@@ -763,9 +882,14 @@
             return;
           }
           // closed情報・UUID・rating・sourceUrlを欠落させずにマージ（GitHub JSON優先でclosedを尊重）
+          const mergedCats = [];
+          [...getItemCategories(prev), ...getItemCategories(item)].forEach(c => {
+            if (c && !mergedCats.includes(c)) mergedCats.push(c);
+          });
           byKey.set(key, {
             ...prev,
             ...item,
+            categories: mergedCats,
             masterPlaceId: item.masterPlaceId || prev.masterPlaceId,
             isClosed: item.isClosed || prev.isClosed,
             closedAt: item.closedAt || prev.closedAt,
@@ -989,8 +1113,8 @@
       }
 
       function renderMapTab(container) {
-        const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
-        const myPosts = state.posts.filter(p => p.authorId === state.currentUser.id && p.lat && p.lng && activeCats.includes(p.category));
+        const selectedCats = state.mapCategoryFilters || [];
+        const myPosts = state.posts.filter(p => p.authorId === state.currentUser.id && p.lat && p.lng && matchesCategoryFilter(p.category));
         const grays = state.grayCandidates || [];
         const isSearchMode = state.mapViewMode === 'search';
 
@@ -1016,23 +1140,20 @@
           <div class="space-y-2.5">
             ${isSearchMode ? searchBannerHtml : myLogsToggleHtml}
             <div class="bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-xs space-y-1.5">
-              <div class="flex items-center justify-between gap-2">
-                <span class="text-[11px] font-bold text-stone-700">表示カテゴリー（${activeCats.length}/${POST_CATEGORIES.length}）</span>
-                <div class="flex items-center gap-1.5 text-[10px] shrink-0">
-                  <button type="button" id="btn-cat-all" class="px-2 py-0.5 rounded bg-stone-100 text-stone-700 font-semibold border border-stone-200">全選択</button>
-                  <button type="button" id="btn-cat-none" class="px-2 py-0.5 rounded bg-stone-100 text-stone-500 border border-stone-200">全解除</button>
-                </div>
-              </div>
-              <div class="flex flex-wrap gap-1.5">
-                ${POST_CATEGORIES.map(cat => {
-                  const checked = activeCats.includes(cat);
-                  return `
-                    <label class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border-2 text-[11px] font-bold cursor-pointer select-none transition ${checked ? 'shadow-xs' : 'line-through'}" style="${getCategoryPillStyle(cat, checked)}">
-                      <input type="checkbox" value="${cat}" class="map-cat-chk sr-only" ${checked ? 'checked' : ''} />
-                      <span>${cat}</span>
-                    </label>
-                  `;
-                }).join('')}
+              <div class="flex items-center gap-2 flex-wrap">
+                <button type="button" id="btn-open-cat-modal" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-bold border transition shrink-0 ${selectedCats.length > 0 ? 'bg-amber-600 text-white border-amber-600 shadow-xs' : 'bg-stone-100 text-stone-700 border-stone-300 hover:bg-stone-200'}">
+                  <span>カテゴリー</span>
+                  ${selectedCats.length > 0 ? `<span class="inline-flex items-center justify-center min-w-[16px] h-4 px-1 rounded-full bg-white/25 text-[10px]">${selectedCats.length}</span>` : ''}
+                </button>
+                ${selectedCats.length > 0 ? `
+                  <div class="flex flex-wrap items-center gap-1.5 min-w-0">
+                    ${selectedCats.map(cat => `
+                      <button type="button" data-remove-cat="${cat}" class="btn-remove-cat-chip inline-flex items-center gap-1 px-2.5 py-1 rounded-full border-2 text-[11px] font-bold shadow-xs transition hover:opacity-85" style="${getCategoryPillStyle(cat, true)}" aria-label="${cat}を解除">
+                        <span>${cat}</span><span class="opacity-80 text-[10px]">×</span>
+                      </button>
+                    `).join('')}
+                  </div>
+                ` : `<span class="text-[11px] text-stone-500">未選択（すべて表示）</span>`}
               </div>
               <div class="flex items-center gap-3 text-[10px] text-stone-500 pt-0.5">
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-orange-500 border-2 border-blue-600 inline-block"></span>自分の記録(${myPosts.length})</span>
@@ -1060,6 +1181,10 @@
             <div class="rounded-2xl overflow-hidden shadow-sm bg-stone-100 ${isSearchMode ? 'search-mode-frame' : 'border border-stone-200'}">
               <div class="relative isolate z-0 overflow-hidden" style="isolation: isolate; z-index: 0;">
                 <div id="leaflet-map"></div>
+                <button type="button" id="btn-my-location" title="現在地に戻る" aria-label="現在地に戻る" class="absolute bottom-3 right-3 z-[450] inline-flex items-center gap-1 px-3 py-2 rounded-full bg-white text-stone-800 border border-stone-300 shadow-md hover:bg-blue-50 active:scale-95 transition text-[11px] font-bold">
+                  <svg class="w-4 h-4 text-blue-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8" opacity="0.35"/></svg>
+                  <span>現在地</span>
+                </button>
               </div>
               <div class="flex items-center justify-between gap-2 px-3 py-2 border-t ${isSearchMode ? 'search-mode-status border-amber-500' : 'border-stone-200 bg-white'}">
                 <div id="map-auto-status" class="text-[11px] font-bold leading-snug min-w-0 flex-1 ${isSearchMode ? 'text-white' : 'text-stone-700'}">${isSearchMode ? '表示エリアのお店を読み込み中…' : `自分の記録 ${myPosts.length}件を表示中`}</div>
@@ -1109,17 +1234,18 @@
           }
         }
 
-        document.getElementById('btn-cat-all').addEventListener('click', () => {
-          state.mapCategoryFilters = [...POST_CATEGORIES];
-          render();
-        });
-        document.getElementById('btn-cat-none').addEventListener('click', () => {
-          state.mapCategoryFilters = [];
-          render();
-        });
-        document.querySelectorAll('.map-cat-chk').forEach(chk => {
-          chk.addEventListener('change', () => {
-            state.mapCategoryFilters = Array.from(document.querySelectorAll('.map-cat-chk:checked')).map(el => el.value);
+        const openCatBtn = document.getElementById('btn-open-cat-modal');
+        if (openCatBtn) {
+          openCatBtn.addEventListener('click', () => openCategoryFilterModal());
+        }
+        const myLocBtn = document.getElementById('btn-my-location');
+        if (myLocBtn) {
+          myLocBtn.addEventListener('click', () => locateAndCenterUser({ manual: true }));
+        }
+        document.querySelectorAll('.btn-remove-cat-chip').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const target = btn.dataset.removeCat;
+            state.mapCategoryFilters = (state.mapCategoryFilters || []).filter(c => c !== target);
             render();
           });
         });
@@ -1268,6 +1394,70 @@
         };
       }
 
+      const DEFAULT_MAP_CENTER = { lat: 33.5898, lng: 130.4080 };
+      const DEFAULT_MAP_ZOOM = 13;
+      const USER_LOC_ZOOM = 14;
+
+      function centerMapOn(lat, lng, zoom = USER_LOC_ZOOM) {
+        if (googleMap) {
+          googleMap.setCenter({ lat: Number(lat), lng: Number(lng) });
+          if (zoom != null) googleMap.setZoom(zoom);
+        } else if (leafletMap) {
+          leafletMap.setView([Number(lat), Number(lng)], zoom != null ? zoom : leafletMap.getZoom());
+        }
+      }
+
+      function locateAndCenterUser({ manual = false, setNearbyFilter = false } = {}) {
+        if (!manual && state.hasTriedAutoGeo) return;
+        if (!manual) state.hasTriedAutoGeo = true;
+
+        if (!navigator.geolocation) {
+          if (manual) showToast('この端末では現在地を取得できません');
+          return;
+        }
+
+        // すでに位置を取得済みなら手動タップ時は即座に戻る（裏で最新位置も更新）
+        if (manual && state.userGeo) {
+          centerMapOn(state.userGeo.lat, state.userGeo.lng, USER_LOC_ZOOM);
+          if (setNearbyFilter && state.mapAreaFilter !== 'nearby') {
+            state.mapAreaFilter = 'nearby';
+            render();
+            return;
+          }
+          refreshMapMarkers();
+          if (state.mapViewMode === 'search') scheduleAutoOsmFetch(150);
+        } else if (manual) {
+          showToast('現在地を取得しています…');
+        }
+
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            const nextGeo = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+            const firstFix = !state.userGeo;
+            state.userGeo = nextGeo;
+            if (setNearbyFilter) {
+              state.mapAreaFilter = 'nearby';
+              render();
+              setTimeout(() => centerMapOn(nextGeo.lat, nextGeo.lng, USER_LOC_ZOOM), 80);
+              return;
+            }
+            if (manual || firstFix) {
+              centerMapOn(nextGeo.lat, nextGeo.lng, USER_LOC_ZOOM);
+              refreshMapMarkers();
+              if (state.mapViewMode === 'search') scheduleAutoOsmFetch(150);
+            } else {
+              refreshMapMarkers();
+            }
+          },
+          () => {
+            if (manual && !state.userGeo) {
+              showToast('位置情報の取得が許可されていません');
+            }
+          },
+          { enableHighAccuracy: manual, timeout: manual ? 8000 : 6000, maximumAge: manual ? 30000 : 300000 }
+        );
+      }
+
       async function initLeafletMap() {
         const mapEl = document.getElementById('leaflet-map');
         if (!mapEl) return;
@@ -1276,9 +1466,11 @@
           try {
             await loadGoogleMapsSdk();
             if (leafletMap) { leafletMap.remove(); leafletMap = null; markerLayer = null; }
+            const initCenter = state.userGeo || DEFAULT_MAP_CENTER;
+            const initZoom = state.userGeo ? USER_LOC_ZOOM : DEFAULT_MAP_ZOOM;
             googleMap = new window.google.maps.Map(mapEl, {
-              center: { lat: 33.5898, lng: 130.4080 },
-              zoom: 13,
+              center: { lat: initCenter.lat, lng: initCenter.lng },
+              zoom: initZoom,
               mapTypeControl: true,
               streetViewControl: false,
               fullscreenControl: false,
@@ -1300,6 +1492,7 @@
             });
             refreshMapMarkers();
             scheduleAutoOsmFetch(150);
+            locateAndCenterUser({ manual: false });
             return;
           } catch (err) {
             console.warn('Google Maps fallback to Leaflet:', err);
@@ -1310,7 +1503,9 @@
         if (typeof L === 'undefined') return;
         if (leafletMap) { leafletMap.remove(); leafletMap = null; }
 
-        leafletMap = L.map(mapEl).setView([33.5898, 130.4080], 13);
+        const lfCenter = state.userGeo || DEFAULT_MAP_CENTER;
+        const lfZoom = state.userGeo ? USER_LOC_ZOOM : DEFAULT_MAP_ZOOM;
+        leafletMap = L.map(mapEl).setView([lfCenter.lat, lfCenter.lng], lfZoom);
         L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png', {
           attribution: '地理院タイル | © OpenStreetMap contributors',
           maxZoom: 18
@@ -1327,8 +1522,9 @@
           scheduleAutoOsmFetch(450);
         });
 
-        // 初期表示エリアを読み取って即座にお店を取得・描画
+        // 初期表示エリアを読み取って即座にお店を取得・描画（初回のみ現在地も自動取得）
         scheduleAutoOsmFetch(0);
+        locateAndCenterUser({ manual: false });
         setTimeout(() => {
           if (leafletMap) {
             leafletMap.invalidateSize();
@@ -1353,24 +1549,33 @@
 
         // 1) 主要チェーン・業態誤分類の先行オーバーライド
         if (hasAny(['丸亀製麺', 'はなまるうどん', 'こがね製麺所', '日の出製麺所', '資さんうどん', '牧のうどん'])) return 'うどん';
+        if (hasAny(['町田商店', '一蘭', '一風堂', '天下一品', '来来亭', '山岡家', '幸楽苑', '魁力屋', '丸源ラーメン', '日高屋', 'スガキヤ', '神座', 'ずんどう屋', '魂心家', '壱角家', '吉村家', '王道家', '田所商店', '花月嵐', '蒙古タンメン中本', '六厘舎', '舎鈴', '三田製麺所', 'つじ田', 'afuri', '麺屋武蔵', '豚山', 'ラーメンショップ', 'ラーショ', '大勝軒', '無鉄砲', '塩元帥', '希望軒', '博多一幸舎', '博多一双', '元祖長浜屋', '長浜ナンバーワン', '坂内食堂', '中華蕎麦とみ田', '中華蕎麦 とみ田', '娘娘', '娘々', '漫々亭', '漫漫亭', 'スタミナラーメン'])) return 'ラーメン';
         if (hasAny(['ロイヤルホスト', 'ガスト', 'サイゼリヤ', 'ジョイフル', 'デニーズ', 'ココス', 'びっくりドンキー', '炭焼きレストランさわやか', 'ジョリーパスタ', 'バーミヤン'])) return 'レストラン';
         if (hasAny(['吉野家', 'すき家', '松屋', 'なか卯', 'ほっともっと', 'ほっかほっか亭', 'オリジン弁当', 'とよ唐亭', '鶏笑', 'マクドナルド', 'モスバーガー', 'ケンタッキー', 'バーガーキング', 'サブウェイ', 'ドミノ・ピザ', 'ドミノピザ', 'ピザーラ', 'ピザハット'])) return 'ファストフード';
         if (amenity === 'fast_food' && hasCuisine(['pizza'])) return 'ファストフード';
 
-        // 2) スイーツ・パン（カレーパン・ベーカリーカフェを誤分類させない）
-        if (amenity === 'ice_cream' || ['bakery', 'pastry', 'confectionery', 'chocolate', 'ice_cream'].includes(shop)
-          || hasCuisine(['bakery', 'pastry', 'cake', 'dessert', 'donut', 'crepe', 'ice_cream'])
-          || hasAny(['ベーカリー', 'bakery', 'ブーランジェリー', 'boulangerie', 'パティスリー', 'patisserie', 'ケーキ', 'スイーツ', '洋菓子', '菓子司', '菓匠', '和菓子', '甘味処', 'あんみつ', 'きんつば', 'たい焼き', '鯛焼', 'ジェラート', 'アイスクリーム', 'かき氷', 'ドーナツ', 'タルト', 'クレープ', 'チョコレート', 'ショコラ', 'ドルチェ', 'パン屋'])
-          || /(?:^|[\s・])パン(?:屋|工房|店|$)/.test(nameRaw)
+        // 2) パン / スイーツ（独立タグ）
+        if (shop === 'bakery'
+          || hasCuisine(['bakery'])
+          || hasAny(['ベーカリー', 'bakery', 'ブーランジェリー', 'boulangerie', 'パン屋'])
+          || ((/(?:^|[\s・])パン(?:屋|工房|店|$)/.test(nameRaw)) || (/パン(?:\s|本店|支店|店|$)/.test(nameRaw) && !/(ジャパン|フライパン|チャンピオン|パンダ|カンパニー|パネル|パンツ|スパン|スペイン)/.test(nameRaw)))
           || /カレーパン/.test(nameRaw)) {
-          return 'スイーツ・パン';
+          return 'パン';
+        }
+        if (amenity === 'ice_cream' || ['pastry', 'confectionery', 'chocolate', 'ice_cream'].includes(shop)
+          || hasCuisine(['pastry', 'cake', 'dessert', 'donut', 'crepe', 'ice_cream'])
+          || hasAny(['パティスリー', 'patisserie', 'ケーキ', 'スイーツ', '洋菓子', '菓子工房', '菓子司', '菓匠', '和菓子', '甘味処', 'あんみつ', 'きんつば', 'たい焼き', '鯛焼', 'ジェラート', 'アイスクリーム', 'かき氷', 'ドーナツ', 'タルト', 'クレープ', 'チョコレート', 'ショコラ', 'ドルチェ'])) {
+          return 'スイーツ';
         }
 
-        // 3) カフェ・喫茶（喫茶店カレー・純喫茶ナポリタンを保護）
+        // 3) 喫茶 / カフェ（独立タグ）
+        if (hasAny(['純喫茶', '喫茶', '喫茶室', '珈琲館', '珈琲店', '珈琲']) && !hasAny(['カフェ', 'cafe', 'café'])) {
+          return '喫茶';
+        }
         if (amenity === 'cafe'
           || hasCuisine(['coffee_shop', 'tea', 'teahouse', 'bubble_tea'])
-          || hasAny(['カフェ', 'cafe', 'café', 'コーヒー', '珈琲', '珈琲館', '珈琲店', '純喫茶', '喫茶', '喫茶室', 'ロースタリー', 'roastery', '自家焙煎', 'エスプレッソ', '茶寮', '茶房', '和カフェ', 'ティールーム'])) {
-          return 'カフェ・喫茶';
+          || hasAny(['カフェ', 'cafe', 'café', 'コーヒー', 'ロースタリー', 'roastery', '自家焙煎', 'エスプレッソ', '茶寮', '茶房', '和カフェ', 'ティールーム'])) {
+          return 'カフェ';
         }
 
         // 4) 麺類3区分（うどん / ラーメン / そば を厳密分離）
@@ -1407,7 +1612,7 @@
         const cleanChineseName = nameRaw.replace(/中華街/g, '');
         if (hasCuisine(['chinese', 'sichuanese', 'cantonese', 'hunanese', 'taiwanese', 'dim_sum', 'dumplings', 'gyoza', 'hotpot'])
           || /中華(?!そば)/.test(cleanChineseName)
-          || hasAny(['中国料理', '中国菜', '中国名菜', '町中華', '街中華', '四川', '広東', '北京', '上海', '香港', '台湾料理', '飲茶', '点心', '點心', '小籠包', '餃子', 'ギョーザ', 'ぎょうざ', '焼売', 'シュウマイ', '豚まん', '肉まん', '麻婆', 'マーボー', '麻辣湯', '麻辣烫', 'マーラータン', '刀削麺', '火鍋', '飯店', '菜館', '酒家'])) {
+          || hasAny(['中国料理', '中国レストラン', '中国菜', '中国名菜', '町中華', '街中華', '四川', '広東', '北京', '上海', '香港', '台湾料理', '飲茶', '点心', '點心', '小籠包', '餃子', 'ギョーザ', 'ぎょうざ', '焼売', 'シュウマイ', '豚まん', '肉まん', '麻婆', 'マーボー', '麻辣湯', '麻辣烫', 'マーラータン', '刀削麺', '火鍋', '飯店', '菜館', '酒家'])) {
           return '中華';
         }
 
@@ -1423,32 +1628,50 @@
           return 'うなぎ';
         }
 
-        // 7) 寿司・海鮮（単独「魚」誤爆を回避）
-        if (hasCuisine(['sushi', 'seafood', 'fish'])
-          || hasAny(['寿司', 'すし', '鮨', '寿し', '鮓', '回転寿司', '回転寿し', '立ち食い寿司', '江戸前', '海鮮丼', 'マグロ丼', 'うに丼', 'いくら丼', 'サーモン丼', '魚河岸', '活魚', '鮮魚', '海鮮', '浜焼き', '磯焼き', '牡蠣小屋', 'カキ小屋', 'かに道楽', 'ふぐ', '河豚', 'フグ', 'てっちり', '鮪', 'マグロ', 'しらす'])) {
-          return '寿司・海鮮';
+        // 7) 寿司 / 海鮮（独立タグ）
+        if (hasCuisine(['sushi'])
+          || hasAny(['寿司', 'すし', '鮨', '寿し', '鮓', '回転寿司', '回転寿し', '立ち食い寿司', '江戸前'])) {
+          return '寿司';
+        }
+        if (hasCuisine(['seafood', 'fish'])
+          || hasAny(['海鮮丼', 'マグロ丼', 'うに丼', 'いくら丼', 'サーモン丼', '魚河岸', '活魚', '鮮魚', '海鮮', '浜焼き', '磯焼き', '牡蠣小屋', 'カキ小屋', 'かに道楽', 'ふぐ', '河豚', 'フグ', 'てっちり', '鮪', 'マグロ', 'しらす'])) {
+          return '海鮮';
         }
 
-        // 8) 焼肉・鉄板（牛たん定食は和食・定食へ譲る）
+        // 8) 焼肉 / 鉄板（独立タグ）
         const isGyutanTeishoku = hasAny(['牛タン', '牛たん', 'たん焼', 'たんや']) && !hasAny(['焼肉', 'ホルモン']);
-        if (!isGyutanTeishoku && (hasCuisine(['yakiniku', 'bbq', 'steak_house', 'teppanyaki', 'okonomiyaki', 'savory_pancakes'])
-          || hasAny(['焼肉', '焼き肉', 'ジンギスカン', '成吉思汗', 'サムギョプサル', '鉄板焼', '鉄板焼き', 'もんじゃ', 'お好み焼き', 'お好み焼', '広島焼', 'ねぎ焼き', 'ネギ焼き', 'たこ焼き', 'ステーキ', '炭火焼肉'])
-          || (name.includes('ホルモン') && !name.includes('鍋')))) {
-          return '焼肉・鉄板';
+        if (!isGyutanTeishoku) {
+          if (hasCuisine(['teppanyaki', 'okonomiyaki', 'savory_pancakes'])
+            || hasAny(['鉄板焼', '鉄板焼き', 'もんじゃ', 'お好み焼き', 'お好み焼', '広島焼', 'ねぎ焼き', 'ネギ焼き', 'たこ焼き'])) {
+            return '鉄板';
+          }
+          if (hasCuisine(['yakiniku', 'bbq', 'steak_house'])
+            || hasAny(['焼肉', '焼き肉', 'ジンギスカン', '成吉思汗', 'サムギョプサル', 'ステーキ', '炭火焼肉'])
+            || (name.includes('ホルモン') && !name.includes('鍋'))) {
+            return '焼肉';
+          }
         }
 
-        // 9) カレー・エスニック（ナン・フォー・タイの誤爆を回避）
-        if (hasCuisine(['curry', 'indian', 'south_indian', 'nepalese', 'sri_lankan', 'pakistani', 'bangladeshi', 'tibetan', 'thai', 'vietnamese', 'rice_noodle', 'pho', 'indonesian', 'malaysian', 'singaporean', 'filipino', 'korean', 'mexican', 'tex-mex', 'tacos', 'peruvian', 'turkish', 'kebab', 'middle_eastern', 'arab', 'falafel', 'ethnic'])
-          || hasAny(['カレー', 'カリー', 'curry', 'スープカレー', 'スープカリー', 'スパイスカレー', 'スリランカ', 'インド料理', 'インドカレー', 'ネパール料理', 'ネパール', 'ビリヤニ', 'ビリヤーニ', 'biryani', 'タンドリー', 'ミールス', 'ダルバート', 'チーズナン', 'エスニック', 'アジアン', 'アジア料理', 'タイ料理', 'ガパオ', 'カオマンガイ', 'グリーンカレー', 'ベトナム料理', 'バインミー', 'バインセオ', 'phở', 'インドネシア', 'ナシゴレン', 'マレーシア', 'シンガポール', '韓国料理', 'チゲ', 'スンドゥブ', 'メキシコ料理', 'メキシカン', 'タコス', 'タコライス', 'ブリトー', 'トルコ料理', 'ケバブ', '中東', 'ファラフェル', 'ペルー料理'])
+        // 9) カレー / エスニック（独立タグ）
+        if (hasCuisine(['curry'])
+          || hasAny(['カレー', 'カリー', 'curry', 'スープカレー', 'スープカリー', 'スパイスカレー', 'インドカレー', 'グリーンカレー'])) {
+          return 'カレー';
+        }
+        if (hasCuisine(['indian', 'south_indian', 'nepalese', 'sri_lankan', 'pakistani', 'bangladeshi', 'tibetan', 'thai', 'vietnamese', 'rice_noodle', 'pho', 'indonesian', 'malaysian', 'singaporean', 'filipino', 'korean', 'mexican', 'tex-mex', 'tacos', 'peruvian', 'turkish', 'kebab', 'middle_eastern', 'arab', 'falafel', 'ethnic'])
+          || hasAny(['スリランカ', 'インド料理', 'ネパール料理', 'ネパール', 'ビリヤニ', 'ビリヤーニ', 'biryani', 'タンドリー', 'ミールス', 'ダルバート', 'チーズナン', 'エスニック', 'アジアン', 'アジア料理', 'タイ料理', 'ガパオ', 'カオマンガイ', 'ベトナム料理', 'バインミー', 'バインセオ', 'phở', 'インドネシア', 'ナシゴレン', 'マレーシア', 'シンガポール', '韓国料理', 'チゲ', 'スンドゥブ', 'メキシコ料理', 'メキシカン', 'タコス', 'タコライス', 'ブリトー', 'トルコ料理', 'ケバブ', '中東', 'ファラフェル', 'ペルー料理'])
           || /\bpho\b/i.test(nameRaw)
           || /(ベトナム|フォー専門|鶏フォー)/.test(nameRaw)) {
-          return 'カレー・エスニック';
+          return 'エスニック';
         }
 
-        // 10) 洋食・イタリアン
-        if (hasCuisine(['italian', 'pizza', 'pasta', 'french', 'western'])
-          || hasAny(['イタリアンバル', 'イタリアン', 'イタリア料理', 'トラットリア', 'オステリア', 'ピッツェリア', 'ピッツァ', 'ピザ', 'リストランテ', 'パスタ', 'スパゲッティ', 'スパゲティ', 'フレンチ', 'フランス料理', 'ビストロ', 'ブラッスリー', 'ガレット', 'クレープリー', '洋食', 'グリル', 'ハンバーグ', 'オムライス', 'グラタン', 'ドリア', 'カツレツ'])) {
-          return '洋食・イタリアン';
+        // 10) イタリアン / 洋食（独立タグ）
+        if (hasCuisine(['italian', 'pizza', 'pasta'])
+          || hasAny(['イタリアンバル', 'イタリアン', 'イタリア料理', 'トラットリア', 'オステリア', 'ピッツェリア', 'ピッツァ', 'ピザ', 'リストランテ', 'パスタ', 'スパゲッティ', 'スパゲティ'])) {
+          return 'イタリアン';
+        }
+        if (hasCuisine(['french', 'western'])
+          || hasAny(['フレンチ', 'フランス料理', 'ビストロ', 'ブラッスリー', 'ガレット', 'クレープリー', '洋食', 'グリル', 'ハンバーグ', 'オムライス', 'グラタン', 'ドリア', 'カツレツ'])) {
+          return '洋食';
         }
 
         // 11) ファストフード（beef_bowl は amenity=restaurant でも昇格）
@@ -1458,10 +1681,14 @@
           return 'ファストフード';
         }
 
-        // 12) 和食・定食（うなぎ・牛たん定食・天ぷら・とんかつ・割烹）
-        if (hasCuisine(['japanese', 'kyo_ryouri', 'tonkatsu', 'tempura'])
-          || hasAny(['和食', '日本料理', '割烹', '小料理', '料亭', '会席', '懐石', '定食', '御膳', '食堂', 'とんかつ', 'トンカツ', '豚カツ', '牛タン', '牛たん', 'たん焼', 'たんや', '天ぷら', '天麩羅', '天丼', '親子丼', 'しゃぶしゃぶ', 'すき焼き', '水炊き', '郷土料理', '丼'])) {
-          return '和食・定食';
+        // 12) 定食 / 和食（独立タグ）
+        if (hasCuisine(['tonkatsu'])
+          || hasAny(['定食', '食堂', 'とんかつ', 'トンカツ', '豚カツ', '牛タン', '牛たん', 'たん焼', 'たんや', '天丼', '親子丼', '丼'])) {
+          return '定食';
+        }
+        if (hasCuisine(['japanese', 'kyo_ryouri', 'tempura'])
+          || hasAny(['和食', '日本料理', '割烹', '小料理', '料亭', '会席', '懐石', '御膳', '天ぷら', '天麩羅', 'しゃぶしゃぶ', 'すき焼き', '水炊き', '郷土料理'])) {
+          return '和食';
         }
 
         // 13) レストラン（明示語 または amenity=restaurant のフォールバック）
@@ -1470,6 +1697,108 @@
         }
 
         return 'その他';
+      }
+
+
+      function classifyOsmCategories(tags) {
+        const primary = classifyOsmCategory(tags);
+        const cats = [];
+        const add = (c) => { if (c && !cats.includes(c)) cats.push(c); };
+        add(primary);
+
+        const t = tags || {};
+        const cuisine = String(t.cuisine || '').toLowerCase();
+        const cuisineSet = new Set(cuisine.split(';').map(s => s.trim()).filter(Boolean));
+        const hasCuisine = (arr) => arr.some(k => cuisineSet.has(k) || cuisine.includes(k));
+        const nameRaw = String(t.name || '');
+        const name = nameRaw.toLowerCase();
+        const amenity = String(t.amenity || '').toLowerCase();
+        const shop = String(t.shop || '').toLowerCase();
+        const hasAny = (arr) => arr.some(k => name.includes(k));
+
+        // うどん・そば併記店舗（専門店は分離、両方出す店のみ重複付与）
+        const hasUdonName = !name.includes('皿うどん') && hasAny(['うどん', 'ウドン', '饂飩']);
+        const hasSobaName = hasAny(['そば', 'ソバ', '蕎麦', '蕎麥'])
+          && !hasAny(['中華そば', '中華蕎麦', '支那そば', '鶏そば', '煮干そば', '塩そば', '醤油そば', '味噌そば', '油そば', 'まぜそば', '台湾まぜそば', 'つけそば', '焼きそば', 'やきそば', 'ヤキソバ', 'そばめし'])
+          && !/のそば/.test(nameRaw);
+        if (hasUdonName && hasSobaName) {
+          add('うどん');
+          add('そば');
+        }
+        // 沖縄そば系：そば + ラーメン重複許可
+        if (hasAny(['沖縄そば', 'ソーキそば', '八重山そば', '宮古そば'])
+          || ((cuisineSet.has('okinawa_soba') || cuisineSet.has('okinawan')) && name.includes('そば'))) {
+          add('そば');
+          add('ラーメン');
+        }
+        // ちゃんぽん / 皿うどん
+        if (hasAny(['ちゃんぽん', 'チャンポン'])) {
+          add('ラーメン');
+          add('中華');
+        }
+        if (hasAny(['皿うどん'])) {
+          add('ラーメン');
+          add('うどん');
+          add('中華');
+        }
+        // 中華系麺類・台湾系麺類・刀削麺・麻辣湯
+        if (hasAny(['担々麺', '担担麺', '坦々麺', '坦坦麺', '台湾ラーメン', '台湾まぜそば', '酸辣湯麺'])) {
+          add('ラーメン');
+          add('中華');
+        }
+        if (hasAny(['刀削麺', '麻辣湯', '麻辣烫', 'マーラータン'])) {
+          add('中華');
+          add('ラーメン');
+        }
+        // 焼きそば / そばめし
+        if (hasAny(['焼きそば', 'やきそば', 'ヤキソバ'])) {
+          add('そば');
+          add('中華');
+        }
+        if (hasAny(['そばめし'])) {
+          add('そば');
+          add('中華');
+          add('鉄板');
+        }
+        // カレー系麺類
+        if (hasAny(['カレーうどん'])) {
+          add('うどん');
+          add('カレー');
+        }
+        if (hasAny(['カレーラーメン'])) {
+          add('ラーメン');
+          add('カレー');
+        }
+        if (hasAny(['カレーそば'])) {
+          add('そば');
+          add('カレー');
+        }
+        // ベーカリーカフェ（パン + カフェ）
+        const isBakery = shop === 'bakery' || hasCuisine(['bakery']) || hasAny(['ベーカリー', 'bakery', 'ブーランジェリー', 'boulangerie', 'パティスリー', 'patisserie', 'パン屋']);
+        const isCafe = amenity === 'cafe' || hasCuisine(['coffee_shop', 'tea', 'teahouse']) || hasAny(['カフェ', 'cafe', 'café', '喫茶', '珈琲', 'コーヒー']);
+        if (isBakery && isCafe) {
+          add('パン');
+          add('カフェ');
+        }
+        // ラーメン居酒屋 / 麺酒場
+        if (hasAny(['麺酒場', 'ラーメン居酒屋', 'ラーメンバー', 'らーめん居酒屋'])) {
+          add('ラーメン');
+          add('居酒屋');
+        }
+        // OSMの複数cuisineタグ重複反映
+        if (cuisineSet.size >= 2) {
+          if (hasCuisine(['ramen', 'tsukemen'])) add('ラーメン');
+          if (cuisineSet.has('udon')) add('うどん');
+          if (cuisineSet.has('soba')) add('そば');
+          if (hasCuisine(['chinese', 'sichuanese', 'cantonese', 'taiwanese', 'dim_sum', 'dumplings', 'gyoza'])) add('中華');
+          if (hasCuisine(['unagi', 'eel'])) add('うなぎ');
+          if (hasCuisine(['sushi'])) add('寿司');
+          if (hasCuisine(['seafood', 'fish'])) add('海鮮');
+          if (hasCuisine(['yakiniku', 'bbq', 'teppanyaki', 'okonomiyaki'])) add('鉄板');
+          if (hasCuisine(['curry', 'indian', 'nepalese', 'thai', 'vietnamese', 'korean', 'ethnic'])) add('カレー');
+        }
+        const nonOther = cats.filter(c => c !== 'その他');
+        return nonOther.length ? nonOther : cats;
       }
 
       function setMapAutoStatus(msg) {
@@ -1594,7 +1923,8 @@
               id: `osm_${el.type}_${el.id}`,
               isLiveOsm: true,
               name: tags.name,
-              category: classifyOsmCategory(tags),
+              category: classifyOsmCategories(tags)[0],
+              categories: classifyOsmCategories(tags),
               address: addr || '住所未登録（地図上の地点）',
               lat: Number(lat),
               lng: Number(lng),
@@ -1629,7 +1959,6 @@
           markerLayer.clearLayers();
         }
 
-        const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
         const isSearchMode = state.mapViewMode === 'search';
         let allGrays = [...(state.grayCandidates || [])];
         if (isSearchMode) {
@@ -1638,7 +1967,7 @@
             ...(state.masterPlaces || []),
             ...(state.liveOsmPlaces || []).filter(lp => !masterKeys.has(`${Number(lp.lat).toFixed(4)}_${Number(lp.lng).toFixed(4)}_${lp.name}`))
           ];
-          const filteredMaster = combinedPlaces.filter(mp => (!mp.category || activeCats.includes(mp.category)) && matchesAreaFilter(mp, state.mapAreaFilter));
+          const filteredMaster = combinedPlaces.filter(mp => matchesCategoryFilter(mp) && matchesAreaFilter(mp, state.mapAreaFilter));
           allGrays = [...filteredMaster, ...allGrays];
         }
         const grayGroups = {};
@@ -1676,7 +2005,7 @@
         const inViewRanked = rankedGroups.filter(x => x.inView);
         const visibleGroups = (inViewRanked.length > 0 ? inViewRanked : rankedGroups).slice(0, maxGroupsByZoom).map(x => x.group);
         if (!isSearchMode) {
-          const myCount = state.posts.filter(p => p.authorId === state.currentUser.id && p.lat && p.lng && activeCats.includes(p.category)).length;
+          const myCount = state.posts.filter(p => p.authorId === state.currentUser.id && p.lat && p.lng && matchesCategoryFilter(p.category)).length;
           setMapAutoStatus(myCount > 0 ? `自分の記録 ${myCount}件を表示中` : `保存済みの記録はまだありません`);
         } else if (visibleGroups.length === 0 && !isFetchingOsm) {
           setMapAutoStatus(`この範囲のお店データを探索中（少し動かすか拡大で再取得）`);
@@ -1820,7 +2149,7 @@
           return ov;
         };
 
-        const visibleSavedPosts = state.posts.filter(p => p.lat && p.lng && activeCats.includes(p.category) && (p.authorId === state.currentUser.id || (p.sharedGroupIds && p.sharedGroupIds.length > 0)));
+        const visibleSavedPosts = state.posts.filter(p => p.lat && p.lng && matchesCategoryFilter(p.category) && (p.authorId === state.currentUser.id || (p.sharedGroupIds && p.sharedGroupIds.length > 0)));
         const savedGroups = {};
         visibleSavedPosts.forEach(p => {
           const key = `${Number(p.lat).toFixed(4)}_${Number(p.lng).toFixed(4)}`;
@@ -1875,6 +2204,27 @@
           }
         });
 
+        // 現在地ドット（取得済み時のみ・タップ干渉なし）
+        if (state.userGeo && Number.isFinite(Number(state.userGeo.lat)) && Number.isFinite(Number(state.userGeo.lng))) {
+          const uLat = Number(state.userGeo.lat);
+          const uLng = Number(state.userGeo.lng);
+          if (useGmap) {
+            const uSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" fill="rgba(37,99,235,0.18)"/><circle cx="16" cy="16" r="7" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/></svg>';
+            const um = new window.google.maps.Marker({
+              position: { lat: uLat, lng: uLng },
+              map: googleMap,
+              title: '現在地',
+              clickable: false,
+              zIndex: 80,
+              icon: makeSvgMarkerIcon(uSvg, 32)
+            });
+            gmapMarkers.push(um);
+          } else if (leafletMap && markerLayer) {
+            L.circleMarker([uLat, uLng], { radius: 13, color: '#2563EB', weight: 1, opacity: 0.25, fillColor: '#2563EB', fillOpacity: 0.16, interactive: false }).addTo(markerLayer);
+            L.circleMarker([uLat, uLng], { radius: 6, color: '#FFFFFF', weight: 2.5, fillColor: '#2563EB', fillOpacity: 1, interactive: false }).addTo(markerLayer);
+          }
+        }
+
         if (state.grayCandidates.length > 0) {
           if (useGmap) {
             const bounds = new window.google.maps.LatLngBounds();
@@ -1898,13 +2248,8 @@
       async function runPlaceSearch(query) {
         state.mapSearchQuery = query;
         if (!query) return showToast('検索キーワードを入力してください');
-        const activeCats = state.mapCategoryFilters || POST_CATEGORIES;
-        if (activeCats.length === 0) {
-          state.grayCandidates = [];
-          render();
-          return showToast('カテゴリータグを1つ以上選択してください');
-        }
-        const isCategoryFiltered = activeCats.length < POST_CATEGORIES.length;
+        const selectedCats = state.mapCategoryFilters || [];
+        const isCategoryFiltered = selectedCats.length > 0 && selectedCats.length < POST_CATEGORIES.length;
         await loadPlacesForArea(state.mapAreaFilter || 'all');
         const normQ = normalizeSearchKey(query);
         const results = [];
@@ -1921,16 +2266,17 @@
         //    カテゴリー絞り込み中は「該当カテゴリー」かつ「店舗名のみ」で厳密一致させる
         [...(state.masterPlaces || []), ...(state.liveOsmPlaces || [])].forEach((mp, idx) => {
           if (!mp.lat || !mp.lng) return;
-          if (!activeCats.includes(mp.category)) return;
+          const mpCats = getItemCategories(mp);
+          if (!matchesCategoryFilter(mp)) return;
           if (!matchesAreaFilter(mp, state.mapAreaFilter)) return;
           const hay = isCategoryFiltered
             ? normalizeSearchKey(mp.name || '')
-            : normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mp.category || ''}`);
+            : normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mpCats.join(' ')}`);
           if (hay.includes(normQ)) {
             pushUnique({
               id: 'gray_db_' + idx + '_' + Date.now(),
               name: mp.name,
-              address: `${mp.address || '住所未登録'}${mp.category ? ' [' + mp.category + ']' : ''}${mp.isClosed ? '（閉店）' : ''}`,
+              address: `${mp.address || '住所未登録'}${mpCats.length ? ' [' + mpCats.join(' / ') + ']' : ''}${mp.isClosed ? '（閉店）' : ''}`,
               lat: Number(mp.lat),
               lng: Number(mp.lng),
               masterPlaceId: mp.masterPlaceId || undefined
@@ -2463,7 +2809,7 @@
           return true;
         });
 
-        const mapEligibleCount = myPosts.filter(p => p.lat && p.lng && (state.mapCategoryFilters || POST_CATEGORIES).includes(p.category)).length;
+        const mapEligibleCount = myPosts.filter(p => p.lat && p.lng && matchesCategoryFilter(p.category)).length;
         container.innerHTML = `
           <div class="space-y-3">
             <div class="grid grid-cols-2 gap-1.5 bg-stone-100 p-1 rounded-xl border border-stone-200/80">

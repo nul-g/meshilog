@@ -11,9 +11,9 @@ import sys
 from datetime import datetime, timezone, timedelta
 
 ALLOWED_CATEGORIES = {
-    'ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶',
-    'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'うなぎ',
-    'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他'
+    'ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ', '喫茶',
+    'スイーツ', 'パン', '和食', '定食', '焼肉', '鉄板', '寿司', '海鮮', 'うなぎ',
+    'カレー', 'エスニック', '中華', '洋食', 'イタリアン', 'ファストフード', 'その他'
 }
 
 BLOCKS = [
@@ -109,10 +109,18 @@ def upsert_block_places(block_id: str, incoming: list[dict], data_dir: str | Non
         if lat is None or lng is None or not (20 <= float(lat) <= 46 and 122 <= float(lng) <= 154):
             continue
 
+        raw_cats = item.get("categories")
+        cats = [cat]
+        if isinstance(raw_cats, list):
+            for c in raw_cats:
+                cs = str(c or "").strip()
+                if cs in ALLOWED_CATEGORIES and cs not in cats:
+                    cats.append(cs)
         normalized = {
             "osm_id": osm_id,
             "shop_name": str(item["shop_name"]).strip(),
             "category": cat,
+            "categories": cats,
             "address": (item.get("address") or "").strip() or None,
             "lat": round(float(lat), 6),
             "lng": round(float(lng), 6),
@@ -145,6 +153,13 @@ def upsert_block_places(block_id: str, incoming: list[dict], data_dir: str | Non
             merged["is_featured"] = True
         if prev.get("source_url") and not normalized.get("source_url"):
             merged["source_url"] = prev["source_url"]
+        merged_cats = []
+        for c in (prev.get("categories") or [prev.get("category")]) + (normalized.get("categories") or [normalized.get("category")]):
+            cs = str(c or "").strip()
+            if cs in ALLOWED_CATEGORIES and cs not in merged_cats:
+                merged_cats.append(cs)
+        if merged_cats:
+            merged["categories"] = merged_cats
 
         if merged != prev:
             by_id[osm_id] = merged

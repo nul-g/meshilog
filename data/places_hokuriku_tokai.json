@@ -14,9 +14,28 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:aichi-chomei-udon-honten",
+    "shop_name": "長命うどん 本店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば",
+      "ラーメン"
+    ],
+    "address": "愛知県名古屋市中村区下中村町1-3",
+    "lat": 35.164902,
+    "lng": 136.863724,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-139362r",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:mie-akafuku-honten",
     "shop_name": "赤福 本店",
-    "category": "スイーツ・パン",
+    "category": "スイーツ",
     "address": "三重県伊勢市宇治中之切町26",
     "lat": 34.462628,
     "lng": 136.723496,
@@ -26,6 +45,24 @@
     "source_url": "https://www.navitime.co.jp/poi?spot=02301-2300113",
     "rating": 4.4,
     "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:toyama-shiokari-shokudo",
+    "shop_name": "塩苅食堂",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "定食"
+    ],
+    "address": "富山県富山市梅沢町1-5-15",
+    "lat": 36.684724,
+    "lng": 137.21902,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-19179r",
+    "rating": null,
+    "is_featured": false
   },
   {
     "osm_id": "imozuru:toyama-nishicho-taiki-honten",
@@ -42,9 +79,28 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:ishikawa-asahiken-kaga",
+    "shop_name": "昭和の大衆中華食堂 アサヒ軒",
+    "category": "中華",
+    "categories": [
+      "中華",
+      "ラーメン",
+      "洋食"
+    ],
+    "address": "石川県加賀市弓波町ヨ66",
+    "lat": 36.316412,
+    "lng": 136.358651,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tabimati.net/gourmet/detail_100.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:fukui-tsuruga-europaken-honten",
     "shop_name": "敦賀ヨーロッパ軒 本店",
-    "category": "和食・定食",
+    "category": "洋食",
     "address": "福井県敦賀市相生町2-7",
     "lat": 35.656106,
     "lng": 136.070109,
@@ -53,12 +109,35 @@
     "closed_at": null,
     "source_url": "https://www.navitime.co.jp/poi?spot=02301-2500594",
     "rating": 4.0,
-    "is_featured": true
+    "is_featured": true,
+    "categories": [
+      "洋食",
+      "定食"
+    ]
+  },
+  {
+    "osm_id": "imozuru:gifu-azumatei-shokudo",
+    "shop_name": "東亭食堂",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "ラーメン",
+      "うどん"
+    ],
+    "address": "岐阜県岐阜市今町3-18",
+    "lat": 35.432941,
+    "lng": 136.769664,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-5258903",
+    "rating": null,
+    "is_featured": false
   },
   {
     "osm_id": "imozuru:shizuoka-maruten-uogashi",
     "shop_name": "魚河岸 丸天 魚河岸店",
-    "category": "寿司・海鮮",
+    "category": "海鮮",
     "address": "静岡県沼津市千本港町114-1",
     "lat": 35.08273,
     "lng": 138.858349,
@@ -72,7 +151,7 @@
   {
     "osm_id": "imozuru:gifu-maruaki-takayama",
     "shop_name": "丸明 飛騨高山店",
-    "category": "焼肉・鉄板",
+    "category": "焼肉",
     "address": "岐阜県高山市天満町6-8",
     "lat": 36.142581,
     "lng": 137.254165,
@@ -86,7 +165,7 @@
   {
     "osm_id": "imozuru:mie-wadakin-matsusaka",
     "shop_name": "和田金",
-    "category": "焼肉・鉄板",
+    "category": "焼肉",
     "address": "三重県松阪市中町1878",
     "lat": 34.577309,
     "lng": 136.53109,
@@ -114,7 +193,7 @@
   {
     "osm_id": "imozuru:shizuoka-curry-yasaka-closed",
     "shop_name": "カレー処ヤサカ",
-    "category": "カレー・エスニック",
+    "category": "カレー",
     "address": "静岡県浜松市中央区領家1-7-30",
     "lat": 34.699439,
     "lng": 137.752248,
@@ -156,7 +235,7 @@
   {
     "osm_id": "imozuru:shizuoka-passeretti-closed",
     "shop_name": "CAFE＆DINING Passeretti（パセレッティ）",
-    "category": "洋食・イタリアン",
+    "category": "イタリアン",
     "address": "静岡県浜松市中央区連尺町307",
     "lat": 34.7078,
     "lng": 137.727353,

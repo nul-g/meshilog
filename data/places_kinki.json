@@ -2,7 +2,7 @@
   {
     "osm_id": "imozuru:kyoto-nakamura-tokichi-uji",
     "shop_name": "中村藤吉本店",
-    "category": "カフェ・喫茶",
+    "category": "カフェ",
     "address": "京都府宇治市宇治壱番10",
     "lat": 34.889323,
     "lng": 135.801606,
@@ -16,7 +16,7 @@
   {
     "osm_id": "imozuru:osaka-kanbukuro-sakai",
     "shop_name": "かん袋",
-    "category": "スイーツ・パン",
+    "category": "スイーツ",
     "address": "大阪府堺市堺区新在家町東1-2-1",
     "lat": 34.571894,
     "lng": 135.468793,
@@ -30,7 +30,7 @@
   {
     "osm_id": "imozuru:shiga-tsuruyapan-honten",
     "shop_name": "木之本つるやパン 本店",
-    "category": "スイーツ・パン",
+    "category": "パン",
     "address": "滋賀県長浜市木之本町木之本1105",
     "lat": 35.505258,
     "lng": 136.225267,
@@ -52,6 +52,42 @@
     "first_seen_at": null,
     "closed_at": null,
     "source_url": "https://www.navitime.co.jp/poi?spot=02301-pn0000787",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:nara-tenri-stamina-ramen-honten",
+    "shop_name": "天理スタミナラーメン 本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "奈良県天理市櫟本町3120-4",
+    "lat": 34.618029,
+    "lng": 135.832331,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-4732r",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:wakayama-yamatame-shokudo",
+    "shop_name": "山為食堂",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "うどん",
+      "そば"
+    ],
+    "address": "和歌山県和歌山市福町12",
+    "lat": 34.233219,
+    "lng": 135.171121,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2400023n",
     "rating": null,
     "is_featured": true
   },
@@ -84,9 +120,66 @@
     "is_featured": false
   },
   {
+    "osm_id": "imozuru:osaka-chikaramochi-nakazaki",
+    "shop_name": "力餅食堂 中崎店",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "ラーメン",
+      "スイーツ"
+    ],
+    "address": "大阪府大阪市北区中崎1-9-2",
+    "lat": 34.707516,
+    "lng": 135.507144,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-55985r",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:hyogo-horaku-kobe",
+    "shop_name": "大衆食堂 ほうらく",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "洋食",
+      "ラーメン"
+    ],
+    "address": "兵庫県神戸市中央区八幡通4-2-9 フラワーロードビル 1F",
+    "lat": 34.690012,
+    "lng": 135.196719,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02022-1227823",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:kyoto-shinodaya",
+    "shop_name": "篠田屋",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "カレー",
+      "ラーメン"
+    ],
+    "address": "京都府京都市東山区大橋町111",
+    "lat": 35.009319,
+    "lng": 135.773029,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-19079r",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:osaka-hiraoka-coffee-old",
     "shop_name": "平岡珈琲店（旧店舗）",
-    "category": "カフェ・喫茶",
+    "category": "喫茶",
     "address": "大阪府大阪市中央区瓦町3-6-11",
     "lat": 34.685959,
     "lng": 135.501443,
@@ -128,7 +221,7 @@
   {
     "osm_id": "imozuru:hyogo-araya-motomachi-closed",
     "shop_name": "あら家",
-    "category": "和食・定食",
+    "category": "和食",
     "address": "兵庫県神戸市中央区元町通2-3-17",
     "lat": 34.688053,
     "lng": 135.187477,

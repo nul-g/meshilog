@@ -47,6 +47,8 @@ def classify_category(tags: dict) -> str:
 
     if has_any(("丸亀製麺", "はなまるうどん", "こがね製麺所", "日の出製麺所", "資さんうどん", "牧のうどん")):
         return "うどん"
+    if has_any(("町田商店", "一蘭", "一風堂", "天下一品", "来来亭", "山岡家", "幸楽苑", "魁力屋", "丸源ラーメン", "日高屋", "スガキヤ", "神座", "ずんどう屋", "魂心家", "壱角家", "吉村家", "王道家", "田所商店", "花月嵐", "蒙古タンメン中本", "六厘舎", "舎鈴", "三田製麺所", "つじ田", "afuri", "麺屋武蔵", "豚山", "ラーメンショップ", "ラーショ", "大勝軒", "無鉄砲", "塩元帥", "希望軒", "博多一幸舎", "博多一双", "元祖長浜屋", "長浜ナンバーワン", "坂内食堂", "中華蕎麦とみ田", "中華蕎麦 とみ田", "娘娘", "娘々", "漫々亭", "漫漫亭", "スタミナラーメン")):
+        return "ラーメン"
     if has_any(("ロイヤルホスト", "ガスト", "サイゼリヤ", "ジョイフル", "デニーズ", "ココス", "びっくりドンキー", "炭焼きレストランさわやか", "ジョリーパスタ", "バーミヤン")):
         return "レストラン"
     if has_any(("吉野家", "すき家", "松屋", "なか卯", "ほっともっと", "ほっかほっか亭", "オリジン弁当", "とよ唐亭", "鶏笑", "マクドナルド", "モスバーガー", "ケンタッキー", "バーガーキング", "サブウェイ", "ドミノ・ピザ", "ドミノピザ", "ピザーラ", "ピザハット")):
@@ -55,20 +57,30 @@ def classify_category(tags: dict) -> str:
         return "ファストフード"
 
     if (
-        amenity == "ice_cream"
-        or shop in ("bakery", "pastry", "confectionery", "chocolate", "ice_cream")
-        or has_cuisine(("bakery", "pastry", "cake", "dessert", "donut", "crepe", "ice_cream"))
-        or has_any(("ベーカリー", "bakery", "ブーランジェリー", "boulangerie", "パティスリー", "patisserie", "ケーキ", "スイーツ", "洋菓子", "菓子司", "菓匠", "和菓子", "甘味処", "あんみつ", "きんつば", "たい焼き", "鯛焼", "ジェラート", "アイスクリーム", "かき氷", "ドーナツ", "タルト", "クレープ", "チョコレート", "ショコラ", "ドルチェ", "パン屋", "カレーパン"))
-        or re.search(r"(?:^|[\s・])パン(?:屋|工房|店|$)", name_raw)
+        shop == "bakery"
+        or has_cuisine(("bakery",))
+        or has_any(("ベーカリー", "bakery", "ブーランジェリー", "boulangerie", "パン屋", "カレーパン"))
+        or (re.search(r"(?:^|[\s・])パン(?:屋|工房|店|$)", name_raw) or (re.search(r"パン(?:\s|本店|支店|店|$)", name_raw) and not re.search(r"(ジャパン|フライパン|チャンピオン|パンダ|カンパニー|パネル|パンツ|スパン|スペイン)", name_raw)))
     ):
-        return "スイーツ・パン"
+        return "パン"
+
+    if (
+        amenity == "ice_cream"
+        or shop in ("pastry", "confectionery", "chocolate", "ice_cream")
+        or has_cuisine(("pastry", "cake", "dessert", "donut", "crepe", "ice_cream"))
+        or has_any(("パティスリー", "patisserie", "ケーキ", "スイーツ", "洋菓子", "菓子工房", "菓子司", "菓匠", "和菓子", "甘味処", "あんみつ", "きんつば", "たい焼き", "鯛焼", "ジェラート", "アイスクリーム", "かき氷", "ドーナツ", "タルト", "クレープ", "チョコレート", "ショコラ", "ドルチェ"))
+    ):
+        return "スイーツ"
+
+    if has_any(("純喫茶", "喫茶", "喫茶室", "珈琲館", "珈琲店", "珈琲")) and not has_any(("カフェ", "cafe", "café")):
+        return "喫茶"
 
     if (
         amenity == "cafe"
         or has_cuisine(("coffee_shop", "tea", "teahouse", "bubble_tea"))
-        or has_any(("カフェ", "cafe", "café", "コーヒー", "珈琲", "珈琲館", "珈琲店", "純喫茶", "喫茶", "喫茶室", "ロースタリー", "roastery", "自家焙煎", "エスプレッソ", "茶寮", "茶房", "和カフェ", "ティールーム"))
+        or has_any(("カフェ", "cafe", "café", "コーヒー", "ロースタリー", "roastery", "自家焙煎", "エスプレッソ", "茶寮", "茶房", "和カフェ", "ティールーム"))
     ):
-        return "カフェ・喫茶"
+        return "カフェ"
 
     is_sara_udon = "皿うどん" in name
     if not is_sara_udon and (
@@ -108,7 +120,7 @@ def classify_category(tags: dict) -> str:
     if (
         has_cuisine(("chinese", "sichuanese", "cantonese", "hunanese", "taiwanese", "dim_sum", "dumplings", "gyoza", "hotpot"))
         or re.search(r"中華(?!そば)", clean_chinese_name)
-        or has_any(("中国料理", "中国菜", "中国名菜", "町中華", "街中華", "四川", "広東", "北京", "上海", "香港", "台湾料理", "飲茶", "点心", "點心", "小籠包", "餃子", "ギョーザ", "ぎょうざ", "焼売", "シュウマイ", "豚まん", "肉まん", "麻婆", "マーボー", "麻辣湯", "麻辣烫", "マーラータン", "刀削麺", "火鍋", "飯店", "菜館", "酒家"))
+        or has_any(("中国料理", "中国レストラン", "中国菜", "中国名菜", "町中華", "街中華", "四川", "広東", "北京", "上海", "香港", "台湾料理", "飲茶", "点心", "點心", "小籠包", "餃子", "ギョーザ", "ぎょうざ", "焼売", "シュウマイ", "豚まん", "肉まん", "麻婆", "マーボー", "麻辣湯", "麻辣烫", "マーラータン", "刀削麺", "火鍋", "飯店", "菜館", "酒家"))
     ):
         return "中華"
 
@@ -121,38 +133,165 @@ def classify_category(tags: dict) -> str:
     if has_cuisine(("unagi", "eel")) or has_any(("うなぎ", "鰻", "ウナギ", "ひつまぶし", "うな重", "うな丼", "蒲焼", "蒲焼き", "白焼", "白焼き", "鰻重", "鰻丼")):
         return "うなぎ"
 
-    if has_cuisine(("sushi", "seafood", "fish")) or has_any(("寿司", "すし", "鮨", "寿し", "鮓", "回転寿司", "回転寿し", "立ち食い寿司", "江戸前", "海鮮丼", "マグロ丼", "うに丼", "いくら丼", "サーモン丼", "魚河岸", "活魚", "鮮魚", "海鮮", "浜焼き", "磯焼き", "牡蠣小屋", "カキ小屋", "かに道楽", "ふぐ", "河豚", "フグ", "てっちり", "鮪", "マグロ", "しらす")):
-        return "寿司・海鮮"
+    if has_cuisine(("sushi",)) or has_any(("寿司", "すし", "鮨", "寿し", "鮓", "回転寿司", "回転寿し", "立ち食い寿司", "江戸前")):
+        return "寿司"
+
+    if has_cuisine(("seafood", "fish")) or has_any(("海鮮丼", "マグロ丼", "うに丼", "いくら丼", "サーモン丼", "魚河岸", "活魚", "鮮魚", "海鮮", "浜焼き", "磯焼き", "牡蠣小屋", "カキ小屋", "かに道楽", "ふぐ", "河豚", "フグ", "てっちり", "鮪", "マグロ", "しらす")):
+        return "海鮮"
 
     is_gyutan_teishoku = has_any(("牛タン", "牛たん", "たん焼", "たんや")) and not has_any(("焼肉", "ホルモン"))
-    if not is_gyutan_teishoku and (
-        has_cuisine(("yakiniku", "bbq", "steak_house", "teppanyaki", "okonomiyaki", "savory_pancakes"))
-        or has_any(("焼肉", "焼き肉", "ジンギスカン", "成吉思汗", "サムギョプサル", "鉄板焼", "鉄板焼き", "もんじゃ", "お好み焼き", "お好み焼", "広島焼", "ねぎ焼き", "ネギ焼き", "たこ焼き", "ステーキ", "炭火焼肉"))
-        or ("ホルモン" in name and "鍋" not in name)
-    ):
-        return "焼肉・鉄板"
+    if not is_gyutan_teishoku:
+        if has_cuisine(("teppanyaki", "okonomiyaki", "savory_pancakes")) or has_any(("鉄板焼", "鉄板焼き", "もんじゃ", "お好み焼き", "お好み焼", "広島焼", "ねぎ焼き", "ネギ焼き", "たこ焼き")):
+            return "鉄板"
+        if has_cuisine(("yakiniku", "bbq", "steak_house")) or has_any(("焼肉", "焼き肉", "ジンギスカン", "成吉思汗", "サムギョプサル", "ステーキ", "炭火焼肉")) or ("ホルモン" in name and "鍋" not in name):
+            return "焼肉"
+
+    if has_cuisine(("curry",)) or has_any(("カレー", "カリー", "curry", "スープカレー", "スープカリー", "スパイスカレー", "インドカレー", "グリーンカレー")):
+        return "カレー"
 
     if (
-        has_cuisine(("curry", "indian", "south_indian", "nepalese", "sri_lankan", "pakistani", "bangladeshi", "tibetan", "thai", "vietnamese", "rice_noodle", "pho", "indonesian", "malaysian", "singaporean", "filipino", "korean", "mexican", "tex-mex", "tacos", "peruvian", "turkish", "kebab", "middle_eastern", "arab", "falafel", "ethnic"))
-        or has_any(("カレー", "カリー", "curry", "スープカレー", "スープカリー", "スパイスカレー", "スリランカ", "インド料理", "インドカレー", "ネパール料理", "ネパール", "ビリヤニ", "ビリヤーニ", "biryani", "タンドリー", "ミールス", "ダルバート", "チーズナン", "エスニック", "アジアン", "アジア料理", "タイ料理", "ガパオ", "カオマンガイ", "グリーンカレー", "ベトナム料理", "バインミー", "バインセオ", "phở", "インドネシア", "ナシゴレン", "マレーシア", "シンガポール", "韓国料理", "チゲ", "スンドゥブ", "メキシコ料理", "メキシカン", "タコス", "タコライス", "ブリトー", "トルコ料理", "ケバブ", "中東", "ファラフェル", "ペルー料理"))
+        has_cuisine(("indian", "south_indian", "nepalese", "sri_lankan", "pakistani", "bangladeshi", "tibetan", "thai", "vietnamese", "rice_noodle", "pho", "indonesian", "malaysian", "singaporean", "filipino", "korean", "mexican", "tex-mex", "tacos", "peruvian", "turkish", "kebab", "middle_eastern", "arab", "falafel", "ethnic"))
+        or has_any(("スリランカ", "インド料理", "ネパール料理", "ネパール", "ビリヤニ", "ビリヤーニ", "biryani", "タンドリー", "ミールス", "ダルバート", "チーズナン", "エスニック", "アジアン", "アジア料理", "タイ料理", "ガパオ", "カオマンガイ", "ベトナム料理", "バインミー", "バインセオ", "phở", "インドネシア", "ナシゴレン", "マレーシア", "シンガポール", "韓国料理", "チゲ", "スンドゥブ", "メキシコ料理", "メキシカン", "タコス", "タコライス", "ブリトー", "トルコ料理", "ケバブ", "中東", "ファラフェル", "ペルー料理"))
         or re.search(r"\bpho\b", name_raw, re.I)
         or re.search(r"(ベトナム|フォー専門|鶏フォー)", name_raw)
     ):
-        return "カレー・エスニック"
+        return "エスニック"
 
-    if has_cuisine(("italian", "pizza", "pasta", "french", "western")) or has_any(("イタリアンバル", "イタリアン", "イタリア料理", "トラットリア", "オステリア", "ピッツェリア", "ピッツァ", "ピザ", "リストランテ", "パスタ", "スパゲッティ", "スパゲティ", "フレンチ", "フランス料理", "ビストロ", "ブラッスリー", "ガレット", "クレープリー", "洋食", "グリル", "ハンバーグ", "オムライス", "グラタン", "ドリア", "カツレツ")):
-        return "洋食・イタリアン"
+    if has_cuisine(("italian", "pizza", "pasta")) or has_any(("イタリアンバル", "イタリアン", "イタリア料理", "トラットリア", "オステリア", "ピッツェリア", "ピッツァ", "ピザ", "リストランテ", "パスタ", "スパゲッティ", "スパゲティ")):
+        return "イタリアン"
+
+    if has_cuisine(("french", "western")) or has_any(("フレンチ", "フランス料理", "ビストロ", "ブラッスリー", "ガレット", "クレープリー", "洋食", "グリル", "ハンバーグ", "オムライス", "グラタン", "ドリア", "カツレツ")):
+        return "洋食"
 
     if amenity == "fast_food" or has_cuisine(("burger", "beef_bowl", "kebab", "tacos", "hot_dog", "sandwich")) or has_any(("ハンバーガー", "バーガー", "フライドチキン", "唐揚げ専門", "からあげ専門", "からあげ", "唐揚げ", "牛丼", "豚丼", "弁当", "お弁当", "おにぎり", "おむすび", "ホットドッグ", "サンドイッチ", "サンドウィッチ", "ファストフード", "テイクアウト専門")):
         return "ファストフード"
 
-    if has_cuisine(("japanese", "kyo_ryouri", "tonkatsu", "tempura")) or has_any(("和食", "日本料理", "割烹", "小料理", "料亭", "会席", "懐石", "定食", "御膳", "食堂", "とんかつ", "トンカツ", "豚カツ", "牛タン", "牛たん", "たん焼", "たんや", "天ぷら", "天麩羅", "天丼", "親子丼", "しゃぶしゃぶ", "すき焼き", "水炊き", "郷土料理", "丼")):
-        return "和食・定食"
+    if has_cuisine(("tonkatsu",)) or has_any(("定食", "食堂", "とんかつ", "トンカツ", "豚カツ", "牛タン", "牛たん", "たん焼", "たんや", "天丼", "親子丼", "丼")):
+        return "定食"
+
+    if has_cuisine(("japanese", "kyo_ryouri", "tempura")) or has_any(("和食", "日本料理", "割烹", "小料理", "料亭", "会席", "懐石", "御膳", "天ぷら", "天麩羅", "しゃぶしゃぶ", "すき焼き", "水炊き", "郷土料理")):
+        return "和食"
 
     if amenity == "restaurant" or has_any(("ファミレス", "ファミリーレストラン", "レストラン", "ビュッフェ", "ブッフェ", "バイキング", "オールデイダイニング", "ダイニング")):
         return "レストラン"
 
     return "その他"
+
+
+
+def classify_categories(tags: dict) -> list[str]:
+    """Return deduplicated multi-tag categories (primary first) allowing cross-category overlaps."""
+    primary = classify_category(tags)
+    cats: list[str] = []
+
+    def add(c: str):
+        if c and c not in cats:
+            cats.append(c)
+
+    add(primary)
+    cuisine = (tags.get("cuisine") or "").lower()
+    cuisine_set = {s.strip() for s in cuisine.split(";") if s.strip()}
+    name_raw = tags.get("name") or ""
+    name = name_raw.lower()
+    amenity = (tags.get("amenity") or "").lower()
+    shop = (tags.get("shop") or "").lower()
+
+    def has_cuisine(keys):
+        return any(k in cuisine_set or k in cuisine for k in keys)
+
+    def has_any(keys):
+        return any(k in name for k in keys)
+
+    # うどん・そば併記店舗（専門店は分離、両方出す店のみ重複付与）
+    has_udon_name = "皿うどん" not in name and has_any(("うどん", "ウドン", "饂飩"))
+    has_soba_name = (
+        has_any(("そば", "ソバ", "蕎麦", "蕎麥"))
+        and not has_any(("中華そば", "中華蕎麦", "支那そば", "鶏そば", "煮干そば", "塩そば", "醤油そば", "味噌そば", "油そば", "まぜそば", "台湾まぜそば", "つけそば", "焼きそば", "やきそば", "ヤキソバ", "そばめし"))
+        and "のそば" not in name_raw
+    )
+    if has_udon_name and has_soba_name:
+        add("うどん")
+        add("そば")
+
+    # 沖縄そば系：そば + ラーメン重複許可
+    if has_any(("沖縄そば", "ソーキそば", "八重山そば", "宮古そば")) or (
+        ("okinawa_soba" in cuisine_set or "okinawan" in cuisine_set) and "そば" in name
+    ):
+        add("そば")
+        add("ラーメン")
+
+    # ちゃんぽん / 皿うどん
+    if has_any(("ちゃんぽん", "チャンポン")):
+        add("ラーメン")
+        add("中華")
+    if has_any(("皿うどん",)):
+        add("ラーメン")
+        add("うどん")
+        add("中華")
+
+    # 中華系麺類・台湾系麺類・刀削麺・麻辣湯
+    if has_any(("担々麺", "担担麺", "坦々麺", "坦坦麺", "台湾ラーメン", "台湾まぜそば", "酸辣湯麺")):
+        add("ラーメン")
+        add("中華")
+    if has_any(("刀削麺", "麻辣湯", "麻辣烫", "マーラータン")):
+        add("中華")
+        add("ラーメン")
+
+    # 焼きそば / そばめし
+    if has_any(("焼きそば", "やきそば", "ヤキソバ")):
+        add("そば")
+        add("中華")
+    if has_any(("そばめし",)):
+        add("そば")
+        add("中華")
+        add("鉄板")
+
+    # カレー系麺類
+    if has_any(("カレーうどん",)):
+        add("うどん")
+        add("カレー")
+    if has_any(("カレーラーメン",)):
+        add("ラーメン")
+        add("カレー")
+    if has_any(("カレーそば",)):
+        add("そば")
+        add("カレー")
+
+    # ベーカリーカフェ（パン + カフェ）
+    is_bakery = shop == "bakery" or has_cuisine(("bakery",)) or has_any(("ベーカリー", "bakery", "ブーランジェリー", "boulangerie", "パティスリー", "patisserie", "パン屋"))
+    is_cafe = amenity == "cafe" or has_cuisine(("coffee_shop", "tea", "teahouse")) or has_any(("カフェ", "cafe", "café", "喫茶", "珈琲", "コーヒー"))
+    if is_bakery and is_cafe:
+        add("パン")
+        add("カフェ")
+
+    # ラーメン居酒屋 / 麺酒場
+    if has_any(("麺酒場", "ラーメン居酒屋", "ラーメンバー", "らーめん居酒屋")):
+        add("ラーメン")
+        add("居酒屋")
+
+    # OSMの複数cuisineタグ重複反映
+    if len(cuisine_set) >= 2:
+        if has_cuisine(("ramen", "tsukemen")):
+            add("ラーメン")
+        if "udon" in cuisine_set:
+            add("うどん")
+        if "soba" in cuisine_set:
+            add("そば")
+        if has_cuisine(("chinese", "sichuanese", "cantonese", "taiwanese", "dim_sum", "dumplings", "gyoza")):
+            add("中華")
+        if has_cuisine(("unagi", "eel")):
+            add("うなぎ")
+        if has_cuisine(("sushi",)):
+            add("寿司")
+        if has_cuisine(("seafood", "fish")):
+            add("海鮮")
+        if has_cuisine(("yakiniku", "bbq", "teppanyaki", "okonomiyaki")):
+            add("鉄板")
+        if has_cuisine(("curry", "indian", "nepalese", "thai", "vietnamese", "korean", "ethnic")):
+            add("カレー")
+
+    non_other = [c for c in cats if c != "その他"]
+    return non_other if non_other else cats
 
 
 def fetch_overpass(bbox):
@@ -202,7 +341,8 @@ def sync_area(area, dry_run: bool = False):
         current_map[osm_id] = {
             "osm_id": osm_id,
             "shop_name": name,
-            "category": classify_category(tags),
+            "category": classify_categories(tags)[0],
+            "categories": classify_categories(tags),
             "address": addr or None,
             "lat": round(float(lat), 6),
             "lng": round(float(lng), 6),

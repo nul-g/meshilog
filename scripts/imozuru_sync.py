@@ -174,13 +174,15 @@ def transform_element(el: dict) -> tuple[dict | None, str]:
     if not is_closed and is_future_date(start_date):
         return None, "skip_future"
 
-    category = base_sync.classify_category(tags)
+    categories = base_sync.classify_categories(tags)
+    category = categories[0]
     osm_id = f"osm:{el.get('type')}/{el.get('id')}"
     source_url = tags.get("website") or tags.get("contact:website") or f"https://www.openstreetmap.org/{el.get('type')}/{el.get('id')}"
     row = {
         "osm_id": osm_id,
         "shop_name": name,
         "category": category,
+        "categories": categories,
         "address": build_address(tags) or None,
         "lat": round(float(lat), 6),
         "lng": round(float(lng), 6),
@@ -225,6 +227,7 @@ def main() -> int:
     total_added = 0
     total_updated = 0
     total_unique = 0
+    ambiguous_rows: dict[str, dict] = {}
 
     for bid in target_blocks:
         info = BLOCKS[bid]
@@ -242,6 +245,13 @@ def main() -> int:
                     skipped_invalid += 1
                     continue
                 rows_by_id[row["osm_id"]] = row
+                if row.get("category") in ("レストラン", "その他") and not (el.get("tags") or {}).get("cuisine"):
+                    ambiguous_rows[row["osm_id"]] = {
+                        "shop_name": row["shop_name"],
+                        "category": row["category"],
+                        "address": row.get("address") or city,
+                        "source_url": row.get("source_url") or "",
+                    }
                 if status == "closed":
                     upserted_closed += 1
                 else:
@@ -273,6 +283,19 @@ def main() -> int:
     ]
     if manifest_total is not None:
         summary_lines.append(f"- **全国JSON合計**: {manifest_total}件")
+    amb_list = list(ambiguous_rows.values())
+    summary_lines.append(f"- **要imozuru確認（cuisine未設定のレストラン/その他）**: {len(amb_list)}件")
+    if amb_list:
+        summary_lines.append("")
+        summary_lines.append("### 判定しにくい店舗（要imozuru確認・最大40件）")
+        summary_lines.append("| 店名 | 暫定カテゴリ | エリア/住所 | 出典 |")
+        summary_lines.append("| :--- | :--- | :--- | :--- |")
+        for a in amb_list[:40]:
+            nm = str(a["shop_name"]).replace("|", "｜")
+            ad = str(a["address"]).replace("|", "｜")
+            ur = a["source_url"]
+            link = f"[リンク]({ur})" if ur else "—"
+            summary_lines.append(f"| {nm} | {a['category']} | {ad} | {link} |")
     write_summary(summary_lines)
     return 0
 

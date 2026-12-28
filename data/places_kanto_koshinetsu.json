@@ -28,6 +28,43 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:niigata-bandaisoba",
+    "shop_name": "万代そば",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "カレー"
+    ],
+    "address": "新潟県新潟市中央区万代1-6-1 バスセンタービル1F",
+    "lat": 37.916686,
+    "lng": 139.055483,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nvcb.or.jp/feature/bandaisoba",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:yamanashi-okutou-kofu-ekimae",
+    "shop_name": "奥藤本店 甲府駅前店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "定食"
+    ],
+    "address": "山梨県甲府市丸の内1丁目7-4",
+    "lat": 35.665735,
+    "lng": 138.568384,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://okutou.com/ekimae.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:tomita-matsudo",
     "shop_name": "中華蕎麦 とみ田",
     "category": "ラーメン",
@@ -42,6 +79,96 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:saitama-nyannyan-yono",
+    "shop_name": "娘々 与野店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "埼玉県さいたま市中央区下落合3-5-5",
+    "lat": 35.884189,
+    "lng": 139.632584,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-27914r",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:saitama-nyannyan-yonohonmachi",
+    "shop_name": "娘々 与野本町店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "埼玉県さいたま市中央区下落合7-7-9",
+    "lat": 35.880928,
+    "lng": 139.628132,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-27915r",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:saitama-nyannyan-kitaurawa",
+    "shop_name": "娘々 北浦和店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "埼玉県さいたま市浦和区北浦和1-2-13",
+    "lat": 35.87312,
+    "lng": 139.647464,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-t2458",
+    "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:saitama-nyannyan-ageo",
+    "shop_name": "娘娘 上尾店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "埼玉県上尾市愛宕3-7-17",
+    "lat": 35.965425,
+    "lng": 139.597913,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-6829r",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:saitama-nyannyan-idoki",
+    "shop_name": "娘娘 井戸木店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "埼玉県上尾市井戸木1丁目18-6-102",
+    "lat": 35.991122,
+    "lng": 139.562177,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-17772r",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:moritaya-sohonten",
     "shop_name": "森田屋総本店",
     "category": "ラーメン",
@@ -53,6 +180,24 @@
     "closed_at": null,
     "source_url": "https://www.navitime.co.jp/poi?spot=01125-5493171",
     "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:saitama-manmantei-sashiogi",
+    "shop_name": "漫々亭",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "埼玉県さいたま市西区西遊馬343",
+    "lat": 35.903256,
+    "lng": 139.57644,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-17286r",
+    "rating": 3.7,
     "is_featured": true
   },
   {
@@ -98,9 +243,27 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:tokyo-hishidaya-komaba",
+    "shop_name": "菱田屋",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "中華"
+    ],
+    "address": "東京都目黒区駒場1-27-12",
+    "lat": 35.657631,
+    "lng": 139.68585,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://komabatodaimae.com/hishidaya/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:nosaka-chichibu",
     "shop_name": "野さか",
-    "category": "和食・定食",
+    "category": "定食",
     "address": "埼玉県秩父市野坂町1-13-11",
     "lat": 35.987226,
     "lng": 139.083362,
@@ -109,6 +272,44 @@
     "closed_at": null,
     "source_url": "https://www.navitime.co.jp/poi?spot=02301-3000551",
     "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:tokyo-marumasuya-sohonten",
+    "shop_name": "鯉とうなぎのまるます家 総本店",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋",
+      "うなぎ",
+      "海鮮"
+    ],
+    "address": "東京都北区赤羽1-17-7",
+    "lat": 35.779945,
+    "lng": 139.720517,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-7627999",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:tokyo-kitchen-nankai-jinbocho",
+    "shop_name": "キッチン南海 神保町店",
+    "category": "洋食",
+    "categories": [
+      "洋食",
+      "カレー",
+      "定食"
+    ],
+    "address": "東京都千代田区神田神保町1-39-8 ハウス神保町1F",
+    "lat": 35.694826,
+    "lng": 139.760627,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://visit-chiyoda.tokyo/app/spot/detail/388",
+    "rating": null,
     "is_featured": true
   },
   {

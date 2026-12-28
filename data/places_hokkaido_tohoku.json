@@ -70,6 +70,25 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:yamagata-sakaeya-honten",
+    "shop_name": "栄屋本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "そば",
+      "うどん"
+    ],
+    "address": "山形県山形市本町2-3-21",
+    "lat": 38.251376,
+    "lng": 140.339929,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://yamagata-sakaeyahonten.com/fr/33",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:ryushanghai-akayu-honten",
     "shop_name": "赤湯ラーメン 龍上海 赤湯本店",
     "category": "ラーメン",
@@ -84,9 +103,47 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:iwate-marukan-bldg-restaurant",
+    "shop_name": "マルカンビル大食堂",
+    "category": "レストラン",
+    "categories": [
+      "レストラン",
+      "ラーメン",
+      "スイーツ"
+    ],
+    "address": "岩手県花巻市上町6-2 マルカンビル6F",
+    "lat": 39.38588,
+    "lng": 141.11698,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.kamichoyamori.com/marukan-bldg-restaurant/menu",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:aomori-osanai",
+    "shop_name": "お食事処 おさない",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "海鮮",
+      "カレー"
+    ],
+    "address": "青森県青森市新町1-1-17 1F",
+    "lat": 40.82799,
+    "lng": 140.735975,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ippinshinmachi.com/shop-info/osanai/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:pancho-obihiro",
     "shop_name": "元祖豚丼のぱんちょう",
-    "category": "和食・定食",
+    "category": "定食",
     "address": "北海道帯広市西1条南11丁目19番地",
     "lat": 42.919214,
     "lng": 143.203322,
@@ -98,9 +155,47 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:hokkaido-otaru-naruto-honten",
+    "shop_name": "若鶏時代なると 本店",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "海鮮",
+      "ラーメン"
+    ],
+    "address": "北海道小樽市稲穂3丁目16番13号",
+    "lat": 43.20033,
+    "lng": 140.99502,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://otaru-naruto.jp/naruto/menu.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:hokkaido-kushiro-izumiya-sohonten",
+    "shop_name": "レストラン泉屋 総本店",
+    "category": "洋食",
+    "categories": [
+      "洋食",
+      "カレー",
+      "レストラン"
+    ],
+    "address": "北海道釧路市末広町2-2-28",
+    "lat": 42.982602,
+    "lng": 144.386687,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://izumiya946.jp/menu.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:iwate-polaire-kitakami-closed",
     "shop_name": "珈琲&軽食 POLAIRE（ポレール）",
-    "category": "カフェ・喫茶",
+    "category": "喫茶",
     "address": "岩手県北上市大通り1丁目2-12 K&Kビル2F",
     "lat": 39.282638,
     "lng": 141.121014,
@@ -114,7 +209,7 @@
   {
     "osm_id": "imozuru:iwate-chihiro-kashikobo-morioka-closed",
     "shop_name": "ちひろ菓子工房",
-    "category": "スイーツ・パン",
+    "category": "スイーツ",
     "address": "岩手県盛岡市上田1丁目20-5",
     "lat": 39.711568,
     "lng": 141.139863,
@@ -128,7 +223,7 @@
   {
     "osm_id": "imozuru:hokkaido-rokkatei-hokudai-elm-closed",
     "shop_name": "六花亭 北大エルム店",
-    "category": "スイーツ・パン",
+    "category": "スイーツ",
     "address": "北海道札幌市北区北21条西8丁目3-5",
     "lat": 43.0851,
     "lng": 141.338241,
