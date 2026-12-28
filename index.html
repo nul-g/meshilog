@@ -399,7 +399,7 @@
         myLogsViewMode: 'map', // 'map' (自分の記録地図・デフォルト) | 'list' (一覧)
         mapSearchQuery: '',
         mapViewMode: 'my_saved', // 'my_saved' | 'search'
-        mapCategoryFilters: [], // 初期段階はカテゴリー選択なし（絞り込みなし＝全表示）
+        mapCategoryFilters: [], // 初期段階はカテゴリー選択なし（未選択＝店舗ピン非表示）
         mapAreaFilter: 'all',
         userGeo: null,
         hasTriedAutoGeo: false,
@@ -740,10 +740,10 @@
 
       function matchesCategoryFilter(catOrItem) {
         const selected = state.mapCategoryFilters || [];
-        if (selected.length === 0) return true; // 選択なし＝絞り込みなし
+        if (selected.length === 0) return false; // 未選択＝店舗ピン非表示
         if (typeof catOrItem === 'string') return selected.includes(catOrItem);
         const cs = getItemCategories(catOrItem);
-        return cs.length === 0 || cs.some(c => selected.includes(c));
+        return cs.length > 0 && cs.some(c => selected.includes(c));
       }
 
       function openCategoryFilterModal() {
@@ -758,7 +758,7 @@
             <div class="flex items-center justify-between px-4 py-3 border-b border-stone-200">
               <div class="flex items-center gap-2">
                 <h3 class="text-sm font-extrabold text-stone-900">カテゴリーを選択</h3>
-                <span id="cat-modal-count" class="text-[11px] font-bold text-stone-500">${draft.size === 0 ? '未選択（すべて表示）' : `${draft.size}件選択中`}</span>
+                <span id="cat-modal-count" class="text-[11px] font-bold text-stone-500">${draft.size === 0 ? '未選択（店舗非表示）' : `${draft.size}件選択中`}</span>
               </div>
               <button type="button" id="btn-cat-modal-close" class="w-8 h-8 rounded-full bg-stone-100 text-stone-600 font-bold text-sm hover:bg-stone-200" aria-label="閉じる">×</button>
             </div>
@@ -779,7 +779,7 @@
 
         const renderDraftChips = () => {
           const countEl = modal.querySelector('#cat-modal-count');
-          if (countEl) countEl.textContent = draft.size === 0 ? '未選択（すべて表示）' : `${draft.size}件選択中`;
+          if (countEl) countEl.textContent = draft.size === 0 ? '未選択（店舗非表示）' : `${draft.size}件選択中`;
           const wrap = modal.querySelector('#cat-modal-chips');
           if (!wrap) return;
           wrap.innerHTML = POST_CATEGORIES.map(cat => {
@@ -1153,7 +1153,7 @@
                       </button>
                     `).join('')}
                   </div>
-                ` : `<span class="text-[11px] text-stone-500">未選択（すべて表示）</span>`}
+                ` : `<span class="text-[11px] text-stone-500">未選択（店舗非表示）</span>`}
               </div>
               <div class="flex items-center gap-3 text-[10px] text-stone-500 pt-0.5">
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-orange-500 border-2 border-blue-600 inline-block"></span>自分の記録(${myPosts.length})</span>
@@ -1187,7 +1187,7 @@
                 </button>
               </div>
               <div class="flex items-center justify-between gap-2 px-3 py-2 border-t ${isSearchMode ? 'search-mode-status border-amber-500' : 'border-stone-200 bg-white'}">
-                <div id="map-auto-status" class="text-[11px] font-bold leading-snug min-w-0 flex-1 ${isSearchMode ? 'text-white' : 'text-stone-700'}">${isSearchMode ? '表示エリアのお店を読み込み中…' : `自分の記録 ${myPosts.length}件を表示中`}</div>
+                <div id="map-auto-status" class="text-[11px] font-bold leading-snug min-w-0 flex-1 ${isSearchMode ? 'text-white' : 'text-stone-700'}">${isSearchMode ? (selectedCats.length === 0 ? 'カテゴリーを選択すると店舗を表示します' : '表示エリアのお店を読み込み中…') : (selectedCats.length === 0 ? 'カテゴリー未選択（ピン非表示）' : `自分の記録 ${myPosts.length}件を表示中`)}</div>
                 ${grays.length > 0 ? `<button type="button" id="btn-clear-grays" class="shrink-0 bg-white text-stone-700 border border-stone-300 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-xs">グレー●を消す</button>` : ''}
               </div>
             </div>
@@ -1835,6 +1835,10 @@
         if (state.mapViewMode !== 'search') {
           return;
         }
+        if ((state.mapCategoryFilters || []).length === 0) {
+          setMapAutoStatus('カテゴリーを選択すると店舗を表示します');
+          return;
+        }
         const z = getCurrentZoom();
         if (z < 12) {
           setMapAutoStatus(`厳選店を優先表示中（拡大で自動増加）`);
@@ -2263,29 +2267,37 @@
         };
 
         // 1) 登録済みマスタ店舗 (master_places)・周辺取得済みOSM店舗から検索
-        //    カテゴリー絞り込み中は「該当カテゴリー」かつ「店舗名のみ」で厳密一致させる
+        //    文字列検索時は、選択カテゴリーが異なっていても（未選択でも）店名に一致すれば表示する
+        //    並び順：選択カテゴリー一致を先に、別カテゴリーの店名一致を後に
+        const matchedCatHits = [];
+        const nameOnlyHits = [];
         [...(state.masterPlaces || []), ...(state.liveOsmPlaces || [])].forEach((mp, idx) => {
           if (!mp.lat || !mp.lng) return;
-          const mpCats = getItemCategories(mp);
-          if (!matchesCategoryFilter(mp)) return;
           if (!matchesAreaFilter(mp, state.mapAreaFilter)) return;
-          const hay = isCategoryFiltered
-            ? normalizeSearchKey(mp.name || '')
-            : normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mpCats.join(' ')}`);
-          if (hay.includes(normQ)) {
-            pushUnique({
-              id: 'gray_db_' + idx + '_' + Date.now(),
-              name: mp.name,
-              address: `${mp.address || '住所未登録'}${mpCats.length ? ' [' + mpCats.join(' / ') + ']' : ''}${mp.isClosed ? '（閉店）' : ''}`,
-              lat: Number(mp.lat),
-              lng: Number(mp.lng),
-              masterPlaceId: mp.masterPlaceId || undefined
-            });
-          }
+          const mpCats = getItemCategories(mp);
+          const normName = normalizeSearchKey(mp.name || '');
+          const nameMatched = normName.includes(normQ);
+          const catMatched = selectedCats.length === 0 || (mpCats.length > 0 && mpCats.some(c => selectedCats.includes(c)));
+          const fullHay = normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mpCats.join(' ')}`);
+          const shouldInclude = isCategoryFiltered
+            ? nameMatched // カテゴリー絞り込み中でも店名一致なら必ず表示
+            : (nameMatched || fullHay.includes(normQ));
+          if (!shouldInclude) return;
+          const entry = {
+            id: 'gray_db_' + idx + '_' + Date.now(),
+            name: mp.name,
+            address: `${mp.address || '住所未登録'}${mpCats.length ? ' [' + mpCats.join(' / ') + ']' : ''}${mp.isClosed ? '（閉店）' : ''}`,
+            lat: Number(mp.lat),
+            lng: Number(mp.lng),
+            masterPlaceId: mp.masterPlaceId || undefined
+          };
+          if (catMatched) matchedCatHits.push(entry);
+          else nameOnlyHits.push(entry);
         });
+        [...matchedCatHits, ...nameOnlyHits].forEach(pushUnique);
 
-        // 2) 全カテゴリー選択時のみ、店舗が見つからなければ住所・駅名検索へフォールバック（峠等の地形名は明示検索以外除外）
-        if (!isCategoryFiltered && results.length === 0) {
+        // 2) 店舗が見つからない場合は住所・駅名検索へフォールバック（峠等の地形名は明示検索以外除外）
+        if (results.length === 0) {
           try {
             const res = await fetch(`https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(query)}`);
             if (res.ok) {
@@ -2312,11 +2324,7 @@
         if (results.length === 0) {
           state.grayCandidates = [];
           render();
-          if (isCategoryFiltered) {
-            showToast('選択カテゴリーに一致する店舗が見つかりませんでした');
-          } else {
-            showToast('該当する店舗・場所が見つかりませんでした');
-          }
+          showToast('該当する店舗・場所が見つかりませんでした');
           return;
         }
         state.grayCandidates = results.slice(0, 12);
