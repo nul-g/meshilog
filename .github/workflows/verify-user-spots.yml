@@ -1,0 +1,37 @@
+name: Verify User Registered Spots
+
+on:
+  schedule:
+    # 毎週日曜 日本時間 午前4:30 頃（UTC 土曜 19:30）に未検証のユーザー登録店舗を裏取り
+    - cron: '30 19 * * 6'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'ドライラン（true にすると Supabase を更新しない）'
+        required: false
+        default: false
+        type: boolean
+      use_nominatim:
+        description: 'OpenStreetMap Nominatim による外部照合も使う'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  verify-spots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run non-destructive spot verification
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          USE_NOMINATIM: ${{ github.event.inputs.use_nominatim || 'true' }}
+        run: python3 scripts/verify_user_spots.py
