@@ -1027,6 +1027,10 @@
             imageUrls: parseImagePaths(r.image_path).map(getImagePublicUrl).filter(Boolean),
             imageUrl: (parseImagePaths(r.image_path).map(getImagePublicUrl).filter(Boolean)[0]) || '',
             visitDate: r.visit_date,
+            verificationStatus: r.verification_status || 'unverified',
+            verificationSuggestion: r.verification_suggestion || null,
+            verifiedAt: r.verified_at || null,
+            verificationNote: r.verification_note || '',
             sharedGroupIds: sharesMap[r.id] || []
           };
         });
@@ -2429,6 +2433,131 @@
         }));
       }
 
+      function normalizeVerifyText(str) {
+        return String(str || '')
+          .normalize('NFKC')
+          .toLowerCase()
+          .replace(/[（）()\[\]「」『』・、。,.!！?？\s\-ー―_／/]/g, '');
+      }
+
+      function verifyNameScore(a, b) {
+        const na = normalizeVerifyText(a);
+        const nb = normalizeVerifyText(b);
+        if (!na || !nb) return 0;
+        if (na === nb) return 1;
+        if (na.includes(nb) || nb.includes(na)) {
+          const shorter = Math.min(na.length, nb.length);
+          const longer = Math.max(na.length, nb.length);
+          if (shorter >= 2) return Math.max(0.8, shorter / longer);
+        }
+        // Simple bigram Jaccard similarity
+        const bigrams = (s) => {
+          const set = new Set();
+          for (let i = 0; i < s.length - 1; i++) set.add(s.slice(i, i + 2));
+          return set;
+        };
+        const ba = bigrams(na);
+        const bb = bigrams(nb);
+        if (!ba.size || !bb.size) return 0;
+        let inter = 0;
+        ba.forEach(x => { if (bb.has(x)) inter++; });
+        return inter / (ba.size + bb.size - inter);
+      }
+
+      function getAllLocalMasterPlaces() {
+        const merged = [];
+        const seen = new Set();
+        const addList = (arr) => {
+          (arr || []).forEach(p => {
+            const name = p.shop_name || p.name || '';
+            const lat = Number(p.lat);
+            const lng = Number(p.lng);
+            if (!name || !Number.isFinite(lat) || !Number.isFinite(lng)) return;
+            const key = p.osm_id || `${name}_${lat.toFixed(4)}_${lng.toFixed(4)}`;
+            if (seen.has(key)) return;
+            seen.add(key);
+            merged.push({
+              shopName: name,
+              category: p.category || (Array.isArray(p.categories) ? p.categories[0] : 'その他') || 'その他',
+              address: p.address || '',
+              lat,
+              lng,
+              status: p.status || 'open',
+              closedAt: p.closed_at || null,
+              sourceUrl: p.source_url || '',
+              matchedBy: 'master'
+            });
+          });
+        };
+        addList(state.masterPlaces);
+        addList(state.supabaseMasterPlaces);
+        return merged;
+      }
+
+      function findLocalVerifyCandidates(query, refLat, refLng) {
+        const q = String(query || '').trim();
+        if (normalizeVerifyText(q).length < 2) return [];
+        const pool = getAllLocalMasterPlaces();
+        const scored = [];
+        pool.forEach(p => {
+          const sim = verifyNameScore(q, p.shopName);
+          if (sim < 0.42) return;
+          const distKm = (Number.isFinite(refLat) && Number.isFinite(refLng))
+            ? haversineKm(refLat, refLng, p.lat, p.lng)
+            : null;
+          let score = sim;
+          if (distKm !== null) {
+            if (distKm <= 0.3) score += 0.2;
+            else if (distKm <= 1.5) score += 0.1;
+            else if (distKm > 15) score -= 0.12;
+          }
+          scored.push({ ...p, distKm, score });
+        });
+        scored.sort((a, b) => b.score - a.score);
+        return scored.slice(0, 3);
+      }
+
+      async function fetchOsmVerifyCandidates(query, refLat, refLng) {
+        const q = String(query || '').trim();
+        if (!q) return [];
+        try {
+          const params = new URLSearchParams({
+            q,
+            format: 'jsonv2',
+            limit: '3',
+            countrycodes: 'jp',
+            addressdetails: '1'
+          });
+          if (Number.isFinite(refLat) && Number.isFinite(refLng)) {
+            params.set('viewbox', `${refLng - 0.08},${refLat + 0.08},${refLng + 0.08},${refLat - 0.08}`);
+            params.set('bounded', '0');
+          }
+          const resp = await fetch(`https://nominatim.openstreetmap.org/search?${params.toString()}`, {
+            headers: { 'Accept-Language': 'ja' }
+          });
+          if (!resp.ok) return [];
+          const list = await resp.json();
+          return (list || []).filter(item => item.name).map(item => {
+            const lat = Number(item.lat);
+            const lng = Number(item.lon);
+            return {
+              shopName: item.name,
+              category: '',
+              address: String(item.display_name || '').replace(/,?\s*日本\s*$/, ''),
+              lat,
+              lng,
+              status: 'open',
+              closedAt: null,
+              sourceUrl: `https://www.openstreetmap.org/${item.osm_type || 'node'}/${item.osm_id || ''}`,
+              distKm: (Number.isFinite(refLat) && Number.isFinite(refLng)) ? haversineKm(refLat, refLng, lat, lng) : null,
+              matchedBy: 'osm'
+            };
+          });
+        } catch (_) {
+          return [];
+        }
+      }
+
       function openPostEditModal(opts) {
         if (state.editingPost) {
           showToast('編集中の内容があります。先に「キャンセル」または「保存」してください');
@@ -2458,6 +2587,9 @@
           address: gray ? gray.address : '', lat: gray ? gray.lat : 33.5898, lng: gray ? gray.lng : 130.4080,
           sharedGroupIds: []
         };
+        let verifyCandidates = [];
+        let verifyAppliedFromCandidate = false;
+        let verifyLoading = false;
 
         let activeModalTab = 'details'; // 'details' | 'images'
         const discardSelectedImages = () => {
@@ -2496,7 +2628,24 @@
                     <label class="block text-xs font-semibold text-stone-700">店名 *</label>
                     <span id="m-cat-color-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full" style="${getCategoryPillStyle(formState.category, true)}">${escapeHtml(formState.category)}</span>
                   </div>
-                  <input id="m-shop" type="text" required value="${escapeHtml(formState.shopName)}" class="w-full border-2 rounded-xl px-3 py-2 text-sm font-bold" style="${getShopNameBgStyle(formState.category, false)};border-color:${getCategoryDotColor(formState.category)};" />
+                  <div class="flex gap-1.5 items-center">
+                    <input id="m-shop" type="text" required value="${escapeHtml(formState.shopName)}" class="flex-1 min-w-0 border-2 rounded-xl px-3 py-2 text-sm font-bold" style="${getShopNameBgStyle(formState.category, false)};border-color:${getCategoryDotColor(formState.category)};" />
+                    <button type="button" id="btn-verify-shop" class="shrink-0 px-2.5 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-800 text-[11px] font-bold hover:bg-amber-100 whitespace-nowrap" title="正式な店名・住所・閉店状況を照合">
+                      ${verifyLoading ? '照合中…' : '🔎 裏取り'}
+                    </button>
+                  </div>
+                  <div id="m-verify-box" class="${verifyCandidates.length > 0 ? 'mt-2 space-y-1.5 p-2.5 rounded-xl border border-amber-200 bg-amber-50/70' : 'hidden'}">
+                    <p class="text-[10px] font-bold text-amber-900">正式情報の候補（タップで反映）</p>
+                    ${verifyCandidates.map((c, idx) => `
+                      <button type="button" data-verify-idx="${idx}" class="btn-pick-verify w-full text-left p-2 rounded-lg bg-white border border-amber-200 hover:border-amber-400 transition">
+                        <div class="flex items-center justify-between gap-1.5">
+                          <span class="text-xs font-bold text-stone-800 truncate">${escapeHtml(c.shopName)}</span>
+                          <span class="shrink-0 text-[9px] font-bold px-1.5 py-0.5 rounded-full ${c.status === 'closed' ? 'bg-stone-200 text-stone-700' : 'bg-emerald-100 text-emerald-800'}">${c.status === 'closed' ? `閉店${c.closedAt ? ` ${escapeHtml(c.closedAt)}` : ''}` : '営業中'}</span>
+                        </div>
+                        <p class="text-[10px] text-stone-500 truncate mt-0.5">${escapeHtml(c.address || '住所未登録')}${c.distKm !== null ? ` ・ ${c.distKm < 1 ? `${Math.round(c.distKm * 1000)}m` : `${c.distKm.toFixed(1)}km`}` : ''}</p>
+                      </button>
+                    `).join('')}
+                  </div>
                   <a href="${buildGoogleMapsUrl(formState.lat, formState.lng)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 mt-1.5 text-[11px] font-semibold text-emerald-700 hover:underline">
                     <span>Googleマップでこの場所を確認する</span>
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
@@ -2613,6 +2762,51 @@
             if (shopInput) {
               shopInput.setAttribute('style', `${getShopNameBgStyle(formState.category, false)};border-color:${getCategoryDotColor(formState.category)};`);
             }
+          });
+          const verifyBtn = document.getElementById('btn-verify-shop');
+          if (verifyBtn) {
+            verifyBtn.addEventListener('click', async () => {
+              sync();
+              const q = formState.shopName.trim();
+              if (q.length < 2) {
+                showToast('2文字以上の店名を入力してから「裏取り」を押してください');
+                return;
+              }
+              verifyLoading = true;
+              renderModalForm();
+              const localHits = findLocalVerifyCandidates(q, formState.lat, formState.lng);
+              let combined = [...localHits];
+              if (combined.length === 0) {
+                const osmHits = await fetchOsmVerifyCandidates(q, formState.lat, formState.lng);
+                combined = osmHits;
+              }
+              verifyLoading = false;
+              verifyCandidates = combined;
+              if (combined.length === 0) {
+                showToast('一致する正式情報候補が見つかりませんでした（登録後に週次裏取りも実行されます）');
+              }
+              renderModalForm();
+            });
+          }
+          document.querySelectorAll('.btn-pick-verify').forEach(btn => {
+            btn.addEventListener('click', () => {
+              sync();
+              const picked = verifyCandidates[Number(btn.dataset.verifyIdx)];
+              if (!picked) return;
+              formState.shopName = picked.shopName;
+              if (picked.address) formState.address = picked.address;
+              if (Number.isFinite(picked.lat) && Number.isFinite(picked.lng)) {
+                formState.lat = picked.lat;
+                formState.lng = picked.lng;
+              }
+              if (picked.category && POST_CATEGORIES.includes(picked.category)) {
+                formState.category = picked.category;
+              }
+              verifyAppliedFromCandidate = true;
+              verifyCandidates = [];
+              showToast(`「${picked.shopName}」の正式情報を反映しました`);
+              renderModalForm();
+            });
           });
           document.querySelectorAll('.m-star-btn').forEach(b => b.addEventListener('click', () => {
             sync(); formState.rating = Number(b.dataset.mstar); renderModalForm();
@@ -2742,7 +2936,9 @@
                   rating: formState.rating,
                   comment: formState.comment.trim(),
                   image_path: imagePath,
-                  visit_date: formState.visitDate
+                  visit_date: formState.visitDate,
+                  verification_status: verifyAppliedFromCandidate ? 'verified' : 'unverified',
+                  verified_at: verifyAppliedFromCandidate ? new Date().toISOString() : null
                 }).select().single();
                 if (error) throw error;
                 reviewId = inserted.id;
@@ -2868,6 +3064,49 @@
           const p = state.posts.find(x => x.id === b.dataset.editId);
           if (p) openPostEditModal({ mode: 'edit', post: p });
         }));
+        document.querySelectorAll('.btn-apply-verify').forEach(b => b.addEventListener('click', async () => {
+          const p = state.posts.find(x => x.id === b.dataset.verifyApplyId);
+          if (!p || !p.verificationSuggestion) return;
+          const sg = p.verificationSuggestion;
+          const patch = {
+            verification_status: 'verified',
+            verification_suggestion: null,
+            verified_at: new Date().toISOString(),
+            updated_at: new Date().toISOString()
+          };
+          if (sg.shop_name) patch.shop_name = sg.shop_name;
+          if (sg.address) patch.address = sg.address;
+          if (Number.isFinite(Number(sg.lat)) && Number.isFinite(Number(sg.lng))) {
+            patch.lat = Number(sg.lat);
+            patch.lng = Number(sg.lng);
+          }
+          if (sg.category && POST_CATEGORIES.includes(sg.category)) patch.category = sg.category;
+          const { error } = await sb.from('spot_reviews').update(patch).eq('id', p.id);
+          if (error) {
+            showToast(`更新に失敗しました: ${error.message}`);
+            return;
+          }
+          await fetchAllData();
+          refreshMapMarkers();
+          render();
+          showToast('裏取りした正式情報に更新しました');
+        }));
+        document.querySelectorAll('.btn-dismiss-verify').forEach(b => b.addEventListener('click', async () => {
+          const p = state.posts.find(x => x.id === b.dataset.verifyDismissId);
+          if (!p) return;
+          const { error } = await sb.from('spot_reviews').update({
+            verification_status: 'dismissed',
+            verification_suggestion: null,
+            verified_at: new Date().toISOString()
+          }).eq('id', p.id);
+          if (error) {
+            showToast(`更新に失敗しました: ${error.message}`);
+            return;
+          }
+          await fetchAllData();
+          render();
+          showToast('元の情報のまま残しました');
+        }));
       }
 
       function renderPostCard(post, isMyLogView) {
@@ -2884,6 +3123,26 @@
                 <div>${renderStars(post.rating)}</div>
               </div>
               <p class="text-xs text-stone-600">${escapeHtml(post.comment)}</p>
+              ${isMine && isMyLogView && post.verificationStatus === 'suggested' && post.verificationSuggestion ? (() => {
+                const sg = post.verificationSuggestion;
+                const diffLines = [];
+                if (sg.shop_name && sg.shop_name !== post.shopName) diffLines.push(`店名: ${escapeHtml(sg.shop_name)}`);
+                if (sg.address && sg.address !== post.address) diffLines.push(`住所: ${escapeHtml(sg.address)}`);
+                if (sg.status === 'closed') diffLines.push(`営業状態: 閉店${sg.closed_at ? `（${escapeHtml(sg.closed_at)}）` : ''}`);
+                return `
+                  <div class="rounded-xl border border-amber-300 bg-amber-50/90 p-2.5 space-y-1.5">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-[11px] font-bold text-amber-900">🔎 裏取りで修正候補が見つかりました</span>
+                      ${sg.source_url ? `<a href="${escapeHtml(sg.source_url)}" target="_blank" rel="noopener noreferrer" class="text-[10px] font-semibold text-amber-700 underline shrink-0">出典</a>` : ''}
+                    </div>
+                    <p class="text-[10px] text-amber-900/90 leading-relaxed">${diffLines.join('<br/>') || '座標・詳細情報の更新候補'}</p>
+                    <div class="flex gap-1.5 pt-0.5">
+                      <button type="button" data-verify-apply-id="${post.id}" class="btn-apply-verify flex-1 py-1.5 rounded-lg bg-amber-600 text-white text-[11px] font-bold hover:bg-amber-700">修正を適用</button>
+                      <button type="button" data-verify-dismiss-id="${post.id}" class="btn-dismiss-verify flex-1 py-1.5 rounded-lg bg-white border border-amber-300 text-amber-800 text-[11px] font-bold hover:bg-amber-100">今のまま残す</button>
+                    </div>
+                  </div>
+                `;
+              })() : ''}
               <div class="pt-2 border-t border-stone-100 flex items-center justify-between text-[11px] text-stone-400">
                 <span>${isMine ? 'あなた' : escapeHtml(post.authorName)} • ${escapeHtml(post.visitDate)}</span>
                 ${isMine && isMyLogView ? `<button type="button" data-edit-id="${post.id}" class="btn-edit-post px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 font-medium">編集</button>` : ''}

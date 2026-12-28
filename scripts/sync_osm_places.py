@@ -42,6 +42,12 @@ def classify_category(tags: dict) -> str:
     def has_any(keys):
         return any(k in name for k in keys)
 
+    # 駅弁（改札内・駅構内売り場・shop=bento 等を優先回収）
+    if has_any(("駅弁", "駅弁当", "旅弁当", "ekiben", "駅弁屋", "弁菜亭", "あなごめし うえの", "峠の釜めし", "いかめし阿部商店", "かにめし本舗かなや", "氏家待合所", "崎陽軒本店ショップ", "東筑軒 折尾本店")) or (
+        shop == "bento" and re.search(r"駅|新幹線|ホーム|改札", name_raw)
+    ):
+        return "駅弁"
+
     if not amenity and shop in ("seafood", "butcher", "supermarket", "convenience", "greengrocer"):
         return "その他"
 
@@ -301,6 +307,9 @@ def fetch_overpass(bbox):
     (
       node["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe"]({s},{w},{n},{e});
       way["amenity"~"restaurant|fast_food|pub|bar|izakaya|cafe"]({s},{w},{n},{e});
+      node["shop"="bento"]({s},{w},{n},{e});
+      node["shop"="kiosk"]["name"~"駅弁"]({s},{w},{n},{e});
+      node["name"~"駅弁"]({s},{w},{n},{e});
     );
     out center tags;
     """

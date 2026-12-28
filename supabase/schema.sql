@@ -18,7 +18,7 @@ create table public.groups (
   id uuid primary key default gen_random_uuid(),
   name text not null,
   description text,
-  allowed_categories text[] not null default array['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他'],
+  allowed_categories text[] not null default array['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ', '喫茶', 'スイーツ', 'パン', '和食', '定食', '焼肉', '鉄板', '寿司', '海鮮', 'うなぎ', 'カレー', 'エスニック', '中華', '洋食', 'イタリアン', 'ファストフード', '駅弁', 'その他'],
   invite_token text unique not null default encode(gen_random_bytes(12), 'hex'),
   created_by uuid not null references public.users(id),
   created_at timestamptz not null default now()
@@ -37,7 +37,7 @@ create table public.master_places (
   id uuid primary key default gen_random_uuid(),
   osm_id text unique not null,
   shop_name text not null,
-  category text not null check (category in ('ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他')),
+  category text not null check (category in ('ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ', '喫茶', 'スイーツ', 'パン', '和食', '定食', '焼肉', '鉄板', '寿司', '海鮮', 'うなぎ', 'カレー', 'エスニック', '中華', '洋食', 'イタリアン', 'ファストフード', '駅弁', 'その他')),
   address text,
   lat double precision not null,
   lng double precision not null,
@@ -55,7 +55,7 @@ create table public.spot_reviews (
   author_id uuid not null references public.users(id),
   master_place_id uuid references public.master_places(id) on delete set null,
   shop_name text not null,
-  category text not null check (category in ('ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ・喫茶', 'スイーツ・パン', '和食・定食', '焼肉・鉄板', '寿司・海鮮', 'カレー・エスニック', '中華', '洋食・イタリアン', 'ファストフード', 'その他')),
+  category text not null check (category in ('ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', 'カフェ', '喫茶', 'スイーツ', 'パン', '和食', '定食', '焼肉', '鉄板', '寿司', '海鮮', 'うなぎ', 'カレー', 'エスニック', '中華', '洋食', 'イタリアン', 'ファストフード', '駅弁', 'その他')),
   address text,
   lat double precision not null,
   lng double precision not null,
@@ -63,6 +63,10 @@ create table public.spot_reviews (
   comment text,
   image_path text,
   visit_date date not null default current_date,
+  verification_status text not null default 'unverified' check (verification_status in ('unverified', 'verified', 'suggested', 'dismissed')),
+  verification_suggestion jsonb,
+  verified_at timestamptz,
+  verification_note text,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
