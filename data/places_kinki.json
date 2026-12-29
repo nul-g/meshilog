@@ -1,5 +1,354 @@
 [
   {
+    "osm_id": "imozuru:ekisoba-kinki-kyoto-tsukumoudon",
+    "shop_name": "つくもうどん 塩小路本店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "和食"
+    ],
+    "address": "京都府京都市下京区東塩小路町901 JR京都駅構内 地下東口（改札外）",
+    "lat": 34.985458,
+    "lng": 135.757756,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.dailyservice.co.jp/shop/detail/4553",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-himeji-maneki-up",
+    "shop_name": "えきそば 在来線上り店（まねき食品）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン",
+      "和食"
+    ],
+    "address": "兵庫県姫路市駅前町188-1 JR姫路駅 山陽本線 上りホーム（改札内）",
+    "lat": 34.82675,
+    "lng": 134.690917,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.maneki-co.com/shop-list/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-kakogawa-maneki",
+    "shop_name": "マネキダイニング 加古川店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "和食"
+    ],
+    "address": "兵庫県加古川市加古川町篠原町30-1 JR加古川駅高架下（改札外）",
+    "lat": 34.767842,
+    "lng": 134.839414,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.maneki-co.com/shop-list/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-nankai-namba2f",
+    "shop_name": "南海そば なんば2階店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "大阪府大阪市中央区難波5丁目1-60（南海なんば駅2階中央改札内）",
+    "lat": 34.663321,
+    "lng": 135.502015,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0-%E3%81%AA%E3%82%93%E3%81%B02%E9%9A%8E%E5%BA%97/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-nankai-namba3f",
+    "shop_name": "南海そば なんば3階店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "大阪府大阪市中央区難波5丁目1-60（南海なんば駅3階北口改札内）",
+    "lat": 34.663321,
+    "lng": 135.502015,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0-%E3%81%AA%E3%82%93%E3%81%B03%E9%9A%8E%E5%BA%97/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-nankai-tennoji",
+    "shop_name": "南海そば 天王寺店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "大阪府大阪市天王寺区悲田院町10-45（JR天王寺駅1階改札外コンコース）",
+    "lat": 34.647275,
+    "lng": 135.513874,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0%E5%8D%97%E6%B5%B7%E5%A4%A9%E7%8E%8B%E5%AF%BA%E5%BA%97/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-nankai-shinimamiya",
+    "shop_name": "南海そば 新今宮店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "大阪府大阪市西成区萩之茶屋1-2-24（南海新今宮駅3階改札内）",
+    "lat": 34.649856,
+    "lng": 135.501983,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nanshoji.co.jp/brand/nankaisoba/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-tarumi",
+    "shop_name": "山陽そば 垂水店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県神戸市垂水区神田町1-37（山陽垂水駅・改札外）",
+    "lat": 34.629464,
+    "lng": 135.05364,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-akashi",
+    "shop_name": "山陽そば 明石店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県明石市大明石町1丁目4-1（山陽明石駅東改札口前・改札外）",
+    "lat": 34.648668,
+    "lng": 134.993255,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-itayado",
+    "shop_name": "山陽そば 板宿店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県神戸市須磨区平田町3丁目4-1（山陽板宿駅地上・改札外）",
+    "lat": 34.660016,
+    "lng": 135.133428,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-juso",
+    "shop_name": "若菜そば 阪急十三店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府大阪市淀川区十三東2丁目12-1（阪急十三駅2・3号線ホーム・改札内）",
+    "lat": 34.720508,
+    "lng": 135.482208,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-umeda3f",
+    "shop_name": "若菜そば 阪急梅田駅三階店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府大阪市北区芝田1丁目1-2（阪急大阪梅田駅・1号線ホーム・改札内）",
+    "lat": 34.705326,
+    "lng": 135.498398,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://r.gnavi.co.jp/cm9sv40w0000/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-ibaraki",
+    "shop_name": "若菜そば 阪急茨木店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府茨木市永代町1-5（阪急茨木市駅・北改札口外左手ローソン横）",
+    "lat": 34.816577,
+    "lng": 135.575784,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-nishinomiyakitaguchi",
+    "shop_name": "若菜そば 阪急西宮北口店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県西宮市高松町6-20（阪急西宮北口駅・今津線宝塚行ホーム・改札内）",
+    "lat": 34.745956,
+    "lng": 135.356597,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hanshin-amagasaki",
+    "shop_name": "阪神そば 尼崎店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県尼崎市東御園町93（阪神尼崎駅・改札内）",
+    "lat": 34.718535,
+    "lng": 135.417158,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://ekinaka.hankyu-hanshin.co.jp/shop/sh399/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-sannomiya-menya",
+    "shop_name": "麺家 三ノ宮店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県神戸市中央区布引町4-1-1 JR三ノ宮駅構内 東口コンコース奥（改札外）",
+    "lat": 34.694839,
+    "lng": 135.194942,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.dailyservice.co.jp/shop/detail/4605",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-kyobashi-menya-sotomawari",
+    "shop_name": "麺家 京橋外回り",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府大阪市都島区東野田3-2-7 JR京橋駅構内 大阪環状線外回りホーム（改札内）",
+    "lat": 34.695997,
+    "lng": 135.5347,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jwfsn.com/shop-2-2/station-2-2/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-osaka-menya-osaka",
+    "shop_name": "麺家 大阪",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府大阪市北区梅田3-1-1 JR大阪駅 御堂筋口改札内",
+    "lat": 34.701889,
+    "lng": 135.494972,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jwfsn.com/news/250303_01press/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-tennoji-menya",
+    "shop_name": "麺家 天王寺",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府大阪市天王寺区悲田院町10-45 JR天王寺駅構内 阪和線ホーム（改札内）",
+    "lat": 34.647322,
+    "lng": 135.513939,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jwfsn.com/shop-2-2/station-2-2/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:kyoto-nakamura-tokichi-uji",
     "shop_name": "中村藤吉本店",
     "category": "カフェ",
@@ -177,16 +526,408 @@
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:osaka-hiraoka-coffee-old",
-    "shop_name": "平岡珈琲店（旧店舗）",
-    "category": "喫茶",
-    "address": "大阪府大阪市中央区瓦町3-6-11",
-    "lat": 34.685959,
-    "lng": 135.501443,
+    "osm_id": "imozuru:ekiben-hyogo-maneki-himeji-chuo",
+    "shop_name": "まねき食品 JR姫路駅中央売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "兵庫県姫路市駅前町188-1 JR姫路駅新幹線乗換口横",
+    "lat": 34.82675,
+    "lng": 134.690917,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.maneki-co.com/shop-list/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-shiga-nanyoken-kusatsu-sta",
+    "shop_name": "南洋軒 草津駅コンコース店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "滋賀県草津市渋川1丁目1-16 JR草津駅構内2F",
+    "lat": 35.0224,
+    "lng": 135.961636,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jwfsn.com/business-3/ekiben/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-wakayama-suiryoken-mio",
+    "shop_name": "和歌山水了軒 和歌山MIO本館1F店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "和歌山県和歌山市美園町5丁目61-1 和歌山MIO本館1F",
+    "lat": 34.232097,
+    "lng": 135.191192,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.wakayama-mio.co.jp/shopguide/11",
+    "rating": 4.3,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-osaka-tabibento-osaka-midosuji",
+    "shop_name": "旅弁当 大阪御堂筋口",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "大阪府大阪市北区梅田3丁目1-1 JR大阪駅御堂筋口改札内",
+    "lat": 34.701889,
+    "lng": 135.494972,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jwfsn.com/business-3/ekiben/",
+    "rating": 4.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-osaka-tabibento-ekimarche-shinosaka",
+    "shop_name": "旅弁当 駅弁にぎわい エキマルシェ新大阪店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "大阪府大阪市淀川区西中島5丁目16-1 エキマルシェ新大阪",
+    "lat": 34.733483,
+    "lng": 135.500114,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shinosaka.ekimaru.com/shopguide/detail/29",
+    "rating": 4.0,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-kyoto-tabibento-nigiwai-kyoto",
+    "shop_name": "旅弁当 駅弁にぎわい京都",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "京都府京都市下京区東塩小路町 JR京都駅橋上南北自由通路",
+    "lat": 34.985458,
+    "lng": 135.757756,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.dailyservice.co.jp/shop/detail/4522",
+    "rating": 3.8,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-nara-tanaka-narahonten",
+    "shop_name": "柿の葉すし本舗たなか なら本店（併設: 柿の葉茶屋）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "奈良県奈良市東向中町5-2（近鉄奈良駅前 行基像噴水前／改札外）",
+    "lat": 34.684024,
+    "lng": 135.828808,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.kakinohasushi.co.jp/shop/nara/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-nara-hiraso-nara-honkan",
+    "shop_name": "柿の葉ずし 総本家平宗 奈良店 本館",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "寿司",
+      "和食"
+    ],
+    "address": "奈良県奈良市今御門町30-1",
+    "lat": 34.680105,
+    "lng": 135.830451,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2400108",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-osaka-suiryoken-chubo",
+    "shop_name": "水了軒厨房（本社・予約対応）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "大阪府大阪市淀川区野中北1-16-16",
+    "lat": 34.729869,
+    "lng": 135.481614,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.suiryoken.co.jp/place.html",
+    "rating": 3.5,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hyogo-awajiya-shinkobe-gate-in",
+    "shop_name": "淡路屋 JR新神戸駅 2F改札内売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "兵庫県神戸市中央区加納町1-3-1 JR新神戸駅2F改札内",
+    "lat": 34.706722,
+    "lng": 135.196222,
+    "status": "open",
+    "first_seen_at": "2026-05-18",
+    "closed_at": null,
+    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "rating": 3.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hyogo-awajiya-kobe-sta",
+    "shop_name": "淡路屋 JR神戸駅店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "兵庫県神戸市中央区相生町3-1-1 JR神戸駅1F",
+    "lat": 34.679528,
+    "lng": 135.178025,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "rating": 3.7,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hyogo-awajiya-nishiakashi-sta",
+    "shop_name": "淡路屋 JR西明石駅（西口改札内）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "喫茶"
+    ],
+    "address": "兵庫県明石市小久保2-7-20 JR西明石駅2F西口改札内",
+    "lat": 34.666853,
+    "lng": 134.960539,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-nankai-mikunigaoka",
+    "shop_name": "南海そば 三国ヶ丘店（＆驛中酒場スタンドミクニ）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "大阪府堺市堺区向陵中町2-7-1（N.KLASS三国ヶ丘2階・南海三国ヶ丘駅改札外）",
+    "lat": 34.565218,
+    "lng": 135.492602,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2025-12-28 00:00:00+09",
-    "source_url": "https://www.cafe-hiraoka.jp/news/338",
+    "closed_at": "2020-09-30",
+    "source_url": "https://sakai-news.jp/newface/20200928_a031_mikuni",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-motomachi",
+    "shop_name": "山陽そば 元町店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県神戸市中央区元町高架通（阪神元町駅西改札外付近）",
+    "lat": 34.689595,
+    "lng": 135.187295,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2012-02",
+    "source_url": "https://jp.bloguru.com/falcon/139038/2012-03-27",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-shioya",
+    "shop_name": "山陽そば 塩屋店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県神戸市垂水区塩屋町（山陽塩屋駅）",
+    "lat": 34.633633,
+    "lng": 135.082587,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://9k4lyqa0lu66.blog.fc2.com/blog-entry-73.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-himeji",
+    "shop_name": "山陽そば 姫路店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県姫路市南町1（山陽姫路駅2Fコンコース）",
+    "lat": 34.828774,
+    "lng": 134.689785,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2012-12-28",
+    "source_url": "https://kaiten-heiten.com/sanyosoba-himeji/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-takinochaya",
+    "shop_name": "山陽そば 滝の茶屋店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県神戸市垂水区城が山（滝の茶屋駅）",
+    "lat": 34.630888,
+    "lng": 135.072043,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://9k4lyqa0lu66.blog.fc2.com/blog-entry-73.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-fujie",
+    "shop_name": "山陽そば 藤江店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県明石市藤江（藤江駅）",
+    "lat": 34.66367,
+    "lng": 134.94732,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://9k4lyqa0lu66.blog.fc2.com/blog-entry-73.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-shikama",
+    "shop_name": "山陽そば 飾磨店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県姫路市飾磨区清水43（山陽飾磨駅構内・東側ホーム上・改札内）",
+    "lat": 34.799763,
+    "lng": 134.675368,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2021-10-29",
+    "source_url": "https://budou-chan.jp/close-sanyosoba-shikama/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-kosokunagata",
+    "shop_name": "山陽そば 高速長田店（長田店）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県神戸市長田区四番町（高速長田駅改札外・右手）",
+    "lat": 34.667918,
+    "lng": 135.150736,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2011-06-30",
+    "source_url": "https://jp.bloguru.com/falcon/139038/2012-03-27",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-shinosaka-naniwasoba-closed",
+    "shop_name": "浪花そば エキマルシェ新大阪店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府大阪市淀川区西中島5-16-1 JR新大阪駅3F 在来線改札内（エキマルシェ新大阪）",
+    "lat": 34.733483,
+    "lng": 135.500114,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-01-31",
+    "source_url": "https://rsj.co.jp/1828/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-nishinomiyakitaguchi-ekimae",
+    "shop_name": "若菜そば 阪急西宮北口駅前店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県西宮市高松町6-20（阪急西宮北口駅・東改札口外階段下りてすぐ）",
+    "lat": 34.745956,
+    "lng": 135.356597,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2024-03-31",
+    "source_url": "https://wakana-s.com/%E3%80%8E%E8%8B%A5%E8%8F%9C%E3%81%9D%E3%81%B0-%E9%98%AA%E6%80%A5%E8%A5%BF%E5%AE%AE%E5%8C%97%E5%8F%A3%E9%A7%85%E5%89%8D%E5%BA%97%E3%80%8F%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-nagaokatenjin",
+    "shop_name": "若菜そば 阪急長岡天神店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "京都府長岡京市天神1丁目30-1（阪急長岡天神駅）",
+    "lat": 34.925346,
+    "lng": 135.692704,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2024-05-06",
+    "source_url": "https://wakana-s.com/%E3%80%8E%E8%8B%A5%E8%8F%9C%E3%81%9D%E3%81%B0-%E9%98%AA%E6%80%A5%E9%95%B7%E5%B2%A1%E5%A4%A9%E7%A5%9E%E5%BA%97%E3%80%8F%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
     "rating": null,
     "is_featured": false
   },
@@ -233,6 +974,20 @@
     "is_featured": false
   },
   {
+    "osm_id": "imozuru:osaka-hiraoka-coffee-old",
+    "shop_name": "平岡珈琲店（旧店舗）",
+    "category": "喫茶",
+    "address": "大阪府大阪市中央区瓦町3-6-11",
+    "lat": 34.685959,
+    "lng": 135.501443,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2025-12-28 00:00:00+09",
+    "source_url": "https://www.cafe-hiraoka.jp/news/338",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:ekiben-shiga-izutsuya-maibara-closed",
     "shop_name": "お弁当の井筒屋 米原駅西口店（旧・井筒屋）",
     "category": "駅弁",
@@ -247,247 +1002,6 @@
     "closed_at": "2025-02-28",
     "source_url": "https://rail.hobidas.com/rmnews/511194/",
     "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-shiga-nanyoken-kusatsu-sta",
-    "shop_name": "南洋軒 草津駅コンコース店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "滋賀県草津市渋川1丁目1-16 JR草津駅構内2F",
-    "lat": 35.0224,
-    "lng": 135.961636,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jwfsn.com/business-3/ekiben/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-kyoto-tabibento-nigiwai-kyoto",
-    "shop_name": "旅弁当 駅弁にぎわい京都",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "京都府京都市下京区東塩小路町 JR京都駅橋上南北自由通路",
-    "lat": 34.985458,
-    "lng": 135.757756,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.dailyservice.co.jp/shop/detail/4522",
-    "rating": 3.8,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-kyoto-haginoya-kyoto-closed",
-    "shop_name": "萩乃家 JR京都駅新幹線改札内売店（旧・京都駅弁）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "京都府京都市下京区東塩小路町901 JR京都駅構内",
-    "lat": 34.985458,
-    "lng": 135.757756,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2010-12",
-    "source_url": "https://kfm.sakura.ne.jp/ekiben/26kyoto_kyotosus.htm",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-osaka-tabibento-ekimarche-shinosaka",
-    "shop_name": "旅弁当 駅弁にぎわい エキマルシェ新大阪店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "大阪府大阪市淀川区西中島5丁目16-1 エキマルシェ新大阪",
-    "lat": 34.733483,
-    "lng": 135.500114,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://shinosaka.ekimaru.com/shopguide/detail/29",
-    "rating": 4.0,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-osaka-tabibento-osaka-midosuji",
-    "shop_name": "旅弁当 大阪御堂筋口",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "大阪府大阪市北区梅田3丁目1-1 JR大阪駅御堂筋口改札内",
-    "lat": 34.701889,
-    "lng": 135.494972,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jwfsn.com/business-3/ekiben/",
-    "rating": 4.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-osaka-suiryoken-old-closed",
-    "shop_name": "旧・水了軒（大阪駅・新大阪駅 駅弁事業）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "大阪府大阪市淀川区野中北1-16-16",
-    "lat": 34.729869,
-    "lng": 135.481614,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2010-04-20",
-    "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E4%BA%86%E8%BB%92",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-osaka-suiryoken-chubo",
-    "shop_name": "水了軒厨房（本社・予約対応）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "大阪府大阪市淀川区野中北1-16-16",
-    "lat": 34.729869,
-    "lng": 135.481614,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.suiryoken.co.jp/place.html",
-    "rating": 3.5,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-awajiya-shinkobe-gate-in",
-    "shop_name": "淡路屋 JR新神戸駅 2F改札内売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "兵庫県神戸市中央区加納町1-3-1 JR新神戸駅2F改札内",
-    "lat": 34.706722,
-    "lng": 135.196222,
-    "status": "open",
-    "first_seen_at": "2026-05-18",
-    "closed_at": null,
-    "source_url": "https://www.awajiya.co.jp/260517-2/",
-    "rating": 3.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-awajiya-shinkobe-old-out-closed",
-    "shop_name": "淡路屋 JR新神戸駅 旧2Fコンコース改札外売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "兵庫県神戸市中央区加納町1-3-1 JR新神戸駅2F改札外コンコース",
-    "lat": 34.706722,
-    "lng": 135.196222,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-05-17",
-    "source_url": "https://www.awajiya.co.jp/260517-2/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-awajiya-kobe-sta",
-    "shop_name": "淡路屋 JR神戸駅店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "兵庫県神戸市中央区相生町3-1-1 JR神戸駅1F",
-    "lat": 34.679528,
-    "lng": 135.178025,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.awajiya.co.jp/260517-2/",
-    "rating": 3.7,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-awajiya-nishiakashi-sta",
-    "shop_name": "淡路屋 JR西明石駅（西口改札内）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "喫茶"
-    ],
-    "address": "兵庫県明石市小久保2-7-20 JR西明石駅2F西口改札内",
-    "lat": 34.666853,
-    "lng": 134.960539,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.awajiya.co.jp/260517-2/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-maneki-himeji-chuo",
-    "shop_name": "まねき食品 JR姫路駅中央売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "兵庫県姫路市駅前町188-1 JR姫路駅新幹線乗換口横",
-    "lat": 34.82675,
-    "lng": 134.690917,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.maneki-co.com/shop-list/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-nara-hiraso-nara-honkan",
-    "shop_name": "柿の葉ずし 総本家平宗 奈良店 本館",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "寿司",
-      "和食"
-    ],
-    "address": "奈良県奈良市今御門町30-1",
-    "lat": 34.680105,
-    "lng": 135.830451,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2400108",
-    "rating": 4.2,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-wakayama-suiryoken-mio",
-    "shop_name": "和歌山水了軒 和歌山MIO本館1F店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "和歌山県和歌山市美園町5丁目61-1 和歌山MIO本館1F",
-    "lat": 34.232097,
-    "lng": 135.191192,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.wakayama-mio.co.jp/shopguide/11",
-    "rating": 4.3,
     "is_featured": true
   },
   {
@@ -508,568 +1022,54 @@
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekiben-nara-tanaka-narahonten",
-    "shop_name": "柿の葉すし本舗たなか なら本店（併設: 柿の葉茶屋）",
+    "osm_id": "imozuru:ekiben-osaka-suiryoken-old-closed",
+    "shop_name": "旧・水了軒（大阪駅・新大阪駅 駅弁事業）",
     "category": "駅弁",
     "categories": [
       "駅弁"
     ],
-    "address": "奈良県奈良市東向中町5-2（近鉄奈良駅前 行基像噴水前／改札外）",
-    "lat": 34.684024,
-    "lng": 135.828808,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.kakinohasushi.co.jp/shop/nara/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-himeji-maneki-up",
-    "shop_name": "えきそば 在来線上り店（まねき食品）",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン",
-      "和食"
-    ],
-    "address": "兵庫県姫路市駅前町188-1 JR姫路駅 山陽本線 上りホーム（改札内）",
-    "lat": 34.82675,
-    "lng": 134.690917,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.maneki-co.com/shop-list/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-kakogawa-maneki",
-    "shop_name": "マネキダイニング 加古川店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "和食"
-    ],
-    "address": "兵庫県加古川市加古川町篠原町30-1 JR加古川駅高架下（改札外）",
-    "lat": 34.767842,
-    "lng": 134.839414,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.maneki-co.com/shop-list/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-shinosaka-naniwasoba-closed",
-    "shop_name": "浪花そば エキマルシェ新大阪店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市淀川区西中島5-16-1 JR新大阪駅3F 在来線改札内（エキマルシェ新大阪）",
-    "lat": 34.733483,
-    "lng": 135.500114,
+    "address": "大阪府大阪市淀川区野中北1-16-16",
+    "lat": 34.729869,
+    "lng": 135.481614,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2026-01-31",
-    "source_url": "https://rsj.co.jp/1828/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-osaka-menya-osaka",
-    "shop_name": "麺家 大阪",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市北区梅田3-1-1 JR大阪駅 御堂筋口改札内",
-    "lat": 34.701889,
-    "lng": 135.494972,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jwfsn.com/news/250303_01press/",
+    "closed_at": "2010-04-20",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E4%BA%86%E8%BB%92",
     "rating": null,
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:ekisoba-kinki-kyoto-tsukumoudon",
-    "shop_name": "つくもうどん 塩小路本店",
-    "category": "うどん",
+    "osm_id": "imozuru:ekiben-hyogo-awajiya-shinkobe-old-out-closed",
+    "shop_name": "淡路屋 JR新神戸駅 旧2Fコンコース改札外売店",
+    "category": "駅弁",
     "categories": [
-      "うどん",
-      "和食"
+      "駅弁"
     ],
-    "address": "京都府京都市下京区東塩小路町901 JR京都駅構内 地下東口（改札外）",
+    "address": "兵庫県神戸市中央区加納町1-3-1 JR新神戸駅2F改札外コンコース",
+    "lat": 34.706722,
+    "lng": 135.196222,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-05-17",
+    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-kyoto-haginoya-kyoto-closed",
+    "shop_name": "萩乃家 JR京都駅新幹線改札内売店（旧・京都駅弁）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "京都府京都市下京区東塩小路町901 JR京都駅構内",
     "lat": 34.985458,
     "lng": 135.757756,
-    "status": "open",
+    "status": "closed",
     "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.dailyservice.co.jp/shop/detail/4553",
+    "closed_at": "2010-12",
+    "source_url": "https://kfm.sakura.ne.jp/ekiben/26kyoto_kyotosus.htm",
     "rating": null,
     "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-tennoji-menya",
-    "shop_name": "麺家 天王寺",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市天王寺区悲田院町10-45 JR天王寺駅構内 阪和線ホーム（改札内）",
-    "lat": 34.647322,
-    "lng": 135.513939,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jwfsn.com/shop-2-2/station-2-2/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-kyobashi-menya-sotomawari",
-    "shop_name": "麺家 京橋外回り",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市都島区東野田3-2-7 JR京橋駅構内 大阪環状線外回りホーム（改札内）",
-    "lat": 34.695997,
-    "lng": 135.5347,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jwfsn.com/shop-2-2/station-2-2/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-sannomiya-menya",
-    "shop_name": "麺家 三ノ宮店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市中央区布引町4-1-1 JR三ノ宮駅構内 東口コンコース奥（改札外）",
-    "lat": 34.694839,
-    "lng": 135.194942,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.dailyservice.co.jp/shop/detail/4605",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-itayado",
-    "shop_name": "山陽そば 板宿店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市須磨区平田町3丁目4-1（山陽板宿駅地上・改札外）",
-    "lat": 34.660016,
-    "lng": 135.133428,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-tarumi",
-    "shop_name": "山陽そば 垂水店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市垂水区神田町1-37（山陽垂水駅・改札外）",
-    "lat": 34.629464,
-    "lng": 135.05364,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-akashi",
-    "shop_name": "山陽そば 明石店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県明石市大明石町1丁目4-1（山陽明石駅東改札口前・改札外）",
-    "lat": 34.648668,
-    "lng": 134.993255,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-shikama",
-    "shop_name": "山陽そば 飾磨店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県姫路市飾磨区清水43（山陽飾磨駅構内・東側ホーム上・改札内）",
-    "lat": 34.799763,
-    "lng": 134.675368,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2021-10-29",
-    "source_url": "https://budou-chan.jp/close-sanyosoba-shikama/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-himeji",
-    "shop_name": "山陽そば 姫路店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県姫路市南町1（山陽姫路駅2Fコンコース）",
-    "lat": 34.828774,
-    "lng": 134.689785,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2012-12-28",
-    "source_url": "https://kaiten-heiten.com/sanyosoba-himeji/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-kosokunagata",
-    "shop_name": "山陽そば 高速長田店（長田店）",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市長田区四番町（高速長田駅改札外・右手）",
-    "lat": 34.667918,
-    "lng": 135.150736,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2011-06-30",
-    "source_url": "https://jp.bloguru.com/falcon/139038/2012-03-27",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-motomachi",
-    "shop_name": "山陽そば 元町店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市中央区元町高架通（阪神元町駅西改札外付近）",
-    "lat": 34.689595,
-    "lng": 135.187295,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2012-02",
-    "source_url": "https://jp.bloguru.com/falcon/139038/2012-03-27",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-shioya",
-    "shop_name": "山陽そば 塩屋店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市垂水区塩屋町（山陽塩屋駅）",
-    "lat": 34.633633,
-    "lng": 135.082587,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://9k4lyqa0lu66.blog.fc2.com/blog-entry-73.html",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-takinochaya",
-    "shop_name": "山陽そば 滝の茶屋店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市垂水区城が山（滝の茶屋駅）",
-    "lat": 34.630888,
-    "lng": 135.072043,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://9k4lyqa0lu66.blog.fc2.com/blog-entry-73.html",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-fujie",
-    "shop_name": "山陽そば 藤江店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県明石市藤江（藤江駅）",
-    "lat": 34.66367,
-    "lng": 134.94732,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://9k4lyqa0lu66.blog.fc2.com/blog-entry-73.html",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hanshin-amagasaki",
-    "shop_name": "阪神そば 尼崎店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県尼崎市東御園町93（阪神尼崎駅・改札内）",
-    "lat": 34.718535,
-    "lng": 135.417158,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ekinaka.hankyu-hanshin.co.jp/shop/sh399/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-umeda3f",
-    "shop_name": "若菜そば 阪急梅田駅三階店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市北区芝田1丁目1-2（阪急大阪梅田駅・1号線ホーム・改札内）",
-    "lat": 34.705326,
-    "lng": 135.498398,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://r.gnavi.co.jp/cm9sv40w0000/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-juso",
-    "shop_name": "若菜そば 阪急十三店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市淀川区十三東2丁目12-1（阪急十三駅2・3号線ホーム・改札内）",
-    "lat": 34.720508,
-    "lng": 135.482208,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-nishinomiyakitaguchi",
-    "shop_name": "若菜そば 阪急西宮北口店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県西宮市高松町6-20（阪急西宮北口駅・今津線宝塚行ホーム・改札内）",
-    "lat": 34.745956,
-    "lng": 135.356597,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-ibaraki",
-    "shop_name": "若菜そば 阪急茨木店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府茨木市永代町1-5（阪急茨木市駅・北改札口外左手ローソン横）",
-    "lat": 34.816577,
-    "lng": 135.575784,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-nishinomiyakitaguchi-ekimae",
-    "shop_name": "若菜そば 阪急西宮北口駅前店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県西宮市高松町6-20（阪急西宮北口駅・東改札口外階段下りてすぐ）",
-    "lat": 34.745956,
-    "lng": 135.356597,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2024-03-31",
-    "source_url": "https://wakana-s.com/%E3%80%8E%E8%8B%A5%E8%8F%9C%E3%81%9D%E3%81%B0-%E9%98%AA%E6%80%A5%E8%A5%BF%E5%AE%AE%E5%8C%97%E5%8F%A3%E9%A7%85%E5%89%8D%E5%BA%97%E3%80%8F%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-nagaokatenjin",
-    "shop_name": "若菜そば 阪急長岡天神店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "京都府長岡京市天神1丁目30-1（阪急長岡天神駅）",
-    "lat": 34.925346,
-    "lng": 135.692704,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2024-05-06",
-    "source_url": "https://wakana-s.com/%E3%80%8E%E8%8B%A5%E8%8F%9C%E3%81%9D%E3%81%B0-%E9%98%AA%E6%80%A5%E9%95%B7%E5%B2%A1%E5%A4%A9%E7%A5%9E%E5%BA%97%E3%80%8F%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-nankai-namba3f",
-    "shop_name": "南海そば なんば3階店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "大阪府大阪市中央区難波5丁目1-60（南海なんば駅3階北口改札内）",
-    "lat": 34.663321,
-    "lng": 135.502015,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0-%E3%81%AA%E3%82%93%E3%81%B03%E9%9A%8E%E5%BA%97/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-nankai-namba2f",
-    "shop_name": "南海そば なんば2階店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "大阪府大阪市中央区難波5丁目1-60（南海なんば駅2階中央改札内）",
-    "lat": 34.663321,
-    "lng": 135.502015,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0-%E3%81%AA%E3%82%93%E3%81%B02%E9%9A%8E%E5%BA%97/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-nankai-shinimamiya",
-    "shop_name": "南海そば 新今宮店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "大阪府大阪市西成区萩之茶屋1-2-24（南海新今宮駅3階改札内）",
-    "lat": 34.649856,
-    "lng": 135.501983,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.nanshoji.co.jp/brand/nankaisoba/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-nankai-tennoji",
-    "shop_name": "南海そば 天王寺店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "大阪府大阪市天王寺区悲田院町10-45（JR天王寺駅1階改札外コンコース）",
-    "lat": 34.647275,
-    "lng": 135.513874,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0%E5%8D%97%E6%B5%B7%E5%A4%A9%E7%8E%8B%E5%AF%BA%E5%BA%97/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-nankai-mikunigaoka",
-    "shop_name": "南海そば 三国ヶ丘店（＆驛中酒場スタンドミクニ）",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "大阪府堺市堺区向陵中町2-7-1（N.KLASS三国ヶ丘2階・南海三国ヶ丘駅改札外）",
-    "lat": 34.565218,
-    "lng": 135.492602,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2020-09-30",
-    "source_url": "https://sakai-news.jp/newface/20200928_a031_mikuni",
-    "rating": null,
-    "is_featured": false
   }
 ]
