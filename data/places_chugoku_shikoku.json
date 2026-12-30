@@ -1,5 +1,76 @@
 [
   {
+    "osm_id": "imozuru:ekisoba-chugoku-okayama-mendokorokibi",
+    "shop_name": "めん処吉備 岡山駅店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば"
+    ],
+    "address": "岡山県岡山市北区駅元町1-1 JR岡山駅 2F在来線改札内",
+    "lat": 34.665975,
+    "lng": 133.917634,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://sn-okayama.co.jp/store/detail/%E3%82%81%E3%82%93%E5%87%A6%E5%90%89%E5%82%99-2/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-chugoku-okayama-furuichi-shinkansen",
+    "shop_name": "倉敷うどん ぶっかけふるいち JR岡山駅新幹線上りホーム店",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "address": "岡山県岡山市北区駅元町1-1 JR岡山駅 新幹線上りホーム（23・24番ホーム）改札内",
+    "lat": 34.665975,
+    "lng": 133.917634,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://marubu.com/menu/JR.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-chugoku-hiroshima-ekimenya",
+    "shop_name": "驛麺家 広島駅店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば"
+    ],
+    "address": "広島県広島市南区松原町1-2 JR広島駅 2F 中央口改札内コンコース",
+    "lat": 34.397566,
+    "lng": 132.475406,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://ekibento.co.jp/ekimenya/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:kochi-kaidaya",
+    "shop_name": "かいだ屋",
+    "category": "うなぎ",
+    "address": "高知県南国市浜改田1330-3",
+    "lat": 33.534557,
+    "lng": 133.649041,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-t2432",
+    "rating": 4.3,
+    "is_featured": true,
+    "categories": [
+      "うなぎ",
+      "和食"
+    ]
+  },
+  {
     "osm_id": "imozuru:yamaguchi-takase-minami-honkan",
     "shop_name": "元祖瓦そばたかせ 川棚南本館",
     "category": "そば",
@@ -28,6 +99,26 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:ekisoba-local-hiroden-tokaichimachi-takazo",
+    "shop_name": "立ち喰い立ち呑み たかぞう",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン",
+      "その他"
+    ],
+    "address": "広島県広島市中区榎町10-13 広島電鉄本線・横川線 十日市町停留場付近（改札外）",
+    "lat": 34.39735,
+    "lng": 132.44765,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://tachi-nomi.com/shop/%E7%AB%8B%E3%81%A1%E5%96%B0%E3%81%84%E7%AB%8B%E3%81%A1%E5%91%91%E3%81%BF-%E3%81%9F%E3%81%8B%E3%81%9E%E3%81%86/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:tottori-sumire-shokudo",
     "shop_name": "すみれ食堂",
     "category": "ラーメン",
@@ -44,6 +135,24 @@
       "ラーメン",
       "定食"
     ]
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-wakasa-hayabusa-ramenkissa-home8823",
+    "shop_name": "拉麺喫茶HOME8823",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "その他"
+    ],
+    "address": "鳥取県八頭郡八頭町見槻中176-4 若桜鉄道 隼駅前（改札外）",
+    "lat": 35.38875,
+    "lng": 134.27,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://tottorinoto.com/ramenkissa-home8823/",
+    "rating": null,
+    "is_featured": false
   },
   {
     "osm_id": "imozuru:kochi-jiyuken-ochi-honten",
@@ -96,24 +205,6 @@
     "source_url": "https://www.irori-sanzoku.co.jp/menu/",
     "rating": null,
     "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:kochi-kaidaya",
-    "shop_name": "かいだ屋",
-    "category": "うなぎ",
-    "address": "高知県南国市浜改田1330-3",
-    "lat": 33.534557,
-    "lng": 133.649041,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-t2432",
-    "rating": 4.3,
-    "is_featured": true,
-    "categories": [
-      "うなぎ",
-      "和食"
-    ]
   },
   {
     "osm_id": "imozuru:yamaguchi-drivein-michishio",
@@ -180,6 +271,318 @@
     "source_url": "https://www.navitime.co.jp/poi?spot=02301-4900146",
     "rating": 3.8,
     "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hiroshima-ueno-miyajimaguchi",
+    "shop_name": "あなごめし うえの 宮島口本店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "和食",
+      "海鮮"
+    ],
+    "address": "広島県廿日市市宮島口1-5-11",
+    "lat": 34.311505,
+    "lng": 132.303505,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.anagomeshi.com/",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-tottori-komego-rakuichi",
+    "shop_name": "おみやげ楽市 シャミネ米子店（吾左衛門鮓取扱）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "鳥取県米子市弥生町2",
+    "lat": 35.422434,
+    "lng": 133.335713,
+    "status": "open",
+    "first_seen_at": "2020-09-05",
+    "closed_at": null,
+    "source_url": "https://gozaemon.komego.co.jp/stores/",
+    "rating": 3.7,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-tottori-abetori-minami",
+    "shop_name": "アベ鳥取堂 JR鳥取駅構内南売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "鳥取県鳥取市東品治町111-1",
+    "lat": 35.494374,
+    "lng": 134.225131,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.abetori.co.jp/guide/",
+    "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-shimane-ichimonjiya-matsue",
+    "shop_name": "一文字家 JR松江駅 シャミネ松江 縁結び通り 駅弁売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "島根県松江市朝日町伊勢宮472-2",
+    "lat": 35.463914,
+    "lng": 133.06279,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://ichimonjiya.jp/company",
+    "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-okayama-miyoshino-station",
+    "shop_name": "三好野本店 JR岡山駅構内売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "岡山県岡山市北区駅元町1-1",
+    "lat": 34.666536,
+    "lng": 133.918078,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://miyoshinohonten.co.jp/shop/",
+    "rating": 3.7,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hiroshima-ekibento-ekie",
+    "shop_name": "広島駅弁当 JR広島駅・ekie売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "広島県広島市南区松原町1-2",
+    "lat": 34.398318,
+    "lng": 132.475624,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://ekibento.co.jp/aboutus/",
+    "rating": 4.0,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-chugoku_shikoku-ando-shoten",
+    "shop_name": "有限会社安藤商店（仕出しのあんどう 高知駅ホーム売店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "高知県高知市栄田町2丁目1-10（JR高知駅ホーム売店）／本社：高知市若松町5-28",
+    "lat": 33.567132,
+    "lng": 133.543609,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jr-shikoku.co.jp/03_news/press/assets/2025/06/25/2025%2006%2025%2002.pdf",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-tottori-abetori-honsha",
+    "shop_name": "株式会社アベ鳥取堂 本社・弁当センター",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "鳥取県鳥取市富安2丁目28番地",
+    "lat": 35.489967,
+    "lng": 134.230371,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.abetori.co.jp/",
+    "rating": 3.7,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hiroshima-hamakichi-mihara-honsha",
+    "shop_name": "株式会社浜吉 本社",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "広島県三原市糸崎4丁目4-8",
+    "lat": 34.3929,
+    "lng": 133.105459,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://hamakichi.ekiben.or.jp/",
+    "rating": 3.8,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-tottori-komego-honsha",
+    "shop_name": "株式会社米吾 本社",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "鳥取県米子市奈喜良248-4",
+    "lat": 35.399958,
+    "lng": 133.342986,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.komego.co.jp/company/",
+    "rating": 3.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hiroshima-hamakichi-mihara-station",
+    "shop_name": "浜吉 JR三原駅売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "広島県三原市城町1丁目1-1",
+    "lat": 34.400406,
+    "lng": 133.082729,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://hamakichi.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B.html",
+    "rating": 3.7,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hiroshima-hamakichi-fukuyama",
+    "shop_name": "浜吉 JR福山駅構内売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "広島県福山市三之丸町30-1",
+    "lat": 34.489608,
+    "lng": 133.362091,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://hamakichi.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B.html",
+    "rating": 3.6,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-kagawa-takamatsu-ekibento-open",
+    "shop_name": "高松駅弁当店（JR四国ステーション開発）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "香川県高松市浜ノ町1-20",
+    "lat": 34.350829,
+    "lng": 134.046761,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://jrsstation.base.shop/",
+    "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-wakasa-hayabusa-home8823-old",
+    "shop_name": "HOME8823（旧業態）",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "その他"
+    ],
+    "address": "鳥取県八頭郡八頭町見槻中176-4 若桜鉄道 隼駅前（改札外）",
+    "lat": 35.38875,
+    "lng": 134.27,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-05",
+    "source_url": "https://na-na.media/home8823-yazu/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-chugoku-takamatsu-renrakusenudon",
+    "shop_name": "めりけんや 連絡船うどん店（連絡船うどん）",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "address": "香川県高松市浜ノ町1-20 JR高松駅構内",
+    "lat": 34.351717,
+    "lng": 134.047532,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2021-11-30",
+    "source_url": "https://raillab.jp/news/article/26196",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-shikoku-matsuyama-kakehashi",
+    "shop_name": "安岡蒲鉾 かけはし松山店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "その他"
+    ],
+    "address": "愛媛県松山市南江戸1-14-1 旧JR松山駅構内",
+    "lat": 33.8401,
+    "lng": 132.751022,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2024-09-28",
+    "source_url": "https://www.yuifactory.co.jp/works/%E5%AE%89%E5%B2%A1%E8%92%B2%E9%89%BEjr%E6%9D%BE%E5%B1%B1%E5%BA%97/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-chugoku-shinnanyo-udon",
+    "shop_name": "新南陽うどん店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば"
+    ],
+    "address": "山口県周南市清水2-16 JR新南陽駅構内",
+    "lat": 34.069721,
+    "lng": 131.769262,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2025-09-30",
+    "source_url": "https://shunan-kudamatsu-hikari.goguynet.jp/2025/09/01/shinnanyouudon/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-chugoku-hiroshima-ekiudon-platform1",
+    "shop_name": "駅うどん（JR広島駅 在来線1番線ホーム）",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば"
+    ],
+    "address": "広島県広島市南区松原町1-2 JR広島駅 在来線1番線ホーム",
+    "lat": 34.397566,
+    "lng": 132.475406,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2014-11-01",
+    "source_url": "https://ekibento.co.jp/ekimenya/",
+    "rating": null,
+    "is_featured": false
   },
   {
     "osm_id": "imozuru:hiroshima-unagiya-haduki-closed",
@@ -252,247 +655,6 @@
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekiben-tottori-abetori-minami",
-    "shop_name": "アベ鳥取堂 JR鳥取駅構内南売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "鳥取県鳥取市東品治町111-1",
-    "lat": 35.494374,
-    "lng": 134.225131,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.abetori.co.jp/guide/",
-    "rating": 3.9,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-tottori-abetori-honsha",
-    "shop_name": "株式会社アベ鳥取堂 本社・弁当センター",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "鳥取県鳥取市富安2丁目28番地",
-    "lat": 35.489967,
-    "lng": 134.230371,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.abetori.co.jp/",
-    "rating": 3.7,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-tottori-komego-honsha",
-    "shop_name": "株式会社米吾 本社",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "鳥取県米子市奈喜良248-4",
-    "lat": 35.399958,
-    "lng": 133.342986,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.komego.co.jp/company/",
-    "rating": 3.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-tottori-komego-yonago-closed",
-    "shop_name": "米子駅構内 吾左衛門店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "そば"
-    ],
-    "address": "鳥取県米子市弥生町2",
-    "lat": 35.423485,
-    "lng": 133.336489,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2020-09-04",
-    "source_url": "https://gozaemon.stores.jp/news/5f571a95f4cd00355c3579b6",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-tottori-komego-rakuichi",
-    "shop_name": "おみやげ楽市 シャミネ米子店（吾左衛門鮓取扱）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "鳥取県米子市弥生町2",
-    "lat": 35.422434,
-    "lng": 133.335713,
-    "status": "open",
-    "first_seen_at": "2020-09-05",
-    "closed_at": null,
-    "source_url": "https://gozaemon.komego.co.jp/stores/",
-    "rating": 3.7,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-shimane-ichimonjiya-matsue",
-    "shop_name": "一文字家 JR松江駅 シャミネ松江 縁結び通り 駅弁売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "島根県松江市朝日町伊勢宮472-2",
-    "lat": 35.463914,
-    "lng": 133.06279,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ichimonjiya.jp/company",
-    "rating": 3.9,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-okayama-miyoshino-station",
-    "shop_name": "三好野本店 JR岡山駅構内売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "岡山県岡山市北区駅元町1-1",
-    "lat": 34.666536,
-    "lng": 133.918078,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://miyoshinohonten.co.jp/shop/",
-    "rating": 3.7,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hiroshima-ueno-miyajimaguchi",
-    "shop_name": "あなごめし うえの 宮島口本店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "和食",
-      "海鮮"
-    ],
-    "address": "広島県廿日市市宮島口1-5-11",
-    "lat": 34.311505,
-    "lng": 132.303505,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.anagomeshi.com/",
-    "rating": 4.2,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hiroshima-ekibento-ekie",
-    "shop_name": "広島駅弁当 JR広島駅・ekie売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "広島県広島市南区松原町1-2",
-    "lat": 34.398318,
-    "lng": 132.475624,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ekibento.co.jp/aboutus/",
-    "rating": 4.0,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hiroshima-hamakichi-mihara-honsha",
-    "shop_name": "株式会社浜吉 本社",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "広島県三原市糸崎4丁目4-8",
-    "lat": 34.3929,
-    "lng": 133.105459,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://hamakichi.ekiben.or.jp/",
-    "rating": 3.8,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hiroshima-hamakichi-mihara-station",
-    "shop_name": "浜吉 JR三原駅売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "広島県三原市城町1丁目1-1",
-    "lat": 34.400406,
-    "lng": 133.082729,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://hamakichi.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B.html",
-    "rating": 3.7,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hiroshima-hamakichi-fukuyama",
-    "shop_name": "浜吉 JR福山駅構内売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "広島県福山市三之丸町30-1",
-    "lat": 34.489608,
-    "lng": 133.362091,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://hamakichi.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B.html",
-    "rating": 3.6,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-kagawa-takamatsu-ekibento-open",
-    "shop_name": "高松駅弁当店（JR四国ステーション開発）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "香川県高松市浜ノ町1-20",
-    "lat": 34.350829,
-    "lng": 134.046761,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://jrsstation.base.shop/",
-    "rating": 3.9,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-kagawa-takamatsu-ekiben-closed",
-    "shop_name": "株式会社高松駅弁 高松駅売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "香川県高松市浜ノ町1-20",
-    "lat": 34.350639,
-    "lng": 134.047054,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2014-05-11",
-    "source_url": "https://tabiris.com/archives/takamatsuekiben/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
     "osm_id": "imozuru:ekiben-chugoku_shikoku-ogori-ekibento",
     "shop_name": "小郡駅弁当",
     "category": "駅弁",
@@ -527,199 +689,37 @@
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekiben-chugoku_shikoku-ando-shoten",
-    "shop_name": "有限会社安藤商店（仕出しのあんどう 高知駅ホーム売店）",
+    "osm_id": "imozuru:ekiben-kagawa-takamatsu-ekiben-closed",
+    "shop_name": "株式会社高松駅弁 高松駅売店",
     "category": "駅弁",
     "categories": [
       "駅弁"
     ],
-    "address": "高知県高知市栄田町2丁目1-10（JR高知駅ホーム売店）／本社：高知市若松町5-28",
-    "lat": 33.567132,
-    "lng": 133.543609,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jr-shikoku.co.jp/03_news/press/assets/2025/06/25/2025%2006%2025%2002.pdf",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-chugoku-takamatsu-renrakusenudon",
-    "shop_name": "めりけんや 連絡船うどん店（連絡船うどん）",
-    "category": "うどん",
-    "categories": [
-      "うどん"
-    ],
-    "address": "香川県高松市浜ノ町1-20 JR高松駅構内",
-    "lat": 34.351717,
-    "lng": 134.047532,
+    "address": "香川県高松市浜ノ町1-20",
+    "lat": 34.350639,
+    "lng": 134.047054,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2021-11-30",
-    "source_url": "https://raillab.jp/news/article/26196",
+    "closed_at": "2014-05-11",
+    "source_url": "https://tabiris.com/archives/takamatsuekiben/",
     "rating": null,
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekisoba-shikoku-matsuyama-kakehashi",
-    "shop_name": "安岡蒲鉾 かけはし松山店",
-    "category": "うどん",
+    "osm_id": "imozuru:ekiben-tottori-komego-yonago-closed",
+    "shop_name": "米子駅構内 吾左衛門店",
+    "category": "駅弁",
     "categories": [
-      "うどん",
-      "その他"
-    ],
-    "address": "愛媛県松山市南江戸1-14-1 旧JR松山駅構内",
-    "lat": 33.8401,
-    "lng": 132.751022,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2024-09-28",
-    "source_url": "https://www.yuifactory.co.jp/works/%E5%AE%89%E5%B2%A1%E8%92%B2%E9%89%BEjr%E6%9D%BE%E5%B1%B1%E5%BA%97/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-chugoku-okayama-furuichi-shinkansen",
-    "shop_name": "倉敷うどん ぶっかけふるいち JR岡山駅新幹線上りホーム店",
-    "category": "うどん",
-    "categories": [
-      "うどん"
-    ],
-    "address": "岡山県岡山市北区駅元町1-1 JR岡山駅 新幹線上りホーム（23・24番ホーム）改札内",
-    "lat": 34.665975,
-    "lng": 133.917634,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://marubu.com/menu/JR.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-chugoku-okayama-mendokorokibi",
-    "shop_name": "めん処吉備 岡山駅店",
-    "category": "うどん",
-    "categories": [
-      "うどん",
+      "駅弁",
       "そば"
     ],
-    "address": "岡山県岡山市北区駅元町1-1 JR岡山駅 2F在来線改札内",
-    "lat": 34.665975,
-    "lng": 133.917634,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://sn-okayama.co.jp/store/detail/%E3%82%81%E3%82%93%E5%87%A6%E5%90%89%E5%82%99-2/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-chugoku-hiroshima-ekimenya",
-    "shop_name": "驛麺家 広島駅店",
-    "category": "うどん",
-    "categories": [
-      "うどん",
-      "そば"
-    ],
-    "address": "広島県広島市南区松原町1-2 JR広島駅 2F 中央口改札内コンコース",
-    "lat": 34.397566,
-    "lng": 132.475406,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ekibento.co.jp/ekimenya/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-chugoku-hiroshima-ekiudon-platform1",
-    "shop_name": "駅うどん（JR広島駅 在来線1番線ホーム）",
-    "category": "うどん",
-    "categories": [
-      "うどん",
-      "そば"
-    ],
-    "address": "広島県広島市南区松原町1-2 JR広島駅 在来線1番線ホーム",
-    "lat": 34.397566,
-    "lng": 132.475406,
+    "address": "鳥取県米子市弥生町2",
+    "lat": 35.423485,
+    "lng": 133.336489,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2014-11-01",
-    "source_url": "https://ekibento.co.jp/ekimenya/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-chugoku-shinnanyo-udon",
-    "shop_name": "新南陽うどん店",
-    "category": "うどん",
-    "categories": [
-      "うどん",
-      "そば"
-    ],
-    "address": "山口県周南市清水2-16 JR新南陽駅構内",
-    "lat": 34.069721,
-    "lng": 131.769262,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2025-09-30",
-    "source_url": "https://shunan-kudamatsu-hikari.goguynet.jp/2025/09/01/shinnanyouudon/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-wakasa-hayabusa-home8823-old",
-    "shop_name": "HOME8823（旧業態）",
-    "category": "うどん",
-    "categories": [
-      "うどん",
-      "その他"
-    ],
-    "address": "鳥取県八頭郡八頭町見槻中176-4 若桜鉄道 隼駅前（改札外）",
-    "lat": 35.38875,
-    "lng": 134.27,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-05",
-    "source_url": "https://na-na.media/home8823-yazu/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-wakasa-hayabusa-ramenkissa-home8823",
-    "shop_name": "拉麺喫茶HOME8823",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン",
-      "その他"
-    ],
-    "address": "鳥取県八頭郡八頭町見槻中176-4 若桜鉄道 隼駅前（改札外）",
-    "lat": 35.38875,
-    "lng": 134.27,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://tottorinoto.com/ramenkissa-home8823/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-hiroden-tokaichimachi-takazo",
-    "shop_name": "立ち喰い立ち呑み たかぞう",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン",
-      "その他"
-    ],
-    "address": "広島県広島市中区榎町10-13 広島電鉄本線・横川線 十日市町停留場付近（改札外）",
-    "lat": 34.39735,
-    "lng": 132.44765,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://tachi-nomi.com/shop/%E7%AB%8B%E3%81%A1%E5%96%B0%E3%81%84%E7%AB%8B%E3%81%A1%E5%91%91%E3%81%BF-%E3%81%9F%E3%81%8B%E3%81%9E%E3%81%86/",
+    "closed_at": "2020-09-04",
+    "source_url": "https://gozaemon.stores.jp/news/5f571a95f4cd00355c3579b6",
     "rating": null,
     "is_featured": false
   }

@@ -28,6 +28,173 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:ekisoba-tohoku-akita-shirakamian",
+    "shop_name": "しらかみ庵",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "秋田県秋田市中通7丁目1-2 JR秋田駅 中央改札口前",
+    "lat": 39.716842,
+    "lng": 140.129747,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://sekineya.jp/shop_category/shirakamian/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hokkaido-sapporo-bensaitei-56",
+    "shop_name": "そば処 弁菜亭 5・6番ホーム売店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "駅弁"
+    ],
+    "address": "北海道札幌市北区北6条西4丁目1-1 JR札幌駅 改札内 5・6番ホーム",
+    "lat": 43.068611,
+    "lng": 141.350778,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekiben-sapporo.net/corporate",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-aoimori-misawa-toutetsu",
+    "shop_name": "とうてつ駅そば 三沢駅前店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "青森県三沢市犬落瀬古間木355-2 駅前交流プラザみーくる1F（改札外・西口側）",
+    "lat": 40.669428,
+    "lng": 141.353664,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://aomori-tourism.com/blog/2020/08/22371.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-sanriku-kuji-riastei",
+    "shop_name": "三陸リアス亭",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "駅弁"
+    ],
+    "address": "岩手県久慈市中央3-38-2 三陸鉄道久慈駅舎内（改札外）",
+    "lat": 40.190278,
+    "lng": 141.770722,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.sanrikutetsudou.com/%E9%A7%85%E6%83%85%E5%A0%B1/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hokkaido-asahikawa-tachuri",
+    "shop_name": "旭川駅立売商会 旭川駅構内コンコース売店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "駅弁"
+    ],
+    "address": "北海道旭川市宮下通8丁目3-1 JR旭川駅構内 コンコース",
+    "lat": 43.762694,
+    "lng": 142.358556,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekiben.ne.jp/asahikawa",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tohoku-sendai-mori",
+    "shop_name": "立ちそば処 杜",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "カレー"
+    ],
+    "address": "宮城県仙台市青葉区中央1-1-1 JR仙台駅 2F 在来線中央改札口となり",
+    "lat": 38.260278,
+    "lng": 140.882222,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.kobayashibento.com/shop/mori/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tohoku-fukushima-taka",
+    "shop_name": "立ちそば処鷹 福島",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "福島県福島市栄町1-1 JR福島駅 2F 新幹線改札内",
+    "lat": 37.754094,
+    "lng": 140.460294,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.livit.jregroup.ne.jp/detail/351",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tohoku-koriyama-taka",
+    "shop_name": "立ちそば処鷹 郡山",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "カレー"
+    ],
+    "address": "福島県郡山市燧田195 JR郡山駅 2F 新幹線改札内外",
+    "lat": 37.397778,
+    "lng": 140.388333,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.livit.jregroup.ne.jp/detail/283",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-aoimori-noheji-pakupaku",
+    "shop_name": "駅そばパクパク",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "青森県上北郡野辺地町字上小中野49-2 野辺地駅構内",
+    "lat": 40.855419,
+    "lng": 141.119761,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://terekurashi.com/matsuko-curry-soba-shops/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:lucky-pierrot-bayarea",
     "shop_name": "ラッキーピエロ ベイエリア本店",
     "category": "ファストフード",
@@ -40,6 +207,23 @@
     "source_url": "https://www.navitime.co.jp/poi?spot=02301-1501370",
     "rating": 4.3,
     "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-konan-chuo-hirosaki-mazesoba",
+    "shop_name": "中央弘前混ぜそばセンター",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "青森県弘前市大字吉野町1-6 弘南鉄道大鰐線 中央弘前駅舎内",
+    "lat": 40.599589,
+    "lng": 140.472664,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://konantetsudo.jp/2026/07/25/57cafe20260725/",
+    "rating": null,
+    "is_featured": false
   },
   {
     "osm_id": "imozuru:ajinosapporo-onishi",
@@ -103,25 +287,6 @@
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:iwate-marukan-bldg-restaurant",
-    "shop_name": "マルカンビル大食堂",
-    "category": "洋食",
-    "categories": [
-      "洋食",
-      "ラーメン",
-      "スイーツ"
-    ],
-    "address": "岩手県花巻市上町6-2 マルカンビル6F",
-    "lat": 39.38588,
-    "lng": 141.11698,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.kamichoyamori.com/marukan-bldg-restaurant/menu",
-    "rating": null,
-    "is_featured": true
-  },
-  {
     "osm_id": "imozuru:aomori-osanai",
     "shop_name": "お食事処 おさない",
     "category": "定食",
@@ -174,6 +339,25 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:iwate-marukan-bldg-restaurant",
+    "shop_name": "マルカンビル大食堂",
+    "category": "洋食",
+    "categories": [
+      "洋食",
+      "ラーメン",
+      "スイーツ"
+    ],
+    "address": "岩手県花巻市上町6-2 マルカンビル6F",
+    "lat": 39.38588,
+    "lng": 141.11698,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.kamichoyamori.com/marukan-bldg-restaurant/menu",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:hokkaido-kushiro-izumiya-sohonten",
     "shop_name": "レストラン泉屋 総本店",
     "category": "洋食",
@@ -192,16 +376,399 @@
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:iwate-polaire-kitakami-closed",
-    "shop_name": "珈琲&軽食 POLAIRE（ポレール）",
-    "category": "喫茶",
-    "address": "岩手県北上市大通り1丁目2-12 K&Kビル2F",
-    "lat": 39.282638,
-    "lng": 141.121014,
+    "osm_id": "imozuru:ekiben-hokkaido-kanaya-oshamambe",
+    "shop_name": "かにめし本舗かなや 本店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道山越郡長万部町字長万部40-2",
+    "lat": 42.513127,
+    "lng": 140.376997,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://www.e-kanaya.com/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-fukushima-fukumameya-koriyama",
+    "shop_name": "エキナカスタンド福豆屋（郡山駅構内）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "福島県郡山市燧田195 郡山駅構内",
+    "lat": 37.39815,
+    "lng": 140.38846,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.fukumameya.co.jp/",
+    "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-kanaya-drivein",
+    "shop_name": "ドライブインかなや（かにめし本舗かなや直営）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "和食",
+      "定食"
+    ],
+    "address": "北海道山越郡長万部町字平里12-7",
+    "lat": 42.492711,
+    "lng": 140.360267,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://www.e-kanaya.com/",
+    "rating": 3.8,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-wakkanai-select",
+    "shop_name": "ワッカナイセレクト（稚内駅立売 駅弁取扱店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道稚内市中央3丁目6-1 キタカラビル1階（稚内駅隣接・改札外）",
+    "lat": 45.416769,
+    "lng": 141.676654,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.wakkanai.ekiben.ne.jp/blank-2",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-ujiie-akkeshi",
+    "shop_name": "厚岸駅前 氏家待合所",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道厚岸郡厚岸町字宮園町12",
+    "lat": 43.055626,
+    "lng": 144.840902,
+    "status": "open",
+    "first_seen_at": "1917-12-01",
+    "closed_at": null,
+    "source_url": "https://www.kakimeshi.com/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-aomori-yoshidaya-hachinohe",
+    "shop_name": "吉田屋 本店・本社",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "青森県八戸市一番町1丁目2-1",
+    "lat": 40.509109,
+    "lng": 141.432932,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://yoshida-ya.net/",
+    "rating": 3.5,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-otaru-ajisai",
+    "shop_name": "小樽駅構内立売商会 直営店「味彩」",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道小樽市稲穂2丁目22-8 小樽駅前第一ビル1階（改札外）",
+    "lat": 43.19685,
+    "lng": 140.994589,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://tachiuri.com/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-bensai-honten",
+    "shop_name": "弁菜亭 本店（株式会社札幌駅立売商会）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道札幌市東区北8条東2丁目1-35",
+    "lat": 43.071549,
+    "lng": 141.357498,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekiben-sapporo.net/corporate",
+    "rating": 3.7,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-bensai-sapporo",
+    "shop_name": "弁菜亭（札幌駅構内売店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道札幌市北区北6条西4丁目 JR札幌駅構内",
+    "lat": 43.068649,
+    "lng": 141.350799,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekiben-sapporo.net/corporate",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-yamagata-shinkineya-yonezawa",
+    "shop_name": "新杵屋 本社工場直売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "山形県米沢市東3丁目1-1",
+    "lat": 37.909208,
+    "lng": 140.12735,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shinkineya.com/store/index.html",
+    "rating": 4.1,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-yamagata-matsukawa-yonezawa",
+    "shop_name": "松川弁当店 駅前店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "山形県米沢市駅前2-1-29",
+    "lat": 37.909908,
+    "lng": 140.125436,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://yonezawaekiben.jp/shopinfo/",
+    "rating": 4.3,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-abeshoten-mori",
+    "shop_name": "株式会社いかめし阿部商店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道茅部郡森町御幸町112",
+    "lat": 42.106777,
+    "lng": 140.576338,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://ikameshi.co.jp/",
+    "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-miyagi-kobayashi-sendai",
+    "shop_name": "株式会社こばやし 本社",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "宮城県仙台市宮城野区小田原3丁目2-3",
+    "lat": 38.268512,
+    "lng": 140.893953,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://www.ekiben.or.jp/kobayashi/",
+    "rating": 3.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-miyagi-hakuyoken-sendai",
+    "shop_name": "株式会社ウェルネス伯養軒 仙台支店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "宮城県名取市植松字入生346-1",
+    "lat": 38.154034,
+    "lng": 140.887637,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://hakuyoken.com/company",
+    "rating": 4.3,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-otaru-tachiuri-hq",
+    "shop_name": "株式会社小樽駅構内立売商会（本社）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道小樽市稲穂2丁目22-1",
+    "lat": 43.196006,
+    "lng": 140.994746,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://tachiuri.com/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-iwate-saitoshogetsudo-ichinoseki",
+    "shop_name": "株式会社斎藤松月堂",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "岩手県一関市上大槻街2-37",
+    "lat": 38.927156,
+    "lng": 141.136864,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://www.ekiben.or.jp/saitho/",
+    "rating": 4.0,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-akita-hanazen-odate",
+    "shop_name": "花善 本店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "和食",
+      "定食"
+    ],
+    "address": "秋田県大館市御成町1丁目10-2",
+    "lat": 40.287434,
+    "lng": 140.556984,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://hanazen.co.jp/",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-akita-sekineya-honten",
+    "shop_name": "関根屋 本社直営売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "秋田県秋田市東通1丁目1-26",
+    "lat": 39.716896,
+    "lng": 140.13378,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://sekineya.jp/2022/02/26/%E3%83%88%E3%83%94%E3%82%B3%E5%BA%97%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-hakodatemikado",
+    "shop_name": "駅弁の函館みかど JR函館",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道函館市若松町12-13 函館駅駅舎内",
+    "lat": 41.773745,
+    "lng": 140.726361,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.hkiosk.co.jp/shop/ekiben-mikado-jrhakodate/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-miyagi-matsuri-sendai",
+    "shop_name": "駅弁屋 祭 仙台駅",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "宮城県仙台市青葉区中央1-1-1 JR仙台駅2Fコンコース（改札外）",
+    "lat": 38.258948,
+    "lng": 140.881789,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f12440",
+    "rating": 3.8,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tohoku-morioka-hayate",
+    "shop_name": "そば処 はやて 盛岡駅店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "岩手県盛岡市盛岡駅前通1-48 JR盛岡駅 新幹線南改札口外",
+    "lat": 39.701667,
+    "lng": 141.136361,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2026-12-25 00:00:00+09",
-    "source_url": "https://hanamaki-kitakami-tono.goguynet.jp/2026/12/24/polaire-closing/",
+    "closed_at": "2025-01-13",
+    "source_url": "https://iwatelife.blog.fc2.com/blog-entry-8164.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hokkaido-otoineppu-tokiwaken",
+    "shop_name": "常盤軒（音威子府駅）",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "address": "北海道中川郡音威子府村字音威子府509番地 JR音威子府駅 駅舎内（改札外）",
+    "lat": 44.729167,
+    "lng": 142.26,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2021-02-08",
+    "source_url": "https://hokkaidofan.com/otoineppu-tokiwaken/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-sanriku-kamaishi-sobadokoro-old",
+    "shop_name": "立ち食いそば・そば処釜石（旧運営）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "岩手県釜石市鈴子町22-5 釜石駅構内",
+    "lat": 39.27275,
+    "lng": 141.873056,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2020-11-30",
+    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E7%9F%B3%E9%A7%85",
     "rating": null,
     "is_featured": false
   },
@@ -262,331 +829,18 @@
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekiben-hokkaido-bensai-sapporo",
-    "shop_name": "弁菜亭（札幌駅構内売店）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道札幌市北区北6条西4丁目 JR札幌駅構内",
-    "lat": 43.068649,
-    "lng": 141.350799,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ekiben-sapporo.net/corporate",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-bensai-honten",
-    "shop_name": "弁菜亭 本店（株式会社札幌駅立売商会）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道札幌市東区北8条東2丁目1-35",
-    "lat": 43.071549,
-    "lng": 141.357498,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ekiben-sapporo.net/corporate",
-    "rating": 3.7,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-abeshoten-mori",
-    "shop_name": "株式会社いかめし阿部商店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道茅部郡森町御幸町112",
-    "lat": 42.106777,
-    "lng": 140.576338,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ikameshi.co.jp/",
-    "rating": 3.9,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-kanaya-oshamambe",
-    "shop_name": "かにめし本舗かなや 本店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道山越郡長万部町字長万部40-2",
-    "lat": 42.513127,
-    "lng": 140.376997,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://www.e-kanaya.com/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-kanaya-drivein",
-    "shop_name": "ドライブインかなや（かにめし本舗かなや直営）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "和食",
-      "定食"
-    ],
-    "address": "北海道山越郡長万部町字平里12-7",
-    "lat": 42.492711,
-    "lng": 140.360267,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://www.e-kanaya.com/",
-    "rating": 3.8,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-ujiie-akkeshi",
-    "shop_name": "厚岸駅前 氏家待合所",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道厚岸郡厚岸町字宮園町12",
-    "lat": 43.055626,
-    "lng": 144.840902,
-    "status": "open",
-    "first_seen_at": "1917-12-01",
-    "closed_at": null,
-    "source_url": "https://www.kakimeshi.com/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-hakodatemikado",
-    "shop_name": "駅弁の函館みかど JR函館",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道函館市若松町12-13 函館駅駅舎内",
-    "lat": 41.773745,
-    "lng": 140.726361,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.hkiosk.co.jp/shop/ekiben-mikado-jrhakodate/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-senshokan-kushiro",
-    "shop_name": "釧祥館（釧路駅・旧店舗）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道釧路市北大通14丁目1-78 釧路駅構内・駅近",
-    "lat": 42.990305,
-    "lng": 144.382354,
+    "osm_id": "imozuru:iwate-polaire-kitakami-closed",
+    "shop_name": "珈琲&軽食 POLAIRE（ポレール）",
+    "category": "喫茶",
+    "address": "岩手県北上市大通り1丁目2-12 K&Kビル2F",
+    "lat": 39.282638,
+    "lng": 141.121014,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2020-03",
-    "source_url": "https://kfm.sakura.ne.jp/ekiben/ebnews2020.htm",
+    "closed_at": "2026-12-25 00:00:00+09",
+    "source_url": "https://hanamaki-kitakami-tono.goguynet.jp/2026/12/24/polaire-closing/",
     "rating": null,
     "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-aomori-yoshidaya-hachinohe",
-    "shop_name": "吉田屋 本店・本社",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "青森県八戸市一番町1丁目2-1",
-    "lat": 40.509109,
-    "lng": 141.432932,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://yoshida-ya.net/",
-    "rating": 3.5,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-iwate-saitoshogetsudo-ichinoseki",
-    "shop_name": "株式会社斎藤松月堂",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "岩手県一関市上大槻街2-37",
-    "lat": 38.927156,
-    "lng": 141.136864,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://www.ekiben.or.jp/saitho/",
-    "rating": 4.0,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-miyagi-matsuri-sendai",
-    "shop_name": "駅弁屋 祭 仙台駅",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "宮城県仙台市青葉区中央1-1-1 JR仙台駅2Fコンコース（改札外）",
-    "lat": 38.258948,
-    "lng": 140.881789,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f12440",
-    "rating": 3.8,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-miyagi-kobayashi-sendai",
-    "shop_name": "株式会社こばやし 本社",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "宮城県仙台市宮城野区小田原3丁目2-3",
-    "lat": 38.268512,
-    "lng": 140.893953,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://www.ekiben.or.jp/kobayashi/",
-    "rating": 3.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-miyagi-hakuyoken-sendai",
-    "shop_name": "株式会社ウェルネス伯養軒 仙台支店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "宮城県名取市植松字入生346-1",
-    "lat": 38.154034,
-    "lng": 140.887637,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://hakuyoken.com/company",
-    "rating": 4.3,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-akita-hanazen-odate",
-    "shop_name": "花善 本店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "和食",
-      "定食"
-    ],
-    "address": "秋田県大館市御成町1丁目10-2",
-    "lat": 40.287434,
-    "lng": 140.556984,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://hanazen.co.jp/",
-    "rating": 4.2,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-akita-sekineya-honten",
-    "shop_name": "関根屋 本社直営売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "秋田県秋田市東通1丁目1-26",
-    "lat": 39.716896,
-    "lng": 140.13378,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://sekineya.jp/2022/02/26/%E3%83%88%E3%83%94%E3%82%B3%E5%BA%97%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-akita-sekineya-topico",
-    "shop_name": "関根屋 JR秋田駅「トピコ」駅弁売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "秋田県秋田市中通7-1-2 秋田ステーションビル トピコ内",
-    "lat": 39.717278,
-    "lng": 140.129192,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2022-02-27",
-    "source_url": "https://sekineya.jp/2022/02/26/%E3%83%88%E3%83%94%E3%82%B3%E5%BA%97%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-yamagata-shinkineya-yonezawa",
-    "shop_name": "新杵屋 本社工場直売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "山形県米沢市東3丁目1-1",
-    "lat": 37.909208,
-    "lng": 140.12735,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://shinkineya.com/store/index.html",
-    "rating": 4.1,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-yamagata-matsukawa-yonezawa",
-    "shop_name": "松川弁当店 駅前店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "山形県米沢市駅前2-1-29",
-    "lat": 37.909908,
-    "lng": 140.125436,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://yonezawaekiben.jp/shopinfo/",
-    "rating": 4.3,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-fukushima-fukumameya-koriyama",
-    "shop_name": "エキナカスタンド福豆屋（郡山駅構内）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "福島県郡山市燧田195 郡山駅構内",
-    "lat": 37.39815,
-    "lng": 140.38846,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.fukumameya.co.jp/",
-    "rating": 3.9,
-    "is_featured": true
   },
   {
     "osm_id": "imozuru:ekiben-hokkaido-wakkanai-tachiuri-office",
@@ -606,290 +860,36 @@
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekiben-hokkaido-wakkanai-select",
-    "shop_name": "ワッカナイセレクト（稚内駅立売 駅弁取扱店）",
+    "osm_id": "imozuru:ekiben-hokkaido-senshokan-kushiro",
+    "shop_name": "釧祥館（釧路駅・旧店舗）",
     "category": "駅弁",
     "categories": [
       "駅弁"
     ],
-    "address": "北海道稚内市中央3丁目6-1 キタカラビル1階（稚内駅隣接・改札外）",
-    "lat": 45.416769,
-    "lng": 141.676654,
-    "status": "open",
+    "address": "北海道釧路市北大通14丁目1-78 釧路駅構内・駅近",
+    "lat": 42.990305,
+    "lng": 144.382354,
+    "status": "closed",
     "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.wakkanai.ekiben.ne.jp/blank-2",
+    "closed_at": "2020-03",
+    "source_url": "https://kfm.sakura.ne.jp/ekiben/ebnews2020.htm",
     "rating": null,
-    "is_featured": true
+    "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekiben-hokkaido-otaru-tachiuri-hq",
-    "shop_name": "株式会社小樽駅構内立売商会（本社）",
+    "osm_id": "imozuru:ekiben-akita-sekineya-topico",
+    "shop_name": "関根屋 JR秋田駅「トピコ」駅弁売店",
     "category": "駅弁",
     "categories": [
       "駅弁"
     ],
-    "address": "北海道小樽市稲穂2丁目22-1",
-    "lat": 43.196006,
-    "lng": 140.994746,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://tachiuri.com/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-otaru-ajisai",
-    "shop_name": "小樽駅構内立売商会 直営店「味彩」",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道小樽市稲穂2丁目22-8 小樽駅前第一ビル1階（改札外）",
-    "lat": 43.19685,
-    "lng": 140.994589,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://tachiuri.com/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hokkaido-sapporo-bensaitei-56",
-    "shop_name": "そば処 弁菜亭 5・6番ホーム売店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "駅弁"
-    ],
-    "address": "北海道札幌市北区北6条西4丁目1-1 JR札幌駅 改札内 5・6番ホーム",
-    "lat": 43.068611,
-    "lng": 141.350778,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ekiben-sapporo.net/corporate",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hokkaido-asahikawa-tachuri",
-    "shop_name": "旭川駅立売商会 旭川駅構内コンコース売店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "駅弁"
-    ],
-    "address": "北海道旭川市宮下通8丁目3-1 JR旭川駅構内 コンコース",
-    "lat": 43.762694,
-    "lng": 142.358556,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ekiben.ne.jp/asahikawa",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hokkaido-otoineppu-tokiwaken",
-    "shop_name": "常盤軒（音威子府駅）",
-    "category": "そば",
-    "categories": [
-      "そば"
-    ],
-    "address": "北海道中川郡音威子府村字音威子府509番地 JR音威子府駅 駅舎内（改札外）",
-    "lat": 44.729167,
-    "lng": 142.26,
+    "address": "秋田県秋田市中通7-1-2 秋田ステーションビル トピコ内",
+    "lat": 39.717278,
+    "lng": 140.129192,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2021-02-08",
-    "source_url": "https://hokkaidofan.com/otoineppu-tokiwaken/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tohoku-morioka-hayate",
-    "shop_name": "そば処 はやて 盛岡駅店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "岩手県盛岡市盛岡駅前通1-48 JR盛岡駅 新幹線南改札口外",
-    "lat": 39.701667,
-    "lng": 141.136361,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2025-01-13",
-    "source_url": "https://iwatelife.blog.fc2.com/blog-entry-8164.html",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tohoku-sendai-mori",
-    "shop_name": "立ちそば処 杜",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "カレー"
-    ],
-    "address": "宮城県仙台市青葉区中央1-1-1 JR仙台駅 2F 在来線中央改札口となり",
-    "lat": 38.260278,
-    "lng": 140.882222,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.kobayashibento.com/shop/mori/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tohoku-akita-shirakamian",
-    "shop_name": "しらかみ庵",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "秋田県秋田市中通7丁目1-2 JR秋田駅 中央改札口前",
-    "lat": 39.716842,
-    "lng": 140.129747,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://sekineya.jp/shop_category/shirakamian/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tohoku-koriyama-taka",
-    "shop_name": "立ちそば処鷹 郡山",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "カレー"
-    ],
-    "address": "福島県郡山市燧田195 JR郡山駅 2F 新幹線改札内外",
-    "lat": 37.397778,
-    "lng": 140.388333,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.livit.jregroup.ne.jp/detail/283",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tohoku-fukushima-taka",
-    "shop_name": "立ちそば処鷹 福島",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "福島県福島市栄町1-1 JR福島駅 2F 新幹線改札内",
-    "lat": 37.754094,
-    "lng": 140.460294,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.livit.jregroup.ne.jp/detail/351",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-sanriku-kuji-riastei",
-    "shop_name": "三陸リアス亭",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "駅弁"
-    ],
-    "address": "岩手県久慈市中央3-38-2 三陸鉄道久慈駅舎内（改札外）",
-    "lat": 40.190278,
-    "lng": 141.770722,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.sanrikutetsudou.com/%E9%A7%85%E6%83%85%E5%A0%B1/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-aoimori-misawa-toutetsu",
-    "shop_name": "とうてつ駅そば 三沢駅前店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "青森県三沢市犬落瀬古間木355-2 駅前交流プラザみーくる1F（改札外・西口側）",
-    "lat": 40.669428,
-    "lng": 141.353664,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://aomori-tourism.com/blog/2020/08/22371.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-aoimori-noheji-pakupaku",
-    "shop_name": "駅そばパクパク",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "青森県上北郡野辺地町字上小中野49-2 野辺地駅構内",
-    "lat": 40.855419,
-    "lng": 141.119761,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://terekurashi.com/matsuko-curry-soba-shops/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-konan-chuo-hirosaki-mazesoba",
-    "shop_name": "中央弘前混ぜそばセンター",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "青森県弘前市大字吉野町1-6 弘南鉄道大鰐線 中央弘前駅舎内",
-    "lat": 40.599589,
-    "lng": 140.472664,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://konantetsudo.jp/2026/07/25/57cafe20260725/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-sanriku-kamaishi-sobadokoro-old",
-    "shop_name": "立ち食いそば・そば処釜石（旧運営）",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "岩手県釜石市鈴子町22-5 釜石駅構内",
-    "lat": 39.27275,
-    "lng": 141.873056,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2020-11-30",
-    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E7%9F%B3%E9%A7%85",
+    "closed_at": "2022-02-27",
+    "source_url": "https://sekineya.jp/2022/02/26/%E3%83%88%E3%83%94%E3%82%B3%E5%BA%97%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
     "rating": null,
     "is_featured": false
   }
