@@ -1,0 +1,1319 @@
+[
+  {
+    "shop_name": "麺屋 彩未",
+    "block": "east_ramen",
+    "prefecture": "北海道",
+    "address": "北海道札幌市豊平区美園10条5丁目3-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2000-11-03",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.menya-saimi.com/about",
+    "note": "札幌味噌名店。すみれ出身、2000年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "ラーメンの蜂屋 本店",
+    "block": "east_ramen",
+    "prefecture": "北海道",
+    "address": "北海道旭川市3条通15丁目左8号",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1947",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.atca.jp/menberinfo/%E8%9C%82%E5%B1%8B%E3%80%80%E6%9C%AC%E5%BA%97/",
+    "note": "旭川醤油老舗。焦がしラード・アジ豚骨Wスープ。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "滋養軒",
+    "block": "east_ramen",
+    "prefecture": "北海道",
+    "address": "北海道函館市松風町7-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1947",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.hakobura.jp/spots/162",
+    "note": "函館塩ラーメン老舗。自家製麺、1947年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "まるかいらーめん",
+    "block": "east_ramen",
+    "prefecture": "青森県",
+    "address": "青森県青森市安方2-2-16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1956",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://tsplus.asahi.co.jp/spot/pn0003054",
+    "note": "津軽煮干し醤油の老舗。1956年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "柳家 総本店",
+    "block": "east_ramen",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市大通2丁目1-23 サンクイーンビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1975",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramen-yanagiyagroup.com/about/",
+    "note": "盛岡ご当地キムチ納豆。1975年創業、2020年移転。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "中華そば 富士屋",
+    "block": "east_ramen",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区本町2-14-26 保坂ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://machi-kuru.com/sh/1428",
+    "note": "仙台の老舗中華そば。澄んだ醤油スープ。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "東日本ラーメン研究所",
+    "block": "east_ramen",
+    "prefecture": "宮城県",
+    "address": "宮城県多賀城市桜木3-3-52 1階北側裏口",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2023-11",
+    "closed_at": "2026-11-15",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://sendai-tushin.jp/2026/10/17/post-536351/",
+    "note": "煮干し系。2026年11月15日閉業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "末廣ラーメン本舗 秋田山王本店",
+    "block": "east_ramen",
+    "prefecture": "秋田県",
+    "address": "秋田県秋田市山王2-2-4 日興ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1938",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://suehiro-ramen-honpo.com/pages/shop",
+    "note": "新福菜館系濃口醤油。昭和13年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "ワンタンメンの満月 酒田本店",
+    "block": "east_ramen",
+    "prefecture": "山形県",
+    "address": "山形県酒田市東中の口町2-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1960",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.sakata-mangetsu.com/",
+    "note": "酒田ラーメン老舗。極薄ワンタン、1960年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "赤湯ラーメン 龍上海 本店",
+    "block": "east_ramen",
+    "prefecture": "山形県",
+    "address": "山形県南陽市赤湯二色根6-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1958-07",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ryushanhai.com/company/",
+    "note": "赤湯からみそラーメン本家。1958年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "そばの店 ひらま",
+    "block": "east_ramen",
+    "prefecture": "山形県",
+    "address": "山形県米沢市浅川1314-16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1972",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://tsplus.asahi.co.jp/spot/14401304",
+    "note": "米沢ラーメン名店。自家製細縮れ麺・煮干し醤油。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "坂内食堂 本店",
+    "block": "east_ramen",
+    "prefecture": "福島県",
+    "address": "福島県喜多方市字細田7230番地",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1958-05",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.bannaisyokudou.jp/",
+    "note": "喜多方ラーメン御三家。朝ラー・肉そば、1958年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "手打中華そば とら食堂",
+    "block": "east_ramen",
+    "prefecture": "福島県",
+    "address": "福島県白河市双石滝ノ尻1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://shirakawa315.com/recommendcp/%E3%81%A8%E3%82%89%E9%A3%9F%E5%A0%82/",
+    "note": "白河ラーメン総本山。手打ち麺、1969年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "スタミナラーメン 松五郎",
+    "block": "east_ramen",
+    "prefecture": "茨城県",
+    "address": "茨城県水戸市袴塚1-4-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1985",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.ibarakiguide.jp/gourmet/ramen.html",
+    "note": "茨城ご当地スタミナ冷やし・ホット。1985年移転創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "森田屋 総本店",
+    "block": "east_ramen",
+    "prefecture": "栃木県",
+    "address": "栃木県佐野市堀米町70",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1961",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://moritaya-sano.bambina.jp/",
+    "note": "佐野ラーメン老舗。青竹手打ち中華そば、1961年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "清華軒",
+    "block": "east_ramen",
+    "prefecture": "群馬県",
+    "address": "群馬県高崎市相生町58",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-04-12",
+    "closed_at": "",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "source_url": "https://rtrp.jp/spots/f9ec0f32-5070-459a-b698-7015634dea4e/",
+    "note": "高崎の老舗町中華。手打ち中華そばが看板。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "頑者 本店",
+    "block": "east_ramen",
+    "prefecture": "埼玉県",
+    "address": "埼玉県川越市新富町1-1-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2000",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://note.com/ramenmuseum/n/n97f94f8d564d",
+    "note": "魚粉×濃厚つけ麺の元祖。2000年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "元祖勝浦式担々麺 江ざわ",
+    "block": "east_ramen",
+    "prefecture": "千葉県",
+    "address": "千葉県勝浦市白井久保296-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1954",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://maruchiba.jp/gourmet/spot/detail_11106.html",
+    "note": "勝浦タンタンメン発祥店。1954年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "梅乃家",
+    "block": "east_ramen",
+    "prefecture": "千葉県",
+    "address": "千葉県富津市竹岡410",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1954",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://maruchiba.jp/gourmet/spot/detail_11108.html",
+    "note": "竹岡式ラーメン元祖。乾麺・厚切り焼豚、1954年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "荻窪中華そば 春木屋 荻窪本店",
+    "block": "east_ramen",
+    "prefecture": "東京都",
+    "address": "東京都杉並区上荻1-4-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1949",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://www.haruki-ya.co.jp/shop/ogikubo.php",
+    "note": "荻窪ラーメン老舗。東京中華そば、1949年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "東池袋 大勝軒（旧店舗）",
+    "block": "east_ramen",
+    "prefecture": "東京都",
+    "address": "東京都豊島区東池袋4-28-3",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1961",
+    "closed_at": "2007-03-20",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://note.com/maguro1958/n/n3fb606939566",
+    "note": "つけ麺生みの親。再開発で2007年3月閉店・移転。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "馳走麺 狸穴",
+    "block": "east_ramen",
+    "prefecture": "東京都",
+    "address": "東京都豊島区東池袋1-32-2 小川ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2009-12-16",
+    "closed_at": "2026-08-20",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ikebukuro-times.com/archives/mamiana-close.html",
+    "note": "池袋東口の濃厚つけ麺・油そば。2026年8月20日閉店。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "玉学家",
+    "block": "east_ramen",
+    "prefecture": "東京都",
+    "address": "東京都町田市玉川学園7-8-1 永盛ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2011-09-09",
+    "closed_at": "2025-07-18",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://kawariyuku-machida.com/article/75850.html",
+    "note": "横浜家系。横浜環4沿い移転のため2025年7月閉店。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "家系総本山 吉村家（旧店舗）",
+    "block": "east_ramen",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市西区南幸2-12-6",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1974",
+    "closed_at": "2023-03-10",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.hamakei.com/headline/12167/",
+    "note": "家系元祖の旧店舗。2023年3月10日営業終了・移転。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "家系総本山 吉村家",
+    "block": "east_ramen",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市西区岡野1-6-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-03",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://hamakore.yokohama/yosimuraya-yokohama-202303/",
+    "note": "家系ラーメン総本山。豚骨醤油、2023年現店舗移転。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "支那そばや 戸塚本店",
+    "block": "east_ramen",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市戸塚区戸塚町6002-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1986-08-06",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.nrfood.jp/shop.html",
+    "note": "淡麗醤油の伝説店。1986年鵠沼創業・戸塚本店。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "青島食堂 宮内駅前店",
+    "block": "east_ramen",
+    "prefecture": "新潟県",
+    "address": "新潟県長岡市宮内3-5-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1963",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://www.aoshima-ramen.co.jp/",
+    "note": "長岡生姜醤油ラーメン発祥。1963年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "杭州飯店",
+    "block": "east_ramen",
+    "prefecture": "新潟県",
+    "address": "新潟県燕市燕49-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1933",
+    "closed_at": "",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "source_url": "https://www.kenoh.com/news/37590/",
+    "note": "燕三条背脂ラーメン発祥。前身1933年・現屋号1977年。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "三吉屋 信濃町支店",
+    "block": "east_ramen",
+    "prefecture": "新潟県",
+    "address": "新潟県新潟市中央区信濃町2-11 第二信善ビル地下1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2024-12-29",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://gatachira.com/local/open-close/122621/",
+    "note": "新潟あっさり醤油名店。48年営業後2024年12月閉店。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "西町大喜 西町本店",
+    "block": "east_ramen",
+    "prefecture": "富山県",
+    "address": "富山県富山市太田口通り1-1-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1947",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/taiki-nishicho-honten/",
+    "note": "元祖富山ブラックラーメン。1947年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "金澤濃厚中華そば 神仙",
+    "block": "east_ramen",
+    "prefecture": "石川県",
+    "address": "石川県金沢市西念4-7-1 中央卸売市場前飲食通り",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2003-07-05",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.ramen-god.com/history/",
+    "note": "金沢濃厚豚骨醤油。2003年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "中華そば 一力",
+    "block": "east_ramen",
+    "prefecture": "福井県",
+    "address": "福井県敦賀市中央町1-13-21",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1958",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.raumen.co.jp/shop/ichiriki.html",
+    "note": "敦賀ラーメン老舗。黄金豚骨醤油、1958年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "蓬来軒 本店",
+    "block": "east_ramen",
+    "prefecture": "山梨県",
+    "address": "山梨県甲府市中央4-12-28",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1964",
+    "closed_at": "",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "source_url": "https://kofu-tourism.com/gourmet/index.php?p=510",
+    "note": "甲府の老舗中華そば・支那そば。1964年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "らあめん寸八 総本店",
+    "block": "east_ramen",
+    "prefecture": "長野県",
+    "address": "長野県松本市筑摩4-3-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2006",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://zunpachi.net/about/",
+    "note": "松本ご当地豚骨醤油。2006年創業、2007年移転。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "まさごそば",
+    "block": "east_ramen",
+    "prefecture": "岐阜県",
+    "address": "岐阜県高山市有楽町31-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1938",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.hidatakayama.or.jp/special/detail_467.html",
+    "note": "高山ラーメン原点。和風醤油、1938年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "マルナカ",
+    "block": "east_ramen",
+    "prefecture": "静岡県",
+    "address": "静岡県藤枝市志太3-1-24",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1919",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://fujieda.tokaido-guide.jp/location/132",
+    "note": "藤枝朝ラーメン発祥の老舗。温冷2杯文化。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "味仙 今池本店",
+    "block": "east_ramen",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市千種区今池1-12-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1962",
+    "closed_at": "",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "source_url": "https://www.misen.ne.jp/store",
+    "note": "元祖台湾ラーメンの老舗。1962年設立。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "ベトコンラーメン新京",
+    "block": "east_ramen",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中川区春田5丁目120番地",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "source_url": "https://betocon.jp/about.html",
+    "note": "一宮発祥ベトコンラーメン系譜。1969年創業。",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "中華そばの不二屋",
+    "block": "west_ramen",
+    "prefecture": "三重県",
+    "address": "三重県松阪市中町1900",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1929",
+    "closed_at": "",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "source_url": "https://www.e-228.com/sp/shop.php",
+    "note": "松阪老舗。中華そばと焼そば。1929年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "近江熟成醤油ラーメン 十二分屋 本店",
+    "block": "west_ramen",
+    "prefecture": "滋賀県",
+    "address": "滋賀県長浜市山階町443-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-01",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.juunibunya-honten.com/access.html",
+    "note": "近江熟成醤油ラーメンの本店",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "新福菜館 本店",
+    "block": "west_ramen",
+    "prefecture": "京都府",
+    "address": "京都府京都市下京区東塩小路向畑町569",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1938",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://shinpukusaikan.net/",
+    "note": "京都ラーメン老舗。濃口醤油中華そば。1938年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "本家第一旭本店",
+    "block": "west_ramen",
+    "prefecture": "京都府",
+    "address": "京都府京都市下京区東塩小路向畑町845",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1947-04",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.honke-daiichiasahi.com/shop.html",
+    "note": "京都たかばし豚骨醤油。1947年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "中華そば ますたに 北白川本店",
+    "block": "west_ramen",
+    "prefecture": "京都府",
+    "address": "京都府京都市左京区北白川久保田町26",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1948",
+    "closed_at": "2026-07-19",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://kyotopi.jp/articles/masutani-lastday",
+    "note": "背脂醤油始祖。老朽化で2026/7/19無期限休業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "銀閣寺ラーメン しらかわ",
+    "block": "west_ramen",
+    "prefecture": "京都府",
+    "address": "京都府京都市左京区浄土寺西田町63-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1993",
+    "closed_at": "2026-08",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://kyotopi.jp/articles/ramen-shirakawa-close",
+    "note": "ますたに系譜。2026年8月末閉店",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "とっちゃんラーメン",
+    "block": "west_ramen",
+    "prefecture": "京都府",
+    "address": "京都府京都市左京区浄土寺西田町63-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-12-18",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://osumituki.com/kyoto-ramen/226891.html",
+    "note": "ますたに職人がしらかわ跡地に独立開店",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "中華そば 光洋軒",
+    "block": "west_ramen",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市東成区深江南3-20-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1953",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://mediall.jp/food/116810",
+    "note": "高井田系元祖格。濃口醤油と極太麺",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "高井田ラーメン 住吉",
+    "block": "west_ramen",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市東成区深江南3-20-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1956",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://nara-gourmet.com/takaida-sumiyoshi/",
+    "note": "高井田系代表格。朝営業あり",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "大貫本店",
+    "block": "west_ramen",
+    "prefecture": "兵庫県",
+    "address": "兵庫県尼崎市神田中通3-29",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1912",
+    "closed_at": "",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "source_url": "https://www.daikan-honten.com/",
+    "note": "1912年創業。現存最古の中華そば店",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "西脇大橋ラーメン",
+    "block": "west_ramen",
+    "prefecture": "兵庫県",
+    "address": "兵庫県西脇市上野432-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1960",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.nishiwaki-kanko.jp/guide/gourmet/ohashiramen.html",
+    "note": "元祖播州ラーメン。甘め醤油スープ",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "もっこす 総本店",
+    "block": "west_ramen",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市中央区楠町7-1-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1977-10-15",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://moccos.jp/shop/honten/",
+    "note": "神戸豚骨醤油中華そば。1977年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "彩華ラーメン 本店",
+    "block": "west_ramen",
+    "prefecture": "奈良県",
+    "address": "奈良県天理市岩室町91",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1968-03",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.saikaramen.com/shop/honten/",
+    "note": "天理ラーメン。白菜とニンニク醤油",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "和歌山中華そば 井出商店",
+    "block": "west_ramen",
+    "prefecture": "和歌山県",
+    "address": "和歌山県和歌山市田中町4-84",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1953",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://wakayama-kanko.com/gourmet/2564/",
+    "note": "和歌山豚骨醤油代表。1953年屋台創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "すみれ飲食店",
+    "block": "west_ramen",
+    "prefecture": "鳥取県",
+    "address": "鳥取県東伯郡琴浦町大字浦安189",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1958",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.kotoura-kankou.com/spot/sumire",
+    "note": "鳥取牛骨ラーメン老舗。1958年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "しじみ処 かみあり製麺",
+    "block": "west_ramen",
+    "prefecture": "島根県",
+    "address": "島根県出雲市斐川町学頭1815-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2012-04-26",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://na-na.media/kamiari-izumo/",
+    "note": "宍道湖しじみ出汁塩ラーメン。2012年開業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "中華そば 坂本",
+    "block": "west_ramen",
+    "prefecture": "岡山県",
+    "address": "岡山県笠岡市中央町34-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1958",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.kasaoka-kankou.jp/ramen/432",
+    "note": "笠岡ラーメン老舗。鶏醤油と煮鶏。1958年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "ラーメン 豚平",
+    "block": "west_ramen",
+    "prefecture": "岡山県",
+    "address": "岡山県津山市院庄1051-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.solo-trip.net/entry/2021/11/26/%E5%91%B3%E3%82%82%E6%8E%A5%E5%AE%A2%E3%82%82%E5%A4%A7%E6%BA%80%E8%B6%B3%EF%BC%81%E9%81%8E%E5%8E%BB%E3%82%A4%E3%83%81%E3%81%AE%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%BA%97",
+    "note": "津山人気店。名物チャーシューラーメン",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "朱華園",
+    "block": "west_ramen",
+    "prefecture": "広島県",
+    "address": "広島県尾道市十四日元町4-12",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1947",
+    "closed_at": "2019-06-18",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://tabetainjya.com/archives/onomichi1/post_565/",
+    "note": "尾道ラーメン名店。2019/6/18休業閉店",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "中華そば 陽気",
+    "block": "west_ramen",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区江波南3-4-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1958",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://youki.world/",
+    "note": "広島豚骨醤油の老舗。1958年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "珍来軒 呉本通店",
+    "block": "west_ramen",
+    "prefecture": "広島県",
+    "address": "広島県呉市本通4-10-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1955",
+    "closed_at": "",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "source_url": "https://www.jalan.net/rentacar/drive/340000/3272/",
+    "note": "呉冷麺元祖。中華そば等も提供",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "中華そば一久 岬店",
+    "block": "west_ramen",
+    "prefecture": "山口県",
+    "address": "山口県宇部市岬町3-10-30",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2001-05",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://www.ikkyuu.com/company.html",
+    "note": "宇部ラーメン。一久は1970年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "中華そば いのたに 本店",
+    "block": "west_ramen",
+    "prefecture": "徳島県",
+    "address": "徳島県徳島市西大工町4-25",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1966",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.awanavi.jp/archives/spot/2430",
+    "note": "徳島ラーメン茶系老舗。1966年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "讃岐ラーメン はまんど",
+    "block": "west_ramen",
+    "prefecture": "香川県",
+    "address": "香川県三豊市三野町大見3873-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1986",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://sukhaavatii.wixsite.com/hamand/shop",
+    "note": "讃岐いりこ出汁ラーメン代表格",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "久留米ラーメン 光屋",
+    "block": "west_ramen",
+    "prefecture": "愛媛県",
+    "address": "愛媛県今治市常盤町5-1-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2008-08-08",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramen-journey.com/html/page50.html",
+    "note": "久留米豚骨と魚介塩の今治ラーメン",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "鍋焼きラーメン まゆみの店",
+    "block": "west_ramen",
+    "prefecture": "高知県",
+    "address": "高知県須崎市栄町10-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1989-04",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramen-journey.com/html/page49.html",
+    "note": "須崎名物鍋焼きラーメン専門店",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "元祖長浜屋",
+    "block": "west_ramen",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区長浜2-5-25",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1952",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://www.ganso-nagahamaya.co.jp/",
+    "note": "長浜ラーメン元祖。1952年屋台創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "大砲ラーメン 本店",
+    "block": "west_ramen",
+    "prefecture": "福岡県",
+    "address": "福岡県久留米市通外町11-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1953",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.taiho.net/company/companyhistory.html",
+    "note": "久留米呼び戻し豚骨。1953年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "まつばラーメン",
+    "block": "west_ramen",
+    "prefecture": "福岡県",
+    "address": "福岡県久留米市津福今町457-7",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1987",
+    "closed_at": "2026-11-24",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://kurume.goguynet.jp/2026/11/28/matsubaramen-close/",
+    "note": "久留米の老舗店。2026/11/24閉店",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "久万や",
+    "block": "west_ramen",
+    "prefecture": "福岡県",
+    "address": "福岡県久留米市田主丸町田主丸395-17",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2023-10-17",
+    "closed_at": "2026-12-29",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://chikugo-ikoi.com/kumaya-kurume-close/",
+    "note": "久留米田主丸の人気店。2026/12/29閉店",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "佐賀ラーメン いちげん。",
+    "block": "west_ramen",
+    "prefecture": "佐賀県",
+    "address": "佐賀県佐賀市川副町西古賀925-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1998",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://sagaichigen.stores.jp/about",
+    "note": "一休軒系譜の佐賀ラーメン。1998年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "思案橋ラーメン",
+    "block": "west_ramen",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市浜町6-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1971",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.nbth.co.jp/model_course/03/06.html",
+    "note": "長崎繁華街の老舗。1971年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "桂花ラーメン 本店",
+    "block": "west_ramen",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区花畑町11-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1955-06",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://kumamoto.guide/spots/detail/12732",
+    "note": "熊本ラーメン代表格。マー油と豚骨",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "こむらさき 上通中央店",
+    "block": "west_ramen",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区上通町8-16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1954-10",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.gltjp.com/ja/directory/item/16567/",
+    "note": "熊本上通の老舗ラーメン店",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "ラーメン専門店 藤原来々軒",
+    "block": "west_ramen",
+    "prefecture": "大分県",
+    "address": "大分県佐伯市鶴岡町1-3-27",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1970",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramen-muscle.com/77396.html/",
+    "note": "佐伯ラーメン老舗。昭和40年代初期創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "香蘭",
+    "block": "west_ramen",
+    "prefecture": "大分県",
+    "address": "大分県佐伯市鶴岡町3-11-57",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2018-09",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramenblog.info/koran-saiki-20180819/",
+    "note": "佐伯ラーメンの過去店。閉店確認済 / 2018年9月閉店確認（正確な閉店日未確認）",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "栄養軒",
+    "block": "west_ramen",
+    "prefecture": "宮崎県",
+    "address": "宮崎県宮崎市江平西2-1-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1964",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.city.miyazaki.miyazaki.jp/miyazaki-shokudo/afternoon/eiyouken.html",
+    "note": "宮崎豚骨ラーメン老舗。名物メンデラ",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "くろいわラーメン 本店",
+    "block": "west_ramen",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市東千石町9-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1968",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://www.kuroiwa-ramen.com/",
+    "note": "鹿児島天文館老舗。1968年創業",
+    "category": "ラーメン"
+  },
+  {
+    "shop_name": "琉球新麺 通堂 小禄本店",
+    "block": "west_ramen",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市金城5-4-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2002-08",
+    "closed_at": "",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.ryoji-family.co.jp/store.php",
+    "note": "沖縄ご当地ラーメン。おとこ味・おんな味",
+    "category": "ラーメン"
+  }
+]

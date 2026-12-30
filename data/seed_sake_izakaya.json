@@ -1,0 +1,6713 @@
+[
+  {
+    "shop_name": "SHOCHU BAR あきば〜",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南6条西3丁目6-22 秋水ビル 3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.shochuakibar.com/",
+    "note": "常時100種以上の焼酎を揃える隠れ家焼酎バー。2026年12月時点で森伊蔵・八幡・甑州 白纏・GLOW EP05等の入荷情報あり。"
+  },
+  {
+    "shop_name": "sapporo washu dokoro 林家",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南2条西4丁目12-5 乙井ビル B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-06-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://sapporo-hayashiya.com/",
+    "note": "和酒専門店。豊富な日本酒に加え、樽仕込み焼酎など各種焼酎を揃える。"
+  },
+  {
+    "shop_name": "北海道のワインと日本酒の酒場 函館魚販",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道函館市若松町3-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-10",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://dosanko-nonbe.jp/hakodate/shop/hakodate-gyohan/",
+    "note": "北海道の地酒や道産ワインを提供する酒場。"
+  },
+  {
+    "shop_name": "北海道産酒BAR かま田",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南4条西4丁目14-2 MYプラザビル 8F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011-11",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hokkaido-sake.or.jp/shop/",
+    "note": "すすきのの北海道産酒専門BAR・居酒屋。"
+  },
+  {
+    "shop_name": "千歳鶴 吉翔",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区北1条西4丁目2-2 札幌ノースプラザビル B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2008",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://www.kissyo-sapporo.jp/",
+    "note": "札幌の地酒「千歳鶴」蔵元直営居酒屋（平成20年オープン）。期間限定酒・十一州などを提供。"
+  },
+  {
+    "shop_name": "地酒と道産食材 一笑 別邸",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南3条西3丁目5-2 都ビル 7F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-11-11",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://satsudoko.jp/shop-news/article.php?id=418",
+    "note": "基準日2026-12-29時点では現店舗営業中。2026-12-30をもって現店舗を閉店し2027-02-01移転予定。"
+  },
+  {
+    "shop_name": "日本酒Bar にゃごりん",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南4条西3丁目3 第2グリーンビル6F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2012-10-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://nyago-sake.com/about",
+    "note": "すすきの駅徒歩1分の日本酒専門店。食べ物持ち込み無料。"
+  },
+  {
+    "shop_name": "日本酒と小料理 槽場(ふなば)",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南4条西5-10 第4藤井ビル 3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-10-04",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.hokkaido-sake.or.jp/shop/",
+    "note": "代表銘柄「北の錦」（小林酒造）をはじめとする日本酒に合う和食・小料理を提供。"
+  },
+  {
+    "shop_name": "日本酒バー もろはく",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南3条西6丁目1-18 インフィニ桂和22ビル6F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2008-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://morohaku.jp/page-115/",
+    "note": "札幌・すすきのの老舗日本酒バー（JAPANESE SAKE BAR）。"
+  },
+  {
+    "shop_name": "本格焼酎酒場HARBOR 狸小路店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南2条西8丁目4-3-1 タヌハチガーデン 1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-06-05",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.shopship.jp/sapporo/open-close/harbor_shochu/",
+    "note": "2026年6月5日オープンの本格焼酎酒場・バー。"
+  },
+  {
+    "shop_name": "泡盛とワイン月桃",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南3条西3丁目1-6",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2019-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://satumeshi.com/bar/3252/",
+    "note": "泡盛とワインを看板に掲げるすすきののバー。 / サツメシ(2024-06-21)で閉店確認・2019-06開店"
+  },
+  {
+    "shop_name": "焼酎バーおみきや",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南4条西5丁目6-3 第2秀高ビル 地下",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x5f0b2985ab725fb5:0xf3cdd83ee506f140?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+    "note": "札幌・すすきのの焼酎バー。九州から買い付けた乙類焼酎（芋焼酎等）や季節の新酒を豊富に揃える。"
+  },
+  {
+    "shop_name": "琉球えぞバル風雲児",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南4条西4丁目14-2 MYプラザビル 7F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://ryukyu-ezobal-fuunji.com/",
+    "note": "泡盛マイスターが在籍し、咲元・照島など多様な泡盛と沖縄料理を提供するバル。"
+  },
+  {
+    "shop_name": "直営 千歳鶴",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南5条西3丁目10 ニューススキノビル 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hokkaido-sake.or.jp/shop/",
+    "note": "北海道酒造組合掲載の「千歳鶴」蔵元直営店（すすきの）。"
+  },
+  {
+    "shop_name": "蔵元直営 鶴の蔵",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区北4条西5丁目1-3 日本生命北門館ビル 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hokkaido-sake.or.jp/shop/",
+    "note": "北海道酒造組合掲載の蔵元直営居酒屋（日本清酒系）。"
+  },
+  {
+    "shop_name": "酒処 丹の",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道帯広市西1条南10丁目15 丹野ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.chai-cross.jp/articles/ca70a442-fa2e-40e9-aee7-3c08c774a99c",
+    "note": "帯広駅北口徒歩4分の日本酒バー。"
+  },
+  {
+    "shop_name": "酒屋Bar HANASAKU",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南3条西4丁目12-1 B1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.8739hanasaku.com/",
+    "note": "酒屋兼角打ちバースペース。日本酒のほか球磨焼酎全蔵複数種の圧巻ラインナップを少量試飲・量り売りで提供。"
+  },
+  {
+    "shop_name": "味酒屋Sonotoki",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南1条西19丁目291 山晃ハイツ B1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2026-08-28",
+    "closed_at": "2026-11-30",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.shopship.jp/sapporo/open-close/mizakaya-sonotoki/",
+    "note": "2026-08-28開店、2026-11-30閉店。円山公園・西28丁目エリア。"
+  },
+  {
+    "shop_name": "蕎麦に銘酒 蔵美庭gravity",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区大通西14丁目3-28 SSTビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2021-03",
+    "closed_at": "2023-03",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "そば",
+      "居酒屋"
+    ],
+    "source_url": "https://ameblo.jp/ma555esx/entry-12979614027.html",
+    "note": "蕎麦と全国銘酒の店（移転リニューアル）。現在閉店（閉店日非公開）。 / 2021-03移転開店後、2023-03に南1西4へ移転・改称"
+  },
+  {
+    "shop_name": "トリとヤサイとサケ ともやん",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区木町通2丁目1-55 101号",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://tomoyan-sendai.com/",
+    "note": "利酒師・酒匠・日本酒学講師在籍。宮城を中心とした全国の地酒を提供。"
+  },
+  {
+    "shop_name": "マグロ・日本酒専門 吟醸マグロ 仙台",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区中央4丁目9-14 lamroN仙台 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-10-20",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://nihonshu-ginjyo-maguro-sendai.jproject-shop.jp/",
+    "note": "伯楽星・田酒・南部美人・写楽など約50種のセルフ日本酒利き酒飲み放題を実施。"
+  },
+  {
+    "shop_name": "旬・酒菜 えーた",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区一番町1-10-27",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://r.gnavi.co.jp/grrer2540000/",
+    "note": "新政などの希少銘柄を取り扱う仙台の居酒屋。"
+  },
+  {
+    "shop_name": "本格焼酎 DINING ゆむら",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区春日町5-10 鈴木ビル B1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://yumura-sendai.gorp.jp/",
+    "note": "仙台の創作ダイニング焼酎バル。本格焼酎を看板に掲げる。"
+  },
+  {
+    "shop_name": "焼酎の店 いおり",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区国分町2丁目1-11 TM-40ビル 6階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/shochu_iori_motoyama?igsh=NW95dGp5dDR3em5t",
+    "note": "鹿児島・宮崎で定期的に仕入れる芋焼酎が常時50種前後揃う芋焼酎バー。"
+  },
+  {
+    "shop_name": "東北地酒とうめぇもん酒BAR むっしゅ",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区上杉1-7-34 鈴木ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2023-10",
+    "closed_at": "2023-12-07",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sendai-tushin.jp/2023/12/15/post-338030/",
+    "note": "東北地酒の日本酒バー。閉店済み（正確な閉店日非公開）。"
+  },
+  {
+    "shop_name": "溶岩焼肉 薩摩黒家",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区国分町1-6-15 オクダビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "焼肉",
+      "鉄板"
+    ],
+    "source_url": "https://nonbeeno-tawamure.com/archives/9887",
+    "note": "本格芋焼酎80種以上を売りにしていた薩摩料理・焼肉店。閉店確認済み。"
+  },
+  {
+    "shop_name": "ALL DAY DINING 月のみち",
+    "block": "hokkaido_tohoku",
+    "prefecture": "山形県",
+    "address": "山形県酒田市幸町1丁目10-20",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-11-28",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://tsukinohotel.jp/news/1147/",
+    "note": "酒田駅前・月のホテル内ダイニング。山形の地酒を提供。"
+  },
+  {
+    "shop_name": "YAMAGATA MARKET＆KAKUUCHI 凹BOCO",
+    "block": "hokkaido_tohoku",
+    "prefecture": "山形県",
+    "address": "山形県山形市十日町2丁目1-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-12-17",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://beninokura.com/14590",
+    "note": "2026年12月17日開業。山形まるごと館紅の蔵内の角打ち＆マーケット。"
+  },
+  {
+    "shop_name": "酒菜一",
+    "block": "hokkaido_tohoku",
+    "prefecture": "山形県",
+    "address": "山形県山形市香澄町1-7-7 酒井ビル 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2004",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://yamagata-sakanaichi.jp/",
+    "note": "蔵元直送の「十四代」を常時在庫する山形の名店。"
+  },
+  {
+    "shop_name": "刺身と日本酒 波に千鳥",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市中央通2丁目1-2 樫の木ビル 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-08-10",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://matineta.com/nami-ni-chidori-iten-open-morioka-202608/",
+    "note": "盛岡市菜園1-12-6から店舗拡大のため2026-08-10移転グランドオープン。"
+  },
+  {
+    "shop_name": "寄り処 連",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市菜園2-4-23 バーセル菜園 B1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://izakaya-muraji.net/",
+    "note": "AKABU・一白水成などの銘柄を含む日本酒飲み放題プランや鮮魚料理を提供。"
+  },
+  {
+    "shop_name": "日本酒バル 晴ル",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市菜園2丁目6-26 山竹会館1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.foodconnection.jp/fc-gourmet/haru/",
+    "note": "盛岡駅南口徒歩10分の日本酒バル。"
+  },
+  {
+    "shop_name": "酒肴 晶",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市内丸5-4 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.sakesakana-sho.com/",
+    "note": "岩手県の地酒を中心に各種日本酒を揃える盛岡・桜山エリアの居酒屋。"
+  },
+  {
+    "shop_name": "刺身と日本酒 波に千鳥（旧店舗）",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市菜園1-12-6",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-08",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://matineta.com/nami-ni-chidori-iten-open-morioka-202608/",
+    "note": "店舗拡大のため2026-08に盛岡市中央通2-1-2 樫の木ビル1Fへ移転（旧住所側）。"
+  },
+  {
+    "shop_name": "浅沼商店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市内丸5-6",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2024-05",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://note.com/tabiki47/n/n6ce0ecfca03c",
+    "note": "桜山エリアの酒場。2024-05閉業。"
+  },
+  {
+    "shop_name": "KOKUSHUばー 美酒家",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県郡山市駅前1丁目4-1 クイーンビル102",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ004445086/",
+    "note": "郡山駅徒歩3分。「全国銘酒の旅」を掲げる日本酒バー。"
+  },
+  {
+    "shop_name": "地酒と肴ウマスケ",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県福島市置賜町2-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-11-04",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://www.fukunosake.com/bar/105/",
+    "note": "福島県内の日本酒を常時10蔵以上揃え、写楽など特約店限定酒を提供。"
+  },
+  {
+    "shop_name": "日本酒Bar 椛",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県福島市栄町12-9 あづま会館ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-11-28",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://tabiiro.jp/gourmet/s/315611-fukushima-momiji/",
+    "note": "福島駅徒歩4分の日本酒バー（席数13席）。"
+  },
+  {
+    "shop_name": "角打ち試飲ができるBAR NEIGHBOR",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県郡山市中町7丁目14-105",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-12-21",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://liquor-sato.com/",
+    "note": "酒屋経営の角打ち試飲バー。700種以上の酒を揃え、福島放送『焼酎って、自由だわ。』でも焼酎を楽しめるバーとして紹介。"
+  },
+  {
+    "shop_name": "酒家 盃爛処",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県会津若松市中央1丁目3-23",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1984",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.aizukanko.com/feature/citizen01",
+    "note": "会津の地酒を豊富に揃える居酒屋。"
+  },
+  {
+    "shop_name": "酒菜 天味",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県会津若松市栄町4-39 パピヨンプラザビル1F西",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-07-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://shusai-tenmi.jimdofree.com/",
+    "note": "会津若松市の地酒と酒菜を提供する居酒屋。"
+  },
+  {
+    "shop_name": "日本酒 Dining KURO",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "address": "秋田県秋田市中通5-5-32 佐藤ビル 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-09-16",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://camp-fire.jp/projects/867251/view/activities/751387",
+    "note": "道路拡張に伴い2025-09-16移転リニューアル。豊富な日本酒飲み比べが特徴。"
+  },
+  {
+    "shop_name": "焼酎屋",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "address": "秋田県秋田市中通4丁目16-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://instagram.com/shiyouchiyuuya?utm_medium=copy_link",
+    "note": "秋田駅前のカウンター居酒屋。店名は焼酎屋で、秋田の地酒（新政等）も豊富に取り揃える。"
+  },
+  {
+    "shop_name": "秋田駅前酒房 ぐらん炭",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "address": "秋田県秋田市中通4-13-6 1F・2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.gurantan.jp/",
+    "note": "秋田の地酒を中心に全国の銘酒を厳選して提供する秋田駅前の居酒屋。"
+  },
+  {
+    "shop_name": "美酒王国秋田 Sake-Navi",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "address": "秋田県秋田市大町5丁目2-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://sake-navi.owst.jp/",
+    "note": "「秋田35蔵の蔵人が集う店」を掲げる地酒居酒屋・バー。"
+  },
+  {
+    "shop_name": "酒盃",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "address": "秋田県秋田市山王1丁目6-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1975",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.syuhai.jp/",
+    "note": "秋田市山王の地酒名店。全国新酒鑑評会金賞酒や長期熟成古酒を提供。"
+  },
+  {
+    "shop_name": "OWL",
+    "block": "hokkaido_tohoku",
+    "prefecture": "青森県",
+    "address": "青森県弘前市新鍛冶町7-5 山本店舗1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://towada-mania.jp/store/restaurant/g4msmtk7n5",
+    "note": "弘前市新鍛冶町の立ち飲み地酒バー。"
+  },
+  {
+    "shop_name": "SAKEつなぐ",
+    "block": "hokkaido_tohoku",
+    "prefecture": "青森県",
+    "address": "青森県八戸市鷹匠小路8-3 P01ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://towada-mania.jp/store/restaurant/jg0ressbjk19",
+    "note": "3種飲み比べセット等を提供する八戸市鷹匠小路の日本酒バー。"
+  },
+  {
+    "shop_name": "アマクチホノカ AMAKUCHI HONOCA",
+    "block": "hokkaido_tohoku",
+    "prefecture": "青森県",
+    "address": "青森県青森市橋本1丁目2-23 浦町はしもと館2階204",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-08-03",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://aomori-tourism.com/blog/2019/09/21191.html",
+    "note": "約200銘柄を揃える青森市の日本酒バー。"
+  },
+  {
+    "shop_name": "旬肴 ひでか",
+    "block": "hokkaido_tohoku",
+    "prefecture": "青森県",
+    "address": "青森県青森市新町1丁目5-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2014-09",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://shunko-hideka.jp/",
+    "note": "青森の田酒・豊盃・八仙など県内外の希少地酒を常時100種以上取り揃える居酒屋。"
+  },
+  {
+    "shop_name": "おでんと炉端と釜飯 笑店 船橋",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "address": "千葉県船橋市本町4-5-25 本町ビル 3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-08-29",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://shoten-funabashi.com/2026/12/21/post-0/",
+    "note": "日本酒好き向けの和食居酒屋（おでん・炉端・釜飯）。"
+  },
+  {
+    "shop_name": "房州の魚と煮込み料理 さらに",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "address": "千葉県千葉市中央区新千葉1-7-3 CSB新千葉ビル101",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://sarani-boshu.foodre.jp/",
+    "note": "日本酒50種以上と房総の地魚・煮込み料理を掲げる居酒屋。"
+  },
+  {
+    "shop_name": "焼酎Bar colors",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "address": "千葉県千葉市中央区栄町16-2 ターミナルビル 3階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2002",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://natty.co.jp/colors/index.html",
+    "note": "千葉・栄町の焼酎バー。豊富な焼酎ラインナップと店主の銘柄提案が評価されている。"
+  },
+  {
+    "shop_name": "焼酎Bar世海",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "address": "千葉県船橋市前原西2丁目21-3 ホーマスビル 4F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sekai.owst.jp/",
+    "note": "津田沼の焼酎バー。焼酎各種と沖縄・島料理を提供。"
+  },
+  {
+    "shop_name": "酒とろばた焼 うなり 大宮",
+    "block": "kanto_koshinetsu",
+    "prefecture": "埼玉県",
+    "address": "埼玉県さいたま市大宮区桜木町1-8-2 NKビル B1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://unari-omiya.com/store-information/",
+    "note": "大宮駅西口エリア。地元の地酒や季節の厳選銘酒と炉端焼き・海鮮料理を提供。"
+  },
+  {
+    "shop_name": "七賢酒蔵",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "address": "山梨県甲府市丸の内2-1-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kofu-tourism.com/gourmet/index.php?p=205",
+    "note": "甲府観光ナビ掲載、甲府駅南口徒歩約3分の酒蔵直営系居酒屋。"
+  },
+  {
+    "shop_name": "ぽんしゅ館 新潟驛店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "新潟県",
+    "address": "新潟県新潟市中央区花園1-1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-04-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.ponshukan.com/niigata/",
+    "note": "CoCoLo新潟2F。新潟県内全酒蔵の代表銘柄を唎酒番所で試飲可能。"
+  },
+  {
+    "shop_name": "ぽんしゅ館 越後湯沢驛店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "新潟県",
+    "address": "新潟県南魚沼郡湯沢町湯沢2427-3 CoCoLo湯沢",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1995",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.ponshukan.com/yuzawa/",
+    "note": "越後湯沢駅構内。新潟全酒蔵の代表銘柄を唎酒番所で飲み比べ可能。"
+  },
+  {
+    "shop_name": "ぽんしゅ館 長岡驛店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "新潟県",
+    "address": "新潟県長岡市城内町1丁目611-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-10-05",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://niigata-kankou.or.jp/spot/detail_42243.html",
+    "note": "CoCoLo長岡本館2F。新潟県内酒蔵の地酒を利き酒可能。"
+  },
+  {
+    "shop_name": "居酒屋 だいず",
+    "block": "kanto_koshinetsu",
+    "prefecture": "新潟県",
+    "address": "新潟県新潟市中央区古町通6番町956番地",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.dais-niigata.com/",
+    "note": "新潟市古町エリアの居酒屋。"
+  },
+  {
+    "shop_name": "Bar imomi 焼酎バー イモミ 新橋",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区新橋4丁目15-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-11",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://andbar.net/restaurant/detail/100000058126",
+    "note": "新橋の芋焼酎をメインとする焼酎バー。"
+  },
+  {
+    "shop_name": "Japanese Spirits&SAKE Bar 2102 AZABU-TOKYO",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区東麻布2丁目10-2 関口ビル 2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-04",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://bar2102.com/shochu-bar/",
+    "note": "東麻布のジャパニーズスピリッツ・焼酎バー。村尾・森伊蔵・百年の孤独・兼八・里の曙（黒糖）・安田など本格焼酎47銘柄を一杯から提供。"
+  },
+  {
+    "shop_name": "SAKE MARKET 新宿店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都新宿区新宿3丁目9-9 ワタセイ・タマビル 6階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2016-04-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakemarket.tokyo/shinjuku",
+    "note": "日本酒を中心に焼酎（芋・麦・米・黒糖）や泡盛、果実酒など約100〜150種を時間無制限飲み放題で提供。"
+  },
+  {
+    "shop_name": "Standing 焼酎 Bar 立",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区新橋3丁目13-2 新共ビル",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2010-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://satoake.jp/genre/tachinomi/",
+    "note": "鹿児島出身の店主が営む新橋の立ち飲み焼酎バー。海・南之方・八幡ろかせず等の芋焼酎を豊富に揃える。"
+  },
+  {
+    "shop_name": "さつまDining5:5",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都世田谷区三軒茶屋1丁目40-14 太子堂ハイム 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2005-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://satsuma55.jp/",
+    "note": "三軒茶屋の薩摩料理ダイニングバー。鹿児島の芋焼酎を豊富に揃える。"
+  },
+  {
+    "shop_name": "しょうちゅうざんまい",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都豊島区東池袋1丁目23-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-06-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://ja-jp.facebook.com/%E3%81%97%E3%82%87%E3%81%86%E3%81%A1%E3%82%85%E3%81%86%E3%81%96%E3%82%93%E3%81%BE%E3%81%84-1611356432456936/",
+    "note": "東池袋・美久仁小路の焼酎専門立ち飲み居酒屋。常時400種以上の焼酎を揃え、単品・飲み放題で提供。"
+  },
+  {
+    "shop_name": "九州男子と博多美人 kyushudanshi & hakatabijin",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都新宿区新宿5丁目11-2 KT新宿三番街Ⅱ 1F A区画",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000006.000078778.html",
+    "note": "新宿三丁目の九州料理・熟成焼酎酒場。店内100種以上の酒樽から注ぐ樽熟成焼酎セルフ飲み放題を提供。"
+  },
+  {
+    "shop_name": "和酒Pub庫裏",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区新橋2丁目20-15 新橋駅前ビル1号館B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-08-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://www7a.biglobe.ne.jp/~kurisake/",
+    "note": "新橋駅前ビル1号館地下1階の和酒・日本酒バー。"
+  },
+  {
+    "shop_name": "国産天然鮮魚料理と日本酒 酒喰洲",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区日本橋人形町2丁目8-3 第5篠原ビル 1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-12-14",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://syupo.com/archives/101810",
+    "note": "2005年久松町創業の名店が2024-12-14に人形町へ移転し全席着席スタイルへ刷新。"
+  },
+  {
+    "shop_name": "夢酒 新宿本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都新宿区歌舞伎町2-39-5 エムティティ新宿2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2016-04",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://prtimes.com/main/html/rd/p/000000044.000073705.html",
+    "note": "全国47都道府県の日本酒勢揃いを掲げる日本酒専門居酒屋。"
+  },
+  {
+    "shop_name": "夢酒 渋谷店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区道玄坂2丁目15-1 ノア道玄坂2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-06-13",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://prtimes.com/main/html/rd/p/000000044.000073705.html",
+    "note": "全国47都道府県の日本酒を揃える夢酒の渋谷店舗。"
+  },
+  {
+    "shop_name": "富士喜商店 池袋本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都豊島区東池袋1-9-10 ユタカビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-02-12",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://jp.sake-times.com/special/press/p_fuzikishoten-ikebukuro",
+    "note": "47都道府県の日本酒勢揃いを掲げる日本酒専門居酒屋。"
+  },
+  {
+    "shop_name": "庫裏 銀座店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区銀座6丁目4-15 トニービル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://www7a.biglobe.ne.jp/~kurisake/",
+    "note": "銀座6丁目の国産酒・日本酒専門バー。"
+  },
+  {
+    "shop_name": "折原商店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都江東区富岡1-13-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.orihara-net.co.jp/oriharashoten/",
+    "note": "深川不動堂参道の角打ち対応・和酒専門店。"
+  },
+  {
+    "shop_name": "折原商店 潮見店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都江東区潮見2丁目6-16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-04-03",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.orihara-net.co.jp/oriharashoten/",
+    "note": "折原商店の潮見店舗。"
+  },
+  {
+    "shop_name": "日本酒 居酒屋 醸音屋 渋谷店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区渋谷2丁目11-1 B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://pink657912.studio.site/",
+    "note": "日本酒・焼酎・国産ウイスキー・ジンを豊富に取り揃える渋谷の和酒居酒屋。"
+  },
+  {
+    "shop_name": "日本酒・本格焼酎bar うさぎ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区新橋4丁目6-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://www.usagi-bar.com/",
+    "note": "新橋の日本酒・本格焼酎バー。移転営業中。黒さそり（麦）や宮之鶴（泡盛）など希少銘柄を含む100種以上を取り揃える。"
+  },
+  {
+    "shop_name": "日本酒原価酒蔵 新宿総本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都新宿区西新宿7-2-5 TH西新宿ビル B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-03",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://shop.sake-genkabar.com/detail/shinjyuku/",
+    "note": "全国の日本酒を原価で提供する専門居酒屋チェーンの総本店。"
+  },
+  {
+    "shop_name": "日本酒原価酒蔵 渋谷本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区道玄坂2-6-14 ホマレヤビルB1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-03",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://shop.sake-genkabar.com/detail/shibuya/",
+    "note": "全国の日本酒を原価で提供する居酒屋。"
+  },
+  {
+    "shop_name": "炉端と和酒と青森 あかきんぎょ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都豊島区目白3丁目13-23 グラニテ 1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-03-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://akakingyo.jp/",
+    "note": "青森県直送の食材と店主厳選の地酒を揃える目白の和酒居酒屋。"
+  },
+  {
+    "shop_name": "焼酎DINING 二貴",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区新橋2-11-8 国土施設ビル 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2005-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.sho-chu-nitaka.com/shochu.html",
+    "note": "常時300種以上の本格焼酎を揃える名店。萬膳・佐藤・村尾・月の中・八幡・龍宮など蔵元直結の希少銘柄や前割り8種を提供。"
+  },
+  {
+    "shop_name": "焼酎カラオケバー guu 渋谷",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区円山町1-6 THE CITY SHIBUYA TAIHOU 7F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://instagram.com/guu_shibuya",
+    "note": "渋谷・円山町の焼酎カラオケバー。"
+  },
+  {
+    "shop_name": "焼酎楽味隠れ家 陽",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区新橋3丁目21-10 オルバス第一ビル 2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2010",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://yo-desu.com/",
+    "note": "新橋の焼酎居酒屋。麦汁・壱岐麦焼酎 雪洲など多様な本格焼酎を揃え、好みに合わせた提案に対応。"
+  },
+  {
+    "shop_name": "焼酎酒場 BETTAKO",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都北区滝野川6-84-10 BETTAKO宅",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-02",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://bettako.storeinfo.jp/posts/58733898",
+    "note": "昭和56年創業。池袋東口で2017年12月に一旦営業終了後、2018年2月にJR板橋駅東口の滝野川へ移転し本格焼酎と日替り献立を提供。"
+  },
+  {
+    "shop_name": "熟と燗",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都千代田区三番町7-16 三番町ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-06-03",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.tablecheck.com/ja/sakematured",
+    "note": "熟成古酒と燗酒に特化した日本酒・焼酎バー。"
+  },
+  {
+    "shop_name": "立ち呑み 庫裏",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区新橋2丁目20-15 新橋駅前ビル1号館1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://www7a.biglobe.ne.jp/~kurisake/",
+    "note": "新橋駅前ビル1号館1階の立ち飲み和酒・日本酒バー。"
+  },
+  {
+    "shop_name": "芋蔵 池袋東口店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都豊島区南池袋1丁目23-1 富士ビル 1・2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://imozo.jproject-shop.jp/ikebukuro-higashiguchi/?utm_source=google&utm_medium=map&utm_campaign=top",
+    "note": "九州料理・焼酎専門チェーン。八幡などの限定銘柄を含む多数の九州焼酎を焼酎バー形式で飲み放題提供。"
+  },
+  {
+    "shop_name": "蔵元居酒屋 清龍 池袋本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都豊島区東池袋1丁目4-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1959-06-03",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://seiryu-syuzou.co.jp/brand/seiryu/",
+    "note": "清龍酒造（埼玉）の蔵元直営居酒屋本店。"
+  },
+  {
+    "shop_name": "蔵元居酒屋 清龍 神田店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都千代田区神田鍛冶町1丁目7-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1988",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://seiryu-syuzou.co.jp/brand/seiryu/",
+    "note": "清龍酒造の蔵元直営居酒屋（神田駅南口徒歩2分）。"
+  },
+  {
+    "shop_name": "銀座 焼酎BAR 桜島",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区銀座7丁目3-13 コスモビル 1 B1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://gourmet.suntory.co.jp/shop/0X00045735/",
+    "note": "銀座7丁目の老舗焼酎バー。"
+  },
+  {
+    "shop_name": "隠れ家 WAYA",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都豊島区東池袋1丁目22-5 サンケエビル B1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.facebook.com/pages/category/Bar/%E9%9A%A0%E3%82%8C%E5%AE%B6waya-541891955822352/",
+    "note": "東池袋の焼酎バー。焼酎関連資格を複数持つ店主が定番からレア銘柄まで提供。"
+  },
+  {
+    "shop_name": "SAKE bar むろ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都千代田区九段南1-4-2 SPQRビルディング2F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2023-11-23",
+    "closed_at": "2026-04-26",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://c-consul.co.jp/notice/202603101730/",
+    "note": "再開発計画に伴う建物取り壊しにより2026年4月26日閉店。"
+  },
+  {
+    "shop_name": "九州 熱中屋 浜松町 芝大門 LIVE",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区芝大門2-5-8 芝大門牧田ビルB1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2013-05-07",
+    "closed_at": "2025-10-31",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.dd-holdings.jp/shops/nechuya/shibadaimon",
+    "note": "九州の蔵元から厳選した本格焼酎を豊富に取り揃えていた九州料理居酒屋。2025年10月31日をもって閉店。"
+  },
+  {
+    "shop_name": "夢酒 新宿三丁目店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都新宿区新宿3-11-6 エクレ新宿B1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2018-03-13",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://job.inshokuten.com/kanto/work/detail/58834",
+    "note": "全国47都道府県の日本酒を掲げていた新宿三丁目店舗。閉業済み。 / 2018-03-13開店（閉店時期の一次出典未確認）"
+  },
+  {
+    "shop_name": "日本料理 志良田",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区銀座7-5-12 ニューギンザビル8号館 B1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1967",
+    "closed_at": "2026-12-25",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://restaurant.ikyu.com/105332",
+    "note": "2026-12-25をもって閉店。"
+  },
+  {
+    "shop_name": "日本酒原価酒蔵 新橋本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区新橋3-8-5 さとぺんビルB1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2015-05",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/mesitsu/entry/1508013",
+    "note": "入館料制で日本酒を原価提供する先駆け店舗。現在閉店。"
+  },
+  {
+    "shop_name": "日本酒原価酒蔵 錦糸町店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都墨田区江東橋3-11-3 TC第43錦糸町南口ビル 1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-05-31",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sumida.goguynet.jp/2026/05/30/genkasakagura-close/",
+    "note": "2026-05-31をもって閉店。"
+  },
+  {
+    "shop_name": "日本酒居酒屋 鍋横 赤燈-retto-",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中野区本町4-43-16 ミカサビル 101",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-12-26",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://ameblo.jp/retto99/entry-12985727147.html",
+    "note": "現店舗の契約終了に伴い2026-12-26を目途に閉店・移転告知。"
+  },
+  {
+    "shop_name": "焼酎Bar 古典",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区円山町7-10",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2001",
+    "closed_at": "2018-05-03",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://home.c06.itscom.net/koten/",
+    "note": "2001年に本格焼酎専門バーとしてオープンし、2018年5月3日の営業をもって閉店。"
+  },
+  {
+    "shop_name": "焼酎バー黒瀬",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区渋谷2-14-4",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-10-30",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kurose-n.com/%E3%80%90%E7%A7%BB%E8%BB%A2%E3%81%AE%E3%81%9F%E3%82%81%E3%80%8110%E6%9C%8830%E6%97%A5%E3%81%A7%E9%96%89%E5%BA%97%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%91/",
+    "note": "渋谷の再開発に伴う立ち退き・移転準備のため2026年10月30日をもって閉店。"
+  },
+  {
+    "shop_name": "焼酎居酒屋 佐々木商店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都大田区池上7-5-9",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000939183/",
+    "note": "池上の焼酎居酒屋。ホットペッパーグルメ上で【移転】表示（旧住所側をclosed記録）。"
+  },
+  {
+    "shop_name": "蔵元直営 田中文悟商店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都大田区西糀谷3-36-8",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2023-11-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://sake-associates.com/tyokuei/",
+    "note": "大鳥居の蔵元直営居酒屋。閉業済み。"
+  },
+  {
+    "shop_name": "酒喰洲（旧店舗）",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区日本橋久松町2-10",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2005",
+    "closed_at": "2024-12",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://syupo.com/archives/101810",
+    "note": "2005年創業の旧立ち飲み店舗。2024-12に日本橋人形町2-8-3へ移転。"
+  },
+  {
+    "shop_name": "銀座 久保田",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区銀座8-8-8 銀座888ビル3F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2020-06-20",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "和食",
+      "居酒屋"
+    ],
+    "source_url": "https://ameblo.jp/ziki-fujimoto/entry-12606060986.html",
+    "note": "朝日酒造（久保田）の蔵元直営店。2020年6月20日閉店。"
+  },
+  {
+    "shop_name": "Japanese Sake Bar 珀",
+    "block": "kanto_koshinetsu",
+    "prefecture": "栃木県",
+    "address": "栃木県宇都宮市泉町2-15 大草ビル 1F北",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-07-16",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://bar-haku.com/",
+    "note": "宇都宮市泉町の日本酒BAR。"
+  },
+  {
+    "shop_name": "地酒 まげしとちぎや",
+    "block": "kanto_koshinetsu",
+    "prefecture": "栃木県",
+    "address": "栃木県宇都宮市曲師町2-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://mageshitochigiya.owst.jp/",
+    "note": "宇都宮駅西口・オリオン通りエリアの地酒推し居酒屋。"
+  },
+  {
+    "shop_name": "Craft Sake Shoten & Kitchen",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "address": "神奈川県川崎市幸区大宮町1310 ミューザ川崎1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-02",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://eaty.rsv-site.owl-solution.jp/BbTZPNavOo",
+    "note": "川崎駅徒歩3分の日本酒バー・クラフト酒商店。"
+  },
+  {
+    "shop_name": "UMAMI日本酒弐番館",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市神奈川区鶴屋町2-24-1 谷川ビルB1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://yokohama-umami.jp/shop02.html",
+    "note": "47都道府県の地酒100種を飲み放題で提供。"
+  },
+  {
+    "shop_name": "日本酒バル UMAMI",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市神奈川区鶴屋町2丁目9-22 102",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-08-09",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://yokohamaumami.gorp.jp/",
+    "note": "横浜・鶴屋町のUMAMI系列日本酒バル。"
+  },
+  {
+    "shop_name": "焼酎 日本酒 Bar 藤家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市神奈川区青木町2-1 シーアイマンション神奈川101",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/yokohama_fujiya/",
+    "note": "横浜・神奈川駅近くの焼酎・日本酒バー。3種飲み比べ等を提供。"
+  },
+  {
+    "shop_name": "蒸気屋 野毛本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市中区野毛町2-75-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-11",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://jyokiya-nogeten.owst.jp/",
+    "note": "桜木町・野毛エリアの地酒・日本酒充実居酒屋。"
+  },
+  {
+    "shop_name": "Japanese Bar KATSU",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "address": "群馬県高崎市あら町228",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.takasaki-katsu.com/access/",
+    "note": "高崎駅西口徒歩5分の日本酒バー。"
+  },
+  {
+    "shop_name": "旬の食と地酒 蔵や 高崎駅前店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "address": "群馬県高崎市八島町110-6 TO-MOREビル 5F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-12-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://kuraya-takasaki.owst.jp/",
+    "note": "JR高崎駅西口徒歩1分。旬の和食と地酒を提供する居酒屋。"
+  },
+  {
+    "shop_name": "焼酎天国 おかだ家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "address": "群馬県高崎市あら町57",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://takasaki-okadaya.owst.jp/",
+    "note": "高崎駅西口徒歩5分の焼酎・梅酒を看板に掲げる居酒屋。"
+  },
+  {
+    "shop_name": "いばらき地酒バー水戸",
+    "block": "kanto_koshinetsu",
+    "prefecture": "茨城県",
+    "address": "茨城県水戸市宮町1-1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-11-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.ibarakiguide.jp/spot.php?mode=detail&code=664",
+    "note": "JR水戸駅みどりの窓口隣。茨城県内35蔵の地酒を専用サーバーで試飲・角打ち提供。"
+  },
+  {
+    "shop_name": "日本酒専門居酒屋 深酒",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "address": "長野県松本市大手4-3-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.fukazake.net/",
+    "note": "松本城近くの日本酒専門居酒屋。長野県内外の日本酒と料理を提供。"
+  },
+  {
+    "shop_name": "酒と雪",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "address": "長野県松本市大手4丁目9-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://matsumoto.keizai.biz/headline/4548/",
+    "note": "2026年6月頃に樽吉跡へ移転した長野県産酒専門店。"
+  },
+  {
+    "shop_name": "長野銘醸株式会社 蔵元直営ショップ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "address": "長野県千曲市八幡275",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://hitosara.com/0031255359/map.html",
+    "note": "長野銘醸株式会社の蔵元直営ショップ・日本酒バー。"
+  },
+  {
+    "shop_name": "樽吉",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "address": "長野県松本市大手4丁目9-18",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2025-12",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://matsumoto.keizai.biz/headline/4548/",
+    "note": "2025年末閉店。跡地に日本酒専門店「酒と雪」が移転開業。"
+  },
+  {
+    "shop_name": "酒と雪（旧店舗）",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "address": "長野県松本市大手4丁目6-18",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2019-12",
+    "closed_at": "2026-06",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://matsumoto.keizai.biz/headline/4548/",
+    "note": "はしご横丁の旧店舗。2026年6月頃に大手4-9-18へ移転。"
+  },
+  {
+    "shop_name": "すし酒場 みなと 諏訪公園前店",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "address": "三重県四日市市諏訪栄町16-3 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-02",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://minato-suwakouen.gorp.jp/",
+    "note": "日本酒約50種を含む利き酒飲み放題を提供。"
+  },
+  {
+    "shop_name": "三喰撰酒 三重人 桑名店",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "address": "三重県桑名市中央町1-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://www.kankomie.or.jp/season/article/190",
+    "note": "而今・作・寒紅梅等の三重銘酒と桑名名物はまぐり料理を提供。"
+  },
+  {
+    "shop_name": "伊勢萬 内宮前酒造場",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "address": "三重県伊勢市宇治中之切町77-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1993",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.iseman.co.jp/profile/sakagura/",
+    "note": "おかげ横丁内の蔵元直営・利き酒スポット。"
+  },
+  {
+    "shop_name": "庵JUJU",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "address": "三重県津市羽所町351 エイトビル 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://ajuju.foodre.jp/",
+    "note": "三重の地酒・郷土料理居酒屋。"
+  },
+  {
+    "shop_name": "昼呑み焼酎BAR 晃",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "address": "三重県四日市市西新地3-18 小川ビル103",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://hirunomi-kou.com/style07.aspx",
+    "note": "昼飲み・早飲みにも対応。蔵元厳選の100種類以上の本格焼酎を揃える焼酎バー（焼酎紹介ページ: https://hirunomi-kou.com/style05.aspx）。"
+  },
+  {
+    "shop_name": "CHEER UP",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県富山市根塚町3-1-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-05-13",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://w2coltd.jp/news/275/",
+    "note": "旧・富山酒BAR CHEERUPが2025-05-13移転・再開。"
+  },
+  {
+    "shop_name": "みずの酒店",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県富山市下奥井1-17-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://tachi-nomi.com/area/toyama/",
+    "note": "富山市下奥井の角打ち対応酒店。"
+  },
+  {
+    "shop_name": "富岡屋",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県高岡市下関町6-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://tachi-nomi.com/area/toyama/",
+    "note": "高岡駅直結・クルン高岡2Fの立ち飲み日本酒バー。"
+  },
+  {
+    "shop_name": "日本酒BAR UZUMAKI",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県富山市総曲輪3丁目2-22 2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-10",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.andtrip.jp/article/004996.html",
+    "note": "富山市総曲輪通りの日本酒バー。"
+  },
+  {
+    "shop_name": "日本酒BARうなー",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県富山市一番町6-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-02-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://tachi-nomi.com/area/toyama/",
+    "note": "グランドプラザ前駅近くの立ち飲み日本酒バー。"
+  },
+  {
+    "shop_name": "桝田酒造店 沙石",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県富山市東岩瀬町93",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/%E6%B2%99%E7%9F%B3/",
+    "note": "「満寿泉」で知られる桝田酒造店の蔵元直営店。セルフ方式で多彩な唎酒が可能。"
+  },
+  {
+    "shop_name": "立呑トコトコ",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県富山市千石町3-7-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://tachi-nomi.com/area/toyama/",
+    "note": "富山市・上本町駅エリアの立ち飲み。11:00から昼飲み可。"
+  },
+  {
+    "shop_name": "酒場 ふろむな",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県高岡市大手町7-36",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-09-19",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://fromnow-bar.jp/",
+    "note": "高岡市大仏飲食店街の日本酒＆ロックバー。"
+  },
+  {
+    "shop_name": "SAKE BAR 百蔵 岐阜",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "address": "岐阜県岐阜市美殿町18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-11",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "和食",
+      "居酒屋"
+    ],
+    "source_url": "https://www.liveground.jp/about.html",
+    "note": "岐阜市・美殿町のSAKE BAR。"
+  },
+  {
+    "shop_name": "浮世え 岐阜駅前店",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "address": "岐阜県岐阜市神田町8-9-2 白木ビル3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-07-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://ichigo-gifuekimae.owst.jp/",
+    "note": "全国47都道府県の日本酒100種飲み放題を掲げる岐阜駅前の居酒屋。"
+  },
+  {
+    "shop_name": "蛍",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "address": "岐阜県岐阜市長住町2丁目3 岐阜ビル B1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://izakayakei.owst.jp/",
+    "note": "名鉄岐阜駅すぐ。岐阜の地酒全25種を揃える郷土料理居酒屋。"
+  },
+  {
+    "shop_name": "飲み放題 沖縄居酒屋 ミーファイユー",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "address": "岐阜県多治見市本町2-49-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-03",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://8131-okinawa.com/",
+    "note": "泡盛・沖縄料理・ソーキそば等を看板とする沖縄居酒屋。"
+  },
+  {
+    "shop_name": "SAKE BAR 圓谷（マルタニ）",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市西区那古野1丁目37-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.sakebar-marutani.jp/sake-bar/store-info.html",
+    "note": "関谷醸造直営。蔵元直送の日本酒サーバーと和食を提供。"
+  },
+  {
+    "shop_name": "九州うまいもんと焼酎 芋蔵 栄店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区錦3丁目6-35 CBCアネックス栄 B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://imozo.jproject-shop.jp/sakae/",
+    "note": "九州料理と100種類以上の焼酎を取り揃える焼酎ダイニング。"
+  },
+  {
+    "shop_name": "九州・宮崎料理 焼酎屋 日向 バンカラ 栄",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区栄3-12-32 レジャーセンタービル1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://bankara.owst.jp/",
+    "note": "「焼酎ひとすじ焼酎専門居酒屋」を掲げ、焼酎280種と地酒・宮崎名物日向鶏炭火焼を提供。移転リニューアル済み（旧住所未確認）。"
+  },
+  {
+    "shop_name": "十八代 光蔵 栄本店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区栄3丁目2-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-08-23",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://nihonshu.jproject-shop.jp/mitsukura-sakae/",
+    "note": "100銘柄以上の日本酒セルフ利き酒飲み放題と海鮮料理を提供する栄の日本酒専門居酒屋。"
+  },
+  {
+    "shop_name": "吟醸マグロ ルーセント店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市西区牛島町6-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-11-24",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://www.jgroup.jp/brand/2203/",
+    "note": "東海地方中心に常時80銘柄の日本酒飲み比べを提供。"
+  },
+  {
+    "shop_name": "國酒BAR 幸古士",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市西区名駅2-24-19",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-12-24",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokushukokoshi.com/",
+    "note": "国内醸造の熟成古酒に特化したバー。2025-12-24移転リニューアル。"
+  },
+  {
+    "shop_name": "小料理Bar 結",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区栄4-13-10 名北ライオンビル 4F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-10-19",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.bar-and-restaurant.com/directory/drink/shochubar/",
+    "note": "本格焼酎と燗酒メインの日本酒、酒肴を提供する小料理バー。"
+  },
+  {
+    "shop_name": "日本酒天国 おにたいじ",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中村区名駅4-23-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://onitaiji.owst.jp/",
+    "note": "名古屋駅エリアの日本酒特化居酒屋。"
+  },
+  {
+    "shop_name": "泡盛と京都のお酒 OKIRAKU 〜沖洛〜",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区栄4-5-18 栄ソシアルビル 地下1F C1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.bar-and-restaurant.com/directory/drink/shochubar/",
+    "note": "泡盛と沖縄料理、京都のお酒とおばんざいを組み合わせたバー・居酒屋。"
+  },
+  {
+    "shop_name": "焼酎BAR 知多屋",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区栄3-13-6 オー・ド・ヴィー栄 8F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.bar-and-restaurant.com/directory/drink/shochubar/",
+    "note": "カウンター10席の焼酎バー専門店。"
+  },
+  {
+    "shop_name": "焼酎、地酒と鉄板焼き はせがわ",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市名東区藤が丘116 ASKビル3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.bar-and-restaurant.com/directory/drink/shochubar/",
+    "note": "季節素材の鉄板焼きとともに本格焼酎・地酒を提供する店。"
+  },
+  {
+    "shop_name": "焼酎・泡盛 BAR 侘助",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市瑞穂区堀田通8-13 BONDビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000024469/?vos=cphppallnavi111102002",
+    "note": "焼酎・泡盛と沖縄料理・ウイスキーを扱うバー。"
+  },
+  {
+    "shop_name": "焼酎専門店 だいやめ",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区大井町3-20 山下ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2002",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.daiyame.jp/1979/",
+    "note": "創業20年以上。200種類を超える焼酎と九州郷土料理を提供し、酒販部も併設して限定焼酎を扱う。"
+  },
+  {
+    "shop_name": "熟成古酒 Elevage（エルヴァージュ）",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市西区那古野1-18-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-12-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://elevagenagoya.jp/",
+    "note": "名古屋・四間道の熟成古酒専門日本酒バー。"
+  },
+  {
+    "shop_name": "芋蔵 金山店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市熱田区金山町1-4-6 アルティメイト金山 1・2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://satsumamusou.co.jp/shopdrink/shopdrink_089",
+    "note": "さつま無双公式「飲める店」掲載。九州料理と本格焼酎が売りの店舗。なおGoogle上の関連表記「芋蔵 BAR GIRI 金山店」は恒久閉業扱いとなっており最新営業実態は要確認。"
+  },
+  {
+    "shop_name": "zzz日本酒専門店ゆとり",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区錦3-13-5",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2024-01-11",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.ubereats.com/jp/store/",
+    "note": "名古屋・錦の日本酒専門店。2024-01-11閉店。"
+  },
+  {
+    "shop_name": "日本酒とクラフトビール 和家",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市東区泉3-24-12 渡辺ビル 2B",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2018",
+    "closed_at": "2026-12-24",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://media.raxus.inc/news/nagomiya-aichi-close/",
+    "note": "2026-12-24最終営業・閉店。"
+  },
+  {
+    "shop_name": "日本酒バルおちょこ。",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市千種区今池5-8-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2022-10-17",
+    "closed_at": "2025-06-30",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://chiku-san.com/20250710-ochoco-imaike-close/",
+    "note": "2022年10月17日開店、2025年6月30日閉店。"
+  },
+  {
+    "shop_name": "日本酒バー Eclipse（エクリプス）",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市千種区池下1-4-2 AXISビル",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2022-10-12",
+    "closed_at": "2023-05",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://chiku-san.com/20230611-eclipse-ikeshita-close/",
+    "note": "2022-10-12開店、2023年5月閉店。"
+  },
+  {
+    "shop_name": "糀MARUTANI",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区丸の内3丁目18-13",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2020-09-18",
+    "closed_at": "2026-05-26",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.sakebar-marutani.jp/kouji.html",
+    "note": "関谷醸造直営の日本酒サーバー8種・生麹ダイニングバー。2026年5月26日閉店。"
+  },
+  {
+    "shop_name": "酒と肴 月 栄店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区栄3-12-6 インペリアルプラザビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ001162268/",
+    "note": "豊富な焼酎・日本酒と海鮮料理を売りにしていた和食居酒屋。ホットペッパーグルメで閉店表記確認（閉店日未確認）。"
+  },
+  {
+    "shop_name": "酒亭なわ",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区新栄2-3 YWCAビル B1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-09-12",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://ameblo.jp/chapter1-chapter1/entry-12975022943.html",
+    "note": "名古屋新栄の和食・酒亭。2026年9月12日営業終了。"
+  },
+  {
+    "shop_name": "Japanese Sake Bar 粋酔",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市片町1-5-26",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://ishikawafood.com/shop/tax_shop/liquor/",
+    "note": "金沢・香林坊／片町エリアの日本酒バー。"
+  },
+  {
+    "shop_name": "coarabi Cafe（夜は焼酎Bar）",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市松村1-284 南ビル",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-01-09",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://colorfulcompany.jp/kanazawa/venues/28835",
+    "note": "昼はカフェ営業、夜20:00〜は100種以上の珍しいお酒を揃える焼酎barとして営業（開店記事: https://www.weekend-kanazawa.com/entry/coalabi）。"
+  },
+  {
+    "shop_name": "トロ壱 金沢駅前店",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市昭和町11-20 よし久ビル2F・3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-05-14",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://prtimes.com/main/html/rd/p/000000169.000049183.html",
+    "note": "47都道府県の日本酒飲み放題と旬の海鮮を提供。2026年5月14日オープン。"
+  },
+  {
+    "shop_name": "地酒と手造り料理 八兆屋 駅の蔵 金沢駅店",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市木ノ新保町1-1 金沢百番街 あんと西3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.ekinokura.jp/shop/kanazawa/",
+    "note": "金沢駅ナカの地酒・郷土料理居酒屋。"
+  },
+  {
+    "shop_name": "日本酒真琴",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市東山1-5-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-07-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hot-ishikawa.jp/blog/detail_654.html",
+    "note": "ひがし茶屋街エリアの昼飲み対応日本酒スポット。"
+  },
+  {
+    "shop_name": "笑酎道楽",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市片町2丁目3-2 味ビル1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/chiikihokenka/gyomuannai/1/3/1/5420.html",
+    "note": "金沢市公式サポート店リスト掲載。公式LINEによればマニア向けの珍しい焼酎を中心に300種類以上をプレミアム価格なしで提供（https://page.line.me/fsi4006z）。"
+  },
+  {
+    "shop_name": "金沢地酒蔵",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市木ノ新保町1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hot-ishikawa.jp/blog/detail_654.html",
+    "note": "金沢百番街あんと内で石川地酒の有料試飲が可能。"
+  },
+  {
+    "shop_name": "おたん",
+    "block": "hokuriku_tokai",
+    "prefecture": "福井県",
+    "address": "福井県福井市中央1-2-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://fuku-iro.jp/blog/detail_35.html",
+    "note": "福井駅前・ハピリン1F。昼から地酒と料理を楽しめる。"
+  },
+  {
+    "shop_name": "地酒と手造り料理 八兆屋 駅の蔵 福井駅店",
+    "block": "hokuriku_tokai",
+    "prefecture": "福井県",
+    "address": "福井県福井市中央1丁目1-25 くるふ福井駅",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-03-16",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.ekinokura.jp/shop/fukui/",
+    "note": "福井駅商業施設「くるふ福井駅」内の地酒・郷土料理居酒屋。"
+  },
+  {
+    "shop_name": "九州うまいもんと焼酎 芋蔵 静岡呉服町店",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県静岡市葵区呉服町2丁目5-6 パーキングビルB棟 2F・3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-07-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://imozo.jproject-shop.jp/shizuoka/",
+    "note": "約100種の焼酎が並び、約80種以上の焼酎セルフ飲み放題も提供。"
+  },
+  {
+    "shop_name": "日本酒と肴 酒蔵ゑびす",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県浜松市中央区板屋町110-17 ANAクラウンプラザホテル浜松 B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.ebisu-classic.com/",
+    "note": "静岡の地酒および全国の銘酒と旬の肴を提供する浜松駅北口の居酒屋。"
+  },
+  {
+    "shop_name": "日本酒バー シティライツ",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県浜松市中区田町323-5 2F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2015-09",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://guide-jp.com/hamamatsu-night/nihonnsyuba-sithiraitu",
+    "note": "浜松市中心部の日本酒バー。"
+  },
+  {
+    "shop_name": "生酒バー 水色",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県静岡市駿河区下川原3-34-20 相川ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2016-11-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://mizuiro.blue/",
+    "note": "静岡市駿河区の生酒特化型日本酒バー。"
+  },
+  {
+    "shop_name": "静岡個室居酒屋 美酒トロ 徳川さん",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県静岡市葵区紺屋町8-17 サンタモン駅前ビル B1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://tokugawasan-shizuoka.com/",
+    "note": "静岡地酒20種以上（初亀・開運・正雪・臥龍梅等）と清水港直送鮪を提供。"
+  },
+  {
+    "shop_name": "鮨＆日本酒バー 仁",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県浜松市中央区鍛冶町15-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-03-05",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "寿司",
+      "海鮮",
+      "居酒屋"
+    ],
+    "source_url": "https://blog.enegene.co.jp/heiten-kaiten/20260224-2/",
+    "note": "浜松・ザザシティ西館1階の鮨＆日本酒バー。"
+  },
+  {
+    "shop_name": "ほどほど満足 住吉 沼津片浜店",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県沼津市大諏訪620-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2022-04-13",
+    "closed_at": "2026-12",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "焼肉",
+      "鉄板"
+    ],
+    "source_url": "https://note.com/sumiyoshi_kata/n/n53c356c355ad",
+    "note": "唎酒師厳選の日本酒を提供していた直営2号店。2026年12月4日公式noteにて現店舗終了・移転発表（移転先は2027年予定のため除外）。"
+  },
+  {
+    "shop_name": "日本酒酒場 萬惣屋",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県静岡市葵区両替町1-4-8 佐乃春ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2025-03",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.at-s.com/gourmet/article/127227",
+    "note": "2025年3月末閉店。"
+  },
+  {
+    "shop_name": "Japanese SAKE BAR／日本酒バー 祇園本店",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市東山区廿一軒町233 KONAビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "和食",
+      "居酒屋"
+    ],
+    "source_url": "https://www.tablecheck.com/ja/japanese-sake-bar",
+    "note": "祇園四条駅すぐ。14:00から営業の日本酒バー。"
+  },
+  {
+    "shop_name": "SiZUK サケノシズク",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市下京区西境町162",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-12",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://note.com/kyoto_march/n/n4a21e0230ee0",
+    "note": "「國酒」（日本酒・本格焼酎）専門店＋角打ちスタンディングバー。常時50種以上を揃え、昼15:00から営業。"
+  },
+  {
+    "shop_name": "キンシ正宗 堀野記念館",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区堺町通二条上ル亀屋町172",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1995",
+    "closed_at": "2023-07",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/sake-brewery-tour-in-kansai",
+    "note": "町家・文庫蔵見学と有料試飲が可能な記念館。"
+  },
+  {
+    "shop_name": "京都四条酒場 神聖",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市下京区綾小路通富小路東入塩屋町65",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://shinseisakaba.com/",
+    "note": "山本本家「神聖」とコラボした町家リノベ酒場。"
+  },
+  {
+    "shop_name": "吾座（あざ）",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市東山区梅本町249-1 1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-12-16",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kobebrighten.com/ja/openings/aza-gion-shirakawa-gion-open/",
+    "note": "2026-12-16に祇園白川にオープンした日本酒と焼酎のカクテルバー（2階は割烹「吾汝」）。"
+  },
+  {
+    "shop_name": "日本酒BAR ○△□",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区西洞院通六角下る池須町423-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://instabio.cc/20608rjM8kx",
+    "note": "四条烏丸・烏丸御池エリアの日本酒バー。"
+  },
+  {
+    "shop_name": "日本酒BAR あさくら",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区上大阪町518-2 大久ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2005-09-02",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://motion-gallery.net/projects/SakeBarAsakura",
+    "note": "京都・木屋町の老舗日本酒バー。"
+  },
+  {
+    "shop_name": "沖縄料理 中川酒店 木屋町店",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区木屋町通御池南入ル一筋目西入ル（鏡屋町50番地）ラディーチェマツヤビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kiyamachi-nakagawasaketen.owst.jp/",
+    "note": "木屋町の沖縄料理居酒屋。泡盛を常時10種類以上ラインナップ。"
+  },
+  {
+    "shop_name": "熟と燗 京都",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市東山区梅本町270-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakematured.com/pages/shop-bar",
+    "note": "熟成日本酒専門マーチャント「熟と燗」の京都ショップ＆バー。"
+  },
+  {
+    "shop_name": "藤岡酒造株式会社",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市伏見区今町672-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1902",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/sake-brewery-tour-in-kansai",
+    "note": "「蒼空」蔵元。酒蔵見学・直営テイスティング対応。"
+  },
+  {
+    "shop_name": "酒とお料理 つぐ",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市下京区四条堺町下ル小石町120",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-03-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.d-heart-sou.com/tsugu/",
+    "note": "2026年3月1日に移転オープン。京都の地酒を中心に常時15〜20種を提供。"
+  },
+  {
+    "shop_name": "鳥せい 本店",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市伏見区上油掛町186",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1976-01-23",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://toriseihonten.com/",
+    "note": "1677年創業の山本本家（「神聖」）の酒蔵を改装した蔵元直営店。"
+  },
+  {
+    "shop_name": "焼酎バー空海",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市南区東寺東門前町56",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2016-07",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000826491/",
+    "note": "東寺駅近くの焼酎バー。2016年7月閉店（閉店時期裏取り: https://kyoto-sakurakomachi.com/_m/cafe/）。"
+  },
+  {
+    "shop_name": "Japo（ジャポ） 國酒ニ炭火",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市中央区北長狭通3丁目4-2 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-01-11",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://japo-kobe.com/",
+    "note": "日本のお酒（日本酒・厳選鹿児島芋焼酎・泡盛）を専門に提供するバー＆炭火料理店（店舗紹介: https://japo-kobe.com/about/）。"
+  },
+  {
+    "shop_name": "いざかや 粋旬 西村屋",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市中央区三宮町1-10-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-08-10",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.nishimuraya-fc.com/restaurants/suishun/",
+    "note": "さんちか「味ののれん街」内の西村屋グループの居酒屋。"
+  },
+  {
+    "shop_name": "お蕎麦と日本酒 吉芳",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市中央区中山手通1-15-7 東門エースタウンビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "そば",
+      "居酒屋"
+    ],
+    "source_url": "https://kobe-journal.com/archives/2834826663.html",
+    "note": "基準日時点営業中（2026-12-31最終営業・閉店予定と告知）。"
+  },
+  {
+    "shop_name": "たなか屋",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県明石市本町1-1-13",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1931",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-kansai",
+    "note": "明石市本町の角打ち対応酒店。"
+  },
+  {
+    "shop_name": "日本酒Bar USHIO",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市中央区北長狭通2-10-6 ミルベールビル3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.ameba.jp/profile/general/sake-bar-ushio/",
+    "note": "三宮・元町徒歩3分の深夜営業日本酒バー。"
+  },
+  {
+    "shop_name": "日本酒バー 試",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県姫路市南駅前町125",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2011-10-01",
+    "closed_at": "2025-04-27",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://platinumaps.jp/d/himeji-coupon?spot=11241&culture=ja",
+    "note": "兵庫県内60蔵から約300種類の日本酒を扱う姫路駅直結の日本酒バー。"
+  },
+  {
+    "shop_name": "浅野日本酒店SANNOMIYA",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市中央区北長狭通2-5-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-07-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-kansai",
+    "note": "三宮・元町エリアの角打ち日本酒スタンド。"
+  },
+  {
+    "shop_name": "灘五郷酒所",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市東灘区御影本町3-11-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-04-29",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://nadagogo.com/",
+    "note": "剣菱酒造の酒蔵を改装した体験型スポット。灘五郷全26蔵の日本酒とペアリングを提供。"
+  },
+  {
+    "shop_name": "炭 ゔぁる原",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市中央区北長狭通3-1-1 トアロード山下ビルアネックス1号棟",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-04",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://godproperty.jp/osaka-news/report/19138/",
+    "note": "壁一面に並ぶ焼酎瓶と炭火ホルモン串の立ち飲み店。好みを伝えてスタッフが銘柄（なかむら、TROPICAL TIGER等）を選定。"
+  },
+  {
+    "shop_name": "焼酎Bar いっかく51",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市灘区天城通6-3-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-07-15",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kobehigashinada.goguynet.jp/2026/08/09/ikaku51/",
+    "note": "2026-07-15オープン。約100種類の焼酎・梅酒がセルフで飲み放題の焼酎バー（住所補完: https://www.navitime.co.jp/category/03_28102004000）。"
+  },
+  {
+    "shop_name": "鳥勝 駅南店",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県姫路市南駅前町93 西川ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.iichiko.co.jp/iichiko_40th/YJ/list.php?poster_id=28",
+    "note": "姫路のレア地酒に加え、焼酎・泡盛・梅酒を合わせて約100種ラインナップ。"
+  },
+  {
+    "shop_name": "日本酒と串揚げ 蔵",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県姫路市魚町91",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1984",
+    "closed_at": "2026-11-13",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://himeji.keizai.biz/mapnews/3054/",
+    "note": "姫路・魚町で42年間営業した串揚げ・日本酒居酒屋。2026年11月13日閉店。"
+  },
+  {
+    "shop_name": "サケリゾート セントラル",
+    "block": "kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県和歌山市六番丁8 SYビル B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-02-22",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.sakeresort.jp/",
+    "note": "和歌山市六番丁の日本酒バー。"
+  },
+  {
+    "shop_name": "平和酒店",
+    "block": "kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県和歌山市東蔵前丁39 キーノ和歌山 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.heiwashuzou.co.jp/experience/heiwasakeshop/",
+    "note": "「紀土」「鶴梅」を醸す平和酒造の蔵元直営ショップ＆スタンディングバー。"
+  },
+  {
+    "shop_name": "うたげどころ うぉっしゅ",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区曾根崎新地2丁目3-13 B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://www.oz-company.jp/brands/uossyu/shops/umeda/",
+    "note": "全国47都道府県の地酒・日本酒飲み放題プランを備える海鮮居酒屋。"
+  },
+  {
+    "shop_name": "お魚と日本酒 七代目なお",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区天神橋4-6-19 サンプラザ井上1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-07-11",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://www.7daimenao.com/",
+    "note": "大阪・天満の海鮮・日本酒居酒屋。日本酒30種類以上。"
+  },
+  {
+    "shop_name": "日本酒と七輪 stand tossa",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区浮田1-1-13",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://stand-tossa.owst.jp/",
+    "note": "天六エリアの古民家立ち飲み。高知料理・亀泉酒造。"
+  },
+  {
+    "shop_name": "日本酒酒場 立呑み 仁 福島本店",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市福島区福島8-17-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-07-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.foodrink.co.jp/next-vogue/2015/07/06153418.html",
+    "note": "大阪・福島の立ち飲み日本酒酒場。"
+  },
+  {
+    "shop_name": "本格焼酎BAR ニチヨウビ",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市浪速区元町2丁目7-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://serai.jp/gourmet/1284440",
+    "note": "店舗移転後（旧店舗住所未確認）。焼酎・泡盛を約400種類以上揃え、ワイングラスでも提供する大国町の本格焼酎バー。"
+  },
+  {
+    "shop_name": "焼酎BAR ohana",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市阿倍野区西田辺町1丁目2-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-07-04",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sumi2.jp/open-close/bar-ohana/",
+    "note": "昭和町（大阪市阿倍野区昭和町5丁目12-10）での13年営業を経て、2025-07-04に西田辺へ移転オープン。"
+  },
+  {
+    "shop_name": "焼酎BAR ちょい",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区曽根崎新地1-11-4 一らくビル1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://page.line.me/265ocmvl",
+    "note": "北新地にある焼酎バー。公式LINEアカウント掲載。"
+  },
+  {
+    "shop_name": "焼酎Bar 純",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区神山町8-14 日宝東阪急レジャービル3階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www5.hp-ez.com/hp/shochu-bar-jun/page1",
+    "note": "鹿児島を中心に全国厳選の焼酎80銘柄以上と泡盛・日本酒等を揃えるカウンター中心の焼酎バー。"
+  },
+  {
+    "shop_name": "焼酎専門店 焼酎BAR Mayu",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区曾根崎新地1-3-32 新地リバティビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000903429/",
+    "note": "北新地の焼酎専門店・焼酎バー。"
+  },
+  {
+    "shop_name": "焼酎専門店 鳥小屋",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区西天満6-6-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ004403362/",
+    "note": "西天満の焼酎専門居酒屋。"
+  },
+  {
+    "shop_name": "熟成古酒bar くおん",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区堂島2-2-33 萬伸社ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011-05",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://asahi.co.jp/call_old/maru/201110.html",
+    "note": "北新地・堂島エリアの熟成古酒バー。"
+  },
+  {
+    "shop_name": "燗の美穂",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区安堂寺町2-2-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2010",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/style-of-warming-sake-nakamura-miho",
+    "note": "南船場から谷町六丁目駅すぐへ移転した燗酒専門居酒屋。"
+  },
+  {
+    "shop_name": "稲田酒店",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区浪花町6-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1930",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-kansai",
+    "note": "天満エリアの角打ち対応酒店。"
+  },
+  {
+    "shop_name": "美酒嘉肴 せん",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区曽根崎新地1-9-3 池辺ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-02",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.ozmall.co.jp/restaurant/7896/",
+    "note": "北新地で各地の地酒・焼酎・泡盛と季節のおばんざいを提供。"
+  },
+  {
+    "shop_name": "佳酒真楽 まゆのあな",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区南船場1-9-23",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2019-04-27",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://yamanaka-sake.jp/news/12502",
+    "note": "山中酒の店直営だった南船場の名店（4月27日閉店・天神橋へ移行）。"
+  },
+  {
+    "shop_name": "日本酒と屋台飯の無礼講",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市淀川区野中北1丁目3-29",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2022-10-15",
+    "closed_at": "2024-04-20",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://92m010.com/13-xpress/openclose/bureikou-240507/",
+    "note": "2022年10月15日オープン、2024年4月20日閉店。"
+  },
+  {
+    "shop_name": "日本酒セルフ飲み放題天満の店",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区天神橋5-8-1 三商ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2015-11",
+    "closed_at": "2020-09-22",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://yamaten3388.shopinfo.jp/posts/9304628/",
+    "note": "2020-09-22をもって閉店。"
+  },
+  {
+    "shop_name": "焼酎BAR 麦家",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区東心斎橋2-7-22 日宝シルキータワー2F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000509435/",
+    "note": "東心斎橋の焼酎バー。ホットペッパーグルメで閉店表記確認（閉店日未確認）。"
+  },
+  {
+    "shop_name": "焼酎Bar ohana《家族》（旧店舗）",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市阿倍野区昭和町5丁目12-10",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2012",
+    "closed_at": "2025-07",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://ohanabar.web.fc2.com/",
+    "note": "昭和町で13年営業した旧店舗。2025-07-04の西田辺（阿倍野区西田辺町1丁目2-5）移転オープンに伴い旧住所は閉業（移転記事: https://sumi2.jp/open-close/bar-ohana/）。"
+  },
+  {
+    "shop_name": "焼酎ダイニング T.T.T",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市西区北堀江1-1-3 四ツ橋日生ビル別館1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000020160/",
+    "note": "堀江・四ツ橋駅周辺の焼酎ダイニングバー。ホットペッパーグルメで閉店表記確認（閉店日未確認）。"
+  },
+  {
+    "shop_name": "燗の美穂（南船場・旧店舗）",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区博労町2-6-14",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2020-06",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://foodmaid.blog.fc2.com/blog-entry-4022.html",
+    "note": "移転前（南船場）の旧店舗。谷町六丁目へ移転。"
+  },
+  {
+    "shop_name": "立ち飲み居酒屋 宵酔",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区兎我野町13-13 久富トガノレジャービル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2026-03-01",
+    "closed_at": "2026-10-30",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kansai-kaiten.com/yoiyoi_oosaka2603/",
+    "note": "2026-03-01開店、2026-10-30営業終了。"
+  },
+  {
+    "shop_name": "酒菜房 おためしや",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府池田市石橋1-2-17",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2025-08",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://jiro.garden/spot/otameshiya/",
+    "note": "石橋阪大前駅西口近くで30年営業した日本酒居酒屋。2025年8月初めに営業終了。"
+  },
+  {
+    "shop_name": "SAKE BAR 和～かず～",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "address": "奈良県橿原市南八木町3-2-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2016-05-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://jp.sake-times.com/enjoy/shop/sake_g_kazu",
+    "note": "奈良・橿原の町家SAKE BAR。"
+  },
+  {
+    "shop_name": "なら泉勇斎",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "address": "奈良県奈良市西寺林町22",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-kansai",
+    "note": "ならまちエリアの奈良地酒角打ち・立ち飲み。"
+  },
+  {
+    "shop_name": "今西清兵衛商店 酒蔵SHOP",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "address": "奈良県奈良市福智院町24-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1884",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.harushika.com/visit-brewery/",
+    "note": "「春鹿」蔵元直営ショップ。定番・限定酒5種のきき酒体験を常設。"
+  },
+  {
+    "shop_name": "酒肆 春鹿",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "address": "奈良県奈良市今御門町27-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://nara-gourmet.com/syusi-harushika/",
+    "note": "奈良市の地酒居酒屋（「春鹿」関連店）。"
+  },
+  {
+    "shop_name": "もてなし家 とっくり",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "address": "滋賀県大津市春日町2-1 COCOLAS大津 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1989",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.tokkuri-otsu.com/",
+    "note": "JR大津駅前。滋賀の地酒を豊富に取り揃える大衆居酒屋。"
+  },
+  {
+    "shop_name": "和酒ダイニング Reborn りぃぼーん",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "address": "滋賀県大津市浜大津2-1-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2016",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://rebornotsu.owst.jp/",
+    "note": "芋焼酎40種、麦焼酎10種、米焼酎、黒糖焼酎、粕取焼酎、泡盛および滋賀屈指の日本酒を揃える和酒ダイニング。"
+  },
+  {
+    "shop_name": "炉端と日本酒 魚丸 長浜店",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "address": "滋賀県長浜市元浜町6-30",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://e-osake.jp/meiten/sake-izakaya-shiga.html",
+    "note": "滋賀地酒（大治郎・喜楽長・七本鎗等）と魚介炉端焼き。"
+  },
+  {
+    "shop_name": "酒仙ひむか",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "address": "滋賀県大津市末広町3-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://e-osake.jp/meiten/sake-izakaya-shiga.html",
+    "note": "大津市末広町。日本酒の飲み比べが充実した居酒屋。"
+  },
+  {
+    "shop_name": "sake dining 夜空",
+    "block": "chugoku_shikoku",
+    "prefecture": "山口県",
+    "address": "山口県岩国市麻里布町3-16-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://mtke.jp/gourmet/201834/",
+    "note": "岩国の銘酒と和食を楽しめるサケダイニング。"
+  },
+  {
+    "shop_name": "笑酎屋 不二才",
+    "block": "chugoku_shikoku",
+    "prefecture": "山口県",
+    "address": "山口県下松市駅南2丁目1-11 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2004-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.frosch070501.com/bunise/",
+    "note": "焼酎を冠した下松駅南口の居酒屋。朝日酒造（喜界島）公式の「飲める店」掲載店。"
+  },
+  {
+    "shop_name": "酒販店MIURA",
+    "block": "chugoku_shikoku",
+    "prefecture": "山口県",
+    "address": "山口県岩国市錦町広瀬6707-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-chugoku",
+    "note": "山口県岩国市の宿泊施設併設型・角打ち酒販店。"
+  },
+  {
+    "shop_name": "伍いち",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区磨屋町7-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-03-12",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://e-osake.jp/meiten/sake-izakaya-okayama.html",
+    "note": "全国の季節の日本酒を取り揃える岡山の居酒屋。"
+  },
+  {
+    "shop_name": "和酒BAR 丸元",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県倉敷市阿知2-8-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://e-osake.jp/meiten/sake-izakaya-okayama.html",
+    "note": "全国の日本酒を取り扱う倉敷の和酒バー。"
+  },
+  {
+    "shop_name": "地酒専門店さかばやし",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区駅前町1-9-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-chugoku",
+    "note": "岡山駅前の地酒専門角打ち酒販店。"
+  },
+  {
+    "shop_name": "地酒屋",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県倉敷市阿知3-21-32",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-11",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://jizakeya-kurashiki.com/",
+    "note": "地酒販売とバー営業を併設。"
+  },
+  {
+    "shop_name": "壱厘酒蔵",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区本町2-16 小林ビル1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://www.ichirinshuzo.com/",
+    "note": "岡山・瀬戸内産の魚料理と地酒の専門居酒屋。"
+  },
+  {
+    "shop_name": "焼酎Bar 69's-Rocks-",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県倉敷市水島東常盤町8-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://onisanpo.com/event/31426/",
+    "note": "倉敷・水島エリアの焼酎バー。豊富な焼酎を深夜まで提供。"
+  },
+  {
+    "shop_name": "焼酎と地鶏と魚の店 まんてんの星",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区駅前町1-10-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://izayoinotuki.gorp.jp/",
+    "note": "岡山駅前商店街内の焼酎・地鶏・鮮魚を看板に掲げる居酒屋。"
+  },
+  {
+    "shop_name": "焼酎天国 金星",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区表町2丁目6-50",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-02-25",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://onisanpo.com/open/80821/",
+    "note": "「焼酎道楽 金星」が2025年2月25日に表町商店街へ移転・改称オープン。常時200種類以上の芋・麦・米焼酎を揃える名店。"
+  },
+  {
+    "shop_name": "酒晴ル いちぜん",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区本町5-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-05",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://e-osake.jp/meiten/sake-izakaya-okayama.html",
+    "note": "岡山の地酒・季節の日本酒3種飲み比べ等を提供。"
+  },
+  {
+    "shop_name": "魚と日本酒の店 味蔵",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県倉敷市阿知2-2-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://e-osake.jp/meiten/sake-izakaya-okayama.html",
+    "note": "旬魚の刺身と全国から選んだ地酒を提供。"
+  },
+  {
+    "shop_name": "焼酎道楽 金星",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区表町2-5-12",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2011",
+    "closed_at": "2025-02",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kinboshi2011.com/",
+    "note": "常時200種以上の焼酎を揃えた人気居酒屋の旧店舗。2025年2月に表町2-6-50「焼酎天国 金星」へ移転のため旧店舗は終了。"
+  },
+  {
+    "shop_name": "蔵ぷぅーら風",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県倉敷市阿知3-12-7",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ003385084/",
+    "note": "閉店表記確認済み。"
+  },
+  {
+    "shop_name": "島根の地酒 佐香や カラコロ広場店",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "address": "島根県松江市末次本町110",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011-03-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.aao-aao.jp/",
+    "note": "島根の地酒を幅広く提供。"
+  },
+  {
+    "shop_name": "島根の地酒 松尾や",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "address": "島根県松江市寺町179-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-05-14",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.aao-aao.jp/",
+    "note": "島根地酒専門系居酒屋。"
+  },
+  {
+    "shop_name": "純米酒 酒匠の店 佐香や",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "address": "島根県松江市東本町1-29",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2008-10",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.aao-aao.jp/",
+    "note": "島根の地酒・純米酒を中心に取り扱い。"
+  },
+  {
+    "shop_name": "酒と発酵 いしはら",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "address": "島根県松江市末次本町54-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-11-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-chugoku",
+    "note": "松江で地酒・発酵食品の角打ちを提供する酒販店。"
+  },
+  {
+    "shop_name": "日本酒バー じう",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "address": "島根県松江市伊勢宮町516-2 ハイカラビル5F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ001085150/",
+    "note": "松江駅近くの日本酒バーだった店舗（閉店）。"
+  },
+  {
+    "shop_name": "Sake Bank HIROSHIMA",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区立町5-2 キャッスル立町203",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-12",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://jp.sake-times.com/special/press/p_202512_sake-bank-hiroshima",
+    "note": "常時110種類以上の日本酒を提供する日本酒バー。"
+  },
+  {
+    "shop_name": "いいお酒 一彩",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区本通1-2 サンシャイン4ビル3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kaiten-portal.jp/media/hiroshima/restaurant/iiosakeissai/",
+    "note": "八丁堀・本通の日本酒バー（SAKE BAR）。"
+  },
+  {
+    "shop_name": "きまぐれ居酒屋ひで",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県東広島市西条本町2-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2012",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://higashihiroshima-kanko.jp/shop/kimagureizakaya-hide/",
+    "note": "西条駅前屋台村（酒蔵横丁）内の居酒屋。"
+  },
+  {
+    "shop_name": "ワンショットおいでやす",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県福山市明治町9-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/bar_oideyasu/",
+    "note": "福山市の焼酎・日本酒ワンショットバー。珍しい銘柄を手頃に楽しめる。"
+  },
+  {
+    "shop_name": "串焼・泡盛・旨いやつ 串BAR58",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県福山市城見町1-1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-09-09",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakkuru.co.jp/kushibar58/",
+    "note": "2024年9月に串BARと沖縄58酒場が統合リニューアルした泡盛・串焼店。"
+  },
+  {
+    "shop_name": "廣島 むろか",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区三川町7-16 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokuto-asahi.co.jp/pages/drink_store",
+    "note": "朝日酒造（喜界島）公式の「飲める店」掲載店。黒糖焼酎をはじめ各種焼酎を提供。"
+  },
+  {
+    "shop_name": "日醸アサナユウナ",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区銀山町12-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://crosscore.blog.fc2.com/blog-entry-2665.html",
+    "note": "安佐南区安東『あさ菜ゆう菜』の銀山町移転先。"
+  },
+  {
+    "shop_name": "松寿丸 HIROSHIMA SAKE STAND",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区基町15-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-11-16",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://blog.favy.co.jp/31655/",
+    "note": "広島HiroPa内に2026年11月16日オープンの日本酒スタンド。"
+  },
+  {
+    "shop_name": "焼酎Station フロムムーン",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市南区的場町1丁目7-2 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/frommoon_hiroshima?stkn=NXA1MGYxemN6bWhn&utm_source=qr",
+    "note": "広島駅周辺の貴重な九州焼酎専門バー。壁一面の珍しい九州焼酎と波佐見焼ギャラリーを併設。"
+  },
+  {
+    "shop_name": "菜づけ百屋 胡町店",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区胡町2-14 原田ビル 3階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-10",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://naduke-nobori.gorp.jp/",
+    "note": "2025年10月に中町から胡町へ移転オープン。"
+  },
+  {
+    "shop_name": "あさ菜ゆう菜",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市安佐南区安東2-12-2",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1999",
+    "closed_at": "2026-01",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://marugoto.love/archives/251128-02.html",
+    "note": "安東で創業26年の和食・日本酒居酒屋。2026年1月中旬まで営業し銀山町へ移転。"
+  },
+  {
+    "shop_name": "沖縄58酒場",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県福山市伏見町2-2",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2024-09",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://fukuyama.goguynet.jp/2024/09/23/kushiba-58/",
+    "note": "福山市伏見町にあった沖縄料理・泡盛居酒屋。2024年9月に「串BAR 58」と統合し旧店舗は閉業。"
+  },
+  {
+    "shop_name": "菜づけ百屋 中町本店",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区中町5-14 高田ビル",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2025-10",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000111613/yoyaku/",
+    "note": "2025年10月に胡町へ移転前の旧住所側レコード。"
+  },
+  {
+    "shop_name": "蔵処 樽 - kuradokoro TARU-",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県東広島市西条栄町7-48",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "source_url": "https://www.gltjp.com/ja/directory/item/17408/",
+    "note": "東広島・西条の地酒大衆酒場。閉店確認済み（閉店日未確認）。 / 2026-10-01〜12-23の間に閉店確認"
+  },
+  {
+    "shop_name": "今宵サワー",
+    "block": "chugoku_shikoku",
+    "prefecture": "徳島県",
+    "address": "徳島県徳島市寺島本町東3丁目6-2 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-05-30",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/koyoi_sour_tokushima?igsi=MWRmYzIzNWJ6ejF5aQ==&utm_source=qr",
+    "note": "徳島駅近くで珍しい焼酎専門バー。壁一面に焼酎ボトルが並び、初心者向けから希少銘柄までモバイルオーダー可。"
+  },
+  {
+    "shop_name": "酒肴結 さかぐち",
+    "block": "chugoku_shikoku",
+    "prefecture": "徳島県",
+    "address": "徳島県徳島市銀座30-1 AWA.Oxビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-10-19",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.e-osake.jp/meiten/sake-izakaya-tokushima.html",
+    "note": "旬の鮮魚のお造りと日本酒を提供する徳島の居酒屋。"
+  },
+  {
+    "shop_name": "阿波地酒 太郎酒店",
+    "block": "chugoku_shikoku",
+    "prefecture": "徳島県",
+    "address": "徳島県徳島市銀座14-1 福助ビル56 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "徳島県内の地酒を品質管理して提供する角打ち名店。"
+  },
+  {
+    "shop_name": "阿波旬鮮酒場SINO",
+    "block": "chugoku_shikoku",
+    "prefecture": "徳島県",
+    "address": "徳島県阿南市富岡町あ石6-7 南海第4ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-06",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://tokushima.goguynet.jp/2026/06/27/toridokoro_sino-iteno-pun/",
+    "note": "閉店確認済み。"
+  },
+  {
+    "shop_name": "愛媛県の地酒 蔵元屋",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県松山市一番町1丁目11-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2004-10-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/souvenir-sake-shop-in-shikoku-and-kyushu",
+    "note": "愛媛県の地酒を角打ちで提供。"
+  },
+  {
+    "shop_name": "酒独楽",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県松山市一番町2-8-5 武田ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2010-04",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://miyoshino.exblog.jp/13004211/",
+    "note": "松山・大街道駅徒歩1分の日本酒バー。 / 2010年4月閉店確認"
+  },
+  {
+    "shop_name": "酒道楽 蔵",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県新居浜市松原町4-29",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokuto-asahi.co.jp/pages/drink_store",
+    "note": "朝日酒造（喜界島）公式の「飲める店」掲載店。黒糖焼酎をはじめ各種焼酎を取り扱う。"
+  },
+  {
+    "shop_name": "SAKE STAND CHIRO",
+    "block": "chugoku_shikoku",
+    "prefecture": "香川県",
+    "address": "香川県高松市瓦町1-3-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-04",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://www.lion-douri-shoutengai.com/gourmet/507/",
+    "note": "高松ライオン通商店街の日本酒立ち飲み処。"
+  },
+  {
+    "shop_name": "おさ和風゛",
+    "block": "chugoku_shikoku",
+    "prefecture": "香川県",
+    "address": "香川県高松市今新町7-16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-11-11",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ003942508/",
+    "note": "2024年11月11日移転グランドオープン。瀬戸内の魚と日本酒を提供。"
+  },
+  {
+    "shop_name": "酒・ら・Bar まんま",
+    "block": "chugoku_shikoku",
+    "prefecture": "香川県",
+    "address": "香川県高松市瓦町1丁目3-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://www.miyatakesaketen.com/manma.html",
+    "note": "高松ライオン通り2階の日本酒・焼酎バー。豊富な銘柄とおばんざい・名物カレーを提供。"
+  },
+  {
+    "shop_name": "頼酒店",
+    "block": "chugoku_shikoku",
+    "prefecture": "香川県",
+    "address": "香川県高松市磨屋町7-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1903",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "高松の老舗角打ち名店。香川の地酒を中心に提供。"
+  },
+  {
+    "shop_name": "安岡酒店BLUES",
+    "block": "chugoku_shikoku",
+    "prefecture": "高知県",
+    "address": "高知県高知市九反田8-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1916",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "高知県内の全酒蔵の日本酒を角打ちで楽しめる酒販店。"
+  },
+  {
+    "shop_name": "蔵の和BARフクワウチ",
+    "block": "chugoku_shikoku",
+    "prefecture": "高知県",
+    "address": "高知県高知市はりまや町2丁目10-1 はりまやアルコ 1F西",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2006-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/kuranowabar_fukuwauchi/",
+    "note": "2006年7月開業。戦後の商家蔵を改装した和バーで、焼酎・高知地酒・国産ウイスキー・自家製燻製を提供。"
+  },
+  {
+    "shop_name": "土佐酒バル",
+    "block": "chugoku_shikoku",
+    "prefecture": "高知県",
+    "address": "高知県高知市追手筋1-9-5",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2013-12-26",
+    "closed_at": "2024-08",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kochi.goguynet.jp/2024/08/30/close_tosasyubaru/",
+    "note": "高知県18蔵の日本酒を取り揃えた日本酒専門バル。2024年8月末閉店。"
+  },
+  {
+    "shop_name": "たかつか酒店",
+    "block": "chugoku_shikoku",
+    "prefecture": "鳥取県",
+    "address": "鳥取県米子市蚊屋243-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-chugoku",
+    "note": "米子の角打ち酒販店。角打ち営業は金・土17:00〜20:00。"
+  },
+  {
+    "shop_name": "酒処 稲田屋 米子店",
+    "block": "chugoku_shikoku",
+    "prefecture": "鳥取県",
+    "address": "鳥取県米子市朝日町58-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2001-11-22",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食",
+      "寿司",
+      "海鮮"
+    ],
+    "source_url": "https://inataya.co.jp/restaurant/yonago/",
+    "note": "創業1673年の蔵元『稲田本店』直営。銘柄『稲田姫』と山陰食材を提供。"
+  },
+  {
+    "shop_name": "食楽家 たみの木",
+    "block": "chugoku_shikoku",
+    "prefecture": "鳥取県",
+    "address": "鳥取県鳥取市末広温泉町774-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://tottori-penguin.com/article/17277/",
+    "note": "鳥取市の地酒「日置桜強力」「瑞泉」等を取り揃え。"
+  },
+  {
+    "shop_name": "SAGA BAR",
+    "block": "kyushu_okinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県佐賀市駅前中央1-11-20",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-05",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://jp.sake-times.com/special/press/p_sagabar-renewal",
+    "note": "JR佐賀駅高架下「サガハツ」内。佐賀県の酒・食・器を楽しめるバー。"
+  },
+  {
+    "shop_name": "オト酒店",
+    "block": "kyushu_okinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県佐賀市八幡小路5-23-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-12-02",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "佐賀市の角打ち酒販店。"
+  },
+  {
+    "shop_name": "ふるかわ",
+    "block": "kyushu_okinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県佐賀市愛敬町3-7",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1982",
+    "closed_at": "2025-01-12",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://saga.keizai.biz/headline/2002/",
+    "note": "1982年創業、佐賀をはじめ全国の日本酒を揃えた名店。2025年1月12日閉店。"
+  },
+  {
+    "shop_name": "漁火",
+    "block": "kyushu_okinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県佐賀市中央本町4-8",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000941612/",
+    "note": "閉店済み。鍋島・東一など佐賀の地酒を提供していた居酒屋。"
+  },
+  {
+    "shop_name": "Beppu Sake Stand 巡",
+    "block": "kyushu_okinawa",
+    "prefecture": "大分県",
+    "address": "大分県別府市北浜1-1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-06-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.visit-oita.jp/topics/detail/590",
+    "note": "丸田酒舗と連携した別府駅前の日本酒・角打ちスタンド。"
+  },
+  {
+    "shop_name": "THE NIKAIDO STAND",
+    "block": "kyushu_okinawa",
+    "prefecture": "大分県",
+    "address": "大分県別府市駅前本町3-1 小野ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-08-10",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/thenikaidostand/",
+    "note": "二階堂酒造（日出町）直営の大分むぎ焼酎専門立ち飲みバー。定番・吉四六・限定銘柄やソーダ割（ニカソー）を提供。"
+  },
+  {
+    "shop_name": "田崎洋酒店",
+    "block": "kyushu_okinawa",
+    "prefecture": "大分県",
+    "address": "大分県大分市府内町2丁目6-16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1923",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "大分市府内町の角打ち酒販店。"
+  },
+  {
+    "shop_name": "酒とアメオンナ",
+    "block": "kyushu_okinawa",
+    "prefecture": "大分県",
+    "address": "大分県別府市駅前町13-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-12-23",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/sake.to.ameonna/",
+    "note": "大分県産の限定麦焼酎・日本酒を昼14時から楽しめる別府駅東口近くの少人数向けカウンターバー。"
+  },
+  {
+    "shop_name": "焼酎BAR はちかど",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "address": "宮崎県宮崎市中央通8-21",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3538b7006138e50d:0x3a2f4d219f6e6587?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+    "note": "宮崎市中央通（ニシタチ）の焼酎バー。"
+  },
+  {
+    "shop_name": "焼酎BAR よっと",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "address": "宮崎県宮崎市高松町3-32 雅ビル 1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-07-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://miyazaki.keizai.biz/headline/2530/",
+    "note": "宮崎産焼酎に特化し、蔵元が来店することもある名店。ミニグラスで多数飲み比べ可能。"
+  },
+  {
+    "shop_name": "焼酎ばーささ屋",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "address": "宮崎県宮崎市橘通西3丁目2-10 二幸ビル 3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2007-11-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://tsu-kushi.com/?page_id=189",
+    "note": "ジャズが流れる落ち着いた店内で焼酎飲み放題や多様な銘柄を楽しめる焼酎バー。"
+  },
+  {
+    "shop_name": "焼酎バー 平野酒店",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "address": "宮崎県宮崎市橘通西3丁目10-36 原ビル 4階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/hirano_saketen/",
+    "note": "宮崎市・ニシタチ周辺の焼酎バー。豊富な焼酎ラインナップと食事を提供。"
+  },
+  {
+    "shop_name": "糀素弓",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "address": "宮崎県宮崎市中央通6-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-10-14",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://hanasoyumi.smile-c.com/hanasoyumi/",
+    "note": "2023-10-14に人情横丁へ移転。日本酒メインの小料理バー。"
+  },
+  {
+    "shop_name": "酒屋 ふってもはれても",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "address": "宮崎県宮崎市橘通東3-7-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-10",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://miyazaki.keizai.biz/headline/1165/",
+    "note": "宮崎市街地・ハイカラ通りの角打ち酒販店。"
+  },
+  {
+    "shop_name": "Bar Tasting Club(バーテイスティングクラブ)",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市泉崎1丁目12-4 マラカイト泉崎ビル 4-A",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://instagram.com/bartastingclub?igshid=NzZlODBkYWE4Ng==",
+    "note": "市販されていない限定泡盛や独自ブレンド泡盛も揃える、泡盛好き向けのテイスティングバー。"
+  },
+  {
+    "shop_name": "OKINAWA Bar「あっちゃん'S」",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市牧志1丁目1-41 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2014-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://x.com/awamoriBar",
+    "note": "国際通り沿いの泡盛バー。珍しい泡盛や泡盛カクテルを豊富にラインナップ。"
+  },
+  {
+    "shop_name": "いずみや 沖縄店",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市牧志2丁目17-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-04-25",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "那覇・牧志で日本酒の角打ちができる酒販店。"
+  },
+  {
+    "shop_name": "わか松。",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市牧志2丁目13-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "那覇・牧志の角打ち酒販店。"
+  },
+  {
+    "shop_name": "地酒 日本酒バル ちろり",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市久茂地3-3-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-10-09",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kaiten-heiten.com/izakaya-chirori/",
+    "note": "那覇・久茂地の地酒・日本酒バル。"
+  },
+  {
+    "shop_name": "沖縄酒場 AWAMORI+（アワモリプラス）",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市前島1丁目1-18 麻生ビル 101",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/awamori_plus/",
+    "note": "泡盛マイスターの店主が希少泡盛・古酒・琉球ラム/ジンを豊富に揃える人気泡盛専門バー・酒場。"
+  },
+  {
+    "shop_name": "泡盛BAR 粋ing",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市久茂地3丁目9-3 田園ビル B1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x34e5691ff5c0ce1b:0x46652800efe52f21?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+    "note": "久茂地エリアで翌5時まで営業する泡盛専門バー。"
+  },
+  {
+    "shop_name": "泡盛館",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市首里寒川町1丁目81番地",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1995-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.awamori.co.jp/access.html",
+    "note": "泡盛40年古酒専門店。希少な年代物古酒を中心に取り扱う那覇・首里の老舗専門店。"
+  },
+  {
+    "shop_name": "泡盛博物館",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市首里金城町2-8-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1986",
+    "closed_at": "2014-04-16",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://okinawa-repeat.com/gourmet-naha-best10-2/",
+    "note": "那覇市首里にあった泡盛専門の博物館施設。閉館（permanently closed）確認。"
+  },
+  {
+    "shop_name": "焼酎バー＆ダイニング さくらざか",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県宜野湾市伊佐1-7-5 サンライズマンション103",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000707526/",
+    "note": "宜野湾市にあった焼酎バー＆ダイニング。閉店確認。"
+  },
+  {
+    "shop_name": "琉球料理と泡盛の店 カラカラ",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市牧志3-2-30",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2019-08",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.tabirai.net/sightseeing/column/0005345.aspx",
+    "note": "那覇・桜坂エリアで泡盛新酒・古酒と沖縄料理を提供していた名店。閉店確認。 / たびらいで牧志3-2-30の閉店確認・2019-08閉店言及"
+  },
+  {
+    "shop_name": "view! 福城屋",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区新町4丁目3-23",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1938",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "熊本の地酒を扱う角打ち酒販店。"
+  },
+  {
+    "shop_name": "うしじま酒店JR熊本駅店",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市西区春日3丁目15-30",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-03-17",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "JR熊本駅内の角打ち併設酒販店。"
+  },
+  {
+    "shop_name": "和酒と肴 Mizuiro",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区下通1-7-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://wasake-mizuiro.com/",
+    "note": "全国各地の地酒を利き酒で楽しめる隠れ家バー。"
+  },
+  {
+    "shop_name": "天真爛漫",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区花畑町13-24",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-07-29",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://tenshinranman-kumamoto.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+    "note": "壁一面に球磨焼酎・熊本焼酎などのボトルが並ぶ焼酎バー。"
+  },
+  {
+    "shop_name": "日本酒バー 蔵辺",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区新市街3-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-08-13",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ001176934/",
+    "note": "新市街の日本酒バー。"
+  },
+  {
+    "shop_name": "日本酒バー龍",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区新市街6-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://mapfan.com/spots/S353H,J,BF471",
+    "note": "熊本・新市街の日本酒バー。"
+  },
+  {
+    "shop_name": "焼酎Bar 粋. -iki-",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区下通1丁目9-27 ナポレオンビル B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2004",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/keishi_fukushima/",
+    "note": "定番から希少銘柄まで揃える熊本の焼酎バー。朝日酒造（喜界島）公式の「飲める店」掲載店。"
+  },
+  {
+    "shop_name": "焼酎の御縁 晴",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区花畑町11-8 4階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2016",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokuto-asahi.co.jp/pages/drink_store",
+    "note": "2016年開業。お湯割りの温度管理など細部までこだわる焼酎バー。朝日酒造公式掲載。"
+  },
+  {
+    "shop_name": "球磨焼酎ト球磨ノ食 開",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県人吉市上青井町120-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-11-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.higonavi.net/shop/shop.shtml?s=5995",
+    "note": "球磨焼酎全28蔵元の約100銘柄を揃え飲み比べできる人吉のバー。"
+  },
+  {
+    "shop_name": "球磨焼酎専門店 一期屋",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県人吉市新町15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1897",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://kumashochu.or.jp/wp/supporters/hitoyoshi-kuma/",
+    "note": "球磨焼酎酒造組合公式の「球磨焼酎応援店」掲載店。米焼酎（球磨焼酎）専門店。"
+  },
+  {
+    "shop_name": "焼酎Bar中（まんなか）",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区南坪井町5-4 DOLLAR HOUSE 1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://fkd88.info/%E7%84%BC%E9%85%8Ebar%E4%B8%AD%EF%BC%88%E3%81%BE%E3%82%93%E3%81%AA%E3%81%8B%EF%BC%89%E3%80%9C%E3%82%AB%E3%83%AC%E3%83%BC%E3%83%A9%E3%82%A4%E3%82%B9%EF%BC%88500%E5%86%86%EF%BC%89/",
+    "note": "熊本・並木通りに壁一面の焼酎を並べて営業していた焼酎バー。2022年〜2023年訪問記録あり、その後閉店確認。 / 2026-11-07付地域ブログで閉店表記（正確な閉店日未確認）"
+  },
+  {
+    "shop_name": "BARスンクジラ",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区平尾2丁目3-33",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sunkujira.shopinfo.jp/",
+    "note": "鹿児島出身の夫婦が営む全国的に有名な焼酎バー。希少な芋焼酎（池の露シリーズ等）を多数常備。"
+  },
+  {
+    "shop_name": "Bar Noise ノイズ",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県北九州市小倉北区紺屋町7-4 えびす屋会館 2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/barnoisekokura",
+    "note": "小倉・紺屋町の芋焼酎に強いバー。鶴見（白濁）などこだわり銘柄と肴を提供。"
+  },
+  {
+    "shop_name": "LOCOCRA Brewery - Stand Tap Bar -",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区渡辺通5-7-25",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-10-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://lococra.com/news/2026-10-01-taproom-open/",
+    "note": "2026年10月1日オープンのクラフトサケ醸造所併設立ち飲みバー。"
+  },
+  {
+    "shop_name": "SAKE DINING さが蔵",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区西中洲11-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2010-06-25",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kitsune-sake.com/hakata-sake-bar/",
+    "note": "佐賀県産酒蔵から直接仕入れた日本酒50アイテム以上。"
+  },
+  {
+    "shop_name": "Sake Lab FUKUOKA seesaw",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区中洲5-3-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-10",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kitsune-sake.com/hakata-sake-bar/",
+    "note": "2025年10月オープン。全国各地の日本酒を楽しめる専門バー。"
+  },
+  {
+    "shop_name": "sakebar 福蔵",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区西中洲11-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-04-04",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kitsune-sake.com/hakata-sake-bar/",
+    "note": "取扱酒すべて福岡県産にこだわるバー（カウンター7席）。"
+  },
+  {
+    "shop_name": "とどろき酒店 薬院stand!",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区白金1-16-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-10-05",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://todoroki-saketen.com/about",
+    "note": "2020年10月5日に薬院3丁目から移転オープン。"
+  },
+  {
+    "shop_name": "住吉酒販 博多駅",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区博多駅中央街1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2014-03-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sumiyoshi-sake.jp/kakuuchi/",
+    "note": "博多デイトス内。名物「イロハニ枡」で九州の酒4種の試し飲みが可能。"
+  },
+  {
+    "shop_name": "全国50種の地酒と炉端焼き 黒船 福岡天神本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区天神2-6-21-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-10-31",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://konohen.media/business/%E9%BB%92%E8%88%B9-%E5%A4%A9%E7%A5%9E%E6%9C%AC%E5%BA%97/",
+    "note": "全国50種の地酒飲み放題プランを提供。"
+  },
+  {
+    "shop_name": "吟醸酒肆 ネッスンドルマ",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区西中洲2-26",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2005-07-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kitsune-sake.com/hakata-sake-bar/",
+    "note": "日本酒のみを提供する西中洲の専門バー。"
+  },
+  {
+    "shop_name": "四丁目の杜",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区中洲4丁目1-11 内山第45ビル",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3541919464432979:0x9d0f57b2610f59a0?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
+    "note": "中洲の焼酎バー。芋・麦など焼酎の種類が豊富で深夜帯まで営業。"
+  },
+  {
+    "shop_name": "土竜が俺を呼んでいる",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区大名1丁目9-18 カネガエアパート1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-08-12",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://umaga.net/store/26819/",
+    "note": "大名の名物焼酎バー・ラーメン居酒屋。多数の焼酎を揃える深夜営業店。"
+  },
+  {
+    "shop_name": "日本酒Bar 湊〜Sou〜",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区中洲4-7-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-01",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kitsune-sake.com/hakata-sake-bar/",
+    "note": "日本酒常時20種以上・クラフトサケを提供。翌5時まで営業。"
+  },
+  {
+    "shop_name": "日本酒酒場 くもれび",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区春吉3-15-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ004591636/",
+    "note": "旧「日本酒バー 雲レ日」と同一住所で営業。"
+  },
+  {
+    "shop_name": "永野酒店 博多リバレイン店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区下川端町3-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-08-14",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kitsune-sake.com/hakata-sake-bar/",
+    "note": "1960年創業の酒販店による角打ち。"
+  },
+  {
+    "shop_name": "焼酎 ずばばば",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市早良区西新5丁目1-35",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://instagram.com/zubababa_nishijin?igshid=OGQ5ZDc2ODk2ZA==",
+    "note": "壁一面に定番から限定品まで圧巻の焼酎ラインナップを揃える焼酎専門居酒屋。天狗櫻など充実。"
+  },
+  {
+    "shop_name": "焼酎処 あんたいとる",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区中洲4丁目1-19 人形小路",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2003-06",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://instagram.com/baruntitled?igshid=3z0aiaosgc38",
+    "note": "中洲・人形小路の焼酎バー。希少な芋焼酎や香り系焼酎を豊富に揃える。"
+  },
+  {
+    "shop_name": "焼酎居酒屋 乙 大名店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区大名1-10-27 第2小谷ビル3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.otsu-daimyo.com/",
+    "note": "大名の焼酎居酒屋。海鮮・鶏料理と焼酎を看板に掲げる定番店。"
+  },
+  {
+    "shop_name": "牡蠣と日本酒 Oyster & Sake",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区住吉1-6-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kitsune-sake.com/hakata-sake-bar/",
+    "note": "唐泊恵比須かきと日本酒（海中熟成酒等）のペアリング店。"
+  },
+  {
+    "shop_name": "百薬",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区春吉3-16-41",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-07",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kitsune-sake.com/hakata-sake-bar/",
+    "note": "100種類以上の日本酒をセルフで飲み比べできる専門バー。"
+  },
+  {
+    "shop_name": "立ち飲み日本酒BAR 角打ち 宵",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区大名1-2-28 2F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-03-29",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://hitosara.com/0031687097/tel.html",
+    "note": "大名・警固エリアの立ち飲み日本酒バー・角打ち。"
+  },
+  {
+    "shop_name": "酒商菅原",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区渡辺通5-24-30",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-05-26",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kitsune-sake.com/hakata-sake-bar/",
+    "note": "角打ちスペース併設の酒販店。燗酒対応。"
+  },
+  {
+    "shop_name": "酒肴 あざらし",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県北九州市小倉北区片野4丁目13-19",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.instagram.com/syukouazarashi/",
+    "note": "小倉の貴重な焼酎バー・居酒屋。指宿・吉永酒造とコラボしたオリジナル焼酎（あざらし白・黒）も提供。"
+  },
+  {
+    "shop_name": "酔店とーごー",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区大手門3丁目4-22 OMビル B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-02-20",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokuto-asahi.co.jp/pages/drink_store",
+    "note": "朝日酒造（喜界島）公式の「飲める店」掲載店。黒糖焼酎などを取り扱う。"
+  },
+  {
+    "shop_name": "とどろき酒店 薬院stand!（旧店舗）",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区薬院3-7-30",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2016-03",
+    "closed_at": "2020-09-26",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://todoroki-saketen.com/archives/4816",
+    "note": "建物老朽化のため2020年9月26日営業終了。中央区白金1-16-4へ移転。"
+  },
+  {
+    "shop_name": "太公望",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区博多駅前3-27-24",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://zatsu-ke.blog.jp/archives/2026-02.html",
+    "note": "閉店済み。 / 2026-02付ブログで跡地に別店開店記載（閉店日未確認）"
+  },
+  {
+    "shop_name": "宴座 季つね",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区大名1-14-8 サンクアルブル大名3F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://mosaotv.seesaa.net/article/21458862.html",
+    "note": "閉店済み。日本酒飲み放題が好評だった大名の居酒屋。 / ブログで閉店言及あり（正確な閉店日未確認）"
+  },
+  {
+    "shop_name": "日本酒ダイニング璃久",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市南区長丘1-1-8",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2017-12-15",
+    "closed_at": "2025-05-06",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮",
+      "和食"
+    ],
+    "source_url": "https://nd-rikyu.com/",
+    "note": "公式HP閉店告知にて2025年5月6日閉店を確認。"
+  },
+  {
+    "shop_name": "日本酒バー 雲レ日",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区春吉3-15-3",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-02",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://ajitama.hatenablog.jp/entry/20260513/1778681436",
+    "note": "閉店済み。同住所は現「日本酒酒場 くもれび」。 / 2026-05-13付訪問記で2026年2月末閉店と記載"
+  },
+  {
+    "shop_name": "酒処ひろ",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区那の津1-7-2",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1970",
+    "closed_at": "2026-01-08",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://1000bero.net/restaurant-1406/",
+    "note": "福岡競艇場隣接で約50年営業した老舗立ち飲み。焼酎自販機（博多の華・黒霧島等）が名物だったが閉業。"
+  },
+  {
+    "shop_name": "HAKKOU VIGNE",
+    "block": "kyushu_okinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市坂本1-5-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-08-19",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ004050146/",
+    "note": "ワインと日本酒を提供するカウンターバー。"
+  },
+  {
+    "shop_name": "ちょこっとBar MORIYAMA",
+    "block": "kyushu_okinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市賑町3-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2006",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.jalan.net/gourmet/pro_010/g2_3g120/",
+    "note": "森山酒店経営の立ち飲み・角打ちバー。"
+  },
+  {
+    "shop_name": "松尾酒店",
+    "block": "kyushu_okinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市元船町6-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "長崎市元船町の角打ち酒販店。"
+  },
+  {
+    "shop_name": "池野酒店 万津6区店",
+    "block": "kyushu_okinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県佐世保市万津町7-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "佐世保・万津町の角打ち酒販店。"
+  },
+  {
+    "shop_name": "SAKE工房 心-cocoro-",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県奄美市名瀬入舟町18-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokuto-asahi.co.jp/pages/drink_store",
+    "note": "奄美大島・名瀬で黒糖焼酎を提供する店。朝日酒造（喜界島）公式掲載。"
+  },
+  {
+    "shop_name": "まえわり屋",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市千日町15-1 トワベールビル 4F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2010-03",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokuto-asahi.co.jp/pages/drink_store",
+    "note": "前割り焼酎を看板に掲げる天文館の焼酎専門店。朝日酒造（喜界島）公式の「飲める店」掲載店。"
+  },
+  {
+    "shop_name": "コセド酒店中央駅店",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市中央町23-21",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-08",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-shikoku-and-kyushu",
+    "note": "焼酎とともに日本酒も充実する角打ち併設店。"
+  },
+  {
+    "shop_name": "切子と酒器を愉しむ Barすけ",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市山之口町7-16 柚木ビル 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://suke-andmania.com/",
+    "note": "薩摩切子や薩摩焼など好みの酒器で鹿児島焼酎を味わえる天文館のバー。"
+  },
+  {
+    "shop_name": "島酒島料理 塩梅",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県奄美市名瀬金久町11-1 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokuto-asahi.co.jp/pages/drink_store",
+    "note": "奄美大島・名瀬の黒糖焼酎（島酒）と島料理の店。朝日酒造公式掲載。"
+  },
+  {
+    "shop_name": "本格焼酎Bar 礎",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市千日町6-1 天文館フラワービル 4F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2008",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.bar-ishizue.com/?utm_source=google&utm_medium=hpc&utm_campaign=gen",
+    "note": "天文館を代表する鹿児島焼酎専門バー。1,500銘柄以上を揃え、全蔵元の焼酎・黒糖焼酎を網羅。朝日酒造公式掲載。"
+  },
+  {
+    "shop_name": "焼酎BAR S.A.O",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市千日町8-14 貴剛ビル B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2000",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.barsao.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=2036173226961731848",
+    "note": "天文館の焼酎専門バー。鹿児島焼酎・黒糖焼酎・焼酎カクテル・飲み放題コースを展開。朝日酒造公式掲載。"
+  },
+  {
+    "shop_name": "焼酎Bar 酒々蔵",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市山之口町9-17 上原薬局ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "http://shochu-sasakura.com/",
+    "note": "天文館の老舗焼酎バー。200種類以上の鹿児島芋焼酎一升瓶を揃え、郷土料理と共に提供。朝日酒造公式掲載。"
+  },
+  {
+    "shop_name": "焼酎とおでん りんご",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市樋之口町10-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokuto-asahi.co.jp/pages/drink_store",
+    "note": "焼酎とおでんを看板に掲げる天文館の居酒屋。朝日酒造（喜界島）公式の「飲める店」掲載店。"
+  },
+  {
+    "shop_name": "焼酎処 みかん",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市山之口町9-29 第二江戸吉ビル 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.kokuto-asahi.co.jp/pages/drink_store",
+    "note": "天文館の焼酎処。朝日酒造（喜界島）公式の「飲める店」掲載店。"
+  },
+  {
+    "shop_name": "鹿児島焼酎Bar 鹿 ROKU",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市山之口町3-14 ペオニアビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://www.bar-roku.com/?utm_source=google&utm_medium=hpc&utm_campaign=gen",
+    "note": "礎の姉妹店。鹿児島県内全蔵元の焼酎約600銘柄と県産ウイスキー・スピリッツを提供。朝日酒造公式掲載。"
+  },
+  {
+    "shop_name": "日本の地酒と酒肴 恵のおかげ",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市樋之口町8-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "source_url": "https://meshi1.com/tag/nihonsyu",
+    "note": "閉店確認済み。"
+  }
+]

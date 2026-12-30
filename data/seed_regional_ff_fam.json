@@ -1,0 +1,679 @@
+[
+  {
+    "shop_name": "ラッキーピエロ ベイエリア本店",
+    "block": "regional_ff_fam",
+    "prefecture": "北海道",
+    "address": "北海道函館市末広町23-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1987",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://luckypierrot.jp/shop/bayarea/",
+    "note": "函館ご当地バーガー。名物はチャイニーズチキンバーガー",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "みよしの 狸小路店",
+    "block": "regional_ff_fam",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南3条西2丁目16-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1967-05",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "http://www.tenfood.co.jp/e2_annai.htm",
+    "note": "昭和42年5月創業。札幌のぎょうざ＆カレー名物店",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "みかづき 万代店",
+    "block": "regional_ff_fam",
+    "prefecture": "新潟県",
+    "address": "新潟県新潟市中央区万代1-6-1 万代シテイバスセンタービル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1973",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://www.nvcb.or.jp/feature/mikazuki",
+    "note": "新潟ソウルフード「イタリアン」発祥チェーン代表店",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "フレンド 喜多町店",
+    "block": "regional_ff_fam",
+    "prefecture": "新潟県",
+    "address": "新潟県長岡市喜多町字鐙潟572",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1958",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://www.e-friend.co.jp/shop",
+    "note": "1958年創業。長岡名物イタリアンとぎょうざの老舗",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "ファイヤーハウス",
+    "block": "regional_ff_fam",
+    "prefecture": "東京都",
+    "address": "東京都文京区本郷4-5-10 サンファミリー本郷",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1996",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://www.hamburger-gc.jp/fire-house/",
+    "note": "1996年設立。グルメバーガーの先駆け的独立老舗",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "ブラザーズ 人形町本店",
+    "block": "regional_ff_fam",
+    "prefecture": "東京都",
+    "address": "東京都中央区日本橋人形町2-28-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2000-07",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://brozers.co.jp/restaurant/ningyocho.html",
+    "note": "人形町本店の独立系グルメバーガー名店",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "ホームワークス 広尾店",
+    "block": "regional_ff_fam",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区広尾5-1-20 七星舎ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1985",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://homeworks-1.com/",
+    "note": "1985年創業。日本初のグルメハンバーガー店を標榜",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "マリオンクレープ 原宿竹下通り店",
+    "block": "regional_ff_fam",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区神宮前1-6-15 ジュネスビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1977-08",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://news.nissyoku.co.jp/restaurant/grs-334-0021",
+    "note": "1977年8月開業。原宿クレープ文化の先駆け",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "R・ベッカーズ 池袋東口店",
+    "block": "regional_ff_fam",
+    "prefecture": "東京都",
+    "address": "東京都豊島区南池袋1-28-2 池袋パルコ本館",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2023-10-15",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://kaiten-heiten.com/r-beckers-ikebukurohigashiguchi-2/",
+    "note": "首都圏JR系バーガー。2023年10月15日閉店",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "ハニービー 本店",
+    "block": "regional_ff_fam",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横須賀市本町2-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1968",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://www.honeybee-yokosuka.com/access/",
+    "note": "1968年創業。ヨコスカネイビーバーガーの老舗",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "サンテオレ 日本大通り駅店",
+    "block": "regional_ff_fam",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市中区日本大通9 日本大通り駅構内B1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2007-06",
+    "closed_at": "2024-03-26",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%86%E3%82%AA%E3%83%AC",
+    "note": "2007年6月開店、2024年3月26日閉店。県内最終店",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "たこ焼道楽 わなか 千日前本店",
+    "block": "regional_ff_fam",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区難波千日前11-19",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1986",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://takoyaki-wanaka.com/01_company.html",
+    "note": "大阪・千日前発祥の人気たこ焼き本店",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "たこ焼き 甲賀流 大阪アメリカ村本店",
+    "block": "regional_ff_fam",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区西心斎橋2-18-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1974",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E8%B3%80%E6%B5%81_(%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D)",
+    "note": "1974年創業。アメ村三角公園前のたこ焼き本店",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "今屋のハンバーガー 西公園本店",
+    "block": "regional_ff_fam",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区西公園13-13 西公園展望台",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1972",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://hakata.livedoor.biz/archives/2190149.html",
+    "note": "1972年創業。福岡名物ホットドッグ系キッチンカー",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "からつバーガー 唐津うまかもん市場店",
+    "block": "regional_ff_fam",
+    "prefecture": "佐賀県",
+    "address": "佐賀県唐津市久里1961-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1961",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://karatsu-portal.com/gourmet/articles/karatsu-burger",
+    "note": "1961年創業の佐賀ご当地バーガー（番地明記店舗）",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "Big Man 上京町本店",
+    "block": "regional_ff_fam",
+    "prefecture": "長崎県",
+    "address": "長崎県佐世保市上京町7-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1970",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://www.sasebo99.com/restaurant/61566",
+    "note": "1970年創業。自家製ベーコンの佐世保バーガー老舗",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "ハンバーガーショップ ヒカリ 本店",
+    "block": "regional_ff_fam",
+    "prefecture": "長崎県",
+    "address": "長崎県佐世保市矢岳町1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1951",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://meny-meny.com/sasebo-burger-nagasaki/",
+    "note": "1951年創業。佐世保バーガー草分け的老舗",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "A&W 牧港店",
+    "block": "regional_ff_fam",
+    "prefecture": "沖縄県",
+    "address": "沖縄県浦添市牧港4-9-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1969-08-25",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://www.awok.co.jp/shopsearch/makiminato/",
+    "note": "1969年8月25日開店。沖縄限定ドライブイン象徴店",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "Jef 与那原店",
+    "block": "regional_ff_fam",
+    "prefecture": "沖縄県",
+    "address": "沖縄県島尻郡与那原町字上与那原467",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1986",
+    "closed_at": "",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://www.tabirai.net/sightseeing/column/0009983.aspx",
+    "note": "沖縄限定。ゴーヤーバーガー等のドライブイン",
+    "category": "ファストフード"
+  },
+  {
+    "shop_name": "味のまるまつ 茂庭店",
+    "block": "regional_ff_fam",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市太白区茂庭1丁目2番地",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-11-23",
+    "closed_at": "",
+    "categories": [
+      "ファミレス"
+    ],
+    "source_url": "http://www.re-marumatu.co.jp/information/restaurant_list.html",
+    "note": "東北中心のカルラ運営和風ファミリーレストラン",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "ばんどう太郎 総本店",
+    "block": "regional_ff_fam",
+    "prefecture": "茨城県",
+    "address": "茨城県猿島郡境町長井戸297-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1975-04",
+    "closed_at": "",
+    "categories": [
+      "ファミレス"
+    ],
+    "source_url": "https://shop.bandotaro.co.jp/detail/230/",
+    "note": "北関東中心。名物みそ煮込みうどんの家族レストラン",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "フライングガーデン 小山50号店",
+    "block": "regional_ff_fam",
+    "prefecture": "栃木県",
+    "address": "栃木県小山市萩島115-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1976-11",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://fgarden.co.jp/about/index.php",
+    "note": "1976年11月創業（小山市）。看板は爆弾ハンバーグ",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "いっちょう 藤岡店",
+    "block": "regional_ff_fam",
+    "prefecture": "群馬県",
+    "address": "群馬県藤岡市藤岡1744-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "ファミレス"
+    ],
+    "source_url": "https://www.icho.co.jp/1324/",
+    "note": "群馬中心・北関東の個室型大型ローカルファミレス",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "ピッツァ＆パスタ るーぱん 蕨西口店",
+    "block": "regional_ff_fam",
+    "prefecture": "埼玉県",
+    "address": "埼玉県蕨市中央3-5-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://www.ru-pan.com/company",
+    "note": "埼玉ローカルのピザ＆パスタ系ファミレス",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "北海道生まれ 和食処とんでん 白幡店",
+    "block": "regional_ff_fam",
+    "prefecture": "埼玉県",
+    "address": "埼玉県さいたま市南区白幡1-14-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "ファミレス"
+    ],
+    "source_url": "https://www.tonden.co.jp/shop/35",
+    "note": "北海道・関東中心の和食ファミレス（関東本社併設）",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "アンナミラーズ 南青山店",
+    "block": "regional_ff_fam",
+    "prefecture": "東京都",
+    "address": "東京都港区南青山2-26-34 セイザンⅡ",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-02-13",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://www.annamillersrestaurant.jp/news20260209.html",
+    "note": "2026年2月13日新規復活オープン。パイが名物",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "アンナミラーズ 高輪店",
+    "block": "regional_ff_fam",
+    "prefecture": "東京都",
+    "address": "東京都港区高輪4-10-18 京急ショッピングセンターウィング高輪2F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1983-11-30",
+    "closed_at": "2022-08-31",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://www.annamillersrestaurant.jp/info_close.html",
+    "note": "2022年8月31日閉店。約40年営業した伝説店舗",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "ガスト 国立店（旧すかいらーく1号店）",
+    "block": "regional_ff_fam",
+    "prefecture": "東京都",
+    "address": "東京都府中市西府町5-16-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1970",
+    "closed_at": "2024-01-08",
+    "categories": [
+      "ファミレス"
+    ],
+    "source_url": "https://iine-kunitachi.net/open/15269/",
+    "note": "1970年開業の日本初ファミレス1号店。2024年閉店",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "カウボーイ家族 石神井店",
+    "block": "regional_ff_fam",
+    "prefecture": "東京都",
+    "address": "東京都練馬区下石神井2-3-2",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2010-12",
+    "closed_at": "2022-04-03",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://cowboy-family.jp/shop_search/kanto/syakujii/tabid/90/Default.html",
+    "note": "ロイヤル系ステーキ＆サラダバー。2022年4月閉店",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "ハングリータイガー 保土ヶ谷本店",
+    "block": "regional_ff_fam",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市保土ケ谷区星川3-23-13",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://hungrytiger.co.jp/location/hodogaya.html",
+    "note": "横浜中心。炭焼きオリジナルハンバーグの老舗本店",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "あっぷるぐりむ 長野栗田店",
+    "block": "regional_ff_fam",
+    "prefecture": "長野県",
+    "address": "長野県長野市栗田1807-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1977",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://www.nta.co.jp/media/tripa/articles/tMace",
+    "note": "信州・北陸エリアのローカルファミリーレストラン",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "みんなのテンホウ 諏訪城南店",
+    "block": "regional_ff_fam",
+    "prefecture": "長野県",
+    "address": "長野県諏訪市城南1-2365-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1956",
+    "closed_at": "",
+    "categories": [
+      "ファミレス"
+    ],
+    "source_url": "https://tenhoo.jp/p/overview/",
+    "note": "1956年創業。長野ご当地ファミリー中華食堂",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "炭焼きレストランさわやか 掛川本店",
+    "block": "regional_ff_fam",
+    "prefecture": "静岡県",
+    "address": "静岡県掛川市大池3001-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1977",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://tsplus.asahi.co.jp/tsalad/guest/guest20260523/",
+    "note": "1977年創業・静岡限定。名物げんこつハンバーグ",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "ステーキのあさくま 本店",
+    "block": "regional_ff_fam",
+    "prefecture": "愛知県",
+    "address": "愛知県日進市赤池町西組32",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1962-03",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://www.asakuma.co.jp/shoplist/honten.html",
+    "note": "東海発祥のステーキ＆サラダバー老舗本店",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "キャナリィ・ロウ 豊橋本店",
+    "block": "regional_ff_fam",
+    "prefecture": "愛知県",
+    "address": "愛知県豊橋市平川本町1-2-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1984-06",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://www.canneryrow.co.jp/",
+    "note": "豊橋発祥。前菜＆ドルチェバイキングの南欧風店",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "トマト＆オニオン 創業店",
+    "block": "regional_ff_fam",
+    "prefecture": "京都府",
+    "address": "京都府舞鶴市丸山口町75-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1979",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://store-info.skylark.co.jp/map/440001/",
+    "note": "京都・舞鶴発祥のアメリカンダイニング創業店",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "ベビーフェイスプラネッツ 押熊店",
+    "block": "regional_ff_fam",
+    "prefecture": "奈良県",
+    "address": "奈良県奈良市神功5-1-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2000-03-21",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://babyface-planets.com/shoplist/baby-face-%E6%8A%BC%E7%86%8A%E5%BA%97",
+    "note": "奈良発祥。オムライスやパスタのバリ風店舗",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "ミスター・バーク 岡山下中野店",
+    "block": "regional_ff_fam",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市南区下中野1410-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1988-05",
+    "closed_at": "",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://www.mr-b.jp/shop01.html",
+    "note": "1988年5月創業。岡山中心の健康バーグ・ステーキ",
+    "category": "ファミレス"
+  },
+  {
+    "shop_name": "カウボーイ家族 青山店",
+    "block": "regional_ff_fam",
+    "prefecture": "福岡県",
+    "address": "福岡県北九州市八幡西区青山3-2-54",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2012-11-26",
+    "closed_at": "2022-06-30",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "source_url": "https://cowboy-family.jp/shop_search/kyushu/aoyama/tabid/125/Default.html",
+    "note": "旧ロイヤルホスト1号店跡。2022年6月30日閉店",
+    "category": "ファミレス"
+  }
+]

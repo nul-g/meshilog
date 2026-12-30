@@ -1,0 +1,3598 @@
+[
+  {
+    "shop_name": "かつ徳 平岸店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市豊平区平岸2条15丁目4番18号",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2005-10",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://katsutoku.jp/shop/",
+    "note": "北海道の人気とんかつチェーン「こだわりとんかつ かつ徳」の平岸店。"
+  },
+  {
+    "shop_name": "かつ徳 豊平店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市豊平区豊平4条6丁目1番15号",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-03",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://katsutoku.jp/shop/toyohira/",
+    "note": "北海道の人気とんかつチェーン「こだわりとんかつ かつ徳」の札幌店舗。"
+  },
+  {
+    "shop_name": "とんかつ檍 札幌大通店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南1条西5丁目5-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-10",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "カレー",
+      "定食"
+    ],
+    "source_url": "https://satumeshi.com/yousyoku/6112/",
+    "note": "東京・蒲田発の名店「とんかつ檍」の札幌2号店。ロースかつ定食・特ロースかつカレーが看板。"
+  },
+  {
+    "shop_name": "とんかつ玉藤 旭川大雪通店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道旭川市大雪通7丁目506-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-12-01",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tamafuji.do-kyu.com/shop/",
+    "note": "老舗とんかつ玉藤の旭川エリア店舗。"
+  },
+  {
+    "shop_name": "とんかつ玉藤 札幌東急店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区北4条西2-1 東急百貨店10F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-09-15",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tamafuji.do-kyu.com/shop/",
+    "note": "札幌の老舗とんかつ専門店。東急百貨店10Fのレストラン店舗（B1Fに惣菜店）。"
+  },
+  {
+    "shop_name": "とんかつ玉藤 清田店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道札幌市清田区清田2条2丁目16-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tamafuji.do-kyu.com/shop/",
+    "note": "札幌の老舗とんかつ専門店。月曜定休（祝日は営業）。"
+  },
+  {
+    "shop_name": "和風とんかつ専門店 とん悦",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "address": "北海道函館市宝来町22-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1971",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食",
+      "和食"
+    ],
+    "source_url": "https://iko-yo.net/facilities/7921",
+    "note": "函館の和風とんかつ専門店。"
+  },
+  {
+    "shop_name": "とんかつ えんどう",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区五橋2-8-17",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2020-06-25",
+    "closed_at": "2025-03",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=02022-1361459",
+    "note": "仙台・五橋エリアのとんかつ専門店。日曜定休。"
+  },
+  {
+    "shop_name": "とんかつの店 庄内 仙台本店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市若林区若林5丁目6-21",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1977",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "http://shonai-g.com/sp/shonai-sendai.html",
+    "note": "仙台で親しまれる「とんかつの店 庄内」の本店。"
+  },
+  {
+    "shop_name": "とんかつ大町 西多賀店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市太白区西多賀3丁目8-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-12",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.oomachi1947.co.jp/about",
+    "note": "1947年創業の仙台老舗「とんかつ大町」の西多賀店。"
+  },
+  {
+    "shop_name": "とんかつ かつせい",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区北目町7-25",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1981",
+    "closed_at": "2025-09-06",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://sendai-tushin.jp/2025/09/09/post-456613/",
+    "note": "仙台・北目町で44年続いた老舗とんかつ名店。店主の体調悪化等により2025年9月6日をもって閉店。"
+  },
+  {
+    "shop_name": "とんかつ大町 テイクアウト専門 八木山店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市太白区八木山本町1-27-9",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1977",
+    "closed_at": "2025-03-17",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://sendaiminami-tusin.com/tonkatsu250308/",
+    "note": "テイクアウト店舗として営業後、2025年3月17日をもって完全閉店。同年8月には建物解体を確認。"
+  },
+  {
+    "shop_name": "ミナトノトウヤ（旧店舗・ムカエル1F）",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県気仙沼市南町海岸1-14 ムカエル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2017",
+    "closed_at": "2026-10-15",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://sendai-tushin.jp/2026/10/16/post-536042/",
+    "note": "9年間営業したムカエル1Fでの営業を2026年10月15日で終了。気仙沼市上田中1-2-9（唐や別館）へ移転予定。"
+  },
+  {
+    "shop_name": "とんかつ とん八 本店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "山形県",
+    "address": "山形県山形市南館2-1-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1992-06",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://ton8.jp/store/",
+    "note": "山形を代表する地元発とんかつチェーンの本店。平田牧場産豚肉を使用。"
+  },
+  {
+    "shop_name": "平田牧場 ホテルメトロポリタン山形店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "山形県",
+    "address": "山形県山形市香澄町1-1-1 ホテルメトロポリタン山形2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2010-02",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.hiraboku.info/shop/metropolitan/",
+    "note": "山形ブランド豚（平田牧場三元豚・金華豚）の直営とんかつ・豚肉料理店。"
+  },
+  {
+    "shop_name": "とんかつ むら八 上田店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市上田4丁目21-31",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1978",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://murahachi.co.jp/restaurant",
+    "note": "岩手ブランド豚・佐助豚ロースかつ、アーク牧場ヒレかつ、牡蠣フライが人気。"
+  },
+  {
+    "shop_name": "とんかつ専門店 むら八 フェザン店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市盛岡駅前通1-44 盛岡駅ビル フェザンB1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1979",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://murahachi.co.jp/restaurant",
+    "note": "盛岡駅ビル内の専門店。名物わらじかつをはじめとする各種とんかつ定食。"
+  },
+  {
+    "shop_name": "かねまる食堂",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県南会津郡南会津町松戸原313",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1962",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tobu.co.jp/odekake/enjoy/aizu/01.html/",
+    "note": "南会津エリアで知られるソースカツ丼の名店。"
+  },
+  {
+    "shop_name": "とんかつ番番",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県会津若松市東千石2-1-32",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1978",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tobu.co.jp/odekake/enjoy/aizu/01.html/",
+    "note": "会津ソースカツ丼で知られる地元人気とんかつ店。"
+  },
+  {
+    "shop_name": "まるやま 郡山本店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県郡山市安積町荒井1-39",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1970",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.maruzu.com/company/",
+    "note": "郡山市安積エリアの定番とんかつ専門店。"
+  },
+  {
+    "shop_name": "カツ亭 松川本店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県福島市松川町下川崎佐久間85-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.katsutei.jp/shop.html",
+    "note": "福島市南部の大型とんかつ専門店（全100席・駐車場60台）。"
+  },
+  {
+    "shop_name": "元祖煮込みソースカツ丼 なかじま",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県会津若松市上町2-39",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1948",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.aizukanko.com/spot/1193",
+    "note": "会津ソースカツ丼の代表格。ソースカツ丼・煮込みソースカツ丼が看板。"
+  },
+  {
+    "shop_name": "十文字屋",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県会津若松市河東町浅山字堂ヶ入丙1602",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1989",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://jumonjiya-bandaikatsu.com/",
+    "note": "ボリューム満点の会津ソースカツ丼（磐梯カツ丼）で有名な人気店。"
+  },
+  {
+    "shop_name": "白孔雀食堂",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "address": "福島県会津若松市宮町10-37",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1945",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tobu.co.jp/odekake/enjoy/aizu/01.html/",
+    "note": "会津若松の名物ソースカツ丼老舗。売り切れ次第終了。"
+  },
+  {
+    "shop_name": "とんかつ かつ吉 山王店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "address": "秋田県秋田市山王1-3-16",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2013-11-01",
+    "closed_at": "2025-03-22",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://4travel.jp/dm_shisetsu/10129666",
+    "note": "秋田市の官庁街・山王エリアのとんかつ店。"
+  },
+  {
+    "shop_name": "とんかつかつ吉 外旭川店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "address": "秋田県秋田市外旭川八幡田1-1-36",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2023-08",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://akitashi.goguynet.jp/2023/08/30/tonkatsukatsuyoshiclose/",
+    "note": "ホットペッパーグルメで閉店表記を確認。正確な閉店日は未確認。 / 号外NET秋田市(2023-08-30)でテナント募集確認"
+  },
+  {
+    "shop_name": "かつ美亭",
+    "block": "hokkaido_tohoku",
+    "prefecture": "青森県",
+    "address": "青森県青森市東大野二丁目1-28",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2001",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "http://www.seiyouken.com/company/",
+    "note": "精養軒運営の地元老舗とんかつ専門店"
+  },
+  {
+    "shop_name": "とんかつ喜多八",
+    "block": "hokkaido_tohoku",
+    "prefecture": "青森県",
+    "address": "青森県弘前市外崎4丁目5-23",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://allhirosaki.com/shop",
+    "note": "創業50年超の老舗、県産豚と生パン粉"
+  },
+  {
+    "shop_name": "原食堂",
+    "block": "hokkaido_tohoku",
+    "prefecture": "青森県",
+    "address": "青森県青森市松原1-14-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "http://niboshikai.com/gallery/%E5%8E%9F%E9%A3%9F%E5%A0%82/",
+    "note": "創業60年超の老舗食堂、かつ丼が人気"
+  },
+  {
+    "shop_name": "とんかつ おおの",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "address": "千葉県千葉市中央区市場町8-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1975",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://retty.me/area/PRE12/ARE45/SUB4501/100001155910/",
+    "note": "千葉市中央区の昼営業中心の個人とんかつ店"
+  },
+  {
+    "shop_name": "とんかつ大倉",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "address": "千葉県千葉市美浜区幸町1丁目15-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-12",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://araikumamonblog.com/tonkatuookura/",
+    "note": "屋号継承の人気店、2026年12月営業確認"
+  },
+  {
+    "shop_name": "老舗とんかつ甲子屋",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "address": "千葉県流山市流山2丁目298",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1890",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kinoeneya.jp/",
+    "note": "流山の厳選銘柄豚を使う老舗とんかつ店"
+  },
+  {
+    "shop_name": "さく膳",
+    "block": "kanto_koshinetsu",
+    "prefecture": "埼玉県",
+    "address": "埼玉県川越市元町1-15-11",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2025-08",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kawagoe-ichibangai.com/store/sakuzen/",
+    "note": "川越一番街商店街の個人とんかつ店"
+  },
+  {
+    "shop_name": "わらじかつ安田屋",
+    "block": "kanto_koshinetsu",
+    "prefecture": "埼玉県",
+    "address": "埼玉県秩父郡小鹿野町小鹿野392",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://ogano-machi.jp/spot/1481/",
+    "note": "秩父名物わらじかつ丼の個人老舗"
+  },
+  {
+    "shop_name": "とんかつ とん沢",
+    "block": "kanto_koshinetsu",
+    "prefecture": "埼玉県",
+    "address": "埼玉県ふじみ野市上福岡1丁目6-26",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-05",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://fujimi-fujimino.goguynet.jp/2026/04/27/tonsawa-2/",
+    "note": "上福岡の地元愛され店、2026年5月閉店"
+  },
+  {
+    "shop_name": "とんかつ とん甲",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "address": "山梨県甲府市若松町6-43",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000352022/",
+    "note": "甲府市の個人経営とんかつ専門店"
+  },
+  {
+    "shop_name": "とんかつ元禄",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "address": "山梨県富士吉田市上吉田7丁目3-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1973",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-genroku.com/",
+    "note": "1973年創業、富士吉田の老舗とんかつ"
+  },
+  {
+    "shop_name": "直治朗",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "address": "山梨県中巨摩郡昭和町飯喰415",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1991",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://r.gnavi.co.jp/cdevfcdz0000/",
+    "note": "昭和町の個人とんかつ専門店"
+  },
+  {
+    "shop_name": "とんかつ太郎 分店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "新潟県",
+    "address": "新潟県新潟市中央区文京町9-18 アドラブール文京町1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://gatachira.com/local/gourmet/91230/",
+    "note": "タレかつ丼が看板、移転後40年超営業"
+  },
+  {
+    "shop_name": "とんかつ太郎 古町本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "新潟県",
+    "address": "新潟県新潟市中央区古町通6番町973",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1931",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tonkatsutaro.com/company.html",
+    "note": "卵でとじない新潟タレかつ丼発祥の老舗"
+  },
+  {
+    "shop_name": "とんかつ鉄平",
+    "block": "kanto_koshinetsu",
+    "prefecture": "新潟県",
+    "address": "新潟県長岡市千秋1丁目228-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-11",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://gatachira.com/local/open-close/10227966/",
+    "note": "名物鉄平とんかつ、創業30年超で閉店"
+  },
+  {
+    "shop_name": "とんかつ Fry家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都新宿区高田馬場1-32-11 小澤ビルB1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-10-01",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://otonano-shumatsu.com/articles/536923/2",
+    "note": "旧・成蔵／なりくら跡地に出店した高田馬場の高評価とんかつ店。"
+  },
+  {
+    "shop_name": "とんかつ けい太",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都杉並区松庵3-41-1 西荻高架下",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-11-29",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tablecheck.com/ja/tonkatsu-keita",
+    "note": "西荻窪のとんかつ名店・百名店常連。鹿児島県産六白黒豚などが看板。"
+  },
+  {
+    "shop_name": "とんかつ すぎ田",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都台東区寿3-8-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1977",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://r.gnavi.co.jp/5vne75bh0000/map/",
+    "note": "蔵前の老舗名店。ソテーやロース・ヒレとんかつが看板。"
+  },
+  {
+    "shop_name": "とんかつ ひなた",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都新宿区高田馬場2-13-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-01-12",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/tonkatsu-hinata",
+    "note": "高田馬場のミシュラン掲載・百名店級とんかつ店。漢方三元豚などの部位別コース・定食が人気。"
+  },
+  {
+    "shop_name": "とんかつ まい泉 青山本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区神宮前4-8-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1978-07",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食",
+      "和食"
+    ],
+    "source_url": "https://mai-sen.com/shop/shop-9960/",
+    "note": "旧銭湯建築を活かした青山本店。「箸で切れるやわらかなとんかつ」・ヒレかつサンドで有名。"
+  },
+  {
+    "shop_name": "とんかつ 丸一",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都大田区蒲田5-28-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1964",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://r.gnavi.co.jp/mwvf032g0000/map/",
+    "note": "蒲田御三家の一角。極上ロースかつ・ひれかつが看板の行列店。"
+  },
+  {
+    "shop_name": "とんかつ 丸七 門前仲町本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都江東区門前仲町1-12-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-08-18",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://4travel.jp/dm_shisetsu/11921348",
+    "note": "極厚の「焼きカツ丼」で一世を風靡した門前仲町の行列本店。"
+  },
+  {
+    "shop_name": "とんかつ 丸五",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都千代田区外神田1-8-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1975",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.entre-support.co.jp/service/touki/akihabara/lunch/marugo",
+    "note": "秋葉原の超行列名店・ミシュラン掲載。特ロースかつ・特ヒレかつが看板。"
+  },
+  {
+    "shop_name": "とんかつ 成蔵",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都杉並区成田東4-33-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-07",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://sotokoto-online.jp/uncategorized/12180",
+    "note": "高田馬場から2019年7月に南阿佐ヶ谷へ移転。低温揚げの白いとんかつ・シャ豚ブリアンが看板。"
+  },
+  {
+    "shop_name": "とんかつ 燕楽（池上）",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都大田区池上6-1-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2005",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://ikeshoren.jp/shops/ikegami_yanagimoto_dorikai/food_drink/yanagimoto_014/",
+    "note": "新橋・燕楽で18年修行した店主が池上で暖簾分けした人気店。"
+  },
+  {
+    "shop_name": "とんかつ 鈴新",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都新宿区荒木町10-28 十番館ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1958",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.menu-tokyo.jp/search/detail.php?lang=jp&shop_id=1700074",
+    "note": "四谷三丁目・荒木町の人気老舗とんかつ店。かけかつ丼など独創的なかつ丼でも有名。"
+  },
+  {
+    "shop_name": "とんかつ 銀座梅林 本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区銀座7-8-1 銀座梅林ビルB1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1927-02-22",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://karaksahotels.com/ginza/guide/eat003/",
+    "note": "銀座初のとんかつ専門店として知られる老舗本店。スペシャルカツ丼やヒレかつが看板。"
+  },
+  {
+    "shop_name": "とんかつ富士㐂 人形町店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区日本橋人形町1-5-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kiwa-group.co.jp/fujiki_ningyocho/",
+    "note": "際コーポレーション運営のとんかつ専門店。厚切りロースやブランド豚を提供。"
+  },
+  {
+    "shop_name": "とんかつ屋 いわい 大門",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都港区芝公園2-3-7 玉川ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://otonano-shumatsu.com/articles/536923/2",
+    "note": "大門・芝公園エリアの人気とんかつ店。"
+  },
+  {
+    "shop_name": "とんかつ檍 京急蒲田店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都大田区蒲田4-19-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-10-04",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-aoki.com/shop/",
+    "note": "とんかつ檍の京急蒲田駅近店舗。"
+  },
+  {
+    "shop_name": "とんかつ檍 日本橋店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区日本橋室町4-2-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-04-17",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-aoki.com/shop/",
+    "note": "とんかつ檍の日本橋店舗。日曜・第3月曜定休。"
+  },
+  {
+    "shop_name": "とんかつ檍 浅草橋店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都台東区浅草橋5-20-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-08-15",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-aoki.com/shop/",
+    "note": "とんかつ檍の浅草橋店舗。月曜定休。"
+  },
+  {
+    "shop_name": "とんかつ檍 蒲田本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都大田区蒲田5-43-7 ロイヤルハイツ蒲田102",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2010",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-aoki.com/shop/",
+    "note": "林SPFポークと岩塩で味わう蒲田御三家の一角・本店。"
+  },
+  {
+    "shop_name": "とんかつ檍 銀座4丁目店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区銀座4-3-2 銀座槁ビル5F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-10-23",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-aoki.com/shop/",
+    "note": "とんかつ檍の銀座4丁目店（年中無休）。"
+  },
+  {
+    "shop_name": "とんかつ檍 銀座8丁目店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都中央区銀座8-8-7 第3ソワレ・ドビルB1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-03-26",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-aoki.com/shop/",
+    "note": "とんかつ檍の銀座8丁目店（水曜定休）。銀座4丁目店とは別店舗。"
+  },
+  {
+    "shop_name": "とんかつ自然坊",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都大田区久が原4-19-24",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1991",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://otonano-shumatsu.com/articles/536923/2",
+    "note": "久が原のとんかつ百名店常連。とんかつのほか生ホタテや海老フライも人気。"
+  },
+  {
+    "shop_name": "ぽん多本家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都台東区上野3-23-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1905",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食",
+      "和食"
+    ],
+    "source_url": "https://rurubu.jp/andmore/spot/80011434",
+    "note": "御徒町・上野の老舗洋食・とんかつ名店。カツレツが看板。"
+  },
+  {
+    "shop_name": "トンカツの店 豚珍館",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都新宿区西新宿1-13-8 ルシエル西新宿",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1977",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://getnews.jp/archives/3429703",
+    "note": "新宿西口の行列コスパ名店。とんかつ・紙かつ・ジャンボメンチなど。"
+  },
+  {
+    "shop_name": "ポンチ軒",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都千代田区神田小川町2-8 扇ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2012",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食",
+      "カレー"
+    ],
+    "source_url": "https://www.ponchiken.jp/",
+    "note": "2012年創業。神田小川町のビブグルマン連続選出名店。特ロース・特ヒレ・カツカレーも人気。"
+  },
+  {
+    "shop_name": "井泉 本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都文京区湯島3-40-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1930",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.isen-honten.jp/shop",
+    "note": "1930年（昭和5年）創業の老舗。上野広小路・湯島エリアで「お箸できれるやわらかいとんかつ」とヒレかつサンド発祥として知られる。"
+  },
+  {
+    "shop_name": "東京とんかつ がぶう 上野御徒町店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都台東区上野4-6-4 OGSⅡ B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-04-25",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000003.000155297.html",
+    "note": "オープン10ヶ月で食べログとんかつ百名店2026選出。銘柄豚を使用。"
+  },
+  {
+    "shop_name": "東京とんかつ がぶう 原宿店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区神宮前6-29-4 渋原XROSS 6F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000005.000155297.html",
+    "note": "東京とんかつ がぶうの原宿店舗。ディナーは完全予約制コース展開。"
+  },
+  {
+    "shop_name": "とんかつちとせ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "栃木県",
+    "address": "栃木県芳賀郡益子町大字益子2666-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1976",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "http://www.mashiko-kankou.org/shop/?shop=00545",
+    "note": "益子の人気店、ロースかつ定食が看板"
+  },
+  {
+    "shop_name": "とんかつれんが",
+    "block": "kanto_koshinetsu",
+    "prefecture": "栃木県",
+    "address": "栃木県足利市朝倉町394-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tonkaturenga.com/%E5%9C%B0%E5%9B%B3",
+    "note": "足利の個人経営とんかつ専門店"
+  },
+  {
+    "shop_name": "旨いとんかつ かつ盛",
+    "block": "kanto_koshinetsu",
+    "prefecture": "栃木県",
+    "address": "栃木県宇都宮市下平出町2370-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1997-11",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://miyashoku.com/katsusei/",
+    "note": "宇都宮の地元密着とんかつ専門店"
+  },
+  {
+    "shop_name": "とんかつ勝 追浜本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横須賀市追浜東町3丁目65",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-masaru.com/",
+    "note": "1969年創業、平牧三元豚使用の名店"
+  },
+  {
+    "shop_name": "鎌倉かつ亭 あら珠 総本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "address": "神奈川県鎌倉市小町1-5-24",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-03-02",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://aratama-katsutei-souhonten.com/",
+    "note": "鎌倉駅東口近くの地元系とんかつ本店"
+  },
+  {
+    "shop_name": "とんかつ とん亭",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市青葉区桜台14-12",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1983",
+    "closed_at": "2026-11-20",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://yokohamamidori-aoba.goguynet.jp/2026/11/19/tontei-close/",
+    "note": "桜台で43年、移転準備で2026/11/20閉店"
+  },
+  {
+    "shop_name": "志多美屋本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "address": "群馬県桐生市浜松町1-1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1926",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.sitamiya.com/annai.html",
+    "note": "桐生ソースかつ丼の老舗名店"
+  },
+  {
+    "shop_name": "藤屋食堂",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "address": "群馬県桐生市清瀬町5-49",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1967",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tabi-mag.jp/gu0389/",
+    "note": "桐生の老舗町食堂、ソースかつ丼が名物"
+  },
+  {
+    "shop_name": "西洋亭 市",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "address": "群馬県前橋市千代田町2-12-12",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1915",
+    "closed_at": "2025-05-31",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.gunlabo.net/shop/shop.shtml?s=1568",
+    "note": "元祖ソースカツ丼継承店、2025/5/31閉店"
+  },
+  {
+    "shop_name": "あぢま ひたちなか本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "茨城県",
+    "address": "茨城県ひたちなか市西光地2-1-25",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1971-05",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://recruit.adima.jp/about",
+    "note": "茨城銘柄豚使用の地元とんかつ本店"
+  },
+  {
+    "shop_name": "とんかつ かつ吉",
+    "block": "kanto_koshinetsu",
+    "prefecture": "茨城県",
+    "address": "茨城県土浦市田中2-13-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "http://www.katsukichi.com/information/",
+    "note": "土浦の名店、茨城ブランド豚を使用"
+  },
+  {
+    "shop_name": "とんかつ 八戒",
+    "block": "kanto_koshinetsu",
+    "prefecture": "茨城県",
+    "address": "茨城県水戸市笠原町600-54",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-08-09",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.ibarakiguide.jp/spot.php?code=1500&mode=detail",
+    "note": "水戸の個人経営とんかつ専門店"
+  },
+  {
+    "shop_name": "たけだ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "address": "長野県伊那市山寺234-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1982",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tonkatu-takeda.com/shop",
+    "note": "伊那ソースかつ丼、精肉店直営の名店"
+  },
+  {
+    "shop_name": "明治亭 駒ヶ根本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "address": "長野県駒ヶ根市赤穂898-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1928",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.meijitei.com/komaganeten.html",
+    "note": "駒ヶ根ソースかつ丼の定番本店"
+  },
+  {
+    "shop_name": "軽食&喫茶 ガロ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "address": "長野県駒ヶ根市赤穂759-336",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食",
+      "喫茶"
+    ],
+    "source_url": "https://www.kankou-komagane.com/kankou/2203/",
+    "note": "駒ヶ根ソースかつ丼の有名個人喫茶"
+  },
+  {
+    "shop_name": "とんかつ屋 豚ッ虎",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "address": "三重県伊勢市小俣町元町508",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-10-12",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kaiten-heiten.com/tonkatsuya-buttora/",
+    "note": "伊勢市小俣町に2026年10月オープン。"
+  },
+  {
+    "shop_name": "とんかつ野崎",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "address": "三重県松阪市長月町9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://r.gnavi.co.jp/mkn8sxyd0000/",
+    "note": "食べログとんかつ百名店2026選出。松阪の老舗人気とんかつ店。"
+  },
+  {
+    "shop_name": "まつもとの来来憲",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "address": "三重県四日市市松本2-7-24",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1977-02",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://matumoto-rairaiken.com/",
+    "note": "元祖四日市名物・大とんてき（豚肩ロース250g）の行列店。"
+  },
+  {
+    "shop_name": "来来憲 本店",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "address": "三重県四日市市小生町229-186",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1951",
+    "closed_at": "2020",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://multi845.exblog.jp/30681829/",
+    "note": "四日市とんてき発祥系・来来憲本店（旧・小生町）。2020年頃閉店。"
+  },
+  {
+    "shop_name": "富金豚 富山マルート店",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県富山市明輪町1-231 MAROOT4F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-03-18",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kiwa-group.co.jp/2022-03-10/",
+    "note": "富山駅前マルート4階のとんかつ専門店。"
+  },
+  {
+    "shop_name": "本舗 とんかつ柿エ門",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県高岡市赤祖父713",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://takaoka.mypl.net/shop/00000339586/access",
+    "note": "高岡市赤祖父の地元密着とんかつ店。"
+  },
+  {
+    "shop_name": "やわらかとんかつ かつ兵衛 空港通り店",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "address": "富山県富山市二口町5-1-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2010",
+    "closed_at": "2026-12-15",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.hanato-group.com/category/katsubei-topics/",
+    "note": "有限会社はなと運営。2026年12月15日閉店（公式告知あり）。"
+  },
+  {
+    "shop_name": "とんかつ 螢水",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "address": "岐阜県岐阜市加納栄町通2-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-06-18",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-keisui.com/",
+    "note": "食べログとんかつ百名店2026初選出（岐阜県で唯一の選出）。"
+  },
+  {
+    "shop_name": "加登屋食堂",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "address": "岐阜県瑞浪市寺河戸町1144-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1921",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "http://j47.jp/kadoya/",
+    "note": "瑞浪駅徒歩1分。ご当地あんかけかつ丼で知られる老舗食堂。"
+  },
+  {
+    "shop_name": "かつさと 岡崎店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県岡崎市大樹寺3-1-13",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-08-10",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "http://www.katsusato.com/shop/",
+    "note": "愛知発のかつ丼・とんかつ店（岡崎市大樹寺）。"
+  },
+  {
+    "shop_name": "すゞ家 赤門店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区大須3-11-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1947",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tabemaro.jp/shop/kurobutayaramuchii/",
+    "note": "大須・赤門通のとんかつ・ヒレカツ老舗名店。"
+  },
+  {
+    "shop_name": "とんかつ 土本",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市千種区池下1-3-1 パックス池下 1B",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-05-30",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://chiku-san.com/20240530-tsuchimoto-ikeshita-open/",
+    "note": "食べログとんかつ百名店2026初選出（池下駅近く）。"
+  },
+  {
+    "shop_name": "とんかつジョニー",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中村区名駅3-25-9 第一堀内ビル 地下1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-11-02",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://jouhou.nagoya/tonkatsu-johnny/",
+    "note": "食べログとんかつ百名店2026初選出（国際センター駅近く）。"
+  },
+  {
+    "shop_name": "とんかつ食房 厚○",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市守山区下志段味1-301",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-5422594",
+    "note": "食べログとんかつ百名店2026選出。旧住所表記：大字下志段味字釼当先1022。"
+  },
+  {
+    "shop_name": "ぶた いながき",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市瑞穂区洲雲町3-26 ブロアセレッソ1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://nagoya-meshi.com/recommend/tenpura/butainagaki",
+    "note": "食べログとんかつ百名店2026選出（桜山駅近く）。"
+  },
+  {
+    "shop_name": "カツレツMATUMURA",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中村区名駅3-28-12 大名古屋ビルヂング3階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-03-09",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.katuretumatumura.jp/",
+    "note": "食べログとんかつ百名店2026選出。厳選銘柄豚のカツレツ専門店。"
+  },
+  {
+    "shop_name": "カツレツMATUMURA bis CHUNICHI BUILDING",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区栄4-1-1 中日ビル3階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-04-23",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://chunichi-building.jp/shop/p924/",
+    "note": "栄・中日ビル3階に展開するカツレツMATUMURAの姉妹店。"
+  },
+  {
+    "shop_name": "味処 叶",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区栄3-4-110",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1949",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tabemaro.jp/shop/kurobutayaramuchii/",
+    "note": "栄の老舗味噌カツ丼名店。"
+  },
+  {
+    "shop_name": "四間道とんかつ わだ福",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市西区那古野1-35-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-10-22",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kaiten-heiten.com/tonkatsu-wadafuku/",
+    "note": "国際センター駅近く・四間道エリアに2026年10月オープン。"
+  },
+  {
+    "shop_name": "徳川町 ぶた福",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市東区徳川町2418",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-06-14",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://jouhou.nagoya/butafuku-tokugawa/",
+    "note": "食べログとんかつ百名店2026初選出（森下駅近く）。"
+  },
+  {
+    "shop_name": "焼とんかつの店 たいら",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市千種区今池5-8-9",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1989",
+    "closed_at": "2026-12",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://chiku-san.com/20260905-taira-imaike-close/",
+    "note": "食べログとんかつ百名店2026選出。焼とんかつ・味噌カツ名店。2026年末をもって不動産都合により閉店・将来移転予定と告知（創業37年）。"
+  },
+  {
+    "shop_name": "矢場とん 矢場町本店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区大須3-6-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1947-05",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.yabaton.com/stores/yabacho-honten",
+    "note": "名古屋名物みそかつの代表格「矢場とん」本店。看板はわらじとんかつ。"
+  },
+  {
+    "shop_name": "矢田かつ",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市東区矢田2-5-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1965",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://yadakatsu.com/",
+    "note": "食べログとんかつ百名店2026選出。旧店名・矢田とん。名古屋の味噌カツ名店。"
+  },
+  {
+    "shop_name": "美はる",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県尾張旭市北本地ヶ原町4-27-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011-12-07",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.walkerplus.com/trend/matome/article/191562/",
+    "note": "食べログとんかつ百名店2026選出。尾張旭市の人気とんかつ店。"
+  },
+  {
+    "shop_name": "黒豚屋 らむちぃ",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区栄3-15-6 HP栄ビル B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1989",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tabemaro.jp/shop/kurobutayaramuchii/",
+    "note": "栄の行列ができる味噌カツ人気店（ネギ山盛り味噌かつ）。"
+  },
+  {
+    "shop_name": "カツレツMATUMURA bis TSURUMA GARDEN",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市昭和区鶴舞1-1-30 鶴舞公園内",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2023-05-27",
+    "closed_at": "2025-04-15",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://sho-wan.com/20250420-matumura-tsuruma-close/",
+    "note": "鶴舞公園ツルマガーデンB棟にあった低温調理カツレツ店。2025年4月15日閉店。"
+  },
+  {
+    "shop_name": "矢場とん 名古屋駅名鉄店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中村区名駅1-2-1 名鉄百貨店本館9F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2007-03",
+    "closed_at": "2026-02-28",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.yabaton.com/news/1330",
+    "note": "名鉄百貨店本館9階にあった矢場とん店舗。2026年2月28日をもって閉店（公式告知あり）。"
+  },
+  {
+    "shop_name": "とんかつ堂",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市東力町4-202",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://prtimes.com/main/html/rd/p/000000003.000176756.html",
+    "note": "金沢市東力のとんかつ専門店。"
+  },
+  {
+    "shop_name": "とんかつ専門店 かつ坊",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県野々市市高橋町14-43 グリーンハイツ2 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-11-01",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://r.gnavi.co.jp/399vwnbv0000/",
+    "note": "野々市工大前駅近くの人気とんかつ専門店。"
+  },
+  {
+    "shop_name": "富金豚 金沢フォーラス",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市堀川新町3-1 金沢フォーラス6F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2014-10-24",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.forus.co.jp/kanazawa/shop/1218",
+    "note": "金沢駅前の金沢フォーラス内にあるとんかつ・洋食店。"
+  },
+  {
+    "shop_name": "とんかつ専門店 かつ一",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "address": "石川県金沢市諸江町30-1 アル・プラザ金沢1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-02-28",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kanazawadays.com/archives/45858818.html",
+    "note": "アル・プラザ金沢1Fフードコート内のとんかつ専門店。2026年2月28日閉店。"
+  },
+  {
+    "shop_name": "ヨーロッパ軒 敦賀分店",
+    "block": "hokuriku_tokai",
+    "prefecture": "福井県",
+    "address": "福井県敦賀市相生町2-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1939",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://yo-roppaken.gourmet.coocan.jp/sub3.htm",
+    "note": "敦賀エリアを代表するソースカツ丼店（ヨーロッパ軒分店）。"
+  },
+  {
+    "shop_name": "ヨーロッパ軒 敦賀駅前店",
+    "block": "hokuriku_tokai",
+    "prefecture": "福井県",
+    "address": "福井県敦賀市清水町2-19-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://yo-roppaken.gourmet.coocan.jp/sub3.htm",
+    "note": "敦賀駅近くのソースカツ丼店（ヨーロッパ軒支店）。"
+  },
+  {
+    "shop_name": "ヨーロッパ軒 神明分店",
+    "block": "hokuriku_tokai",
+    "prefecture": "福井県",
+    "address": "福井県鯖江市水落町1-12-21",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://yo-roppaken.gourmet.coocan.jp/sub3.htm",
+    "note": "鯖江エリアのソースカツ丼店（ヨーロッパ軒分店）。"
+  },
+  {
+    "shop_name": "ヨーロッパ軒 総本店",
+    "block": "hokuriku_tokai",
+    "prefecture": "福井県",
+    "address": "福井県福井市順化1-7-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1924-01",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://yo-roppaken.gourmet.coocan.jp/",
+    "note": "福井名物ソースカツ丼・パリ丼の総本店（片町通り）。"
+  },
+  {
+    "shop_name": "とん唐てん",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県浜松市中央区高林2-8-30",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-03-19",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.satv.co.jp/0300program/0010tobikkiri/0004syokudo/202602/tobishoku_theme_20260223/2026-0225-2.html",
+    "note": "食べログとんかつ百名店2026選出。浜松市の人気とんかつ店。"
+  },
+  {
+    "shop_name": "幸楽",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県浜松市中区肴町317-13",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1968",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "和食",
+      "定食"
+    ],
+    "source_url": "https://www.iiranavi.net/shop/shop.shtml?s=817",
+    "note": "バークシャー種を使用した浜松の和食・とんかつ専門店。"
+  },
+  {
+    "shop_name": "水塩土菜 本店",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "address": "静岡県静岡市葵区相生町6-22",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.suiendosai.jp/",
+    "note": "食べログとんかつ百名店2026選出。静岡市の実力派とんかつ専門店。"
+  },
+  {
+    "shop_name": "とんかつ 一番",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市下京区徹宝町403",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1949",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "http://kyotobimiclub.com/special/youshoku.html",
+    "note": "京都・下京区（黒門通木津屋橋上ル）の老舗とんかつ・洋食名店。"
+  },
+  {
+    "shop_name": "とんかつ山本",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区橘柳町151",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1968",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "和食",
+      "定食"
+    ],
+    "source_url": "https://kyotopi.jp/articles/QcUHw",
+    "note": "食べログとんかつ百名店2026選出（京都市役所前駅近く）。"
+  },
+  {
+    "shop_name": "名代とんかつ かつくら 三条本店",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区三条通寺町東入ル石橋町16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1995-07",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.katsukura.jp/shops/sanjo/",
+    "note": "京都を代表する名代とんかつチェーンの本店（三条通寺町）。"
+  },
+  {
+    "shop_name": "熟成豚 かわむら",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市山科区竹鼻西ノ口町57-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.instagram.com/jyukuseibutakawamura/",
+    "note": "食べログとんかつ百名店2026選出。熟成豚に特化した山科の名店。"
+  },
+  {
+    "shop_name": "空蝉亭",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "address": "京都府京都市上京区下立売通大宮西入浮田町600",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-04-18",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.instagram.com/karasemitei/",
+    "note": "食べログとんかつ百名店2026選出。熟成豚専門のとんかつ名店。"
+  },
+  {
+    "shop_name": "とんかつ武蔵 元町本店",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市中央区元町通1丁目7-2 ニューもとビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1939",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu-musashi-motomachi.com/access/",
+    "note": "1939年創業、神戸元町の老舗とんかつ"
+  },
+  {
+    "shop_name": "本家かつめし亭 本店",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県加古川市尾上町池田642",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2012-09",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://katumesitei.com/",
+    "note": "加古川名物かつめしの専門店本店"
+  },
+  {
+    "shop_name": "芦屋 とんかつ む蔵",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県芦屋市業平町5-2 芦屋ハウス1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1995",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tonkatsumusashi.com/",
+    "note": "芦屋の老舗とんかつ専門店"
+  },
+  {
+    "shop_name": "弎人（みたり）",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市灘区岸地通2丁目4-17 毎日マンション1階西",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2023-01-30",
+    "closed_at": "2025-12-29",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://higashinada-journal.com/spot/other/110418/",
+    "note": "神戸山手幹線沿い、2025/12/29閉店"
+  },
+  {
+    "shop_name": "とんかつ ももたろう",
+    "block": "kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県和歌山市中島185-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000501782/",
+    "note": "和歌山市の人気老舗とんかつ店"
+  },
+  {
+    "shop_name": "喰いもん屋 夜食呈",
+    "block": "kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県和歌山市太田1-12-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://r.gnavi.co.jp/a41ym6vf0000/",
+    "note": "和歌山駅近くの個人かつ丼・食堂"
+  },
+  {
+    "shop_name": "熟旨かつ丼 よし平 田辺店",
+    "block": "kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県田辺市上の山1丁目6-14",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2009-10",
+    "closed_at": "2014-07",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kurukuru-q.jp/store/1910.html",
+    "note": "田辺発祥・有限会社よし平のローカル店"
+  },
+  {
+    "shop_name": "OSAKA TONKATSU CLUB",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区高麗橋2-2-5 小山ビル",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-07-07",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.instagram.com/osakatonkatsuclub/",
+    "note": "中津の旧「とんかつ乃ぐち」（2024年末閉店）の系譜を継ぐ新店。"
+  },
+  {
+    "shop_name": "epais",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区曽根崎新地1-9-3 ニュー華ビル3F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://epais-kitashinchi.gorp.jp/print",
+    "note": "食べログとんかつ百名店2026選出。北新地の高級とんかつ・ヘレカツ名店。"
+  },
+  {
+    "shop_name": "とんかつ ふじ井",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市旭区千林1-11-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022-09-26",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tablecheck.com/ja/tonkatsu-fujii",
+    "note": "食べログとんかつ百名店2026選出（千林駅近く）。"
+  },
+  {
+    "shop_name": "とんかつ マンジェ",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府八尾市陽光園2-3-22",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1996-07-10",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsumanger.com/",
+    "note": "食べログとんかつ百名店2026選出。全国的な知名度を持つ八尾の行列名店。"
+  },
+  {
+    "shop_name": "とんかつ 中村",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市旭区千林2-8-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2016",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://award.tabelog.com/hyakumeiten/tonkatsu",
+    "note": "食べログとんかつ百名店2026選出。林SPF・六白黒豚など銘柄豚を低温調理。"
+  },
+  {
+    "shop_name": "とんかつ 康四郎",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区南船場2-10-24 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-02",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.tablecheck.com/ja/tonkatsu-koushirou",
+    "note": "食べログとんかつ百名店2026初選出（長堀橋・心斎橋エリア）。"
+  },
+  {
+    "shop_name": "エペ クープ",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府吹田市元町5-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-05",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://r.gnavi.co.jp/7kk40g240000/",
+    "note": "食べログとんかつ百名店2026選出。JR吹田駅近く。"
+  },
+  {
+    "shop_name": "シバケン",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市都島区内代町1-13-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-12-20",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://award.tabelog.com/hyakumeiten/tonkatsu",
+    "note": "食べログとんかつ百名店2026初選出（野江内代駅近く）。銘柄豚とんかつ専門店。"
+  },
+  {
+    "shop_name": "ニューベイブ 谷町店",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区内本町2-3-8 ダイヤパレスビル 104",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://newbabe.jp/",
+    "note": "食べログとんかつ百名店2026選出（谷町四丁目駅近く）。銘柄豚とんかつが看板。"
+  },
+  {
+    "shop_name": "京町堀 なかむら",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市西区京町堀1-17-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-06-17",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01378-10944664368",
+    "note": "食べログとんかつ百名店2026初選出。銘柄豚コースの予約困難店。"
+  },
+  {
+    "shop_name": "涿屋",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区曽根崎2-5-37 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://restaurant.ikyu.com/151769",
+    "note": "食べログとんかつ百名店2026選出（東梅田・北新地エリア）。"
+  },
+  {
+    "shop_name": "NARA.KATSU",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "address": "奈良県奈良市下三条町2-1 Si-Ro 101",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-07-14",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://nara-gourmet.com/narakatsu/",
+    "note": "ヤマトポーク使用の奈良とんかつ店"
+  },
+  {
+    "shop_name": "まるかつ 奈良本店",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "address": "奈良県奈良市神殿町667-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://marukatsu912.com/shoplist/honten/",
+    "note": "奈良の地元名物とんかつ本店"
+  },
+  {
+    "shop_name": "久家",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "address": "奈良県奈良市鍋屋町5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://nara-gourmet.com/hisaya/",
+    "note": "奈良市の老舗とんかつ・仕出し店"
+  },
+  {
+    "shop_name": "名代とんかつ かつくら 大津店",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "address": "滋賀県大津市木下町9-20",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1998-03",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.katsukura.jp/shops/otsu/",
+    "note": "京都三条発・名代とんかつ「かつくら」の大津店。"
+  },
+  {
+    "shop_name": "牛とん亭",
+    "block": "chugoku_shikoku",
+    "prefecture": "山口県",
+    "address": "山口県周南市久米中央2-2-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.emtec.jp/gyutontei",
+    "note": "周南市のとんかつ専門店。定番とんかつとレア仕上げの牛カツ（ザブトン）を提供"
+  },
+  {
+    "shop_name": "だてそば",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区表町2-3-60",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1955",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://ameblo.jp/kingofchem2000/entry-12849170038.html",
+    "note": "1955年創業の老舗。支那そばとデミグラスソースかつ丼（小セット含む）が看板"
+  },
+  {
+    "shop_name": "名代とんかつ かっぱ",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県倉敷市阿知2-17-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1961",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.kurashiki-tabi.jp/eat/eat-995/",
+    "note": "倉敷駅近くの行列とんかつ老舗。秘伝のデミグラスソースをかけるとんかつが名物"
+  },
+  {
+    "shop_name": "味司 野村",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区平和町1-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1931",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.okayama-kanko.jp/gourmet/detail_10225.html",
+    "note": "岡山名物デミカツ丼の代表格。看板はデミグラスソースのかつ丼"
+  },
+  {
+    "shop_name": "食堂 やまと",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区表町1-9-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1948",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食",
+      "洋食"
+    ],
+    "source_url": "https://travel.yahoo.co.jp/kanko/spot-00031011/",
+    "note": "岡山・表町の行列老舗食堂。デミカツ丼と中華そばが看板メニュー"
+  },
+  {
+    "shop_name": "とんかつ椰子",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県倉敷市笹沖405-7",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1968",
+    "closed_at": "2026-02-25",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kurashiki.goguynet.jp/2026/07/22/tonkatuyasi/",
+    "note": "昭和43年（1968年）創業の倉敷市笹沖の老舗とんかつ店。2026年2月25日をもって閉店。"
+  },
+  {
+    "shop_name": "ミートショップ きたがき",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "address": "島根県松江市西茶町71",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1978-04",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kitagaki.net/about",
+    "note": "松江しんじ湖温泉駅エリアの精肉店系とんかつ・揚げ物人気店"
+  },
+  {
+    "shop_name": "レストラン西洋軒",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "address": "島根県松江市片原町111",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1932",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://syupo.com/archives/85044",
+    "note": "90年以上続く松江の老舗洋食店。ご当地名物のカツライスが看板"
+  },
+  {
+    "shop_name": "かつ処 豚笑",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県福山市南蔵王町2-25-33",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://retty.me/area/PRE34/ARE285/SUB28501/100000724697/",
+    "note": "福山エリアの人気とんかつ専門店"
+  },
+  {
+    "shop_name": "とんかつ ひと",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県呉市中通2-1-14 イワモトビル102",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-07-21",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kaiten-heiten.com/tonkatsu-hito/",
+    "note": "2026年7月21日オープン。呉駅徒歩7分"
+  },
+  {
+    "shop_name": "とんかつ16",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区流川町5-19 カサブランカビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-03-06",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.modokimaru.com/entry/gourmet/210308",
+    "note": "広島市流川のカウンター中心の人気とんかつ店。低温調理の白い衣のとんかつ・カツサンドが名物"
+  },
+  {
+    "shop_name": "とんかつ一筋 六白家",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市安佐南区中須1-8-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2002-03",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://marugoto.love/archives/260225-01-2.html",
+    "note": "米油ブレンドで揚げるさっぱり系とんかつ専門店。2026年2月25日営業再開"
+  },
+  {
+    "shop_name": "とんかつ味蔵",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市中区胡町5-1 広島三越内",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-04-01",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kaiten-heiten.com/tonkatsu-ajikura/",
+    "note": "「里山イタリアンAJIKURA広島三越店」から2026年4月1日業態転換オープン。"
+  },
+  {
+    "shop_name": "とんかつ彩かつ",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "address": "広島県広島市南区翠5-7-19 橋口ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://r.gnavi.co.jp/sgk2y1fh0000/",
+    "note": "広島電鉄・県病院前駅徒歩1分の人気とんかつ専門店"
+  },
+  {
+    "shop_name": "こだわりとんかつ 山かつ 国府店",
+    "block": "chugoku_shikoku",
+    "prefecture": "徳島県",
+    "address": "徳島県徳島市国府町井戸字堂裏30-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1998-01",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.yamanoce.co.jp/yamakatsu/shop/",
+    "note": "徳島拠点の株式会社山のせが運営するとんかつ専門店"
+  },
+  {
+    "shop_name": "かつれつ亭 今治店",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県今治市八町西3-5-30",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.arigatou-s.com/enterprise/kathurethutei/",
+    "note": "愛媛県のローカルとんかつ専門チェーン"
+  },
+  {
+    "shop_name": "かつれつ亭 新居浜店",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県新居浜市西の土居町1-4-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.arigatou-s.com/enterprise/kathurethutei/",
+    "note": "愛媛県新居浜市のとんかつ専門店"
+  },
+  {
+    "shop_name": "とんかつ とんとん",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県松山市一番町3-2-1 ANAクラウンプラザホテル松山 地下1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-04-15",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.kadoya-taimeshi.com/kadoyamanage/news/post-6654-2/",
+    "note": "いよてつ会館ビルから2026年4月15日移転リニューアルオープン"
+  },
+  {
+    "shop_name": "とんかつ丸七 愛媛店",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県西予市宇和町下松葉38-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2024-04-28",
+    "closed_at": "2026-09-28",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://yurimaman.com/archives/40764",
+    "note": "卵でとじない極厚「焼きカツ丼」専門店。2026年9月28日をもって福岡へ移転のため営業終了"
+  },
+  {
+    "shop_name": "豚かつ専門 とんとん（旧いよてつ会館ビル店）",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県松山市大街道3-1-1 いよてつ会館ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-03-29",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://machiraku.net/kadoya-tonton/",
+    "note": "いよてつ会館ビル建て替えに伴い2026年3月29日をもって移転閉店。新店舗はANAクラウンプラザホテル松山地下1階"
+  },
+  {
+    "shop_name": "ひさし",
+    "block": "chugoku_shikoku",
+    "prefecture": "香川県",
+    "address": "香川県高松市三谷町1245-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spt=01125.5920047",
+    "note": "高松市の人気とんかつ専門店"
+  },
+  {
+    "shop_name": "かつれつ亭 知寄町店",
+    "block": "chugoku_shikoku",
+    "prefecture": "高知県",
+    "address": "高知県高知市知寄町1-4-23",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1993-11",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kochipalace.co.jp/cutlet/shop.html",
+    "note": "高知のとんかつ専門店（84席）"
+  },
+  {
+    "shop_name": "とんかつ丸七 高知店",
+    "block": "chugoku_shikoku",
+    "prefecture": "高知県",
+    "address": "高知県高知市南御座6-10 高知 蔦屋書店1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-06-29",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tonkatsu07.jp/posts/dLk6l_QR",
+    "note": "卵でとじない極厚焼きカツ丼が看板。2026-12-29時点では営業中（2027年1月11日移転閉店予定）"
+  },
+  {
+    "shop_name": "カツ政",
+    "block": "chugoku_shikoku",
+    "prefecture": "鳥取県",
+    "address": "鳥取県鳥取市吉成779-37",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://tottori-penguin.com/article/28277/",
+    "note": "鳥取市の老舗とんかつ専門店。宮崎県産黒豚の厚切りとんかつが看板"
+  },
+  {
+    "shop_name": "とんかつきのや 佐賀北部本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県佐賀市若宮2-5-47",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://saga-kosodate.jp/upload/sagaks/files/kosodate/leaf/pdf/babubabook2016.pdf",
+    "note": "佐賀を代表する地元人気のとんかつ専門店"
+  },
+  {
+    "shop_name": "とんかつ＆とり天 しげのや食堂",
+    "block": "kyushu_okinawa",
+    "prefecture": "大分県",
+    "address": "大分県大分市田中町3-12-94 大栄ビル103号",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-10",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://shigenoya1.com/",
+    "note": "大分市南大分エリアの人気店。低温調理のとんかつと厚切りとり天が看板"
+  },
+  {
+    "shop_name": "こだわりとんかつ 峯 宮崎駅前店",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "address": "宮崎県宮崎市高千穂通2-8-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://masuko-net.com/rakui/takeout/",
+    "note": "宮崎駅前の人気とんかつ専門店"
+  },
+  {
+    "shop_name": "アグーとんかつ コション 浮島通り店",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市牧志3-3-21",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-07",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.funliday.com/posts/okinawa-agu10/",
+    "note": "沖縄・那覇浮島通りのアグー豚（金アグー豚等）とんかつ専門店"
+  },
+  {
+    "shop_name": "勝烈亭 新市街本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区新市街8-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1975",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://hayashi-sangyo.jp/",
+    "note": "熊本を代表する行列とんかつ名店。食べログ百名店選出、六白黒豚とんかつが看板"
+  },
+  {
+    "shop_name": "いい日とん勝",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区平尾5-4-7 リバティ平尾1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.web-soigner.jp/shops/749.html",
+    "note": "西鉄平尾エリアの人気とんかつ・かつ丼店"
+  },
+  {
+    "shop_name": "かどや食堂",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区美野島1-12-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1920",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://asianbeat.com/ja/feature/fukuoka_udon/kadoya_shokudo.html",
+    "note": "美野島商店街の老舗大衆食堂。福岡のかつ丼名店として知られる"
+  },
+  {
+    "shop_name": "とんかつ わか葉 天神本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区天神1-15-36",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-01",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kurumefan.com/tonkatsu-award-tabelog2026",
+    "note": "食べログ とんかつ 百名店 2022・2024・2026選出。低温調理の白いとんかつ・かつ玉丼が名物"
+  },
+  {
+    "shop_name": "とんかつきんのつる 橋本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市西区橋本2-1223-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-07-07",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.mapion.co.jp/phonebook/M01001/40135/24030747376/",
+    "note": "福岡・佐賀エリアで人気のとんかつ専門店チェーン"
+  },
+  {
+    "shop_name": "とんかつ丸七 福岡店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区天神2-5-35 岩田屋本店 本館B2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-09-16",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://fumitakablog.com/tonkatsu-marushichi/",
+    "note": "2026年9月16日岩田屋本店本館地下2階にオープン。卵でとじない極厚「焼きカツ丼」専門店"
+  },
+  {
+    "shop_name": "とんかつ大鳳",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県久留米市六ツ門町7-51",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1952",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kurume.goguynet.jp/2024/06/28/tonkatsutaiho/",
+    "note": "久留米市六ツ門町の老舗とんかつ店"
+  },
+  {
+    "shop_name": "味のかつえだ",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区平尾3-7-22",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1973",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kurumefan.com/tonkatsu-award-tabelog2026",
+    "note": "食べログ とんかつ 百名店 2026選出。平尾の老舗名店、ちゃんぽんとの併売でも有名"
+  },
+  {
+    "shop_name": "和心とんかつ あんず 原田店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市東区原田4-32-4 おいしい広場内",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2001-10",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://anzu-brand.com/anzu/shop/",
+    "note": "福岡発の「和心とんかつあんず」路面店"
+  },
+  {
+    "shop_name": "東京庵",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県北九州市小倉北区室町2-4-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1971",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "和食",
+      "定食"
+    ],
+    "source_url": "https://tokyoan-kurume.com/",
+    "note": "西小倉・リバーウォーク近くの老舗そば・かつ丼店"
+  },
+  {
+    "shop_name": "狐狸庵 大野城店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県大野城市御笠川3-9-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1978",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "和食",
+      "定食"
+    ],
+    "source_url": "https://www.fukuoka-navi.jp/64309",
+    "note": "福岡のかつ丼名店として知られる大野城市のうどん・かつ丼店"
+  },
+  {
+    "shop_name": "赤坂 みふく",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区大名1-4-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-06-26",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kaiten-heiten.com/akasaka-mifuku/",
+    "note": "鹿児島の「とんかつと、しゃぶしゃぶ。黒豚ふくや」の姉妹店として2026年6月26日赤坂・大名エリアにオープン"
+  },
+  {
+    "shop_name": "髙木食堂",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県久留米市南1-6-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1970",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "カレー",
+      "定食"
+    ],
+    "source_url": "https://kurumefan.com/takagishokudou-hakatanoosama",
+    "note": "1970年創業の久留米の老舗大衆食堂。蓋が閉まらないボリューム満点のカツ丼とカレーが名物"
+  },
+  {
+    "shop_name": "黒豚とんかつ くろまつ",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区大名2-1-38 永豊ビル大名1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-11-01",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kurumefan.com/tonkatsu-award-tabelog2026",
+    "note": "食べログ とんかつ 百名店 2026選出。契約農場直送黒豚とんかつ専門店"
+  },
+  {
+    "shop_name": "とんかつ重廣",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県那珂川市片縄9-46",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1978",
+    "closed_at": "2025-06-15",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kasuga-onojo-nakagawa.goguynet.jp/2025/11/03/post-126532/",
+    "note": "昭和53年（1978年）創業、旧福岡市小田部から那珂川へ移転。2025年6月15日閉店。"
+  },
+  {
+    "shop_name": "和心とんかつあんず 天神店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市中央区天神2-5-35 岩田屋福岡本店 新館7F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2008-04",
+    "closed_at": "2026-01-31",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kaiten-heiten.com/washintonkatsuanzu-tenjin/",
+    "note": "岩田屋福岡本店新館7Fの店舗。2026年1月31日をもって閉店"
+  },
+  {
+    "shop_name": "とんかつ文治郎 浜口店",
+    "block": "kyushu_okinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市浜口町2-13 前田ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-06-05",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://bunjiro.jp/ja/archives/79",
+    "note": "長崎市浦上・浜口町の人気とんかつ・海老フライ専門店"
+  },
+  {
+    "shop_name": "とんかつと、しゃぶしゃぶ。黒豚ふくや",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市千日町15-4 植田ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-01-15",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "和食",
+      "定食"
+    ],
+    "source_url": "https://stylegroup.co.jp/brand/%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E3%81%A8%E3%80%81%E3%81%97%E3%82%83%E3%81%B6%E3%81%97%E3%82%83%E3%81%B6%E3%80%82%E9%BB%92%E8%B1%9A%E3%81%B5%E3%81%8F%E3%82%84",
+    "note": "食べログ とんかつ 百名店 2026初選出。黒豚とんかつとしゃぶしゃぶを提供"
+  },
+  {
+    "shop_name": "とんかつ川久",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市中央町21-13",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1975",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.kagoshima-yokanavi.jp/gourmet/10280",
+    "note": "鹿児島中央駅東口徒歩約4分の行列老舗。黒豚ロース・ヒレとんかつが看板"
+  },
+  {
+    "shop_name": "とんかつ竹亭 谷山店",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市上福元町5723-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://gururi-japan.com/apps/note/food/meat/tonkatsu/",
+    "note": "鹿児島市民に絶大な支持を集めるとんかつ名店。上ロース・上ひれ・ダブルかつ定食が名物"
+  },
+  {
+    "shop_name": "味のとんかつ 丸一",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市山之口町1-10 鹿児島中央ビルB1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1983",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://kagoshima-machiaruki.com/category10/entry372.html",
+    "note": "鹿児島・天文館エリアの黒豚とんかつ老舗名店。分厚いロースかつが看板"
+  },
+  {
+    "shop_name": "黒かつ亭 中央駅本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市中央町16-9 中原ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2003",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "source_url": "https://www.kagoshima-yokanavi.jp/gourmet/10273",
+    "note": "鹿児島県産黒豚とんかつ専門店。黒豚上ロースかつが名物"
+  },
+  {
+    "shop_name": "かごしま黒豚とんかつ＆しゃぶしゃぶ 天文館さつま花亭",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市泉町3-3 よかど鹿児島 別館ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2020-12-15",
+    "closed_at": "2025-06-30",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "和食",
+      "定食"
+    ],
+    "source_url": "https://yocado-kagoshima.jp/information/%E3%80%90%E5%BA%97%E8%88%97%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91-4/",
+    "note": "2020年12月オープン。閉業確認済み（閉業日未確認）"
+  }
+]

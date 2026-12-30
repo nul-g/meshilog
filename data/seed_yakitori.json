@@ -1,0 +1,1341 @@
+[
+  {
+    "shop_name": "やきとりの一平 本店",
+    "block": "east_yakitori",
+    "prefecture": "北海道",
+    "address": "北海道室蘭市中島町1-17-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1950",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.e-ippei.com/about/",
+    "note": "室蘭やきとり老舗。豚肉と玉ねぎに洋からし。1950年輪西創業",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼とり たつみ",
+    "block": "east_yakitori",
+    "prefecture": "北海道",
+    "address": "北海道美唄市西1条南1丁目1-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1968",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://bibai-shoppingst.com/tatsumi/",
+    "note": "美唄やきとり名店。親鶏もつ串と精肉串が看板。1968年創業",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "室蘭やきとり 一平 若草店",
+    "block": "east_yakitori",
+    "prefecture": "北海道",
+    "address": "北海道登別市若草町2-1-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1951",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://muroran-yakitori.com/company.html",
+    "note": "1951年創業の室蘭やきとり老舗。秘伝タレと洋からしが特徴",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥ふじ",
+    "block": "east_yakitori",
+    "prefecture": "青森県",
+    "address": "青森県弘前市大字親方町1-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1980",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://bs.tbs.co.jp/sakaba/shop/513.html",
+    "note": "1980年創業。大ぶり串焼きと秘伝タレ、コブクロみそ炒め",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "炭火焼 鳥八 総本店",
+    "block": "east_yakitori",
+    "prefecture": "岩手県",
+    "address": "岩手県盛岡市大通2丁目5-10 JJビル 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1974",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://torihachi-souhonten.com/",
+    "note": "1974年創業。紀州備長炭で焼く元祖ジャンボ串と黄身つくね",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼きとり くろ田",
+    "block": "east_yakitori",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区国分町2-11-23",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1972",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/70582",
+    "note": "1972年創業、国分町の老舗やきとり酒場。名物はハラミ等",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "秋田比内や 大館本店",
+    "block": "east_yakitori",
+    "prefecture": "秋田県",
+    "address": "秋田県大館市中道1-7-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1996-02-08",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://akitahinaiya.co.jp/pages/company",
+    "note": "比内地鶏専門店。1996年開店、2026年4月19日移転",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥せん",
+    "block": "east_yakitori",
+    "prefecture": "山形県",
+    "address": "山形県山形市香澄町2-8-29",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/56028",
+    "note": "山形駅前の飲み屋街に佇む地元密着のやきとり酒場",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥舟",
+    "block": "east_yakitori",
+    "prefecture": "山形県",
+    "address": "山形県新庄市若葉町14-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2014",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/73106",
+    "note": "2014年創業。やきとりの街・最上新庄の人気焼鳥店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "若鶏やきとり 平亀",
+    "block": "east_yakitori",
+    "prefecture": "福島県",
+    "address": "福島県郡山市中町9-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://koriyama.welcome-fukushima.com/p/hiraki-yakitori/",
+    "note": "伊勢廣の孫店。福島ブランド鶏「伊達鶏」使用の老舗焼鳥",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "福住 本店",
+    "block": "east_yakitori",
+    "prefecture": "福島県",
+    "address": "福島県いわき市平字白銀町9-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1912",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://www.gurutto-iwaki.com/detail/2734/news/news-690439.html",
+    "note": "いわき駅近の老舗焼鳥店。大正ロマン風空間で焼き鳥が名物",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "山久",
+    "block": "east_yakitori",
+    "prefecture": "茨城県",
+    "address": "茨城県水戸市城南2-7-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://yama-kyu.com/viewer?0046",
+    "note": "純系名古屋コーチンと地酒が看板。創業20年以上の2代目",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥定 つくば店",
+    "block": "east_yakitori",
+    "prefecture": "茨城県",
+    "address": "茨城県つくば市松野木93-27",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://tsukubalive.issei-syoji.co.jp/gourmet/yakitori/tsukuba-torisada-w336-20230703/",
+    "note": "古民家風の老舗系焼鳥店。看板は「チーズはなび」",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "みよしや 本店",
+    "block": "east_yakitori",
+    "prefecture": "栃木県",
+    "address": "栃木県宇都宮市上戸祭町519",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1963",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.tochinavi.net/spot/home/?id=3035",
+    "note": "1963年創業。若鶏上半身揚げ「かぶと揚げ」と焼鳥の老舗",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "やきとり ささき",
+    "block": "east_yakitori",
+    "prefecture": "群馬県",
+    "address": "群馬県高崎市通町135",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1949",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/36880",
+    "note": "高崎の昭和風情あるコの字カウンターの老舗やきとり店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "酉番",
+    "block": "east_yakitori",
+    "prefecture": "群馬県",
+    "address": "群馬県高崎市あら町223 メゾンドポエム",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1983",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/101296",
+    "note": "1983年創業。正統派焼鳥と名物コロッケの老舗酒場",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "やきとり 桂馬",
+    "block": "east_yakitori",
+    "prefecture": "埼玉県",
+    "address": "埼玉県東松山市神明町2-2-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1957",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.city.higashimatsuyama.lg.jp/site/iju/7831.html",
+    "note": "東松山やきとり組合長の店。辛味噌ダレで食べるご当地焼鳥",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥一",
+    "block": "east_yakitori",
+    "prefecture": "千葉県",
+    "address": "千葉県船橋市本町1-32-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1973",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/64157",
+    "note": "1973年創業。昭和の佇まいを残す正統派の鶏づくし焼鳥店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼き鳥 丸昇",
+    "block": "east_yakitori",
+    "prefecture": "千葉県",
+    "address": "千葉県柏市中央町6-20",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://inshoku-kashiwarengou.jp/?p=134",
+    "note": "柏の老舗焼き鳥店。伝統の味を守る地元密着店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "京橋伊勢廣 本店",
+    "block": "east_yakitori",
+    "prefecture": "東京都",
+    "address": "東京都中央区京橋1丁目4番9号",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1921",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.isehiro.co.jp/honten/",
+    "note": "大正10年（1921年）創業の焼鳥専門店。雌鶏コースが看板",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥勝",
+    "block": "east_yakitori",
+    "prefecture": "東京都",
+    "address": "東京都品川区南大井4-4-2",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1974",
+    "closed_at": "2025-12",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://san-tatsu.jp/spots/71584/",
+    "note": "創業50年超の立会川名店。2025年末閉店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "やきとり山長 鶴川駅前店",
+    "block": "east_yakitori",
+    "prefecture": "東京都",
+    "address": "東京都町田市能ヶ谷町1-14-1 コーポ東信1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-09-23",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://machida.goguynet.jp/2026/09/23/yakitoriyamacho-tsurukawaekimaeten/",
+    "note": "鶴川駅前再開発に伴い2026年9月23日閉店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥伊勢 伊勢佐木町本店",
+    "block": "east_yakitori",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市中区福富町東通6-4 鳥伊勢ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1960",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://www.toriise.co.jp/access.html",
+    "note": "創業60年超の老舗焼鳥店。伝統の職人技が看板",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥伊勢 関内店",
+    "block": "east_yakitori",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市中区港町2-9",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-03-28",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://www.chiba-tv.com/plus/detail/2026041541955",
+    "note": "移転準備のため一時閉店中（常磐町5-66-2へ移転案内） / チバテレ＋プラス等で2026-03-28閉店確認（馬車道へ移転予定）",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼鳥 保可里",
+    "block": "east_yakitori",
+    "prefecture": "新潟県",
+    "address": "新潟県長岡市台町2丁目3-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/45043",
+    "note": "酒どころ長岡の焼鳥店。地元銘酒吉乃川と合う串焼き",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼鳥 真ゆき",
+    "block": "east_yakitori",
+    "prefecture": "富山県",
+    "address": "富山県高岡市大手町11-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-06",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://saneyuki-toyama.com/ja",
+    "note": "高岡大仏裏の古民家焼鳥。2013年砺波創業、2021年移転",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "ひがしやま ちょう吉",
+    "block": "east_yakitori",
+    "prefecture": "石川県",
+    "address": "石川県金沢市観音町1丁目2-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://travel.corezo.co.jp/spot/kanazawa-zyouhoku-higashiyamatyoukiti/",
+    "note": "1969年創業の老舗。焼鳥と昼限定の親子丼が名物",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥の坊",
+    "block": "east_yakitori",
+    "prefecture": "石川県",
+    "address": "石川県金沢市里見町42-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1980",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://iijikanazawa.com/news/contributiondetail.php?cid=9956",
+    "note": "創業40年超の老舗。炭火焼き鳥と釜飯が看板メニュー",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "やき鳥 卍郎",
+    "block": "east_yakitori",
+    "prefecture": "石川県",
+    "address": "石川県金沢市木倉町6-4",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2021-06-17",
+    "closed_at": "2026-12-26",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://food-japon.com/p/news/manjiro",
+    "note": "3坪6席の予約困難店。2026-12-26移転のため旧店閉店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥ノ吉",
+    "block": "east_yakitori",
+    "prefecture": "福井県",
+    "address": "福井県福井市松城町10-6",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://fukublo.jp/gourmet/2016/05/24/9173/",
+    "note": "福井市内の持ち帰り専門焼鳥店（恒久閉店確認済） / フクブロで所在地確認・閉業扱い（閉店日未確認）",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "丸八やきとり平和通り店",
+    "block": "east_yakitori",
+    "prefecture": "山梨県",
+    "address": "山梨県甲府市丸の内2-16-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://kofu-tourism.com/gourmet/index.php?p=132",
+    "note": "甲府の老舗焼鳥。親どり・若どりのもも焼き食べ比べが名物",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥玄",
+    "block": "east_yakitori",
+    "prefecture": "山梨県",
+    "address": "山梨県甲府市朝日1-5-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/44569",
+    "note": "甲府の落ち着いた空間で味わう老舗系の本格焼き鳥酒場",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "やきとり つづらや",
+    "block": "east_yakitori",
+    "prefecture": "長野県",
+    "address": "長野県上田市中央2丁目12-25",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1981",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://ueda-kanko.or.jp/blog/oidareyakitori/",
+    "note": "上田ご当地「美味だれ焼き鳥」の代表的店舗",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "美味だれやきとり家 二代目鳥友",
+    "block": "east_yakitori",
+    "prefecture": "長野県",
+    "address": "長野県上田市中央2-9-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://oidareyakitori.jp/archives/184",
+    "note": "2018年創業。ちょい辛めの美味だれ焼き鳥が名物",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "樽平",
+    "block": "east_yakitori",
+    "prefecture": "岐阜県",
+    "address": "岐阜県高山市総和町1-50-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1965",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://gotrip.jp/2020/03/117500/",
+    "note": "1965年創業、飛騨高山の路地裏名酒場。地酒と串料理",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥徳",
+    "block": "east_yakitori",
+    "prefecture": "静岡県",
+    "address": "静岡県浜松市中央区千歳町56",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1913",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.at-s.com/gourmet/article/739259",
+    "note": "大正2年（1913年）創業の鳥料理・焼鳥・水炊きの老舗",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "八千代",
+    "block": "east_yakitori",
+    "prefecture": "静岡県",
+    "address": "静岡県静岡市葵区呉服町2丁目2-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/96152",
+    "note": "静岡市繁華街で60年続く老舗串焼き・焼鳥酒場",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥銀本店",
+    "block": "east_yakitori",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区錦3-14-22 宮木ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1971-06-29",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.torigin.co.jp/",
+    "note": "純系名古屋コーチン料理と焼鳥の老舗。錦三丁目の名店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "前島食堂",
+    "block": "west_yakitori",
+    "prefecture": "三重県",
+    "address": "三重県松阪市大河内町612-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1967",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.kankomie.or.jp/spot/24499",
+    "note": "1967年創業松阪鶏焼肉。甘辛味噌だれ若どり・とり野菜名物",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥喜多 本店",
+    "block": "west_yakitori",
+    "prefecture": "滋賀県",
+    "address": "滋賀県長浜市元浜町8-26",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1931",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://torikitanagahama.com/",
+    "note": "1931年創業老舗鶏料理。親子丼とかしわ鍋が名物の人気店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥せい 本店",
+    "block": "west_yakitori",
+    "prefecture": "京都府",
+    "address": "京都府京都市伏見区上油掛町186",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1976-01-23",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://toriseihonten.com/",
+    "note": "山本本家酒蔵直営。蔵出し生原酒と毎日直送銘柄鶏の串焼き",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "西陣 鳥岩楼",
+    "block": "west_yakitori",
+    "prefecture": "京都府",
+    "address": "京都府京都市上京区五辻通智恵光院西入ル五辻町75",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1950",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://kyoto.graphic.co.jp/guide/nishijin-toriiwaro/index.html",
+    "note": "1950年創業西陣の老舗鳥料理。昼の親子丼や水炊きが名物",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "日本ばし とり鹿",
+    "block": "west_yakitori",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市中央区日本橋1-3-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1892",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://torishika.gorp.jp/",
+    "note": "明治25年創業。鶏肉卸直営の老舗で水炊き・親子丼・とり焼",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼鳥 市松",
+    "block": "west_yakitori",
+    "prefecture": "大阪府",
+    "address": "大阪府大阪市北区堂島1-5-1 エスパス北新地23 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2014-04-20",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://shotenkenchiku.com/products/detailp.php?itemid=1280",
+    "note": "北新地の完全予約制焼鳥店。おまかせコースで繊細な串を提供",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥光 須磨本店",
+    "block": "west_yakitori",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市須磨区行幸町1-1-39",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1892",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://torimitsu-suma-honten.gorp.jp/",
+    "note": "明治25年創業老舗。紀州備長炭と秘伝たれで焼く伝統の焼鳥",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "大和肉鶏 613",
+    "block": "west_yakitori",
+    "prefecture": "奈良県",
+    "address": "奈良県橿原市北八木町1-5-2 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-02-01",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://yamatonikudori613.owst.jp/",
+    "note": "大和八木駅近く。奈良の銘柄鶏・大和肉鶏を扱う炭火焼鳥店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼き鳥 TOUICHI",
+    "block": "west_yakitori",
+    "prefecture": "和歌山県",
+    "address": "和歌山県和歌山市雑賀町62 ピカソ会館1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://yakitori-touichi.com/",
+    "note": "丹波朝霧鶏を紀州備長炭で焼く地元店。ダッキーニ等変わり串",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "大黒堂 鳥取富安本店",
+    "block": "west_yakitori",
+    "prefecture": "鳥取県",
+    "address": "鳥取県鳥取市富安1-40",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://yakitori-ya.com/html/page51.html",
+    "note": "創業30年以上の地元焼鳥専門店。鳥取の銘柄鶏を使用",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "やきとり番吉",
+    "block": "west_yakitori",
+    "prefecture": "島根県",
+    "address": "島根県松江市朝日町491-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://matsue.mypl.net/shop/00000324030/",
+    "note": "松江駅前。紀州備長炭と秘伝のタレで焼くしそ巻・白肝が名物",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "やきとり松本",
+    "block": "west_yakitori",
+    "prefecture": "島根県",
+    "address": "島根県出雲市今市町271-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://izumo.idwork-realestate.com/yakitori-guide/",
+    "note": "出雲の昭和風情ある赤ちょうちん店。手羽ギョーザが名物",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥好 駅前本店",
+    "block": "west_yakitori",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区本町5-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1971",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://tjokayama.jp/gourmet/hajimete_toriyoshi20181021/",
+    "note": "1971年創業の老舗大衆酒場。焼鳥と瀬戸内魚介が人気",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "金平",
+    "block": "west_yakitori",
+    "prefecture": "岡山県",
+    "address": "岡山県倉敷市阿知3-1-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1948",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://syupo.com/archives/31659",
+    "note": "倉敷駅近くの歴史ある大衆焼鳥酒場。塩味の串と酒が定番",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "本家鳥好",
+    "block": "west_yakitori",
+    "prefecture": "広島県",
+    "address": "広島県呉市中通3-2-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1951",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://bs.tbs.co.jp/onnasakaba/shop/241.html",
+    "note": "呉市中通の老舗焼鳥酒場。名物みそだきと串焼きを提供",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼とり こうもり",
+    "block": "west_yakitori",
+    "prefecture": "山口県",
+    "address": "山口県長門市東深川911",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1948",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://discoverjapan-web.com/article/40983",
+    "note": "長門やきとり名店。長門市駅近くで予約不可の地元人気店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "ちくぜん 総本店",
+    "block": "west_yakitori",
+    "prefecture": "山口県",
+    "address": "山口県長門市東深川駅前892-1 金の鈴2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://discoverjapan-web.com/article/40983",
+    "note": "長門やきとり代表格。長門市駅前で炭火焼鳥を提供する老舗",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "骨付き阿波尾鶏 一鴻 秋田町本店",
+    "block": "west_yakitori",
+    "prefecture": "徳島県",
+    "address": "徳島県徳島市紺屋町5 アクティ21 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2002",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://www.awanavi.jp/archives/spot/2403",
+    "note": "徳島県産阿波尾鶏の骨付き鶏が看板。地酒と楽しめる専門店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "骨付鳥 一鶴 丸亀本店",
+    "block": "west_yakitori",
+    "prefecture": "香川県",
+    "address": "香川県丸亀市浜町317",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1952",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.ikkaku.co.jp/honten/info.html",
+    "note": "1952年創業の骨付鳥発祥店。スパイシーなおや・ひな名物",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "骨付鳥 蘭丸 本店",
+    "block": "west_yakitori",
+    "prefecture": "香川県",
+    "address": "香川県高松市大工町7-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2003-11-27",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://nonno.hpplus.jp/travel/347765/",
+    "note": "高松市の骨付鳥専門店。ジューシーなひなどりとおやどり",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "五味鳥",
+    "block": "west_yakitori",
+    "prefecture": "愛媛県",
+    "address": "愛媛県今治市南大門町1-1-13",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1960",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.oideya.gr.jp/gourmet-c/gomidori/",
+    "note": "創業60年超の今治焼鳥元祖。鉄板で一気に焼く皮とせんざんき",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥林",
+    "block": "west_yakitori",
+    "prefecture": "愛媛県",
+    "address": "愛媛県今治市南大門町1-6-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.oideya.gr.jp/gourmet-c/toribayashi/",
+    "note": "約40年続く今治鉄板焼鳥店。歯ごたえある親鶏の皮が人気",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥心 本店",
+    "block": "west_yakitori",
+    "prefecture": "高知県",
+    "address": "高知県高知市南川添15-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://yondenmap.jp/article/10403/",
+    "note": "高知市南川添の人気鳥料理店。名物チキンナンバン等が定番",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "天下の焼鳥 信秀本店",
+    "block": "west_yakitori",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区下川端町8-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1964",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://nobuhide.gorp.jp/",
+    "note": "昭和39年創業の博多焼鳥老舗。豚バラ・とり皮・酢ダレ発祥",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼とり 鉄砲 久留米本店",
+    "block": "west_yakitori",
+    "prefecture": "福岡県",
+    "address": "福岡県久留米市日吉町107-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1975",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://www.crossroadfukuoka.jp/spot/17093",
+    "note": "久留米やきとり名店。ダルム・センポコやアスパラ巻が看板",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "焼とり武蔵",
+    "block": "west_yakitori",
+    "prefecture": "佐賀県",
+    "address": "佐賀県佐賀市水ヶ江1-6-16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://retty.me/area/PRE41/ARE140/SUB14001/100001214276/",
+    "note": "佐賀市水ヶ江の地元密着老舗焼鳥店。常連に愛される人気店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "炭火焼鳥 鳥政 岩川店",
+    "block": "west_yakitori",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市岩川町2-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1983-09",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://www.torimasa.net/company/outline/",
+    "note": "1983年9月創業の創業店。博多で修業した朝引鶏の炭火焼",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "炭火焼鳥 鳥政 本店",
+    "block": "west_yakitori",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市大黒町8-2 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1983",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://www.torimasa.net/company/outline/",
+    "note": "長崎発の地元密着焼鳥店。早朝仕入れの鮮度ある串焼き提供",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "天草大王専門店 とさか",
+    "block": "west_yakitori",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区上通町7-35 和数奇司館1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://restaurant.ikyu.com/123434",
+    "note": "熊本市上通町。地鶏・天草大王を炭火で味わう焼鳥専門店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "凡ノ刻",
+    "block": "west_yakitori",
+    "prefecture": "大分県",
+    "address": "大分県別府市北浜1-1-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-10",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.oitadrip.jp/topics/bonnotoki/",
+    "note": "2026年10月別府に開店。7席完全予約制の炭火焼鳥店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "丸万焼鳥 本店",
+    "block": "west_yakitori",
+    "prefecture": "宮崎県",
+    "address": "宮崎県宮崎市橘通西3-6-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1954",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://www.miyazaki-city.tourism.or.jp/gourmet/10141",
+    "note": "昭和29年創業の元祖宮崎炭火焼。骨付きもも焼きと鳥タタキ",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "かしわの鳥新",
+    "block": "west_yakitori",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市中山町1582-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1980",
+    "closed_at": "",
+    "categories": [
+      "焼鳥"
+    ],
+    "source_url": "https://k-torishin.jp/",
+    "note": "昭和55年創業。鹿児島県産鶏の鳥刺しと炭火焼串の老舗",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥専 一保",
+    "block": "west_yakitori",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市樋之口町2-2 有田ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1947",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://torisen-ippo.com/",
+    "note": "鹿児島天文館の鳥専門郷土料理店。鶏刺しと鳥料理が看板",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "おいしい魚とやきとりの店 一巡",
+    "block": "west_yakitori",
+    "prefecture": "沖縄県",
+    "address": "沖縄県那覇市久茂地2-11-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://ichijun.owst.jp/",
+    "note": "那覇市久茂地の地元密着店。炭火やきとりと海鮮を提供する",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "鳥好",
+    "block": "west_yakitori",
+    "prefecture": "広島県",
+    "address": "広島県福山市元町12-12",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "1966",
+    "closed_at": "2026-08-24",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://ameblo.jp/whywhy2/entry-12976683579.html",
+    "note": "昭和41年創業。病気治療専念のため2026年8月営業終了告知",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "やきとり 炭家",
+    "block": "west_yakitori",
+    "prefecture": "広島県",
+    "address": "広島県東広島市八本松町飯田11548",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2018-03",
+    "closed_at": "2023-04-29",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://www.higashihiroshima-digital.com/4%E6%9C%88%E6%9C%AB%E9%96%89%E5%BA%97%E3%81%AE%E3%80%8C%E3%82%84%E3%81%8D%E3%81%A8%E3%82%8A%E7%82%AD%E5%AE%B6%E3%80%8D%E3%82%AF%E3%83%A9%E3%83%95%E3%82%A1%E3%83%B3%E6%8C%91%E6%88%A6%E4%B8%AD%EF%BC%81/",
+    "note": "2018年3月開店。特大炭火ローストチキン人気も23年4月閉店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "やきとり 釜めし たがみ",
+    "block": "west_yakitori",
+    "prefecture": "福岡県",
+    "address": "福岡県久留米市諏訪野町2560-311",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2023-11-30",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://kurumefan.com/yakitori-tagami",
+    "note": "久留米市諏訪野町で営業。2023年11月30日をもって閉店",
+    "category": "焼鳥"
+  },
+  {
+    "shop_name": "ごっつ 本店",
+    "block": "west_yakitori",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市南区大橋1-14-11",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2025-08-25",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "source_url": "https://fukuokaminami.goguynet.jp/2025/09/08/heiten2025_13/",
+    "note": "大橋のジャンボ焼鳥名物店。2025年8月25日をもって閉店",
+    "category": "焼鳥"
+  }
+]
