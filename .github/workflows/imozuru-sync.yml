@@ -41,7 +41,11 @@ jobs:
         env:
           BLOCK_ID: ${{ github.event.inputs.block || 'auto' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
-        run: python3 scripts/imozuru_sync.py
+        run: |
+          if [ "$DRY_RUN" != "true" ]; then
+            python3 scripts/geocode_seeds.py
+          fi
+          python3 scripts/imozuru_sync.py
       - name: Commit & push updated JSON files
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
