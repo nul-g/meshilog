@@ -1,5 +1,250 @@
 [
   {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:cheerup:36.6739_137.2079",
+    "shop_name": "CHEER UP",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "富山県富山市根塚町3-1-4",
+    "lat": 36.673874,
+    "lng": 137.207916,
+    "status": "open",
+    "first_seen_at": "2025-05-13",
+    "closed_at": "",
+    "source_url": "https://w2coltd.jp/news/275/",
+    "is_featured": false,
+    "note": "旧・富山酒BAR CHEERUPが2025-05-13移転・再開。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:hareya:36.0971_136.3475",
+    "shop_name": "HAREYA",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "福井県吉田郡永平寺町下浄法寺12-8",
+    "lat": 36.09708,
+    "lng": 136.347488,
+    "status": "open",
+    "first_seen_at": "2024-11-26",
+    "closed_at": "",
+    "source_url": "https://www.fuku-e.com/gourmet/detail_8028.html",
+    "is_featured": false,
+    "note": "永平寺町エリアの人気ベーカリー"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:horicoffee本店:35.0627_136.6850",
+    "shop_name": "HORI COFFEE 本店",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "三重県桑名市中央町2-11",
+    "lat": 35.062737,
+    "lng": 136.684998,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "source_url": "https://hori-coffee.co.jp/shop/honten/",
+    "is_featured": false,
+    "note": "桑名市の老舗珈琲専門店・喫茶"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:japanesesakebar粋酔:36.5602_136.6530",
+    "shop_name": "Japanese Sake Bar 粋酔",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "石川県金沢市片町1-5-26",
+    "lat": 36.560219,
+    "lng": 136.652969,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://ishikawafood.com/shop/tax_shop/liquor/",
+    "is_featured": false,
+    "note": "金沢・香林坊／片町エリアの日本酒バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:oldnewオルドニュ:36.6983_137.2140",
+    "shop_name": "Old New（オールドニュー）",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "富山県富山市桜町1丁目6-12",
+    "lat": 36.698318,
+    "lng": 137.214035,
+    "status": "open",
+    "first_seen_at": "2024-06-28",
+    "closed_at": "",
+    "source_url": "https://oldnew312.com/about-oldnew/",
+    "is_featured": false,
+    "note": "平成21年赤江町創業。2024年駅前移転"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:pizzeria&steakhousetratt:35.1710_136.9043",
+    "shop_name": "PIZZERIA&STEAKHOUSE TRATT",
+    "category": "イタリアン",
+    "categories": [
+      "イタリアン"
+    ],
+    "address": "愛知県名古屋市中区錦3-12-15 八百善ビル東館1F",
+    "lat": 35.170956,
+    "lng": 136.904251,
+    "status": "open",
+    "first_seen_at": "2026",
+    "closed_at": "",
+    "source_url": "https://pizzeria-steakhouse-tratt.com/access.html",
+    "is_featured": false,
+    "note": "栄駅近くの個人ピッツェリア＆イタリアン。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-aichi-plusta-nagoya-chuo",
+    "shop_name": "PLUSTA名古屋中央",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "愛知県名古屋市中村区名駅1-1-4 JR名古屋駅構内 在来線中央口改札前",
+    "lat": 35.170694,
+    "lng": 136.881637,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jr-plus.co.jp/store/185/",
+    "rating": 3.8,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:patisseriecafeこんま亭:35.1086_136.5187",
+    "shop_name": "Patisserie Cafe こんま亭",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "三重県いなべ市大安町石榑東1217-1",
+    "lat": 35.10857,
+    "lng": 136.518692,
+    "status": "open",
+    "first_seen_at": "2002-03",
+    "closed_at": "",
+    "source_url": "https://www.kankomie.or.jp/season/article/188",
+    "is_featured": false,
+    "note": "いなべ市の人気パティスリーカフェ"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:sakebar圓谷マルタニ:35.1751_136.8929",
+    "shop_name": "SAKE BAR 圓谷（マルタニ）",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "address": "愛知県名古屋市西区那古野1丁目37-17",
+    "lat": 35.175095,
+    "lng": 136.892914,
+    "status": "open",
+    "first_seen_at": "2013-08",
+    "closed_at": "",
+    "source_url": "https://www.sakebar-marutani.jp/sake-bar/store-info.html",
+    "is_featured": false,
+    "note": "関谷醸造直営。蔵元直送の日本酒サーバーと和食を提供。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:sakebar百蔵岐阜:35.4190_136.7617",
+    "shop_name": "SAKE BAR 百蔵 岐阜",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "和食",
+      "居酒屋"
+    ],
+    "address": "岐阜県岐阜市美殿町18",
+    "lat": 35.419003,
+    "lng": 136.761688,
+    "status": "open",
+    "first_seen_at": "2013-11",
+    "closed_at": "",
+    "source_url": "https://www.liveground.jp/about.html",
+    "is_featured": false,
+    "note": "岐阜市・美殿町のSAKE BAR。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:coarabicafe夜は焼酎bar:36.5887_136.6154",
+    "shop_name": "coarabi Cafe（夜は焼酎Bar）",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "石川県金沢市松村1-284 南ビル",
+    "lat": 36.58865,
+    "lng": 136.615402,
+    "status": "open",
+    "first_seen_at": "2026-01-09",
+    "closed_at": "",
+    "source_url": "https://colorfulcompany.jp/kanazawa/venues/28835",
+    "is_featured": false,
+    "note": "昼はカフェ営業、夜20:00〜は100種以上の珍しいお酒を揃える焼酎barとして営業（開店記事: https://www.weekend-kanazawa.com/entry/coalabi）。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:cucinaたんぽぽ:36.6769_137.2124",
+    "shop_name": "cucina たんぽぽ",
+    "category": "イタリアン",
+    "categories": [
+      "イタリアン"
+    ],
+    "address": "富山県富山市太郎丸本町1-6-22",
+    "lat": 36.676922,
+    "lng": 137.212357,
+    "status": "open",
+    "first_seen_at": "2024-04",
+    "closed_at": "",
+    "source_url": "https://cucina-tanpopo.foodre.jp/",
+    "is_featured": false,
+    "note": "富山市の個人イタリアン料理店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:あつた蓬莱軒本店:35.1201_136.9067",
+    "shop_name": "あつた蓬莱軒 本店",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "愛知県名古屋市熱田区神戸町503",
+    "lat": 35.12011,
+    "lng": 136.906723,
+    "status": "open",
+    "first_seen_at": "1873",
+    "closed_at": "",
+    "source_url": "https://www.houraiken.com/access.html",
+    "is_featured": false,
+    "note": "明治6年創業。ひつまぶし登録商標の老舗"
+  },
+  {
+    "osm_id": "imozuru:ekiben-mie-aratake-matsusaka-sta",
+    "shop_name": "あら竹 JR松阪駅改札横売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "三重県松阪市京町301 JR松阪駅改札横",
+    "lat": 34.576889,
+    "lng": 136.535528,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekiben-aratake.com/sp/shop-list.html",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:うどんはな明かり:34.5754_136.5228",
     "shop_name": "うどん はな明かり",
     "category": "うどん",
@@ -36,89 +281,21 @@
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:タカネコヤ:35.1767_136.8883",
-    "shop_name": "タカネコヤ",
-    "category": "うどん",
-    "categories": [
-      "うどん"
-    ],
-    "address": "愛知県名古屋市西区那古野2-8-8",
-    "lat": 35.176735,
-    "lng": 136.888321,
-    "status": "open",
-    "first_seen_at": "2025-03",
-    "closed_at": "",
-    "source_url": "https://urauchi.info/",
-    "is_featured": false,
-    "note": "豊前裏打会加盟"
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tokai-nagoya-sumiyoshi-shinkansen-up",
-    "shop_name": "住よし JR名古屋駅新幹線上りホーム店",
-    "category": "うどん",
-    "categories": [
-      "うどん",
-      "そば"
-    ],
-    "address": "愛知県名古屋市中村区名駅1-1-4 JR名古屋駅 新幹線上り14・15番線ホーム 4号車付近（改札内）",
-    "lat": 35.170694,
-    "lng": 136.881637,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://jt-s.net/shop_list/jr%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85%E3%80%80%E6%96%B0%E5%B9%B9%E7%B7%9A%E4%B8%8A%E3%82%8A%E3%83%9B%E3%83%BC%E3%83%A0-2/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:aichi-taishoan-kamaharu-honten",
-    "shop_name": "大正庵釜春 本店",
-    "category": "うどん",
-    "address": "愛知県岡崎市中岡崎町6-9",
-    "lat": 34.955456,
-    "lng": 137.153393,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2300290",
-    "rating": 4.1,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:aichi-chomei-udon-honten",
-    "shop_name": "長命うどん 本店",
-    "category": "うどん",
-    "categories": [
-      "うどん",
-      "そば",
-      "ラーメン"
-    ],
-    "address": "愛知県名古屋市中村区下中村町1-3",
-    "lat": 35.164902,
-    "lng": 136.863724,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=01125-139362r",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:あつた蓬莱軒本店:35.1201_136.9067",
-    "shop_name": "あつた蓬莱軒 本店",
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:うなぎの佳川:34.7194_137.7505",
+    "shop_name": "うなぎの佳川",
     "category": "うなぎ",
     "categories": [
       "うなぎ"
     ],
-    "address": "愛知県名古屋市熱田区神戸町503",
-    "lat": 35.12011,
-    "lng": 136.906723,
+    "address": "静岡県浜松市中央区船越町53-4",
+    "lat": 34.719444,
+    "lng": 137.750534,
     "status": "open",
-    "first_seen_at": "1873",
+    "first_seen_at": "1976-04-01",
     "closed_at": "",
-    "source_url": "https://www.houraiken.com/access.html",
+    "source_url": "https://www.unagi-kagawa.co.jp/",
     "is_featured": false,
-    "note": "明治6年創業。ひつまぶし登録商標の老舗"
+    "note": "浜松市のうなぎ専門店"
   },
   {
     "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:うなぎ処かとう大府店:35.0059_136.9197",
@@ -172,111 +349,37 @@
     "note": "安政3年創業。三島の名物うなぎ老舗"
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:けんぞう蕎麦:36.0893_136.2978",
-    "shop_name": "けんぞう蕎麦",
-    "category": "そば",
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:おたん:36.0618_136.2222",
+    "shop_name": "おたん",
+    "category": "日本酒居酒屋",
     "categories": [
-      "そば"
+      "日本酒居酒屋",
+      "居酒屋"
     ],
-    "address": "福井県吉田郡永平寺町松岡春日3-26",
-    "lat": 36.089252,
-    "lng": 136.297806,
+    "address": "福井県福井市中央1-2-1",
+    "lat": 36.061787,
+    "lng": 136.222244,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://www.kenzousoba.com/",
+    "source_url": "https://fuku-iro.jp/blog/detail_35.html",
     "is_featured": false,
-    "note": "手打ち十割の越前おろし蕎麦名店"
+    "note": "福井駅前・ハピリン1F。昼から地酒と料理を楽しめる。"
   },
   {
-    "osm_id": "imozuru:ekisoba-local-tokitetsu-naoetsu-an",
-    "shop_name": "そば処 直江津庵",
-    "category": "そば",
+    "osm_id": "imozuru:ekiben-ishikawa-ootomorou-kanazawa-anto",
+    "shop_name": "お弁当 大友楼 金沢百番街あんと店",
+    "category": "駅弁",
     "categories": [
-      "そば",
-      "うどん"
+      "駅弁"
     ],
-    "address": "新潟県上越市東町1-1 直江津駅（改札外・駅前）",
-    "lat": 37.171056,
-    "lng": 138.243103,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://niigata-kankou.or.jp/blog/detail_818.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hokuriku-fukui-imajo",
-    "shop_name": "今庄そば 福井駅コンコース店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "福井県福井市中央1-1-1 ハピラインふくい/JR福井駅 コンコース（改札外）",
-    "lat": 36.062083,
-    "lng": 136.223333,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://fuku-iro.jp/gourmet/detail_10622.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hokuriku-kanazawa-hakuzan",
-    "shop_name": "加賀白山そば 金沢百番街Rinto店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "石川県金沢市木ノ新保町1-1 金沢百番街Rinto（改札外）",
+    "address": "石川県金沢市木ノ新保町1-1 金沢百番街あんと62",
     "lat": 36.578278,
     "lng": 136.64775,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.100bangai.co.jp/shop/detail.php?id=250",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tokai-numazu-tochuken-up",
-    "shop_name": "桃中軒 沼津駅構内そば店（在来線上りホーム）",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "静岡県沼津市大手町1-1-1 JR沼津駅 在来線上りホーム（改札内）",
-    "lat": 35.103083,
-    "lng": 138.859278,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.tochuken.co.jp/tenpo.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hokuriku-toyama-tateyama",
-    "shop_name": "立山そば 富山駅構内店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "駅弁"
-    ],
-    "address": "富山県富山市明輪町1-227 JR富山駅構内（新幹線改札横・改札外）",
-    "lat": 36.702167,
-    "lng": 137.2135,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/tateyama-soba/",
+    "source_url": "https://ootomorou.co.jp/",
     "rating": null,
     "is_featured": true
   },
@@ -299,6 +402,77 @@
     "note": "愛知発のかつ丼・とんかつ店（岡崎市大樹寺）。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:かれ～屋伊東:36.6824_137.2224",
+    "shop_name": "かれ～屋伊東",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "富山県富山市大泉町1-2-9",
+    "lat": 36.682377,
+    "lng": 137.222366,
+    "status": "open",
+    "first_seen_at": "1977",
+    "closed_at": "",
+    "source_url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/curry-ito/",
+    "is_featured": false,
+    "note": "1977年創業・名物やさたまカレー"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:けんぞう蕎麦:36.0893_136.2978",
+    "shop_name": "けんぞう蕎麦",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "address": "福井県吉田郡永平寺町松岡春日3-26",
+    "lat": 36.089252,
+    "lng": 136.297806,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.kenzousoba.com/",
+    "is_featured": false,
+    "note": "手打ち十割の越前おろし蕎麦名店"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:すし酒場みなと諏訪公園前店:34.9675_136.6218",
+    "shop_name": "すし酒場 みなと 諏訪公園前店",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "address": "三重県四日市市諏訪栄町16-3 1F",
+    "lat": 34.967514,
+    "lng": 136.621765,
+    "status": "open",
+    "first_seen_at": "2017-02",
+    "closed_at": "",
+    "source_url": "https://minato-suwakouen.gorp.jp/",
+    "is_featured": false,
+    "note": "日本酒約50種を含む利き酒飲み放題を提供。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:すや本店:35.4984_137.5058",
+    "shop_name": "すや 本店",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "岐阜県中津川市新町2-40",
+    "lat": 35.498352,
+    "lng": 137.505783,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://nakatsugawa.town/spot/%E3%81%99%E3%82%84%E6%9C%AC%E5%BA%97/",
+    "is_featured": false,
+    "note": "中津川名物の栗きんとんで知られる老舗和菓子。"
+  },
+  {
     "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:すゞ家赤門店:35.1607_136.9052",
     "shop_name": "すゞ家 赤門店",
     "category": "とんかつ",
@@ -315,6 +489,41 @@
     "source_url": "https://www.tabemaro.jp/shop/kurobutayaramuchii/",
     "is_featured": false,
     "note": "大須・赤門通のとんかつ・ヒレカツ老舗名店。"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-tokitetsu-naoetsu-an",
+    "shop_name": "そば処 直江津庵",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "新潟県上越市東町1-1 直江津駅（改札外・駅前）",
+    "lat": 37.171056,
+    "lng": 138.243103,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://niigata-kankou.or.jp/blog/detail_818.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:つたや:34.7176_136.5107",
+    "shop_name": "つたや",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "三重県津市東丸之内22-9",
+    "lat": 34.717594,
+    "lng": 136.510712,
+    "status": "open",
+    "first_seen_at": "1875",
+    "closed_at": "",
+    "source_url": "https://tsutaya-unagi.com/",
+    "is_featured": false,
+    "note": "明治8年創業・津市の老舗炭火うなぎ"
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:とんかつ土本:35.1692_136.9448",
@@ -479,6 +688,40 @@
     "note": "食べログとんかつ百名店2026選出。浜松市の人気とんかつ店。"
   },
   {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:はじめ家:36.8242_137.4191",
+    "shop_name": "はじめ家",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "富山県魚津市吉島67-1",
+    "lat": 36.824184,
+    "lng": 137.419052,
+    "status": "open",
+    "first_seen_at": "2001-03",
+    "closed_at": "",
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%91%E5%AE%B6",
+    "is_featured": false,
+    "note": "北陸唯一の吉村家直系店"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:ひがしやまちょう吉:36.5725_136.6653",
+    "shop_name": "ひがしやま ちょう吉",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "石川県金沢市観音町1丁目2-2",
+    "lat": 36.572468,
+    "lng": 136.665344,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "source_url": "https://travel.corezo.co.jp/spot/kanazawa-zyouhoku-higashiyamatyoukiti/",
+    "is_featured": false,
+    "note": "1969年創業の老舗。焼鳥と昼限定の親子丼が名物"
+  },
+  {
     "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:ぶたいながき:35.1399_136.9304",
     "shop_name": "ぶた いながき",
     "category": "とんかつ",
@@ -497,6 +740,40 @@
     "note": "食べログとんかつ百名店2026選出（桜山駅近く）。"
   },
   {
+    "osm_id": "imozuru:seed_ramen:hokuriku_tokai:まさごそば:36.1413_137.2576",
+    "shop_name": "まさごそば",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "岐阜県高山市有楽町31-3",
+    "lat": 36.141335,
+    "lng": 137.257553,
+    "status": "open",
+    "first_seen_at": "1938",
+    "closed_at": "",
+    "source_url": "https://www.hidatakayama.or.jp/special/detail_467.html",
+    "is_featured": false,
+    "note": "高山ラーメン原点。和風醤油、1938年創業。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-toyama-minamoto-toyama-sta",
+    "shop_name": "ますのすし本舗 源 JR富山駅中央改札前売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "富山県富山市明輪町1-225 JR富山駅構内",
+    "lat": 36.702167,
+    "lng": 137.2135,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.toyamashi-kankoukyoukai.jp/sushinomachitoyama/masu/minamoto-station/",
+    "rating": 4.3,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:まつもとの来来憲:34.9684_136.5920",
     "shop_name": "まつもとの来来憲",
     "category": "とんかつ",
@@ -513,6 +790,24 @@
     "source_url": "https://matumoto-rairaiken.com/",
     "is_featured": false,
     "note": "元祖四日市名物・大とんてき（豚肩ロース250g）の行列店。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:みずの酒店:36.7118_137.2225",
+    "shop_name": "みずの酒店",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "富山県富山市下奥井1-17-11",
+    "lat": 36.711815,
+    "lng": 137.222519,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://tachi-nomi.com/area/toyama/",
+    "is_featured": false,
+    "note": "富山市下奥井の角打ち対応酒店。"
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:カツレツmatumura:35.1717_136.8844",
@@ -549,6 +844,352 @@
     "source_url": "https://chunichi-building.jp/shop/p924/",
     "is_featured": false,
     "note": "栄・中日ビル3階に展開するカツレツMATUMURAの姉妹店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:カニエベカリ:35.1235_136.8780",
+    "shop_name": "カニエベーカリー",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "愛知県名古屋市中川区玉川町1丁目1-1",
+    "lat": 35.123455,
+    "lng": 136.877975,
+    "status": "open",
+    "first_seen_at": "2020-04-16",
+    "closed_at": "",
+    "source_url": "https://kaniefood.com/individual-customers/",
+    "is_featured": false,
+    "note": "地元密着の直売ベーカリー。食パン取り置き対応。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:カフェモントリオル:36.0526_136.2428",
+    "shop_name": "カフェモントリオール",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "福井県福井市成和1丁目3109",
+    "lat": 36.052605,
+    "lng": 136.242813,
+    "status": "open",
+    "first_seen_at": "1977",
+    "closed_at": "",
+    "source_url": "https://cafe-montreal.jp/company/outline.html",
+    "is_featured": false,
+    "note": "1977年創業・手作りパン自家焙煎カフェ"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:カレのチャンピオン野々市本店:36.5303_136.6246",
+    "shop_name": "カレーのチャンピオン 野々市本店",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "石川県野々市市高橋町20-17",
+    "lat": 36.530273,
+    "lng": 136.624603,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://chancurry.com/history/",
+    "is_featured": false,
+    "note": "ターバンカレーから分離独立"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:カレ専門店アリクイ:35.3904_136.6115",
+    "shop_name": "カレー専門店アリクイ",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "岐阜県大垣市三津屋町1丁目24-2",
+    "lat": 35.390373,
+    "lng": 136.611465,
+    "status": "open",
+    "first_seen_at": "2019-05",
+    "closed_at": "",
+    "source_url": "https://arikui-curry.com/",
+    "is_featured": false,
+    "note": "大垣市の自家製スパイスカレー店"
+  },
+  {
+    "osm_id": "imozuru:seed_regional_ff_fam:hokuriku_tokai:キャナリィロウ豊橋本店:34.7607_137.4225",
+    "shop_name": "キャナリィ・ロウ 豊橋本店",
+    "category": "ファミレス",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "address": "愛知県豊橋市平川本町1-2-12",
+    "lat": 34.760746,
+    "lng": 137.422501,
+    "status": "open",
+    "first_seen_at": "1984-06",
+    "closed_at": "",
+    "source_url": "https://www.canneryrow.co.jp/",
+    "is_featured": false,
+    "note": "豊橋発祥。前菜＆ドルチェバイキングの南欧風店"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:ゴゴカレ金沢駅総本山:36.5772_136.6477",
+    "shop_name": "ゴーゴーカレー 金沢駅総本山",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "石川県金沢市木ノ新保町1-1 金沢百番街あんと内",
+    "lat": 36.577168,
+    "lng": 136.647675,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://shop.gogocurry.com/stores/3",
+    "is_featured": false,
+    "note": "ターバンカレー修業生創業"
+  },
+  {
+    "osm_id": "imozuru:seed_regional_ff_fam:hokuriku_tokai:ステキのあさくま本店:35.1227_137.0131",
+    "shop_name": "ステーキのあさくま 本店",
+    "category": "ファミレス",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "address": "愛知県日進市赤池町西組32",
+    "lat": 35.122684,
+    "lng": 137.013107,
+    "status": "open",
+    "first_seen_at": "1962-03",
+    "closed_at": "",
+    "source_url": "https://www.asakuma.co.jp/shoplist/honten.html",
+    "is_featured": false,
+    "note": "東海発祥のステーキ＆サラダバー老舗本店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:スプとスイツ七星nanahoshi:36.9206_137.5519",
+    "shop_name": "スープとスイーツ 七星 nanahoshi",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "富山県下新川郡朝日町横水300",
+    "lat": 36.920612,
+    "lng": 137.55191,
+    "status": "open",
+    "first_seen_at": "2023-07-07",
+    "closed_at": "",
+    "source_url": "https://www.info-toyama.com/attractions/102765",
+    "is_featured": false,
+    "note": "朝日町の地元スープ＆スイーツ店"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:タカネコヤ:35.1767_136.8883",
+    "shop_name": "タカネコヤ",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "address": "愛知県名古屋市西区那古野2-8-8",
+    "lat": 35.176735,
+    "lng": 136.888321,
+    "status": "open",
+    "first_seen_at": "2025-03",
+    "closed_at": "",
+    "source_url": "https://urauchi.info/",
+    "is_featured": false,
+    "note": "豊前裏打会加盟"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:タバンカレ総本店:36.5620_136.6552",
+    "shop_name": "ターバンカレー 総本店",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "石川県金沢市広坂1-1-48",
+    "lat": 36.561962,
+    "lng": 136.655212,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://chancurry.com/history/",
+    "is_featured": false,
+    "note": "金沢カレー系譜の中核店"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:トロ壱金沢駅前店:36.5744_136.6473",
+    "shop_name": "トロ壱 金沢駅前店",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "address": "石川県金沢市昭和町11-20 よし久ビル2F・3F",
+    "lat": 36.574421,
+    "lng": 136.647324,
+    "status": "open",
+    "first_seen_at": "2026-05-14",
+    "closed_at": "",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000169.000049183.html",
+    "is_featured": false,
+    "note": "47都道府県の日本酒飲み放題と旬の海鮮を提供。2026年5月14日オープン。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:パンとエスプレッソと匠宿:34.9532_138.3291",
+    "shop_name": "パンとエスプレッソと匠宿",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "静岡県静岡市駿河区丸子2990-5",
+    "lat": 34.953201,
+    "lng": 138.329147,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://bread-espresso.jp/shop/",
+    "is_featured": false,
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:パンとエスプレッソと桑名工房:35.0666_136.6851",
+    "shop_name": "パンとエスプレッソと桑名工房",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "三重県桑名市桑栄町1-2 サンファーレ2階",
+    "lat": 35.066624,
+    "lng": 136.68512,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://bread-espresso.jp/shop/",
+    "is_featured": false,
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:パンとエスプレッソと犬山城:35.3813_136.9399",
+    "shop_name": "パンとエスプレッソと犬山城",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "愛知県犬山市大字犬山字東古券57番地",
+    "lat": 35.381348,
+    "lng": 136.93988,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://bread-espresso.jp/shop/",
+    "is_featured": false,
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:パンドル:36.6982_137.2141",
+    "shop_name": "パンドール",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "富山県富山市桜町1-6-11 山崎ビル1F",
+    "lat": 36.698242,
+    "lng": 137.214096,
+    "status": "open",
+    "first_seen_at": "1946",
+    "closed_at": "",
+    "source_url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/pain-dor/",
+    "is_featured": false,
+    "note": "富山駅前の地元密着ベーカリー"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:ビフクラブノエル:34.5735_136.5354",
+    "shop_name": "ビーフクラブノエル",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "三重県松阪市京町25",
+    "lat": 34.573452,
+    "lng": 136.535385,
+    "status": "open",
+    "first_seen_at": "1973",
+    "closed_at": "",
+    "source_url": "https://www.kankomie.or.jp/season/article/177",
+    "is_featured": false,
+    "note": "松阪駅近くの松阪牛鉄板・肉料理"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokuriku_tokai:ベトコンラメン新京:35.1408_136.8120",
+    "shop_name": "ベトコンラーメン新京",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "愛知県名古屋市中川区春田5丁目120番地",
+    "lat": 35.140751,
+    "lng": 136.812042,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "source_url": "https://betocon.jp/about.html",
+    "is_featured": false,
+    "note": "一宮発祥ベトコンラーメン系譜。1969年創業。"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-tenhama-futamata-homerunken",
+    "shop_name": "ホームラン軒 二俣店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "静岡県浜松市天竜区二俣町阿蔵114-2 天竜浜名湖鉄道 天竜二俣駅舎内（改札口横）",
+    "lat": 34.859467,
+    "lng": 137.819767,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://ramendb.supleks.jp/s/67209.html?viewtype=pc",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:マフィンを焼く者たち:34.7672_136.4718",
+    "shop_name": "マフィンを焼く者たち",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "三重県津市安濃町内多2881-1",
+    "lat": 34.767193,
+    "lng": 136.471771,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://muffinwoyaku.com/?mode=sk",
+    "is_featured": false,
+    "note": "津市安濃町の手作りマフィン・喫茶"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokuriku_tokai:マルナカ:34.8635_138.2494",
+    "shop_name": "マルナカ",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "静岡県藤枝市志太3-1-24",
+    "lat": 34.863503,
+    "lng": 138.24942,
+    "status": "open",
+    "first_seen_at": "1919",
+    "closed_at": "",
+    "source_url": "https://fujieda.tokaido-guide.jp/location/132",
+    "is_featured": false,
+    "note": "藤枝朝ラーメン発祥の老舗。温冷2杯文化。"
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:ヨロッパ軒敦賀分店:35.6561_136.0702",
@@ -610,7 +1251,8 @@
     "category": "とんかつ",
     "categories": [
       "とんかつ",
-      "定食"
+      "定食",
+      "洋食"
     ],
     "address": "福井県福井市順化1-7-4",
     "lat": 36.064098,
@@ -623,457 +1265,38 @@
     "note": "福井名物ソースカツ丼・パリ丼の総本店（片町通り）。"
   },
   {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:加登屋食堂:35.3694_137.2523",
-    "shop_name": "加登屋食堂",
-    "category": "とんかつ",
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:ヨロッパ軒豊島分店:36.0576_136.2226",
+    "shop_name": "ヨーロッパ軒 豊島分店",
+    "category": "洋食",
     "categories": [
-      "とんかつ",
-      "定食"
+      "洋食"
     ],
-    "address": "岐阜県瑞浪市寺河戸町1144-6",
-    "lat": 35.369362,
-    "lng": 137.252289,
-    "status": "open",
-    "first_seen_at": "1921",
-    "closed_at": "",
-    "source_url": "http://j47.jp/kadoya/",
-    "is_featured": false,
-    "note": "瑞浪駅徒歩1分。ご当地あんかけかつ丼で知られる老舗食堂。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:味処叶:35.1680_136.9062",
-    "shop_name": "味処 叶",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "愛知県名古屋市中区栄3-4-110",
-    "lat": 35.168022,
-    "lng": 136.906189,
-    "status": "open",
-    "first_seen_at": "1949",
-    "closed_at": "",
-    "source_url": "https://www.tabemaro.jp/shop/kurobutayaramuchii/",
-    "is_featured": false,
-    "note": "栄の老舗味噌カツ丼名店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:四間道とんかつわだ福:35.1760_136.8925",
-    "shop_name": "四間道とんかつ わだ福",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "愛知県名古屋市西区那古野1-35-2",
-    "lat": 35.175972,
-    "lng": 136.892502,
-    "status": "open",
-    "first_seen_at": "2026-10-22",
-    "closed_at": "",
-    "source_url": "https://kaiten-heiten.com/tonkatsu-wadafuku/",
-    "is_featured": false,
-    "note": "国際センター駅近く・四間道エリアに2026年10月オープン。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:富金豚富山マルト店:36.7019_137.2124",
-    "shop_name": "富金豚 富山マルート店",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "富山県富山市明輪町1-231 MAROOT4F",
-    "lat": 36.701885,
-    "lng": 137.212357,
-    "status": "open",
-    "first_seen_at": "2022-03-18",
-    "closed_at": "",
-    "source_url": "https://kiwa-group.co.jp/2022-03-10/",
-    "is_featured": false,
-    "note": "富山駅前マルート4階のとんかつ専門店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:富金豚金沢フォラス:36.5786_136.6495",
-    "shop_name": "富金豚 金沢フォーラス",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "石川県金沢市堀川新町3-1 金沢フォーラス6F",
-    "lat": 36.57856,
-    "lng": 136.649506,
-    "status": "open",
-    "first_seen_at": "2014-10-24",
-    "closed_at": "",
-    "source_url": "https://www.forus.co.jp/kanazawa/shop/1218",
-    "is_featured": false,
-    "note": "金沢駅前の金沢フォーラス内にあるとんかつ・洋食店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:幸楽:34.7108_137.7263",
-    "shop_name": "幸楽",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "和食",
-      "定食"
-    ],
-    "address": "静岡県浜松市中区肴町317-13",
-    "lat": 34.710808,
-    "lng": 137.726303,
-    "status": "open",
-    "first_seen_at": "1968",
-    "closed_at": "",
-    "source_url": "https://www.iiranavi.net/shop/shop.shtml?s=817",
-    "is_featured": false,
-    "note": "バークシャー種を使用した浜松の和食・とんかつ専門店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:徳川町ぶた福:35.1857_136.9341",
-    "shop_name": "徳川町 ぶた福",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "愛知県名古屋市東区徳川町2418",
-    "lat": 35.185734,
-    "lng": 136.934082,
-    "status": "open",
-    "first_seen_at": "2024-06-14",
-    "closed_at": "",
-    "source_url": "https://jouhou.nagoya/butafuku-tokugawa/",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026初選出（森下駅近く）。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:本舗とんかつ柿エ門:36.7283_137.0194",
-    "shop_name": "本舗 とんかつ柿エ門",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "富山県高岡市赤祖父713",
-    "lat": 36.728291,
-    "lng": 137.019409,
+    "address": "福井県福井市豊島2-3-3",
+    "lat": 36.057648,
+    "lng": 136.22261,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://takaoka.mypl.net/shop/00000339586/access",
+    "source_url": "https://yo-roppaken.gourmet.coocan.jp/sub3.htm",
     "is_featured": false,
-    "note": "高岡市赤祖父の地元密着とんかつ店。"
+    "note": "福井市内のヨーロッパ軒分店"
   },
   {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:水塩土菜本店:34.9782_138.3911",
-    "shop_name": "水塩土菜 本店",
-    "category": "とんかつ",
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:ラロゼプロヴァンス:35.4097_136.7549",
+    "shop_name": "ラ・ローゼ・プロヴァンス",
+    "category": "洋食",
     "categories": [
-      "とんかつ",
-      "定食"
+      "洋食"
     ],
-    "address": "静岡県静岡市葵区相生町6-22",
-    "lat": 34.978222,
-    "lng": 138.391083,
-    "status": "open",
-    "first_seen_at": "1969",
-    "closed_at": "",
-    "source_url": "https://www.suiendosai.jp/",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026選出。静岡市の実力派とんかつ専門店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:矢場とん矢場町本店:35.1616_136.9062",
-    "shop_name": "矢場とん 矢場町本店",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "愛知県名古屋市中区大須3-6-18",
-    "lat": 35.161633,
-    "lng": 136.90625,
-    "status": "open",
-    "first_seen_at": "1947-05",
-    "closed_at": "",
-    "source_url": "https://www.yabaton.com/stores/yabacho-honten",
-    "is_featured": false,
-    "note": "名古屋名物みそかつの代表格「矢場とん」本店。看板はわらじとんかつ。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:矢田かつ:35.1940_136.9417",
-    "shop_name": "矢田かつ",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "愛知県名古屋市東区矢田2-5-18",
-    "lat": 35.193977,
-    "lng": 136.941696,
-    "status": "open",
-    "first_seen_at": "1965",
-    "closed_at": "",
-    "source_url": "https://yadakatsu.com/",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026選出。旧店名・矢田とん。名古屋の味噌カツ名店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:美はる:35.1991_137.0403",
-    "shop_name": "美はる",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "愛知県尾張旭市北本地ヶ原町4-27-5",
-    "lat": 35.199062,
-    "lng": 137.040283,
-    "status": "open",
-    "first_seen_at": "2011-12-07",
-    "closed_at": "",
-    "source_url": "https://www.walkerplus.com/trend/matome/article/191562/",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026選出。尾張旭市の人気とんかつ店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:黒豚屋らむちぃ:35.1669_136.9079",
-    "shop_name": "黒豚屋 らむちぃ",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "愛知県名古屋市中区栄3-15-6 HP栄ビル B1F",
-    "lat": 35.166855,
-    "lng": 136.907898,
-    "status": "open",
-    "first_seen_at": "1989",
-    "closed_at": "",
-    "source_url": "https://www.tabemaro.jp/shop/kurobutayaramuchii/",
-    "is_featured": false,
-    "note": "栄の行列ができる味噌カツ人気店（ネギ山盛り味噌かつ）。"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:pizzeria&steakhousetratt:35.1710_136.9043",
-    "shop_name": "PIZZERIA&STEAKHOUSE TRATT",
-    "category": "イタリアン",
-    "categories": [
-      "イタリアン"
-    ],
-    "address": "愛知県名古屋市中区錦3-12-15 八百善ビル東館1F",
-    "lat": 35.170956,
-    "lng": 136.904251,
-    "status": "open",
-    "first_seen_at": "2026",
-    "closed_at": "",
-    "source_url": "https://pizzeria-steakhouse-tratt.com/access.html",
-    "is_featured": false,
-    "note": "栄駅近くの個人ピッツェリア＆イタリアン。"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:パンとエスプレッソと匠宿:34.9532_138.3291",
-    "shop_name": "パンとエスプレッソと匠宿",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "静岡県静岡市駿河区丸子2990-5",
-    "lat": 34.953201,
-    "lng": 138.329147,
+    "address": "岐阜県岐阜市橋本町1-10-11",
+    "lat": 35.409679,
+    "lng": 136.754929,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://bread-espresso.jp/shop/",
+    "source_url": "https://www.city.gifu.lg.jp/kenko/kenkouzukuri/1023831/1028495/1030251.html",
     "is_featured": false,
-    "note": "公式のれんわけ店(別会社経営)"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:パンとエスプレッソと犬山城:35.3813_136.9399",
-    "shop_name": "パンとエスプレッソと犬山城",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "愛知県犬山市大字犬山字東古券57番地",
-    "lat": 35.381348,
-    "lng": 136.93988,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://bread-espresso.jp/shop/",
-    "is_featured": false,
-    "note": "公式のれんわけ店(別会社経営)"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:東出珈琲店:36.5706_136.6575",
-    "shop_name": "東出珈琲店",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "石川県金沢市十間町42",
-    "lat": 36.570641,
-    "lng": 136.657471,
-    "status": "open",
-    "first_seen_at": "2007",
-    "closed_at": "",
-    "source_url": "https://www.tabirai.net/localinfo/article/article-28540/",
-    "is_featured": false,
-    "note": "金沢・近江町市場近くの自家焙煎カフェ。プリンも名物。"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:カレのチャンピオン野々市本店:36.5303_136.6246",
-    "shop_name": "カレーのチャンピオン 野々市本店",
-    "category": "カレー",
-    "categories": [
-      "カレー"
-    ],
-    "address": "石川県野々市市高橋町20-17",
-    "lat": 36.530273,
-    "lng": 136.624603,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://chancurry.com/history/",
-    "is_featured": false,
-    "note": "ターバンカレーから分離独立"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:ゴゴカレ金沢駅総本山:36.5772_136.6477",
-    "shop_name": "ゴーゴーカレー 金沢駅総本山",
-    "category": "カレー",
-    "categories": [
-      "カレー"
-    ],
-    "address": "石川県金沢市木ノ新保町1-1 金沢百番街あんと内",
-    "lat": 36.577168,
-    "lng": 136.647675,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://shop.gogocurry.com/stores/3",
-    "is_featured": false,
-    "note": "ターバンカレー修業生創業"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:タバンカレ総本店:36.5620_136.6552",
-    "shop_name": "ターバンカレー 総本店",
-    "category": "カレー",
-    "categories": [
-      "カレー"
-    ],
-    "address": "石川県金沢市広坂1-1-48",
-    "lat": 36.561962,
-    "lng": 136.655212,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://chancurry.com/history/",
-    "is_featured": false,
-    "note": "金沢カレー系譜の中核店"
-  },
-  {
-    "osm_id": "imozuru:mie-akafuku-honten",
-    "shop_name": "赤福 本店",
-    "category": "スイーツ",
-    "address": "三重県伊勢市宇治中之切町26",
-    "lat": 34.462628,
-    "lng": 136.723496,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2300113",
-    "rating": 4.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:越山甘清堂本店:36.5713_136.6619",
-    "shop_name": "越山甘清堂 本店",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ"
-    ],
-    "address": "石川県金沢市尾張町2-11-28",
-    "lat": 36.571274,
-    "lng": 136.661896,
-    "status": "open",
-    "first_seen_at": "1888",
-    "closed_at": "",
-    "source_url": "https://www.koshiyamakanseido.jp/store-5",
-    "is_featured": false,
-    "note": "明治21年(1888年)創業の金沢の老舗和菓子店。"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:カニエベカリ:35.1235_136.8780",
-    "shop_name": "カニエベーカリー",
-    "category": "パン",
-    "categories": [
-      "パン"
-    ],
-    "address": "愛知県名古屋市中川区玉川町1丁目1-1",
-    "lat": 35.123455,
-    "lng": 136.877975,
-    "status": "open",
-    "first_seen_at": "2020-04-16",
-    "closed_at": "",
-    "source_url": "https://kaniefood.com/individual-customers/",
-    "is_featured": false,
-    "note": "地元密着の直売ベーカリー。食パン取り置き対応。"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:パンとエスプレッソと桑名工房:35.0666_136.6851",
-    "shop_name": "パンとエスプレッソと桑名工房",
-    "category": "パン",
-    "categories": [
-      "パン"
-    ],
-    "address": "三重県桑名市桑栄町1-2 サンファーレ2階",
-    "lat": 35.066624,
-    "lng": 136.68512,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://bread-espresso.jp/shop/",
-    "is_featured": false,
-    "note": "公式のれんわけ店(別会社経営)"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:はじめ家:36.8242_137.4191",
-    "shop_name": "はじめ家",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "富山県魚津市吉島67-1",
-    "lat": 36.824184,
-    "lng": 137.419052,
-    "status": "open",
-    "first_seen_at": "2001-03",
-    "closed_at": "",
-    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%91%E5%AE%B6",
-    "is_featured": false,
-    "note": "北陸唯一の吉村家直系店"
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-tenhama-futamata-homerunken",
-    "shop_name": "ホームラン軒 二俣店",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "静岡県浜松市天竜区二俣町阿蔵114-2 天竜浜名湖鉄道 天竜二俣駅舎内（改札口横）",
-    "lat": 34.859467,
-    "lng": 137.819767,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ramendb.supleks.jp/s/67209.html?viewtype=pc",
-    "rating": null,
-    "is_featured": true
+    "note": "岐阜市中心部の洋食レストラン"
   },
   {
     "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:ラメン荘歴史を刻め新栄店:35.1664_136.9201",
@@ -1093,362 +1316,38 @@
     "note": "東桜から移転、歴史を刻めの東海拠点"
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:二代目白神:35.4951_136.8835",
-    "shop_name": "二代目 白神",
-    "category": "ラーメン",
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:レストラン中津軒:34.7193_136.5099",
+    "shop_name": "レストラン中津軒",
+    "category": "洋食",
     "categories": [
-      "ラーメン"
-    ],
-    "address": "岐阜県関市小瀬2611-1",
-    "lat": 35.49514,
-    "lng": 136.883545,
-    "status": "open",
-    "first_seen_at": "2009-08-21",
-    "closed_at": "",
-    "source_url": "https://ramendb.supleks.jp/s/22418.html",
-    "is_featured": false,
-    "note": "麺屋白神の2号店（濃厚豚骨部門）"
-  },
-  {
-    "osm_id": "imozuru:toyama-shiokari-shokudo",
-    "shop_name": "塩苅食堂",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン",
-      "定食"
-    ],
-    "address": "富山県富山市梅沢町1-5-15",
-    "lat": 36.684724,
-    "lng": 137.21902,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=01125-19179r",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:岩本屋福井本店:36.0672_136.1978",
-    "shop_name": "岩本屋 福井本店",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "福井県福井市光陽2-10-15",
-    "lat": 36.0672,
-    "lng": 136.19783,
-    "status": "open",
-    "first_seen_at": "2001-11",
-    "closed_at": "",
-    "source_url": "https://ramendb.supleks.jp/s/3634.html",
-    "is_featured": false,
-    "note": "福井発祥ラーメンチェーン1号店"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:支那そば福々亭:34.9754_139.0935",
-    "shop_name": "支那そば 福々亭",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "静岡県伊東市湯川2-17-6",
-    "lat": 34.975365,
-    "lng": 139.093536,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.at-s.com/feed/article/mopeco/1351793.html",
-    "is_featured": false,
-    "note": "佐野実氏の魂を継ぐ伊豆の名店"
-  },
-  {
-    "osm_id": "imozuru:toyama-nishicho-taiki-honten",
-    "shop_name": "西町大喜 西町本店",
-    "category": "ラーメン",
-    "address": "富山県富山市太田口通り1-1-7",
-    "lat": 36.688291,
-    "lng": 137.21454,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-4000037",
-    "rating": 3.3,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:豆天狗高山本店:36.1442_137.2599",
-    "shop_name": "豆天狗 高山本店",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "岐阜県高山市下一之町3-3",
-    "lat": 36.144173,
-    "lng": 137.259918,
-    "status": "open",
-    "first_seen_at": "1948",
-    "closed_at": "",
-    "source_url": "https://mametengu.com/",
-    "is_featured": false,
-    "note": "1948年創業。2020年八軒町より移転"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:麺屋白神:35.4849_136.8859",
-    "shop_name": "麺屋 白神",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "岐阜県関市巾2-144-6 巾コーポ1F",
-    "lat": 35.484886,
-    "lng": 136.885895,
-    "status": "open",
-    "first_seen_at": "2004-11-08",
-    "closed_at": "",
-    "source_url": "https://ramendb.supleks.jp/s/9633.html",
-    "is_featured": false,
-    "note": "白海老スープ名店。2023年6月新体制"
-  },
-  {
-    "osm_id": "imozuru:ishikawa-asahiken-kaga",
-    "shop_name": "昭和の大衆中華食堂 アサヒ軒",
-    "category": "中華",
-    "categories": [
-      "中華",
-      "ラーメン",
       "洋食"
     ],
-    "address": "石川県加賀市弓波町ヨ66",
-    "lat": 36.316412,
-    "lng": 136.358651,
+    "address": "三重県津市中央5-5",
+    "lat": 34.719292,
+    "lng": 136.509903,
     "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.tabimati.net/gourmet/detail_100.html",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:洋菓子喫茶ボンボン:35.1775_136.9144",
-    "shop_name": "洋菓子・喫茶ボンボン",
-    "category": "喫茶",
-    "categories": [
-      "喫茶",
-      "スイーツ"
-    ],
-    "address": "愛知県名古屋市東区泉2丁目1-22",
-    "lat": 35.177528,
-    "lng": 136.914444,
-    "status": "open",
-    "first_seen_at": "1949",
+    "first_seen_at": "1911",
     "closed_at": "",
-    "source_url": "https://www.cake-bonbon.com/greeting.html",
+    "source_url": "https://nakatsuken.jp/",
     "is_featured": false,
-    "note": "1949年創業。名古屋を代表する老舗純喫茶・洋菓子店。"
+    "note": "明治44年創業・津市の名物メアベア"
   },
   {
-    "osm_id": "imozuru:gifu-azumatei-shokudo",
-    "shop_name": "東亭食堂",
-    "category": "定食",
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:一升びん本店:34.5685_136.5338",
+    "shop_name": "一升びん 本店",
+    "category": "焼肉",
     "categories": [
-      "定食",
-      "ラーメン",
-      "うどん"
+      "焼肉"
     ],
-    "address": "岐阜県岐阜市今町3-18",
-    "lat": 35.432941,
-    "lng": 136.769664,
+    "address": "三重県松阪市南町232-3",
+    "lat": 34.568459,
+    "lng": 136.533783,
     "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=01125-5258903",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:小松弥助:36.5769_136.6502",
-    "shop_name": "小松 弥助",
-    "category": "寿司",
-    "categories": [
-      "寿司"
-    ],
-    "address": "石川県金沢市本町2丁目17-21 金沢茶屋別館1F",
-    "lat": 36.576942,
-    "lng": 136.650238,
-    "status": "open",
-    "first_seen_at": "1967",
+    "first_seen_at": "1962",
     "closed_at": "",
-    "source_url": "https://ttcbn.net/gourmet/ishikawa_gourmet/80023",
+    "source_url": "https://www.kankomie.or.jp/season/article/177",
     "is_featured": false,
-    "note": "金沢駅前の完全予約制・個人名店寿司"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:cheerup:36.6739_137.2079",
-    "shop_name": "CHEER UP",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "富山県富山市根塚町3-1-4",
-    "lat": 36.673874,
-    "lng": 137.207916,
-    "status": "open",
-    "first_seen_at": "2025-05-13",
-    "closed_at": "",
-    "source_url": "https://w2coltd.jp/news/275/",
-    "is_featured": false,
-    "note": "旧・富山酒BAR CHEERUPが2025-05-13移転・再開。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:japanesesakebar粋酔:36.5602_136.6530",
-    "shop_name": "Japanese Sake Bar 粋酔",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "石川県金沢市片町1-5-26",
-    "lat": 36.560219,
-    "lng": 136.652969,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://ishikawafood.com/shop/tax_shop/liquor/",
-    "is_featured": false,
-    "note": "金沢・香林坊／片町エリアの日本酒バー。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:sakebar圓谷マルタニ:35.1751_136.8929",
-    "shop_name": "SAKE BAR 圓谷（マルタニ）",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "和食"
-    ],
-    "address": "愛知県名古屋市西区那古野1丁目37-17",
-    "lat": 35.175095,
-    "lng": 136.892914,
-    "status": "open",
-    "first_seen_at": "2013-08",
-    "closed_at": "",
-    "source_url": "https://www.sakebar-marutani.jp/sake-bar/store-info.html",
-    "is_featured": false,
-    "note": "関谷醸造直営。蔵元直送の日本酒サーバーと和食を提供。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:sakebar百蔵岐阜:35.4190_136.7617",
-    "shop_name": "SAKE BAR 百蔵 岐阜",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "和食",
-      "居酒屋"
-    ],
-    "address": "岐阜県岐阜市美殿町18",
-    "lat": 35.419003,
-    "lng": 136.761688,
-    "status": "open",
-    "first_seen_at": "2013-11",
-    "closed_at": "",
-    "source_url": "https://www.liveground.jp/about.html",
-    "is_featured": false,
-    "note": "岐阜市・美殿町のSAKE BAR。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:coarabicafe夜は焼酎bar:36.5887_136.6154",
-    "shop_name": "coarabi Cafe（夜は焼酎Bar）",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "石川県金沢市松村1-284 南ビル",
-    "lat": 36.58865,
-    "lng": 136.615402,
-    "status": "open",
-    "first_seen_at": "2026-01-09",
-    "closed_at": "",
-    "source_url": "https://colorfulcompany.jp/kanazawa/venues/28835",
-    "is_featured": false,
-    "note": "昼はカフェ営業、夜20:00〜は100種以上の珍しいお酒を揃える焼酎barとして営業（開店記事: https://www.weekend-kanazawa.com/entry/coalabi）。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:おたん:36.0618_136.2222",
-    "shop_name": "おたん",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "福井県福井市中央1-2-1",
-    "lat": 36.061787,
-    "lng": 136.222244,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://fuku-iro.jp/blog/detail_35.html",
-    "is_featured": false,
-    "note": "福井駅前・ハピリン1F。昼から地酒と料理を楽しめる。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:すし酒場みなと諏訪公園前店:34.9675_136.6218",
-    "shop_name": "すし酒場 みなと 諏訪公園前店",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "寿司",
-      "海鮮"
-    ],
-    "address": "三重県四日市市諏訪栄町16-3 1F",
-    "lat": 34.967514,
-    "lng": 136.621765,
-    "status": "open",
-    "first_seen_at": "2017-02",
-    "closed_at": "",
-    "source_url": "https://minato-suwakouen.gorp.jp/",
-    "is_featured": false,
-    "note": "日本酒約50種を含む利き酒飲み放題を提供。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:みずの酒店:36.7118_137.2225",
-    "shop_name": "みずの酒店",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "富山県富山市下奥井1-17-11",
-    "lat": 36.711815,
-    "lng": 137.222519,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://tachi-nomi.com/area/toyama/",
-    "is_featured": false,
-    "note": "富山市下奥井の角打ち対応酒店。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:トロ壱金沢駅前店:36.5744_136.6473",
-    "shop_name": "トロ壱 金沢駅前店",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "寿司",
-      "海鮮"
-    ],
-    "address": "石川県金沢市昭和町11-20 よし久ビル2F・3F",
-    "lat": 36.574421,
-    "lng": 136.647324,
-    "status": "open",
-    "first_seen_at": "2026-05-14",
-    "closed_at": "",
-    "source_url": "https://prtimes.com/main/html/rd/p/000000169.000049183.html",
-    "is_featured": false,
-    "note": "47都道府県の日本酒飲み放題と旬の海鮮を提供。2026年5月14日オープン。"
+    "note": "創業50年超・松阪牛焼肉の老舗本店"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:三喰撰酒三重人桑名店:35.0645_136.6856",
@@ -1469,6 +1368,72 @@
     "source_url": "https://www.kankomie.or.jp/season/article/190",
     "is_featured": false,
     "note": "而今・作・寒紅梅等の三重銘酒と桑名名物はまぐり料理を提供。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:中国料理壹華:35.4236_136.7592",
+    "shop_name": "中国料理 壹華",
+    "category": "中華",
+    "categories": [
+      "中華"
+    ],
+    "address": "岐阜県岐阜市鷹見町13-7 OKAMOTOビル1F",
+    "lat": 35.423561,
+    "lng": 136.759232,
+    "status": "open",
+    "first_seen_at": "2025-12-03",
+    "closed_at": "",
+    "source_url": "https://www.mtec-hp.com/ichika/",
+    "is_featured": false,
+    "note": "岐阜市の本格中国料理店"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokuriku_tokai:中華そば一力:35.6456_136.0568",
+    "shop_name": "中華そば 一力",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "福井県敦賀市中央町1-13-21",
+    "lat": 35.645603,
+    "lng": 136.056778,
+    "status": "open",
+    "first_seen_at": "1958",
+    "closed_at": "",
+    "source_url": "https://www.raumen.co.jp/shop/ichiriki.html",
+    "is_featured": false,
+    "note": "敦賀ラーメン老舗。黄金豚骨醤油、1958年創業。"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokuriku_tokai:中華そばの不二屋:34.5775_136.5317",
+    "shop_name": "中華そばの不二屋",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "三重県松阪市中町1900",
+    "lat": 34.577457,
+    "lng": 136.531723,
+    "status": "open",
+    "first_seen_at": "1929",
+    "closed_at": "",
+    "source_url": "https://www.e-228.com/sp/shop.php",
+    "is_featured": false,
+    "note": "松阪老舗。中華そばと焼そば。1929年創業"
+  },
+  {
+    "osm_id": "imozuru:gifu-maruaki-takayama",
+    "shop_name": "丸明 飛騨高山店",
+    "category": "焼肉",
+    "address": "岐阜県高山市天満町6-8",
+    "lat": 36.142581,
+    "lng": 137.254165,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-4100568n",
+    "rating": 4.1,
+    "is_featured": true
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:九州うまいもんと焼酎芋蔵栄店:35.1725_136.9067",
@@ -1525,6 +1490,58 @@
     "note": "「焼酎ひとすじ焼酎専門居酒屋」を掲げ、焼酎280種と地酒・宮崎名物日向鶏炭火焼を提供。移転リニューアル済み（旧住所未確認）。"
   },
   {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:二代目白神:35.4951_136.8835",
+    "shop_name": "二代目 白神",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "岐阜県関市小瀬2611-1",
+    "lat": 35.49514,
+    "lng": 136.883545,
+    "status": "open",
+    "first_seen_at": "2009-08-21",
+    "closed_at": "",
+    "source_url": "https://ramendb.supleks.jp/s/22418.html",
+    "is_featured": false,
+    "note": "麺屋白神の2号店（濃厚豚骨部門）"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:井ノ弥:36.5708_136.6562",
+    "shop_name": "井ノ弥",
+    "category": "海鮮",
+    "categories": [
+      "海鮮"
+    ],
+    "address": "石川県金沢市上近江町33-1",
+    "lat": 36.570789,
+    "lng": 136.656235,
+    "status": "open",
+    "first_seen_at": "1930",
+    "closed_at": "",
+    "source_url": "https://ohmicho-inoya.com/access/",
+    "is_featured": false,
+    "note": "金沢近江町市場の地元客に人気の個人海鮮店"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hokuriku-fukui-imajo",
+    "shop_name": "今庄そば 福井駅コンコース店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "福井県福井市中央1-1-1 ハピラインふくい/JR福井駅 コンコース（改札外）",
+    "lat": 36.062083,
+    "lng": 136.223333,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://fuku-iro.jp/gourmet/detail_10622.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:伊勢萬内宮前酒造場:34.4622_136.7232",
     "shop_name": "伊勢萬 内宮前酒造場",
     "category": "日本酒居酒屋",
@@ -1541,6 +1558,113 @@
     "source_url": "https://www.iseman.co.jp/profile/sakagura/",
     "is_featured": false,
     "note": "おかげ横丁内の蔵元直営・利き酒スポット。"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tokai-nagoya-sumiyoshi-shinkansen-up",
+    "shop_name": "住よし JR名古屋駅新幹線上りホーム店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば"
+    ],
+    "address": "愛知県名古屋市中村区名駅1-1-4 JR名古屋駅 新幹線上り14・15番線ホーム 4号車付近（改札内）",
+    "lat": 35.170694,
+    "lng": 136.881637,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://jt-s.net/shop_list/jr%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85%E3%80%80%E6%96%B0%E5%B9%B9%E7%B7%9A%E4%B8%8A%E3%82%8A%E3%83%9B%E3%83%BC%E3%83%A0-2/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:八千代:34.9745_138.3822",
+    "shop_name": "八千代",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "静岡県静岡市葵区呉服町2丁目2-17",
+    "lat": 34.974476,
+    "lng": 138.382202,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://syupo.com/archives/96152",
+    "is_featured": false,
+    "note": "静岡市繁華街で60年続く老舗串焼き・焼鳥酒場"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:円居:35.4429_136.7748",
+    "shop_name": "円居",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "岐阜県岐阜市長良142-1",
+    "lat": 35.442886,
+    "lng": 136.77478,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://madoi.shop/",
+    "is_featured": false,
+    "note": "長良川近く町屋の喫茶・パン店"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:前島食堂:34.5184_136.4734",
+    "shop_name": "前島食堂",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "三重県松阪市大河内町612-1",
+    "lat": 34.518436,
+    "lng": 136.473389,
+    "status": "open",
+    "first_seen_at": "1967",
+    "closed_at": "",
+    "source_url": "https://www.kankomie.or.jp/spot/24499",
+    "is_featured": false,
+    "note": "1967年創業松阪鶏焼肉。甘辛味噌だれ若どり・とり野菜名物"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:加登屋食堂:35.3694_137.2523",
+    "shop_name": "加登屋食堂",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "岐阜県瑞浪市寺河戸町1144-6",
+    "lat": 35.369362,
+    "lng": 137.252289,
+    "status": "open",
+    "first_seen_at": "1921",
+    "closed_at": "",
+    "source_url": "http://j47.jp/kadoya/",
+    "is_featured": false,
+    "note": "瑞浪駅徒歩1分。ご当地あんかけかつ丼で知られる老舗食堂。"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hokuriku-kanazawa-hakuzan",
+    "shop_name": "加賀白山そば 金沢百番街Rinto店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "石川県金沢市木ノ新保町1-1 金沢百番街Rinto（改札外）",
+    "lat": 36.578278,
+    "lng": 136.64775,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.100bangai.co.jp/shop/detail.php?id=250",
+    "rating": null,
+    "is_featured": true
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:十八代光蔵栄本店:35.1681_136.9045",
@@ -1563,6 +1687,40 @@
     "note": "100銘柄以上の日本酒セルフ利き酒飲み放題と海鮮料理を提供する栄の日本酒専門居酒屋。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:名代辻屋:35.4859_136.9151",
+    "shop_name": "名代 辻屋",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "岐阜県関市本町5-14",
+    "lat": 35.485905,
+    "lng": 136.915115,
+    "status": "open",
+    "first_seen_at": "1860",
+    "closed_at": "",
+    "source_url": "https://www.tsujiya-unagi.com/",
+    "is_featured": false,
+    "note": "幕末慶応創業・関市の老舗うなぎ店"
+  },
+  {
+    "osm_id": "imozuru:ekiben-aichi-nagoya-daruma",
+    "shop_name": "名古屋だるま（株式会社だるま 名古屋支社）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "愛知県名古屋市中村区亀島2-1-1（名古屋支社・事務所／店頭販売なし）",
+    "lat": 35.174472,
+    "lng": 136.879397,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://kk-daruma.com/company/about/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:吟醸マグロルセント店:35.1754_136.8813",
     "shop_name": "吟醸マグロ ルーセント店",
     "category": "日本酒居酒屋",
@@ -1581,6 +1739,125 @@
     "source_url": "https://www.jgroup.jp/brand/2203/",
     "is_featured": false,
     "note": "東海地方中心に常時80銘柄の日本酒飲み比べを提供。"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokuriku_tokai:味仙今池本店:35.1679_136.9358",
+    "shop_name": "味仙 今池本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "愛知県名古屋市千種区今池1-12-10",
+    "lat": 35.167858,
+    "lng": 136.935822,
+    "status": "open",
+    "first_seen_at": "1962",
+    "closed_at": "",
+    "source_url": "https://www.misen.ne.jp/store",
+    "is_featured": false,
+    "note": "元祖台湾ラーメンの老舗。1962年設立。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:味処叶:35.1680_136.9062",
+    "shop_name": "味処 叶",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "愛知県名古屋市中区栄3-4-110",
+    "lat": 35.168022,
+    "lng": 136.906189,
+    "status": "open",
+    "first_seen_at": "1949",
+    "closed_at": "",
+    "source_url": "https://www.tabemaro.jp/shop/kurobutayaramuchii/",
+    "is_featured": false,
+    "note": "栄の老舗味噌カツ丼名店。"
+  },
+  {
+    "osm_id": "imozuru:mie-wadakin-matsusaka",
+    "shop_name": "和田金",
+    "category": "焼肉",
+    "address": "三重県松阪市中町1878",
+    "lat": 34.577309,
+    "lng": 136.53109,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-t7370",
+    "rating": 4.5,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:和風焼肉富山育ち:36.6993_137.2136",
+    "shop_name": "和風焼肉 富山育ち",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "富山県富山市桜町1-5-25 NPC富山駅前スクエア1F",
+    "lat": 36.69931,
+    "lng": 137.213608,
+    "status": "open",
+    "first_seen_at": "2007",
+    "closed_at": "",
+    "source_url": "https://www.toyama-sodachi.jp/",
+    "is_featured": false,
+    "note": "富山駅前の県産和風焼肉店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:喫茶ばろっく:36.6874_137.2170",
+    "shop_name": "喫茶 ばろっく",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "富山県富山市古鍛冶町6-6",
+    "lat": 36.687439,
+    "lng": 137.217026,
+    "status": "open",
+    "first_seen_at": "1972",
+    "closed_at": "",
+    "source_url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/baroque/",
+    "is_featured": false,
+    "note": "1972年創業の老舗喫茶・和風ドリア"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:四季の海鮮魚々味:34.4803_136.8210",
+    "shop_name": "四季の海鮮 魚々味",
+    "category": "海鮮",
+    "categories": [
+      "海鮮"
+    ],
+    "address": "三重県鳥羽市堅神町833 潮騒の駅内",
+    "lat": 34.480316,
+    "lng": 136.821045,
+    "status": "open",
+    "first_seen_at": "2009",
+    "closed_at": "",
+    "source_url": "https://www.totomi.jp/access.html",
+    "is_featured": false,
+    "note": "鳥羽磯部漁協直営の地魚海鮮食堂"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:四間道とんかつわだ福:35.1760_136.8925",
+    "shop_name": "四間道とんかつ わだ福",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "愛知県名古屋市西区那古野1-35-2",
+    "lat": 35.175972,
+    "lng": 136.892502,
+    "status": "open",
+    "first_seen_at": "2026-10-22",
+    "closed_at": "",
+    "source_url": "https://kaiten-heiten.com/tonkatsu-wadafuku/",
+    "is_featured": false,
+    "note": "国際センター駅近く・四間道エリアに2026年10月オープン。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:國酒bar幸古士:35.1770_136.8825",
@@ -1639,6 +1916,72 @@
     "note": "金沢駅ナカの地酒・郷土料理居酒屋。"
   },
   {
+    "osm_id": "imozuru:toyama-shiokari-shokudo",
+    "shop_name": "塩苅食堂",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "定食"
+    ],
+    "address": "富山県富山市梅沢町1-5-15",
+    "lat": 36.684724,
+    "lng": 137.21902,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-19179r",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-fukui-shioso-tsuruga-shinkansen",
+    "shop_name": "塩荘 敦賀駅新幹線売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "福井県敦賀市鉄輪町1丁目1-24 JR敦賀駅乗換コンコース",
+    "lat": 35.6451,
+    "lng": 136.078064,
+    "status": "open",
+    "first_seen_at": "2025-04-01",
+    "closed_at": null,
+    "source_url": "https://sn-kanazawa.net/topics/8466/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-aichi-tsuboya-toyohashi-sta",
+    "shop_name": "壺屋弁当部 JR豊橋駅売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "愛知県豊橋市花田町字西宿 JR豊橋駅構内",
+    "lat": 34.762811,
+    "lng": 137.381651,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%A9%8B%E9%A7%85",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:aichi-taishoan-kamaharu-honten",
+    "shop_name": "大正庵釜春 本店",
+    "category": "うどん",
+    "address": "愛知県岡崎市中岡崎町6-9",
+    "lat": 34.955456,
+    "lng": 137.153393,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2300290",
+    "rating": 4.1,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:富岡屋:36.7421_137.0156",
     "shop_name": "富岡屋",
     "category": "日本酒居酒屋",
@@ -1655,6 +1998,94 @@
     "source_url": "https://tachi-nomi.com/area/toyama/",
     "is_featured": false,
     "note": "高岡駅直結・クルン高岡2Fの立ち飲み日本酒バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:富金豚富山マルト店:36.7019_137.2124",
+    "shop_name": "富金豚 富山マルート店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "富山県富山市明輪町1-231 MAROOT4F",
+    "lat": 36.701885,
+    "lng": 137.212357,
+    "status": "open",
+    "first_seen_at": "2022-03-18",
+    "closed_at": "",
+    "source_url": "https://kiwa-group.co.jp/2022-03-10/",
+    "is_featured": false,
+    "note": "富山駅前マルート4階のとんかつ専門店。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:富金豚金沢フォラス:36.5786_136.6495",
+    "shop_name": "富金豚 金沢フォーラス",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "石川県金沢市堀川新町3-1 金沢フォーラス6F",
+    "lat": 36.57856,
+    "lng": 136.649506,
+    "status": "open",
+    "first_seen_at": "2014-10-24",
+    "closed_at": "",
+    "source_url": "https://www.forus.co.jp/kanazawa/shop/1218",
+    "is_featured": false,
+    "note": "金沢駅前の金沢フォーラス内にあるとんかつ・洋食店。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-shizuoka-fuyouken-shinfuji",
+    "shop_name": "富陽軒（新富士駅 PLUSTA新富士・上り線ホーム売店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "静岡県富士市川成島640（新富士駅 改札外1階 PLUSTA新富士／改札内 上り線ホーム売店）",
+    "lat": 35.142103,
+    "lng": 138.66338,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://www.fuyouken.com/ekiben",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:寿司処福寿し:36.2178_136.1479",
+    "shop_name": "寿司処 福寿し",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "address": "福井県坂井市三国町北本町2丁目1-45",
+    "lat": 36.217804,
+    "lng": 136.147949,
+    "status": "open",
+    "first_seen_at": "1962-07",
+    "closed_at": "",
+    "source_url": "https://fukuzusi.jp/",
+    "is_featured": false,
+    "note": "三国港地魚を扱う創業65年の老舗"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:小川港魚河岸食堂:34.8506_138.3260",
+    "shop_name": "小川港魚河岸食堂",
+    "category": "海鮮",
+    "categories": [
+      "海鮮",
+      "定食"
+    ],
+    "address": "静岡県焼津市小川3392-9",
+    "lat": 34.850632,
+    "lng": 138.326019,
+    "status": "open",
+    "first_seen_at": "1989-04",
+    "closed_at": "",
+    "source_url": "https://www.yaizu-uonaka.or.jp/uogashi/",
+    "is_featured": false,
+    "note": "焼津市魚仲水産加工協同組合の漁港食堂"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:小料理bar結:35.1678_136.9117",
@@ -1675,6 +2106,59 @@
     "note": "本格焼酎と燗酒メインの日本酒、酒肴を提供する小料理バー。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:小松弥助:36.5769_136.6502",
+    "shop_name": "小松 弥助",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "address": "石川県金沢市本町2丁目17-21 金沢茶屋別館1F",
+    "lat": 36.576942,
+    "lng": 136.650238,
+    "status": "open",
+    "first_seen_at": "1967",
+    "closed_at": "",
+    "source_url": "https://ttcbn.net/gourmet/ishikawa_gourmet/80023",
+    "is_featured": false,
+    "note": "金沢駅前の完全予約制・個人名店寿司"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:岩本屋福井本店:36.0672_136.1978",
+    "shop_name": "岩本屋 福井本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "福井県福井市光陽2-10-15",
+    "lat": 36.0672,
+    "lng": 136.19783,
+    "status": "open",
+    "first_seen_at": "2001-11",
+    "closed_at": "",
+    "source_url": "https://ramendb.supleks.jp/s/3634.html",
+    "is_featured": false,
+    "note": "福井発祥ラーメンチェーン1号店"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:幸楽:34.7108_137.7263",
+    "shop_name": "幸楽",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "和食",
+      "定食"
+    ],
+    "address": "静岡県浜松市中区肴町317-13",
+    "lat": 34.710808,
+    "lng": 137.726303,
+    "status": "open",
+    "first_seen_at": "1968",
+    "closed_at": "",
+    "source_url": "https://www.iiranavi.net/shop/shop.shtml?s=817",
+    "is_featured": false,
+    "note": "バークシャー種を使用した浜松の和食・とんかつ専門店。"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:庵juju:34.7328_136.5114",
     "shop_name": "庵JUJU",
     "category": "日本酒居酒屋",
@@ -1692,6 +2176,76 @@
     "source_url": "https://ajuju.foodre.jp/",
     "is_featured": false,
     "note": "三重の地酒・郷土料理居酒屋。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:御園飯店鯖江本店:35.9603_136.1745",
+    "shop_name": "御園飯店 鯖江本店",
+    "category": "中華",
+    "categories": [
+      "中華"
+    ],
+    "address": "福井県鯖江市水落町8-6",
+    "lat": 35.960312,
+    "lng": 136.174515,
+    "status": "open",
+    "first_seen_at": "1972",
+    "closed_at": "",
+    "source_url": "https://misonohanten.com/",
+    "is_featured": false,
+    "note": "1972年創業・名物餃子とスペ天の老舗"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:徳川町ぶた福:35.1857_136.9341",
+    "shop_name": "徳川町 ぶた福",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "愛知県名古屋市東区徳川町2418",
+    "lat": 35.185734,
+    "lng": 136.934082,
+    "status": "open",
+    "first_seen_at": "2024-06-14",
+    "closed_at": "",
+    "source_url": "https://jouhou.nagoya/butafuku-tokugawa/",
+    "is_featured": false,
+    "note": "食べログとんかつ百名店2026初選出（森下駅近く）。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:支那そば福々亭:34.9754_139.0935",
+    "shop_name": "支那そば 福々亭",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "静岡県伊東市湯川2-17-6",
+    "lat": 34.975365,
+    "lng": 139.093536,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.at-s.com/feed/article/mopeco/1351793.html",
+    "is_featured": false,
+    "note": "佐野実氏の魂を継ぐ伊豆の名店"
+  },
+  {
+    "osm_id": "imozuru:fukui-tsuruga-europaken-honten",
+    "shop_name": "敦賀ヨーロッパ軒 本店",
+    "category": "洋食",
+    "address": "福井県敦賀市相生町2-7",
+    "lat": 35.656106,
+    "lng": 136.070109,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2500594",
+    "rating": 4.0,
+    "is_featured": true,
+    "categories": [
+      "洋食",
+      "定食"
+    ]
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:日本酒baruzumaki:36.6898_137.2130",
@@ -1785,6 +2339,25 @@
     "note": "ひがし茶屋街エリアの昼飲み対応日本酒スポット。"
   },
   {
+    "osm_id": "imozuru:ishikawa-asahiken-kaga",
+    "shop_name": "昭和の大衆中華食堂 アサヒ軒",
+    "category": "中華",
+    "categories": [
+      "中華",
+      "ラーメン",
+      "洋食"
+    ],
+    "address": "石川県加賀市弓波町ヨ66",
+    "lat": 36.316412,
+    "lng": 136.358651,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tabimati.net/gourmet/detail_100.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:昼呑み焼酎bar晃:34.9692_136.6227",
     "shop_name": "昼呑み焼酎BAR 晃",
     "category": "日本酒居酒屋",
@@ -1801,6 +2374,215 @@
     "source_url": "https://hirunomi-kou.com/style07.aspx",
     "is_featured": false,
     "note": "昼飲み・早飲みにも対応。蔵元厳選の100種類以上の本格焼酎を揃える焼酎バー（焼酎紹介ページ: https://hirunomi-kou.com/style05.aspx）。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:本舗とんかつ柿エ門:36.7283_137.0194",
+    "shop_name": "本舗 とんかつ柿エ門",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "富山県高岡市赤祖父713",
+    "lat": 36.728291,
+    "lng": 137.019409,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://takaoka.mypl.net/shop/00000339586/access",
+    "is_featured": false,
+    "note": "高岡市赤祖父の地元密着とんかつ店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:李昇本館:35.1744_136.9102",
+    "shop_name": "李昇 本館",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "愛知県名古屋市東区泉1-22-36",
+    "lat": 35.174427,
+    "lng": 136.910217,
+    "status": "open",
+    "first_seen_at": "2008-06",
+    "closed_at": "",
+    "source_url": "https://www.shoya.com/",
+    "is_featured": false,
+    "note": "昇家グループの名古屋和牛焼肉本館"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:村中甘泉堂本店＆パティスリkansendo:36.0603_136.2191",
+    "shop_name": "村中甘泉堂本店＆パティスリーKANSENDO",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "福井県福井市中央1-21-24",
+    "lat": 36.06031,
+    "lng": 136.219147,
+    "status": "open",
+    "first_seen_at": "1910",
+    "closed_at": "",
+    "source_url": "https://www.gltjp.com/ja/directory/item/17871/",
+    "is_featured": false,
+    "note": "福井市中心部の和洋スイーツ老舗"
+  },
+  {
+    "osm_id": "imozuru:gifu-azumatei-shokudo",
+    "shop_name": "東亭食堂",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "ラーメン",
+      "うどん"
+    ],
+    "address": "岐阜県岐阜市今町3-18",
+    "lat": 35.432941,
+    "lng": 136.769664,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-5258903",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:東出珈琲店:36.5706_136.6575",
+    "shop_name": "東出珈琲店",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "石川県金沢市十間町42",
+    "lat": 36.570641,
+    "lng": 136.657471,
+    "status": "open",
+    "first_seen_at": "2007",
+    "closed_at": "",
+    "source_url": "https://www.tabirai.net/localinfo/article/article-28540/",
+    "is_featured": false,
+    "note": "金沢・近江町市場近くの自家焙煎カフェ。プリンも名物。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-shizuoka-tokaiken-shizuoka-concourse",
+    "shop_name": "東海軒 静岡駅構内コンコース売店（静岡駅南口側）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "静岡県静岡市葵区黒金町4 JR静岡駅南口コンコース",
+    "lat": 34.971611,
+    "lng": 138.388556,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tokaiken.jp/shop/",
+    "rating": 3.7,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-aichi-matsuura-kansailine",
+    "shop_name": "松浦商店 関西線売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "愛知県名古屋市中村区名駅1丁目1-4 JR名古屋駅構内",
+    "lat": 35.170694,
+    "lng": 136.881637,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nagoya-info.jp/gourmet/detail/82/",
+    "rating": 3.7,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:松葉寿司:36.8572_136.9856",
+    "shop_name": "松葉寿司",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "address": "富山県氷見市丸の内7-21",
+    "lat": 36.857239,
+    "lng": 136.985626,
+    "status": "open",
+    "first_seen_at": "1974",
+    "closed_at": "",
+    "source_url": "https://www.info-toyama.com/stories/himi_sushi",
+    "is_featured": false,
+    "note": "創業約60年・全席座敷の氷見老舗寿司"
+  },
+  {
+    "osm_id": "imozuru:ekiben-shizuoka-tochuken-mishima-sta",
+    "shop_name": "桃中軒 三島駅構内売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "静岡県三島市一番町16-1 JR三島駅構内",
+    "lat": 35.126339,
+    "lng": 138.911164,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tochuken.co.jp/outline.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tokai-numazu-tochuken-up",
+    "shop_name": "桃中軒 沼津駅構内そば店（在来線上りホーム）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "静岡県沼津市大手町1-1-1 JR沼津駅 在来線上りホーム（改札内）",
+    "lat": 35.103083,
+    "lng": 138.859278,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tochuken.co.jp/tenpo.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-shizuoka-tochuken-numazu-sta",
+    "shop_name": "桃中軒 沼津駅構内売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "静岡県沼津市大手町1丁目1-1 JR沼津駅構内",
+    "lat": 35.103083,
+    "lng": 138.859278,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.tochuken.co.jp/outline.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:桜寿し本店:36.0662_136.2147",
+    "shop_name": "桜寿し本店",
+    "category": "海鮮",
+    "categories": [
+      "海鮮",
+      "寿司"
+    ],
+    "address": "福井県福井市順化2丁目21-5",
+    "lat": 36.066212,
+    "lng": 136.214706,
+    "status": "open",
+    "first_seen_at": "1923",
+    "closed_at": "",
+    "source_url": "https://sakurasushi-honten.foodre.jp/",
+    "is_featured": false,
+    "note": "大正12年創業・越前直送海鮮の寿司"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:桝田酒造店沙石:36.7580_137.2282",
@@ -1821,6 +2603,59 @@
     "note": "「満寿泉」で知られる桝田酒造店の蔵元直営店。セルフ方式で多彩な唎酒が可能。"
   },
   {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:樽平:36.1434_137.2546",
+    "shop_name": "樽平",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "岐阜県高山市総和町1-50-6",
+    "lat": 36.143433,
+    "lng": 137.254593,
+    "status": "open",
+    "first_seen_at": "1965",
+    "closed_at": "",
+    "source_url": "https://gotrip.jp/2020/03/117500/",
+    "is_featured": false,
+    "note": "1965年創業、飛騨高山の路地裏名酒場。地酒と串料理"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:水塩土菜本店:34.9782_138.3911",
+    "shop_name": "水塩土菜 本店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "静岡県静岡市葵区相生町6-22",
+    "lat": 34.978222,
+    "lng": 138.391083,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "source_url": "https://www.suiendosai.jp/",
+    "is_featured": false,
+    "note": "食べログとんかつ百名店2026選出。静岡市の実力派とんかつ専門店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:沼津魚がし鮨本店:35.0830_138.8588",
+    "shop_name": "沼津魚がし鮨 本店",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "address": "静岡県沼津市春日町47-1",
+    "lat": 35.083012,
+    "lng": 138.858765,
+    "status": "open",
+    "first_seen_at": "1981-04",
+    "closed_at": "",
+    "source_url": "https://www.at-s.com/gourmet/article/177712",
+    "is_featured": false,
+    "note": "沼津魚市場セリ権所有の地元鮨本店"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:泡盛と京都のお酒okiraku〜沖洛〜:35.1686_136.9124",
     "shop_name": "泡盛と京都のお酒 OKIRAKU 〜沖洛〜",
     "category": "日本酒居酒屋",
@@ -1839,6 +2674,24 @@
     "note": "泡盛と沖縄料理、京都のお酒とおばんざいを組み合わせたバー・居酒屋。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:洋菓子喫茶ボンボン:35.1775_136.9144",
+    "shop_name": "洋菓子・喫茶ボンボン",
+    "category": "喫茶",
+    "categories": [
+      "喫茶",
+      "スイーツ"
+    ],
+    "address": "愛知県名古屋市東区泉2丁目1-22",
+    "lat": 35.177528,
+    "lng": 136.914444,
+    "status": "open",
+    "first_seen_at": "1949",
+    "closed_at": "",
+    "source_url": "https://www.cake-bonbon.com/greeting.html",
+    "is_featured": false,
+    "note": "1949年創業。名古屋を代表する老舗純喫茶・洋菓子店。"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:浮世え岐阜駅前店:35.4124_136.7598",
     "shop_name": "浮世え 岐阜駅前店",
     "category": "日本酒居酒屋",
@@ -1855,6 +2708,58 @@
     "source_url": "https://ichigo-gifuekimae.owst.jp/",
     "is_featured": false,
     "note": "全国47都道府県の日本酒100種飲み放題を掲げる岐阜駅前の居酒屋。"
+  },
+  {
+    "osm_id": "imozuru:seed_regional_ff_fam:hokuriku_tokai:炭焼きレストランさわやか掛川本店:34.7726_137.9925",
+    "shop_name": "炭焼きレストランさわやか 掛川本店",
+    "category": "ファミレス",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "address": "静岡県掛川市大池3001-1",
+    "lat": 34.772552,
+    "lng": 137.992462,
+    "status": "open",
+    "first_seen_at": "1977",
+    "closed_at": "",
+    "source_url": "https://tsplus.asahi.co.jp/tsalad/guest/guest20260523/",
+    "is_featured": false,
+    "note": "1977年創業・静岡限定。名物げんこつハンバーグ"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:焼き立てパン＆カフェpainsinge:34.9717_138.3790",
+    "shop_name": "焼き立てパン＆カフェ pain SiNGE",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "静岡県静岡市葵区人宿町2-5-2",
+    "lat": 34.971703,
+    "lng": 138.378998,
+    "status": "open",
+    "first_seen_at": "2026-07-21",
+    "closed_at": "",
+    "source_url": "https://www.at-s.com/life/article/ats/2030147.html",
+    "is_featured": false,
+    "note": "2026年7月移転新装のベーカリー"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:焼肉エイト:35.4166_136.7461",
+    "shop_name": "焼肉エイト",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "岐阜県岐阜市徹明通8-10",
+    "lat": 35.416584,
+    "lng": 136.746078,
+    "status": "open",
+    "first_seen_at": "1984",
+    "closed_at": "",
+    "source_url": "https://www.yakiniku8.com/",
+    "is_featured": false,
+    "note": "1984年創業。飛騨牛と秘伝ダレの老舗焼肉店。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:焼酎bar知多屋:35.1667_136.9055",
@@ -1929,6 +2834,23 @@
     "note": "創業20年以上。200種類を超える焼酎と九州郷土料理を提供し、酒販部も併設して限定焼酎を扱う。"
   },
   {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:焼鳥真ゆき:36.7460_137.0175",
+    "shop_name": "焼鳥 真ゆき",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "富山県高岡市大手町11-14",
+    "lat": 36.745987,
+    "lng": 137.017471,
+    "status": "open",
+    "first_seen_at": "2021-06",
+    "closed_at": "",
+    "source_url": "https://saneyuki-toyama.com/ja",
+    "is_featured": false,
+    "note": "高岡大仏裏の古民家焼鳥。2013年砺波創業、2021年移転"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:熟成古酒elevageエルヴァジュ:35.1751_136.8914",
     "shop_name": "熟成古酒 Elevage（エルヴァージュ）",
     "category": "日本酒居酒屋",
@@ -1945,6 +2867,40 @@
     "source_url": "https://elevagenagoya.jp/",
     "is_featured": false,
     "note": "名古屋・四間道の熟成古酒専門日本酒バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:熟成飛騨牛焼肉gyusuke:36.1409_137.2524",
+    "shop_name": "熟成飛騨牛焼肉GYU-SUKE",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "岐阜県高山市花里町5丁目20-3",
+    "lat": 36.140938,
+    "lng": 137.252396,
+    "status": "open",
+    "first_seen_at": "2022-07-04",
+    "closed_at": "",
+    "source_url": "https://gyu-suke.com/",
+    "is_featured": false,
+    "note": "高山駅東口のA5熟成飛騨牛焼肉"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:狸御殿:35.1479_136.9350",
+    "shop_name": "狸御殿",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "愛知県名古屋市昭和区台町3-5",
+    "lat": 35.147926,
+    "lng": 136.935028,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://tanuki510.jp/",
+    "is_featured": false,
+    "note": "名古屋・昭和区の地元お好み焼き・鉄板焼き店。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:生酒バ水色:34.9359_138.3709",
@@ -1965,6 +2921,59 @@
     "note": "静岡市駿河区の生酒特化型日本酒バー。"
   },
   {
+    "osm_id": "imozuru:ekiben-fukui-banjyo-curufu-fukui",
+    "shop_name": "番匠本店 さくらむすび くるふ福井駅店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "福井県福井市中央1丁目1-25 くるふ福井駅内",
+    "lat": 36.061667,
+    "lng": 136.22375,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.banjyo.jp/store/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:矢場とん矢場町本店:35.1616_136.9062",
+    "shop_name": "矢場とん 矢場町本店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "愛知県名古屋市中区大須3-6-18",
+    "lat": 35.161633,
+    "lng": 136.90625,
+    "status": "open",
+    "first_seen_at": "1947-05",
+    "closed_at": "",
+    "source_url": "https://www.yabaton.com/stores/yabacho-honten",
+    "is_featured": false,
+    "note": "名古屋名物みそかつの代表格「矢場とん」本店。看板はわらじとんかつ。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:矢田かつ:35.1940_136.9417",
+    "shop_name": "矢田かつ",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "愛知県名古屋市東区矢田2-5-18",
+    "lat": 35.193977,
+    "lng": 136.941696,
+    "status": "open",
+    "first_seen_at": "1965",
+    "closed_at": "",
+    "source_url": "https://yadakatsu.com/",
+    "is_featured": false,
+    "note": "食べログとんかつ百名店2026選出。旧店名・矢田とん。名古屋の味噌カツ名店。"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:立呑トコトコ:36.6857_137.2111",
     "shop_name": "立呑トコトコ",
     "category": "日本酒居酒屋",
@@ -1983,6 +2992,25 @@
     "note": "富山市・上本町駅エリアの立ち飲み。11:00から昼飲み可。"
   },
   {
+    "osm_id": "imozuru:ekisoba-hokuriku-toyama-tateyama",
+    "shop_name": "立山そば 富山駅構内店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "駅弁"
+    ],
+    "address": "富山県富山市明輪町1-227 JR富山駅構内（新幹線改札横・改札外）",
+    "lat": 36.702167,
+    "lng": 137.2135,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/tateyama-soba/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:笑酎道楽:36.5606_136.6521",
     "shop_name": "笑酎道楽",
     "category": "日本酒居酒屋",
@@ -1999,6 +3027,94 @@
     "source_url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/chiikihokenka/gyomuannai/1/3/1/5420.html",
     "is_featured": false,
     "note": "金沢市公式サポート店リスト掲載。公式LINEによればマニア向けの珍しい焼酎を中心に300種類以上をプレミアム価格なしで提供（https://page.line.me/fsi4006z）。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:美はる:35.1991_137.0403",
+    "shop_name": "美はる",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "愛知県尾張旭市北本地ヶ原町4-27-5",
+    "lat": 35.199062,
+    "lng": 137.040283,
+    "status": "open",
+    "first_seen_at": "2011-12-07",
+    "closed_at": "",
+    "source_url": "https://www.walkerplus.com/trend/matome/article/191562/",
+    "is_featured": false,
+    "note": "食べログとんかつ百名店2026選出。尾張旭市の人気とんかつ店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:羽二重餅總本舗松岡軒本店:36.0633_136.2139",
+    "shop_name": "羽二重餅總本舗 松岡軒 本店",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "福井県福井市中央3-5-19",
+    "lat": 36.06329,
+    "lng": 136.213928,
+    "status": "open",
+    "first_seen_at": "1897",
+    "closed_at": "",
+    "source_url": "https://habutae.com/",
+    "is_featured": false,
+    "note": "1897年創業、羽二重餅と夏の手かき氷が名物。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:老鰻亭魚関:35.3354_137.1282",
+    "shop_name": "老鰻亭 魚関",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "岐阜県多治見市本町4-32-1",
+    "lat": 35.335403,
+    "lng": 137.128204,
+    "status": "open",
+    "first_seen_at": "1897",
+    "closed_at": "",
+    "source_url": "https://www.uoseki.co.jp/",
+    "is_featured": false,
+    "note": "多治見市本町の老舗うなぎ料理店"
+  },
+  {
+    "osm_id": "imozuru:ekiben-shizuoka-jishowtay-hamamatsu-shinkansen",
+    "shop_name": "自笑亭 浜松駅新幹線待合室前売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "静岡県浜松市中央区砂山町6-2 JR浜松駅新幹線改札内",
+    "lat": 34.703425,
+    "lng": 137.734403,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://jishowtay.co.jp/%E5%BA%97%E8%88%97%E6%A1%88%E5%86%85/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-shizuoka-jishowtay-hamamatsu-soba",
+    "shop_name": "自笑亭 浜松駅構内そば・うどん店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "そば",
+      "うどん"
+    ],
+    "address": "静岡県浜松市中央区砂山町6-2 JR浜松駅構内",
+    "lat": 34.703425,
+    "lng": 137.734403,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://jishowtay.co.jp/%E5%BA%97%E8%88%97%E6%A1%88%E5%86%85/",
+    "rating": 3.3,
+    "is_featured": false
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:芋蔵金山店:35.1417_136.9015",
@@ -2038,6 +3154,88 @@
     "note": "名鉄岐阜駅すぐ。岐阜の地酒全25種を揃える郷土料理居酒屋。"
   },
   {
+    "osm_id": "imozuru:toyama-nishicho-taiki-honten",
+    "shop_name": "西町大喜 西町本店",
+    "category": "ラーメン",
+    "address": "富山県富山市太田口通り1-1-7",
+    "lat": 36.688291,
+    "lng": 137.21454,
+    "status": "open",
+    "first_seen_at": "1947",
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-4000037",
+    "rating": 3.3,
+    "is_featured": true,
+    "categories": [
+      "ラーメン"
+    ]
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:豆天狗高山本店:36.1442_137.2599",
+    "shop_name": "豆天狗 高山本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "岐阜県高山市下一之町3-3",
+    "lat": 36.144173,
+    "lng": 137.259918,
+    "status": "open",
+    "first_seen_at": "1948",
+    "closed_at": "",
+    "source_url": "https://mametengu.com/",
+    "is_featured": false,
+    "note": "1948年創業。2020年八軒町より移転"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:豆蔵:36.1136_136.2265",
+    "shop_name": "豆蔵",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "福井県福井市上森田1丁目605",
+    "lat": 36.11359,
+    "lng": 136.226532,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://fuku-iro.jp/blog/detail_100.html",
+    "is_featured": false,
+    "note": "地元で愛される福井の純喫茶"
+  },
+  {
+    "osm_id": "imozuru:mie-akafuku-honten",
+    "shop_name": "赤福 本店",
+    "category": "スイーツ",
+    "address": "三重県伊勢市宇治中之切町26",
+    "lat": 34.462628,
+    "lng": 136.723496,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2300113",
+    "rating": 4.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:越山甘清堂本店:36.5713_136.6619",
+    "shop_name": "越山甘清堂 本店",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "石川県金沢市尾張町2-11-28",
+    "lat": 36.571274,
+    "lng": 136.661896,
+    "status": "open",
+    "first_seen_at": "1888",
+    "closed_at": "",
+    "source_url": "https://www.koshiyamakanseido.jp/store-5",
+    "is_featured": false,
+    "note": "明治21年(1888年)創業の金沢の老舗和菓子店。"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:酒場ふろむな:36.7446_137.0178",
     "shop_name": "酒場 ふろむな",
     "category": "日本酒居酒屋",
@@ -2072,6 +3270,42 @@
     "source_url": "https://www.hot-ishikawa.jp/blog/detail_654.html",
     "is_featured": false,
     "note": "金沢百番街あんと内で石川地酒の有料試飲が可能。"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokuriku_tokai:金澤濃厚中華そば神仙:36.5845_136.6342",
+    "shop_name": "金澤濃厚中華そば 神仙",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "石川県金沢市西念4-7-1 中央卸売市場前飲食通り",
+    "lat": 36.584503,
+    "lng": 136.634247,
+    "status": "open",
+    "first_seen_at": "2003-07-05",
+    "closed_at": "",
+    "source_url": "https://www.ramen-god.com/history/",
+    "is_featured": false,
+    "note": "金沢濃厚豚骨醤油。2003年創業。"
+  },
+  {
+    "osm_id": "imozuru:aichi-chomei-udon-honten",
+    "shop_name": "長命うどん 本店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば",
+      "ラーメン"
+    ],
+    "address": "愛知県名古屋市中村区下中村町1-3",
+    "lat": 35.164902,
+    "lng": 136.863724,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-139362r",
+    "rating": null,
+    "is_featured": true
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:静岡個室居酒屋美酒トロ徳川さん:34.9729_138.3868",
@@ -2110,412 +3344,6 @@
     "source_url": "https://8131-okinawa.com/",
     "is_featured": false,
     "note": "泡盛・沖縄料理・ソーキそば等を看板とする沖縄居酒屋。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:鮨＆日本酒バ仁:34.7036_137.7324",
-    "shop_name": "鮨＆日本酒バー 仁",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "寿司",
-      "海鮮",
-      "居酒屋"
-    ],
-    "address": "静岡県浜松市中央区鍛冶町15-4",
-    "lat": 34.703552,
-    "lng": 137.732422,
-    "status": "open",
-    "first_seen_at": "2026-03-05",
-    "closed_at": "",
-    "source_url": "https://blog.enegene.co.jp/heiten-kaiten/20260224-2/",
-    "is_featured": false,
-    "note": "浜松・ザザシティ西館1階の鮨＆日本酒バー。"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:ヨロッパ軒豊島分店:36.0576_136.2226",
-    "shop_name": "ヨーロッパ軒 豊島分店",
-    "category": "洋食",
-    "categories": [
-      "洋食"
-    ],
-    "address": "福井県福井市豊島2-3-3",
-    "lat": 36.057648,
-    "lng": 136.22261,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://yo-roppaken.gourmet.coocan.jp/sub3.htm",
-    "is_featured": false,
-    "note": "福井市内のヨーロッパ軒分店"
-  },
-  {
-    "osm_id": "imozuru:fukui-tsuruga-europaken-honten",
-    "shop_name": "敦賀ヨーロッパ軒 本店",
-    "category": "洋食",
-    "address": "福井県敦賀市相生町2-7",
-    "lat": 35.656106,
-    "lng": 136.070109,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2500594",
-    "rating": 4.0,
-    "is_featured": true,
-    "categories": [
-      "洋食",
-      "定食"
-    ]
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:井ノ弥:36.5708_136.6562",
-    "shop_name": "井ノ弥",
-    "category": "海鮮",
-    "categories": [
-      "海鮮"
-    ],
-    "address": "石川県金沢市上近江町33-1",
-    "lat": 36.570789,
-    "lng": 136.656235,
-    "status": "open",
-    "first_seen_at": "1930",
-    "closed_at": "",
-    "source_url": "https://ohmicho-inoya.com/access/",
-    "is_featured": false,
-    "note": "金沢近江町市場の地元客に人気の個人海鮮店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:小川港魚河岸食堂:34.8506_138.3260",
-    "shop_name": "小川港魚河岸食堂",
-    "category": "海鮮",
-    "categories": [
-      "海鮮",
-      "定食"
-    ],
-    "address": "静岡県焼津市小川3392-9",
-    "lat": 34.850632,
-    "lng": 138.326019,
-    "status": "open",
-    "first_seen_at": "1989-04",
-    "closed_at": "",
-    "source_url": "https://www.yaizu-uonaka.or.jp/uogashi/",
-    "is_featured": false,
-    "note": "焼津市魚仲水産加工協同組合の漁港食堂"
-  },
-  {
-    "osm_id": "imozuru:shizuoka-maruten-uogashi",
-    "shop_name": "魚河岸 丸天 魚河岸店",
-    "category": "海鮮",
-    "address": "静岡県沼津市千本港町114-1",
-    "lat": 35.08273,
-    "lng": 138.858349,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spt=02301.2100046",
-    "rating": 3.9,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:gifu-maruaki-takayama",
-    "shop_name": "丸明 飛騨高山店",
-    "category": "焼肉",
-    "address": "岐阜県高山市天満町6-8",
-    "lat": 36.142581,
-    "lng": 137.254165,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-4100568n",
-    "rating": 4.1,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:mie-wadakin-matsusaka",
-    "shop_name": "和田金",
-    "category": "焼肉",
-    "address": "三重県松阪市中町1878",
-    "lat": 34.577309,
-    "lng": 136.53109,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-t7370",
-    "rating": 4.5,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:狸御殿:35.1479_136.9350",
-    "shop_name": "狸御殿",
-    "category": "鉄板",
-    "categories": [
-      "鉄板"
-    ],
-    "address": "愛知県名古屋市昭和区台町3-5",
-    "lat": 35.147926,
-    "lng": 136.935028,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://tanuki510.jp/",
-    "is_featured": false,
-    "note": "名古屋・昭和区の地元お好み焼き・鉄板焼き店。"
-  },
-  {
-    "osm_id": "imozuru:ekiben-aichi-plusta-nagoya-chuo",
-    "shop_name": "PLUSTA名古屋中央",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "愛知県名古屋市中村区名駅1-1-4 JR名古屋駅構内 在来線中央口改札前",
-    "lat": 35.170694,
-    "lng": 136.881637,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jr-plus.co.jp/store/185/",
-    "rating": 3.8,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-mie-aratake-matsusaka-sta",
-    "shop_name": "あら竹 JR松阪駅改札横売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "三重県松阪市京町301 JR松阪駅改札横",
-    "lat": 34.576889,
-    "lng": 136.535528,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ekiben-aratake.com/sp/shop-list.html",
-    "rating": 4.2,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-ishikawa-ootomorou-kanazawa-anto",
-    "shop_name": "お弁当 大友楼 金沢百番街あんと店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "石川県金沢市木ノ新保町1-1 金沢百番街あんと62",
-    "lat": 36.578278,
-    "lng": 136.64775,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ootomorou.co.jp/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-toyama-minamoto-toyama-sta",
-    "shop_name": "ますのすし本舗 源 JR富山駅中央改札前売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "富山県富山市明輪町1-225 JR富山駅構内",
-    "lat": 36.702167,
-    "lng": 137.2135,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.toyamashi-kankoukyoukai.jp/sushinomachitoyama/masu/minamoto-station/",
-    "rating": 4.3,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-aichi-nagoya-daruma",
-    "shop_name": "名古屋だるま（株式会社だるま 名古屋支社）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "愛知県名古屋市中村区亀島2-1-1（名古屋支社・事務所／店頭販売なし）",
-    "lat": 35.174472,
-    "lng": 136.879397,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://kk-daruma.com/company/about/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-fukui-shioso-tsuruga-shinkansen",
-    "shop_name": "塩荘 敦賀駅新幹線売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "福井県敦賀市鉄輪町1丁目1-24 JR敦賀駅乗換コンコース",
-    "lat": 35.6451,
-    "lng": 136.078064,
-    "status": "open",
-    "first_seen_at": "2025-04-01",
-    "closed_at": null,
-    "source_url": "https://sn-kanazawa.net/topics/8466/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-aichi-tsuboya-toyohashi-sta",
-    "shop_name": "壺屋弁当部 JR豊橋駅売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "愛知県豊橋市花田町字西宿 JR豊橋駅構内",
-    "lat": 34.762811,
-    "lng": 137.381651,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%A9%8B%E9%A7%85",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-shizuoka-fuyouken-shinfuji",
-    "shop_name": "富陽軒（新富士駅 PLUSTA新富士・上り線ホーム売店）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "静岡県富士市川成島640（新富士駅 改札外1階 PLUSTA新富士／改札内 上り線ホーム売店）",
-    "lat": 35.142103,
-    "lng": 138.66338,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://www.fuyouken.com/ekiben",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-shizuoka-tokaiken-shizuoka-concourse",
-    "shop_name": "東海軒 静岡駅構内コンコース売店（静岡駅南口側）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "静岡県静岡市葵区黒金町4 JR静岡駅南口コンコース",
-    "lat": 34.971611,
-    "lng": 138.388556,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.tokaiken.jp/shop/",
-    "rating": 3.7,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-aichi-matsuura-kansailine",
-    "shop_name": "松浦商店 関西線売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "愛知県名古屋市中村区名駅1丁目1-4 JR名古屋駅構内",
-    "lat": 35.170694,
-    "lng": 136.881637,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.nagoya-info.jp/gourmet/detail/82/",
-    "rating": 3.7,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-shizuoka-tochuken-mishima-sta",
-    "shop_name": "桃中軒 三島駅構内売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "静岡県三島市一番町16-1 JR三島駅構内",
-    "lat": 35.126339,
-    "lng": 138.911164,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.tochuken.co.jp/outline.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-shizuoka-tochuken-numazu-sta",
-    "shop_name": "桃中軒 沼津駅構内売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "静岡県沼津市大手町1丁目1-1 JR沼津駅構内",
-    "lat": 35.103083,
-    "lng": 138.859278,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.tochuken.co.jp/outline.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-fukui-banjyo-curufu-fukui",
-    "shop_name": "番匠本店 さくらむすび くるふ福井駅店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "福井県福井市中央1丁目1-25 くるふ福井駅内",
-    "lat": 36.061667,
-    "lng": 136.22375,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.banjyo.jp/store/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-shizuoka-jishowtay-hamamatsu-shinkansen",
-    "shop_name": "自笑亭 浜松駅新幹線待合室前売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "静岡県浜松市中央区砂山町6-2 JR浜松駅新幹線改札内",
-    "lat": 34.703425,
-    "lng": 137.734403,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://jishowtay.co.jp/%E5%BA%97%E8%88%97%E6%A1%88%E5%86%85/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-shizuoka-jishowtay-hamamatsu-soba",
-    "shop_name": "自笑亭 浜松駅構内そば・うどん店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "そば",
-      "うどん"
-    ],
-    "address": "静岡県浜松市中央区砂山町6-2 JR浜松駅構内",
-    "lat": 34.703425,
-    "lng": 137.734403,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://jishowtay.co.jp/%E5%BA%97%E8%88%97%E6%A1%88%E5%86%85/",
-    "rating": 3.3,
-    "is_featured": false
   },
   {
     "osm_id": "imozuru:ekiben-ishikawa-takanoshouten-kagaonsen",
@@ -2572,92 +3400,174 @@
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:ekisoba-local-meitetsu-kanayama-kadoya",
-    "shop_name": "麺坊かどや 上りホーム店",
-    "category": "うどん",
+    "osm_id": "imozuru:shizuoka-maruten-uogashi",
+    "shop_name": "魚河岸 丸天 魚河岸店",
+    "category": "海鮮",
+    "address": "静岡県沼津市千本港町114-1",
+    "lat": 35.08273,
+    "lng": 138.858349,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spt=02301.2100046",
+    "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:鮨＆日本酒バ仁:34.7036_137.7324",
+    "shop_name": "鮨＆日本酒バー 仁",
+    "category": "日本酒居酒屋",
     "categories": [
-      "うどん",
-      "そば",
-      "その他"
+      "日本酒居酒屋",
+      "寿司",
+      "海鮮",
+      "居酒屋"
     ],
-    "address": "愛知県名古屋市熱田区金山町1-1-18 名鉄金山駅3・4番線ホーム（改札内）",
-    "lat": 35.143028,
-    "lng": 136.900833,
+    "address": "静岡県浜松市中央区鍛冶町15-4",
+    "lat": 34.703552,
+    "lng": 137.732422,
+    "status": "open",
+    "first_seen_at": "2026-03-05",
+    "closed_at": "",
+    "source_url": "https://blog.enegene.co.jp/heiten-kaiten/20260224-2/",
+    "is_featured": false,
+    "note": "浜松・ザザシティ西館1階の鮨＆日本酒バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:鳥の坊:36.5600_136.6548",
+    "shop_name": "鳥の坊",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "石川県金沢市里見町42-2",
+    "lat": 36.559975,
+    "lng": 136.654831,
+    "status": "open",
+    "first_seen_at": "1980",
+    "closed_at": "",
+    "source_url": "https://iijikanazawa.com/news/contributiondetail.php?cid=9956",
+    "is_featured": false,
+    "note": "創業40年超の老舗。炭火焼き鳥と釜飯が看板メニュー"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:鳥徳:34.7037_137.7298",
+    "shop_name": "鳥徳",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "静岡県浜松市中央区千歳町56",
+    "lat": 34.703678,
+    "lng": 137.729752,
+    "status": "open",
+    "first_seen_at": "1913",
+    "closed_at": "",
+    "source_url": "https://www.at-s.com/gourmet/article/739259",
+    "is_featured": false,
+    "note": "大正2年（1913年）創業の鳥料理・焼鳥・水炊きの老舗"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:鳥銀本店:35.1708_136.9059",
+    "shop_name": "鳥銀本店",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "愛知県名古屋市中区錦3-14-22 宮木ビル1F",
+    "lat": 35.170776,
+    "lng": 136.905899,
+    "status": "open",
+    "first_seen_at": "1971-06-29",
+    "closed_at": "",
+    "source_url": "https://www.torigin.co.jp/",
+    "is_featured": false,
+    "note": "純系名古屋コーチン料理と焼鳥の老舗。錦三丁目の名店"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokuriku_tokai:麺屋白神:35.4849_136.8859",
+    "shop_name": "麺屋 白神",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "岐阜県関市巾2-144-6 巾コーポ1F",
+    "lat": 35.484886,
+    "lng": 136.885895,
+    "status": "open",
+    "first_seen_at": "2004-11-08",
+    "closed_at": "",
+    "source_url": "https://ramendb.supleks.jp/s/9633.html",
+    "is_featured": false,
+    "note": "白海老スープ名店。2023年6月新体制"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:黒豚屋らむちぃ:35.1669_136.9079",
+    "shop_name": "黒豚屋 らむちぃ",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "愛知県名古屋市中区栄3-15-6 HP栄ビル B1F",
+    "lat": 35.166855,
+    "lng": 136.907898,
+    "status": "open",
+    "first_seen_at": "1989",
+    "closed_at": "",
+    "source_url": "https://www.tabemaro.jp/shop/kurobutayaramuchii/",
+    "is_featured": false,
+    "note": "栄の行列ができる味噌カツ人気店（ネギ山盛り味噌かつ）。"
+  },
+  {
+    "osm_id": "imozuru:shizuoka-passeretti-closed",
+    "shop_name": "CAFE＆DINING Passeretti（パセレッティ）",
+    "category": "イタリアン",
+    "address": "静岡県浜松市中央区連尺町307",
+    "lat": 34.7078,
+    "lng": 137.727353,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2026-01-16",
-    "source_url": "https://redlistrestaurant.com/nagoya-kanayama-kadoya-home-heiten-202601/",
+    "closed_at": "2026-11-28 00:00:00+09",
+    "source_url": "https://www.at-s.com/life/article/ats/2023021.html",
     "rating": null,
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:aichi-unagi-naruse-chikusa-closed",
-    "shop_name": "鰻の成瀬 千種店",
-    "category": "うなぎ",
-    "address": "愛知県名古屋市千種区千種1-21-6",
-    "lat": 35.164647,
-    "lng": 136.927004,
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:ruruplus:34.9506_138.3960",
+    "shop_name": "ruru plus",
+    "category": "イタリアン",
+    "categories": [
+      "イタリアン"
+    ],
+    "address": "静岡県静岡市駿河区西脇11-1",
+    "lat": 34.950562,
+    "lng": 138.395966,
     "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-01-26 00:00:00+09",
-    "source_url": "https://chiku-san.com/20260224-naruse-chikusa-close/",
-    "rating": null,
-    "is_featured": false
+    "first_seen_at": "2023-05",
+    "closed_at": "2026-12-25",
+    "source_url": "https://www.at-s.com/life/article/ats/2030147.html",
+    "is_featured": false,
+    "note": "イタリアンカフェ・2026年12月閉店"
   },
   {
-    "osm_id": "imozuru:ekisoba-hokuriku-kanazawa-hakuzan-fureaikan-closed",
-    "shop_name": "加賀白山そば 金沢駅ふれあい館店",
-    "category": "そば",
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:zzz日本酒専門店ゆとり:35.1715_136.9049",
+    "shop_name": "zzz日本酒専門店ゆとり",
+    "category": "日本酒居酒屋",
     "categories": [
-      "そば",
-      "うどん"
+      "日本酒居酒屋",
+      "居酒屋"
     ],
-    "address": "石川県金沢市木ノ新保町1-1 金沢駅「ふれあい館」待合室横",
-    "lat": 36.578278,
-    "lng": 136.64775,
+    "address": "愛知県名古屋市中区錦3-13-5",
+    "lat": 35.171478,
+    "lng": 136.904877,
     "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2014-07-31",
-    "source_url": "https://kanazawa.keizai.biz/headline/2259/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tokai-nakatsugawa-nenouesoba-closed",
-    "shop_name": "根の上そば（梅信亭） 中津川駅店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "その他"
-    ],
-    "address": "岐阜県中津川市太田町2-1-3 JR中央本線 中津川駅 待合室・ホーム",
-    "lat": 35.5005,
-    "lng": 137.503139,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2025-05-11",
-    "source_url": "https://travel.watch.impress.co.jp/docs/news/2012814.html",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hokuriku-toyama-tateyama-platform-closed",
-    "shop_name": "立山そば 富山駅旧ホーム店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "富山県富山市明輪町1-227 JR富山駅 旧在来線ホーム（改札内）",
-    "lat": 36.702167,
-    "lng": 137.2135,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2015-03",
-    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E5%B1%B1%E3%81%9D%E3%81%B0",
-    "rating": null,
-    "is_featured": false
+    "first_seen_at": "",
+    "closed_at": "2024-01-11",
+    "source_url": "https://www.ubereats.com/jp/store/",
+    "is_featured": false,
+    "note": "名古屋・錦の日本酒専門店。2024-01-11閉店。"
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:とんかつ専門店かつ一:36.5905_136.6419",
@@ -2676,6 +3586,43 @@
     "source_url": "https://kanazawadays.com/archives/45858818.html",
     "is_featured": false,
     "note": "アル・プラザ金沢1Fフードコート内のとんかつ専門店。2026年2月28日閉店。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:ほどほど満足住吉沼津片浜店:35.1130_138.8312",
+    "shop_name": "ほどほど満足 住吉 沼津片浜店",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "焼肉",
+      "鉄板"
+    ],
+    "address": "静岡県沼津市大諏訪620-1",
+    "lat": 35.112953,
+    "lng": 138.831161,
+    "status": "closed",
+    "first_seen_at": "2022-04-13",
+    "closed_at": "2026-12",
+    "source_url": "https://note.com/sumiyoshi_kata/n/n53c356c355ad",
+    "is_featured": false,
+    "note": "唎酒師厳選の日本酒を提供していた直営2号店。2026年12月4日公式noteにて現店舗終了・移転発表（移転先は2027年予定のため除外）。"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:やき鳥卍郎:36.5619_136.6512",
+    "shop_name": "やき鳥 卍郎",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "石川県金沢市木倉町6-4",
+    "lat": 36.561852,
+    "lng": 136.651245,
+    "status": "closed",
+    "first_seen_at": "2021-06-17",
+    "closed_at": "2026-12-26",
+    "source_url": "https://food-japon.com/p/news/manjiro",
+    "is_featured": false,
+    "note": "3坪6席の予約困難店。2026-12-26移転のため旧店閉店"
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:やわらかとんかつかつ兵衛空港通り店:36.6697_137.2022",
@@ -2714,72 +3661,21 @@
     "note": "鶴舞公園ツルマガーデンB棟にあった低温調理カツレツ店。2025年4月15日閉店。"
   },
   {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:来来憲本店:34.9738_136.5781",
-    "shop_name": "来来憲 本店",
-    "category": "とんかつ",
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:カフェテラス:36.0613_136.2199",
+    "shop_name": "カフェテラス",
+    "category": "喫茶",
     "categories": [
-      "とんかつ",
-      "定食"
+      "喫茶"
     ],
-    "address": "三重県四日市市小生町229-186",
-    "lat": 34.973846,
-    "lng": 136.57811,
+    "address": "福井県福井市中央1丁目16-1",
+    "lat": 36.06131,
+    "lng": 136.21994,
     "status": "closed",
-    "first_seen_at": "1951",
-    "closed_at": "2020",
-    "source_url": "https://multi845.exblog.jp/30681829/",
+    "first_seen_at": "1981",
+    "closed_at": "2026-12-11",
+    "source_url": "https://n-seikei.jp/2026/12/fukui-cafe-terrace-close.html",
     "is_featured": false,
-    "note": "四日市とんてき発祥系・来来憲本店（旧・小生町）。2020年頃閉店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:焼とんかつの店たいら:35.1681_136.9393",
-    "shop_name": "焼とんかつの店 たいら",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "愛知県名古屋市千種区今池5-8-9",
-    "lat": 35.168053,
-    "lng": 136.939316,
-    "status": "closed",
-    "first_seen_at": "1989",
-    "closed_at": "2026-12",
-    "source_url": "https://chiku-san.com/20260905-taira-imaike-close/",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026選出。焼とんかつ・味噌カツ名店。2026年末をもって不動産都合により閉店・将来移転予定と告知（創業37年）。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:矢場とん名古屋駅名鉄店:35.1698_136.8844",
-    "shop_name": "矢場とん 名古屋駅名鉄店",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "愛知県名古屋市中村区名駅1-2-1 名鉄百貨店本館9F",
-    "lat": 35.169827,
-    "lng": 136.884384,
-    "status": "closed",
-    "first_seen_at": "2007-03",
-    "closed_at": "2026-02-28",
-    "source_url": "https://www.yabaton.com/news/1330",
-    "is_featured": false,
-    "note": "名鉄百貨店本館9階にあった矢場とん店舗。2026年2月28日をもって閉店（公式告知あり）。"
-  },
-  {
-    "osm_id": "imozuru:shizuoka-passeretti-closed",
-    "shop_name": "CAFE＆DINING Passeretti（パセレッティ）",
-    "category": "イタリアン",
-    "address": "静岡県浜松市中央区連尺町307",
-    "lat": 34.7078,
-    "lng": 137.727353,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-11-28 00:00:00+09",
-    "source_url": "https://www.at-s.com/life/article/ats/2023021.html",
-    "rating": null,
-    "is_featured": false
+    "note": "福井駅前で約半世紀営業、2026年12月11日閉店。"
   },
   {
     "osm_id": "imozuru:shizuoka-curry-yasaka-closed",
@@ -2796,18 +3692,21 @@
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:fukui-ikedaya-gonchan-closed",
-    "shop_name": "池田屋ごんちゃん",
-    "category": "ラーメン",
-    "address": "福井県敦賀市本町2-11-1",
-    "lat": 35.646717,
-    "lng": 136.075219,
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:キルケゴル:34.9390_138.3592",
+    "shop_name": "キルケゴール",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "静岡県静岡市駿河区寺田171-1",
+    "lat": 34.939049,
+    "lng": 138.359207,
     "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-08-15 00:00:00+09",
-    "source_url": "https://wakasabay.jp/news/741/",
-    "rating": null,
-    "is_featured": false
+    "first_seen_at": "1980",
+    "closed_at": "2026-12-13",
+    "source_url": "https://www.at-s.com/life/article/ats/2030147.html",
+    "is_featured": false,
+    "note": "46周年の老舗喫茶・2026年12月閉店"
   },
   {
     "osm_id": "imozuru:shizuoka-chugoku-restaurant-shiki-closed",
@@ -2841,59 +3740,39 @@
     "note": "ベトコンラーメン店。2025年5月末閉店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:阿里山:35.1907_136.9344",
-    "shop_name": "阿里山",
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:中国飲茶館:34.9604_138.3867",
+    "shop_name": "中国飲茶館",
     "category": "中華",
     "categories": [
       "中華"
     ],
-    "address": "愛知県名古屋市北区大曽根3-3-27",
-    "lat": 35.190742,
-    "lng": 136.934387,
+    "address": "静岡県静岡市駿河区新川2-4-20",
+    "lat": 34.960442,
+    "lng": 138.386734,
     "status": "closed",
-    "first_seen_at": "",
-    "closed_at": "2024-12",
-    "source_url": "https://ozone-mall.com/store/%E9%98%BF%E9%87%8C%E5%B1%B1",
+    "first_seen_at": "1994",
+    "closed_at": "2026-03-22",
+    "source_url": "https://www.at-s.com/life/article/ats/2030147.html",
     "is_featured": false,
-    "note": "大曽根商店街の地元密着・町中華"
+    "note": "静岡市駿河区の中華店・3月閉店"
   },
   {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:zzz日本酒専門店ゆとり:35.1715_136.9049",
-    "shop_name": "zzz日本酒専門店ゆとり",
-    "category": "日本酒居酒屋",
+    "osm_id": "imozuru:ekisoba-hokuriku-kanazawa-hakuzan-fureaikan-closed",
+    "shop_name": "加賀白山そば 金沢駅ふれあい館店",
+    "category": "そば",
     "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
+      "そば",
+      "うどん"
     ],
-    "address": "愛知県名古屋市中区錦3-13-5",
-    "lat": 35.171478,
-    "lng": 136.904877,
+    "address": "石川県金沢市木ノ新保町1-1 金沢駅「ふれあい館」待合室横",
+    "lat": 36.578278,
+    "lng": 136.64775,
     "status": "closed",
-    "first_seen_at": "",
-    "closed_at": "2024-01-11",
-    "source_url": "https://www.ubereats.com/jp/store/",
-    "is_featured": false,
-    "note": "名古屋・錦の日本酒専門店。2024-01-11閉店。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:ほどほど満足住吉沼津片浜店:35.1130_138.8312",
-    "shop_name": "ほどほど満足 住吉 沼津片浜店",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "焼肉",
-      "鉄板"
-    ],
-    "address": "静岡県沼津市大諏訪620-1",
-    "lat": 35.112953,
-    "lng": 138.831161,
-    "status": "closed",
-    "first_seen_at": "2022-04-13",
-    "closed_at": "2026-12",
-    "source_url": "https://note.com/sumiyoshi_kata/n/n53c356c355ad",
-    "is_featured": false,
-    "note": "唎酒師厳選の日本酒を提供していた直営2号店。2026年12月4日公式noteにて現店舗終了・移転発表（移転先は2027年予定のため除外）。"
+    "first_seen_at": null,
+    "closed_at": "2014-07-31",
+    "source_url": "https://kanazawa.keizai.biz/headline/2259/",
+    "rating": null,
+    "is_featured": false
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:日本酒とクラフトビル和家:35.1751_136.9187",
@@ -2986,6 +3865,179 @@
     "note": "2025年3月末閉店。"
   },
   {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:来来憲本店:34.9738_136.5781",
+    "shop_name": "来来憲 本店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "三重県四日市市小生町229-186",
+    "lat": 34.973846,
+    "lng": 136.57811,
+    "status": "closed",
+    "first_seen_at": "1951",
+    "closed_at": "2020",
+    "source_url": "https://multi845.exblog.jp/30681829/",
+    "is_featured": false,
+    "note": "四日市とんてき発祥系・来来憲本店（旧・小生町）。2020年頃閉店。"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tokai-nakatsugawa-nenouesoba-closed",
+    "shop_name": "根の上そば（梅信亭） 中津川駅店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "その他"
+    ],
+    "address": "岐阜県中津川市太田町2-1-3 JR中央本線 中津川駅 待合室・ホーム",
+    "lat": 35.5005,
+    "lng": 137.503139,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2025-05-11",
+    "source_url": "https://travel.watch.impress.co.jp/docs/news/2012814.html",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:fukui-ikedaya-gonchan-closed",
+    "shop_name": "池田屋ごんちゃん",
+    "category": "ラーメン",
+    "address": "福井県敦賀市本町2-11-1",
+    "lat": 35.646717,
+    "lng": 136.075219,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-08-15 00:00:00+09",
+    "source_url": "https://wakasabay.jp/news/741/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:清華園:36.7047_137.2557",
+    "shop_name": "清華園",
+    "category": "中華",
+    "categories": [
+      "中華"
+    ],
+    "address": "富山県富山市新庄町11-8",
+    "lat": 36.704666,
+    "lng": 137.255692,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-12-27",
+    "source_url": "https://toyama-fun.com/toyama-closing-2026-2027/",
+    "is_featured": false,
+    "note": "約50年の老舗町中華・2026年末閉店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:炭火焼肉名玉島店:35.4241_136.7321",
+    "shop_name": "炭火焼肉 名玉 島店",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "岐阜県岐阜市菅生8-2-13",
+    "lat": 35.424076,
+    "lng": 136.732071,
+    "status": "closed",
+    "first_seen_at": "2007",
+    "closed_at": "2026-09-30",
+    "source_url": "https://meigyoku.jp/news/detail/?id=92",
+    "is_featured": false,
+    "note": "19年間営業し2026年9月末閉店。本店は継続。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:焼とんかつの店たいら:35.1681_136.9393",
+    "shop_name": "焼とんかつの店 たいら",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "愛知県名古屋市千種区今池5-8-9",
+    "lat": 35.168053,
+    "lng": 136.939316,
+    "status": "closed",
+    "first_seen_at": "1989",
+    "closed_at": "2026-12",
+    "source_url": "https://chiku-san.com/20260905-taira-imaike-close/",
+    "is_featured": false,
+    "note": "食べログとんかつ百名店2026選出。焼とんかつ・味噌カツ名店。2026年末をもって不動産都合により閉店・将来移転予定と告知（創業37年）。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:王朝喫茶寛山:36.0613_136.2204",
+    "shop_name": "王朝喫茶 寛山",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "福井県福井市中央1-4-28",
+    "lat": 36.061264,
+    "lng": 136.220398,
+    "status": "closed",
+    "first_seen_at": "1974",
+    "closed_at": "2020-08-28",
+    "source_url": "https://www.geisen.art/archives/1236",
+    "is_featured": false,
+    "note": "1974年創業、福井駅前再開発に伴い2020年閉店。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokuriku_tokai:矢場とん名古屋駅名鉄店:35.1698_136.8844",
+    "shop_name": "矢場とん 名古屋駅名鉄店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "愛知県名古屋市中村区名駅1-2-1 名鉄百貨店本館9F",
+    "lat": 35.169827,
+    "lng": 136.884384,
+    "status": "closed",
+    "first_seen_at": "2007-03",
+    "closed_at": "2026-02-28",
+    "source_url": "https://www.yabaton.com/news/1330",
+    "is_featured": false,
+    "note": "名鉄百貨店本館9階にあった矢場とん店舗。2026年2月28日をもって閉店（公式告知あり）。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-shizuoka-gion-ito-closed",
+    "shop_name": "祇園 伊東駅売店（旧・祇園）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "静岡県伊東市湯川3丁目12-1 JR伊東駅構内",
+    "lat": 34.974789,
+    "lng": 139.092161,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2025-09-30",
+    "source_url": "https://www.shizuoka-life.jp/post-11057/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hokuriku-toyama-tateyama-platform-closed",
+    "shop_name": "立山そば 富山駅旧ホーム店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "富山県富山市明輪町1-227 JR富山駅 旧在来線ホーム（改札内）",
+    "lat": 36.702167,
+    "lng": 137.2135,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2015-03",
+    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E5%B1%B1%E3%81%9D%E3%81%B0",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokuriku_tokai:糀marutani:35.1753_136.9074",
     "shop_name": "糀MARUTANI",
     "category": "日本酒居酒屋",
@@ -3042,20 +4094,87 @@
     "note": "名古屋新栄の和食・酒亭。2026年9月12日営業終了。"
   },
   {
-    "osm_id": "imozuru:ekiben-shizuoka-gion-ito-closed",
-    "shop_name": "祇園 伊東駅売店（旧・祇園）",
-    "category": "駅弁",
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:阿里山:35.1907_136.9344",
+    "shop_name": "阿里山",
+    "category": "中華",
     "categories": [
-      "駅弁"
+      "中華"
     ],
-    "address": "静岡県伊東市湯川3丁目12-1 JR伊東駅構内",
-    "lat": 34.974789,
-    "lng": 139.092161,
+    "address": "愛知県名古屋市北区大曽根3-3-27",
+    "lat": 35.190742,
+    "lng": 136.934387,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2024-12",
+    "source_url": "https://ozone-mall.com/store/%E9%98%BF%E9%87%8C%E5%B1%B1",
+    "is_featured": false,
+    "note": "大曽根商店街の地元密着・町中華"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokuriku_tokai:飛騨牛かわい:35.4346_136.7706",
+    "shop_name": "飛騨牛 かわい",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "岐阜県岐阜市上茶屋町29",
+    "lat": 35.434601,
+    "lng": 136.770615,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-11-29",
+    "source_url": "https://www.hidagyu.com/",
+    "is_featured": false,
+    "note": "飛騨牛料理の名店・令和8年11月閉店"
+  },
+  {
+    "osm_id": "imozuru:aichi-unagi-naruse-chikusa-closed",
+    "shop_name": "鰻の成瀬 千種店",
+    "category": "うなぎ",
+    "address": "愛知県名古屋市千種区千種1-21-6",
+    "lat": 35.164647,
+    "lng": 136.927004,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2025-09-30",
-    "source_url": "https://www.shizuoka-life.jp/post-11057/",
+    "closed_at": "2026-01-26 00:00:00+09",
+    "source_url": "https://chiku-san.com/20260224-naruse-chikusa-close/",
     "rating": null,
-    "is_featured": true
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokuriku_tokai:鳥ノ吉:36.0634_136.2403",
+    "shop_name": "鳥ノ吉",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "福井県福井市松城町10-6",
+    "lat": 36.063385,
+    "lng": 136.240341,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://fukublo.jp/gourmet/2016/05/24/9173/",
+    "is_featured": false,
+    "note": "福井市内の持ち帰り専門焼鳥店（恒久閉店確認済） / フクブロで所在地確認・閉業扱い（閉店日未確認）"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-meitetsu-kanayama-kadoya",
+    "shop_name": "麺坊かどや 上りホーム店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "そば",
+      "その他"
+    ],
+    "address": "愛知県名古屋市熱田区金山町1-1-18 名鉄金山駅3・4番線ホーム（改札内）",
+    "lat": 35.143028,
+    "lng": 136.900833,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-01-16",
+    "source_url": "https://redlistrestaurant.com/nagoya-kanayama-kadoya-home-heiten-202601/",
+    "rating": null,
+    "is_featured": false
   }
 ]

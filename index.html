@@ -411,6 +411,7 @@
         liveOsmPlaces: [],
         grayCandidates: [],
         shouldFocusSearchResults: false,
+        shouldFitGrayCandidates: false,
         editingPost: false,
         activeTapGrayId: null,
         myCategoryFilter: 'すべて',
@@ -1239,20 +1240,24 @@
               <div class="flex items-center gap-3 text-[10px] text-stone-500 pt-0.5">
                 <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-orange-500 border-2 border-blue-600 inline-block"></span>自分の記録(${myPosts.length})</span>
                 ${isSearchMode ? `
-                  <span class="inline-flex items-center gap-1"><span aria-hidden="true">🍜</span>候補店(絵文字)</span>
-                  <span class="inline-flex items-center gap-1"><span class="text-indigo-600 font-bold">🏢N</span>同ビル複数</span>
+                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-500 ring-2 ring-amber-400 inline-block"></span>検索/タップ●</span>
+                  <span class="inline-flex items-center gap-1"><span aria-hidden="true">🍜</span>候補店</span>
+                  <span class="inline-flex items-center gap-1"><span class="text-indigo-600 font-bold">🏢N</span>同ビル</span>
                   <span class="inline-flex items-center gap-1"><span class="text-amber-600 font-bold">◆N</span>居抜き履歴</span>
                 ` : `<span class="text-blue-600 font-semibold">保存したお店だけ表示中</span>`}
               </div>
             </div>
 
             ${isSearchMode ? `
-              <form id="map-search-form" class="flex gap-2">
-                <div class="relative flex-1">
-                  <input id="input-map-search" type="text" value="${escapeHtml(state.mapSearchQuery)}" placeholder="住所・駅名・店名で移動（例：博多駅、中洲川端きりん）" class="search-mode-input w-full bg-white rounded-xl pl-3 pr-8 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/40" />
+              <form id="map-search-form" class="flex gap-1.5">
+                <div class="relative flex-1 min-w-0">
+                  <input id="input-map-search" type="text" value="${escapeHtml(state.mapSearchQuery)}" placeholder="住所・駅名・店名で移動（例：博多駅、冨ちゃん）" class="search-mode-input w-full bg-white rounded-xl pl-3 pr-8 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/40" />
                   <button type="button" id="btn-clear-map-search" aria-label="検索文字列をクリア" class="${state.mapSearchQuery ? 'flex' : 'hidden'} absolute right-2 top-1/2 -translate-y-1/2 w-5 h-5 items-center justify-center rounded-full bg-stone-200 hover:bg-stone-300 text-stone-700 text-[10px] font-bold">✕</button>
                 </div>
-                <button type="submit" class="search-mode-submit px-4 py-2 rounded-xl text-xs font-bold shrink-0 shadow-xs">検索</button>
+                <button type="button" id="btn-search-my-location" title="現在地に移動" aria-label="現在地に移動" class="inline-flex items-center gap-1 px-2.5 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 active:scale-95 text-blue-700 border border-blue-200 text-xs font-bold shrink-0 shadow-xs transition">
+                  <span aria-hidden="true">📍</span><span class="hidden sm:inline">現在地</span>
+                </button>
+                <button type="submit" class="search-mode-submit px-3.5 py-2 rounded-xl text-xs font-bold shrink-0 shadow-xs">検索</button>
               </form>
               <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" role="tablist" aria-label="エリア絞り込み">
                 ${AREA_FILTERS.map(area => {
@@ -1287,16 +1292,18 @@
                         : `<span class="shrink-0 text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">営業中</span>`)
                     : '';
                   return `
-                  <button type="button" data-gray-id="${g.id}" class="gray-result-btn w-full text-left flex items-center justify-between p-2.5 rounded-xl border ${g.isClosed ? 'border-rose-200 bg-stone-50/80' : 'border-stone-200'} hover:bg-blue-50/40">
-                    <div class="min-w-0 flex-1">
+                  <div class="flex items-center gap-1.5 p-2 rounded-xl border ${g.isClosed ? 'border-rose-200 bg-stone-50/80' : 'border-stone-200'} hover:bg-blue-50/40">
+                    <button type="button" data-gray-id="${g.id}" class="gray-result-btn flex-1 min-w-0 text-left">
                       <div class="flex items-center gap-1.5 flex-wrap">
+                        <span class="w-2.5 h-2.5 rounded-full bg-slate-500 ring-2 ring-amber-400 shrink-0" aria-hidden="true"></span>
                         <p class="text-xs font-bold text-stone-900 truncate">${g.category ? `<span aria-hidden="true" class="mr-1">${getCategoryEmoji(g)}</span>` : ''}${escapeHtml(g.name)}</p>
                         ${statusBadge}
                       </div>
-                      <p class="text-[10px] text-stone-500 truncate mt-0.5">${escapeHtml(g.address)}</p>
-                    </div>
-                    <span class="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2 py-1 rounded-lg shrink-0 ml-2">詳細入力 →</span>
-                  </button>`;
+                      <p class="text-[10px] text-stone-500 truncate mt-0.5 pl-4">${escapeHtml(g.address)}</p>
+                    </button>
+                    <button type="button" data-gray-id="${g.id}" class="gray-locate-btn shrink-0 text-[10px] font-bold text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-200 px-2 py-1.5 rounded-lg" title="地図でこの場所に移動">📍地図</button>
+                    <button type="button" data-gray-id="${g.id}" class="gray-result-btn shrink-0 text-[10px] font-bold text-amber-700 bg-amber-50 hover:bg-amber-100 border border-amber-200 px-2 py-1.5 rounded-lg">詳細 →</button>
+                  </div>`;
                 }).join('')}
               </div>
             ` : `
@@ -1335,6 +1342,10 @@
         const myLocBtn = document.getElementById('btn-my-location');
         if (myLocBtn) {
           myLocBtn.addEventListener('click', () => locateAndCenterUser({ manual: true }));
+        }
+        const searchMyLocBtn = document.getElementById('btn-search-my-location');
+        if (searchMyLocBtn) {
+          searchMyLocBtn.addEventListener('click', () => locateAndCenterUser({ manual: true }));
         }
         document.querySelectorAll('.btn-remove-cat-chip').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -1443,6 +1454,7 @@
             clearMapSearchBtn.addEventListener('click', () => {
               state.mapSearchQuery = '';
               state.grayCandidates = [];
+              state.shouldFitGrayCandidates = false;
               state.activeTapGrayId = null;
               render();
               setTimeout(() => {
@@ -1466,11 +1478,35 @@
             }
             state.activeTapGrayId = null;
             state.grayCandidates = [];
+            state.shouldFitGrayCandidates = false;
             state.mapSearchQuery = '';
             render();
           });
         }
 
+        document.querySelectorAll('.gray-locate-btn').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const c = state.grayCandidates.find(x => x.id === btn.dataset.grayId);
+            if (!c) return;
+            const lat = Number(c.lat), lng = Number(c.lng);
+            if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
+            state.userMovedMap = true;
+            state.shouldFitGrayCandidates = false;
+            state.lastMapView = { lat, lng, zoom: 16 };
+            if (googleMap && window.google && window.google.maps) {
+              googleMap.panTo({ lat, lng });
+              googleMap.setZoom(16);
+            } else if (leafletMap) {
+              leafletMap.setView([lat, lng], 16, { animate: true });
+            }
+            const mapEl = document.getElementById('leaflet-map');
+            if (mapEl && window.innerWidth < 1024) {
+              mapEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+            showToast(`「${c.name}」の位置に移動しました`);
+          });
+        });
         document.querySelectorAll('.gray-result-btn').forEach(btn => {
           btn.addEventListener('click', () => {
             const c = state.grayCandidates.find(x => x.id === btn.dataset.grayId);
@@ -2274,8 +2310,15 @@
         const isZoomedOut = currentZoom <= 12;
         if (currentZoom >= 14) pruneOsmCacheForViewport();
         const maxGroupsByZoom = currentZoom <= 10 ? 35 : currentZoom <= 12 ? 85 : currentZoom === 13 ? 150 : currentZoom === 14 ? 260 : currentZoom === 15 ? 360 : 450;
+        const isGraySearchItem = (x) => {
+          const gid = String((x && x.id) || '');
+          return gid.startsWith('gray_tap_') || gid.startsWith('gray_gsi_') || gid.startsWith('gray_db_');
+        };
         const rankedGroups = Object.values(grayGroups).map(group => {
           group.sort((a, b) => {
+            const aGray = isGraySearchItem(a) ? 1 : 0;
+            const bGray = isGraySearchItem(b) ? 1 : 0;
+            if (aGray !== bGray) return bGray - aGray;
             if (a.isClosed !== b.isClosed) return a.isClosed ? 1 : -1;
             const dateA = String(a.closedAt || a.firstSeenAt || '');
             const dateB = String(b.closedAt || b.firstSeenAt || '');
@@ -2284,7 +2327,7 @@
           const head = group[0];
           const lat = Number(head.lat), lng = Number(head.lng);
           const inView = !viewBounds || (lat >= viewBounds.s && lat <= viewBounds.n && lng >= viewBounds.w && lng <= viewBounds.e);
-          const isUserTap = String(head.id || '').startsWith('gray_tap_') || String(head.id || '').startsWith('gray_gsi_') || String(head.id || '').startsWith('gray_db_');
+          const isUserTap = group.some(isGraySearchItem);
           const isFamous = Boolean(head.isFeatured) || (head.rating != null && head.rating >= 4.0) || Boolean(head.masterPlaceId);
           // 縮小時は有名店（isFeatured・高評価・マスタ登録）を強く優先し、未評価OSMノイズを除外
           if (isZoomedOut && !isUserTap && !isFamous) {
@@ -2363,56 +2406,79 @@
 
         visibleGroups.forEach(group => {
           group.sort((a, b) => {
+            const aGray = isGraySearchItem(a) ? 1 : 0;
+            const bGray = isGraySearchItem(b) ? 1 : 0;
+            if (aGray !== bGray) return bGray - aGray;
             if (a.isClosed !== b.isClosed) return a.isClosed ? 1 : -1;
             const dateA = String(a.closedAt || a.firstSeenAt || '');
             const dateB = String(b.closedAt || b.firstSeenAt || '');
             return dateB.localeCompare(dateA);
           });
           const first = group[0];
+          const isSearchGrayPin = group.some(isGraySearchItem);
           const openCount = group.filter(x => !x.isClosed).length;
           const isBuildingMulti = openCount >= 2;
           const isMulti = group.length > 1;
           const primaryCat = getPrimaryCategory(first);
           const catColor = getCategoryDotColor(primaryCat);
           const catEmoji = getCategoryEmoji(primaryCat);
-          const tipText = isBuildingMulti
-            ? `🏢 ${first.address || '同ビル'}（営業中 ${openCount}店${group.length > openCount ? '／過去' + (group.length - openCount) + '店' : ''}）`
-            : isMulti
-              ? `${catEmoji} ${first.address || 'この場所'}（歴代 ${group.length}店舗・居抜き）`
-              : `${catEmoji} ${first.name}${primaryCat ? ' [' + primaryCat + ']' : ''}${first.isClosed ? '（閉業）' : ''}`;
-          const candHtml = isBuildingMulti
-            ? `<div style="display:flex;align-items:center;justify-content:center;width:46px;height:40px;cursor:pointer;">
-                <div style="display:inline-flex;align-items:center;justify-content:center;gap:2px;padding:3px 7px;border-radius:9px;background:#312E81;border:2px solid #818CF8;color:#FFFFFF;font-size:11px;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,0.32);white-space:nowrap;font-family:${EMOJI_FONT_FAMILY};">🏢${openCount}</div>
+          const tipText = isSearchGrayPin
+            ? `● ${first.name}${primaryCat ? ' [' + primaryCat + ']' : ''}${first.isClosed ? '（閉業）' : ''}`
+            : isBuildingMulti
+              ? `🏢 ${first.address || '同ビル'}（営業中 ${openCount}店${group.length > openCount ? '／過去' + (group.length - openCount) + '店' : ''}）`
+              : isMulti
+                ? `${catEmoji} ${first.address || 'この場所'}（歴代 ${group.length}店舗・居抜き）`
+                : `${catEmoji} ${first.name}${primaryCat ? ' [' + primaryCat + ']' : ''}${first.isClosed ? '（閉業）' : ''}`;
+          const candHtml = isSearchGrayPin
+            ? `<div style="position:relative;display:flex;align-items:center;justify-content:center;width:46px;height:46px;cursor:pointer;">
+                <div style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9999px;background:#64748B;border:3px solid #FFFFFF;box-shadow:0 0 0 3px #F59E0B, 0 3px 10px rgba(0,0,0,0.45);">
+                  <span style="font-size:16px;line-height:1;font-family:${EMOJI_FONT_FAMILY};">${primaryCat ? catEmoji : '📍'}</span>
+                </div>
+                <span style="position:absolute;right:2px;top:2px;width:12px;height:12px;border-radius:9999px;background:#F59E0B;border:2px solid #FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,0.35);"></span>
               </div>`
-            : isMulti
-              ? `<div style="position:relative;display:flex;align-items:center;justify-content:center;width:44px;height:44px;cursor:pointer;">
-                  <div style="display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9999px;background:${first.isClosed ? '#9CA3AF' : catColor};opacity:${first.isClosed ? '0.78' : '0.96'};border:2.5px solid #F59E0B;box-shadow:0 2px 6px rgba(0,0,0,0.30);">
-                    <span style="font-size:15px;line-height:1;font-family:${EMOJI_FONT_FAMILY};">${catEmoji}</span>
-                  </div>
-                  <span style="position:absolute;right:2px;bottom:2px;min-width:16px;height:16px;padding:0 3px;border-radius:9999px;background:#D97706;color:#FFFFFF;font-size:9px;font-weight:900;line-height:16px;text-align:center;border:1.5px solid #FFFFFF;box-shadow:0 1px 2px rgba(0,0,0,0.35);">${group.length}</span>
+            : isBuildingMulti
+              ? `<div style="display:flex;align-items:center;justify-content:center;width:46px;height:40px;cursor:pointer;">
+                  <div style="display:inline-flex;align-items:center;justify-content:center;gap:2px;padding:3px 7px;border-radius:9px;background:#312E81;border:2px solid #818CF8;color:#FFFFFF;font-size:11px;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,0.32);white-space:nowrap;font-family:${EMOJI_FONT_FAMILY};">🏢${openCount}</div>
                 </div>`
-              : `<div style="display:flex;align-items:center;justify-content:center;width:40px;height:40px;cursor:pointer;">
-                  <div style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:9999px;background:${first.isClosed ? '#9CA3AF' : catColor};opacity:${first.isClosed ? '0.72' : '0.96'};border:2.2px solid #FFFFFF;box-shadow:0 1px 4px rgba(0,0,0,0.30);">
-                    <span style="font-size:14px;line-height:1;font-family:${EMOJI_FONT_FAMILY};${first.isClosed ? 'filter:grayscale(0.6);' : ''}">${catEmoji}</span>
-                  </div>
-                </div>`;
+              : isMulti
+                ? `<div style="position:relative;display:flex;align-items:center;justify-content:center;width:44px;height:44px;cursor:pointer;">
+                    <div style="display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9999px;background:${first.isClosed ? '#9CA3AF' : catColor};opacity:${first.isClosed ? '0.78' : '0.96'};border:2.5px solid #F59E0B;box-shadow:0 2px 6px rgba(0,0,0,0.30);">
+                      <span style="font-size:15px;line-height:1;font-family:${EMOJI_FONT_FAMILY};">${catEmoji}</span>
+                    </div>
+                    <span style="position:absolute;right:2px;bottom:2px;min-width:16px;height:16px;padding:0 3px;border-radius:9999px;background:#D97706;color:#FFFFFF;font-size:9px;font-weight:900;line-height:16px;text-align:center;border:1.5px solid #FFFFFF;box-shadow:0 1px 2px rgba(0,0,0,0.35);">${group.length}</span>
+                  </div>`
+                : `<div style="display:flex;align-items:center;justify-content:center;width:40px;height:40px;cursor:pointer;">
+                    <div style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:9999px;background:${first.isClosed ? '#9CA3AF' : catColor};opacity:${first.isClosed ? '0.72' : '0.96'};border:2.2px solid #FFFFFF;box-shadow:0 1px 4px rgba(0,0,0,0.30);">
+                      <span style="font-size:14px;line-height:1;font-family:${EMOJI_FONT_FAMILY};${first.isClosed ? 'filter:grayscale(0.6);' : ''}">${catEmoji}</span>
+                    </div>
+                  </div>`;
           const onCandClick = () => {
             if (isMulti || first.masterPlaceId || first.isLiveOsm) openInukiHistoryModal(group);
             else openPostEditModal({ mode: 'create_from_gray', grayCandidate: first });
           };
+          const gmapZ = isSearchGrayPin ? 120 : isBuildingMulti ? 40 : isMulti ? 35 : 25;
+          const lfZ = isSearchGrayPin ? 1000 : isBuildingMulti ? 200 : isMulti ? 150 : 0;
           if (useGmap) {
-            const ov = createGmapHtmlOverlay(Number(first.lat), Number(first.lng), candHtml, onCandClick, tipText, isBuildingMulti ? 40 : isMulti ? 35 : 25);
+            const ov = createGmapHtmlOverlay(Number(first.lat), Number(first.lng), candHtml, onCandClick, tipText, gmapZ);
             gmapMarkers.push(ov);
           } else {
             let m;
-            if (isBuildingMulti) {
+            if (isSearchGrayPin) {
+              const icon = L.divIcon({
+                className: 'meshilog-search-gray-marker',
+                html: candHtml,
+                iconSize: [46, 46],
+                iconAnchor: [23, 23]
+              });
+              m = L.marker([first.lat, first.lng], { icon, zIndexOffset: lfZ }).addTo(markerLayer);
+            } else if (isBuildingMulti) {
               const icon = L.divIcon({
                 className: 'meshilog-building-marker',
                 html: candHtml,
                 iconSize: [46, 40],
                 iconAnchor: [23, 20]
               });
-              m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
+              m = L.marker([first.lat, first.lng], { icon, zIndexOffset: lfZ }).addTo(markerLayer);
             } else if (isMulti) {
               const icon = L.divIcon({
                 className: 'meshilog-multi-marker',
@@ -2420,7 +2486,7 @@
                 iconSize: [44, 44],
                 iconAnchor: [22, 22]
               });
-              m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
+              m = L.marker([first.lat, first.lng], { icon, zIndexOffset: lfZ }).addTo(markerLayer);
             } else {
               const icon = L.divIcon({
                 className: 'meshilog-dot-marker',
@@ -2428,7 +2494,7 @@
                 iconSize: [40, 40],
                 iconAnchor: [20, 20]
               });
-              m = L.marker([first.lat, first.lng], { icon }).addTo(markerLayer);
+              m = L.marker([first.lat, first.lng], { icon, zIndexOffset: lfZ }).addTo(markerLayer);
             }
             const tipBg = first.isClosed ? '#6B7280' : catColor;
             m.bindTooltip(`<span style="display:inline-block;padding:2px 6px;border-radius:6px;background:${tipBg};color:#FFFFFF;font-weight:700;font-size:11px;">${escapeHtml(tipText)}</span>`, { direction: 'top', offset: [0, -8] });
@@ -2518,7 +2584,8 @@
           }
         }
 
-        if (state.grayCandidates.length > 0) {
+        if (state.shouldFitGrayCandidates && state.grayCandidates.length > 0) {
+          state.shouldFitGrayCandidates = false;
           if (useGmap) {
             const bounds = new window.google.maps.LatLngBounds();
             state.grayCandidates.forEach(g => bounds.extend({ lat: Number(g.lat), lng: Number(g.lng) }));
@@ -2547,6 +2614,7 @@
       const READING_ALIAS_RULES = [
         ['富ちゃん', 'とみちゃん'],
         ['冨ちゃん', 'とみちゃん'],
+        ['よしりゅう', 'よし竜'],
         ['はむ太', 'はむた'],
         ['夢みてなんぼ', 'ゆめみてなんぼ'],
         ['夢を語れ', 'ゆめをかたれ'],
@@ -2816,6 +2884,7 @@
         }
         state.grayCandidates = results.slice(0, isLineageQuery ? 25 : 12);
         state.shouldFocusSearchResults = true;
+        state.shouldFitGrayCandidates = true;
         render();
       }
 

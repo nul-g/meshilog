@@ -1,471 +1,74 @@
 [
   {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:うどん蔵ふじたや:34.4634_135.3760",
-    "shop_name": "うどん蔵 ふじたや",
-    "category": "うどん",
+    "osm_id": "imozuru:seed_local_shops:kinki:hikonediningジャンゴ:35.2726_136.2568",
+    "shop_name": "HIKONE DINING ジャンゴ",
+    "category": "カレー",
     "categories": [
-      "うどん"
+      "カレー"
     ],
-    "address": "大阪府岸和田市筋海町8-9",
-    "lat": 34.463417,
-    "lng": 135.375977,
+    "address": "滋賀県彦根市立花町3-3",
+    "lat": 35.272556,
+    "lng": 136.25676,
+    "status": "open",
+    "first_seen_at": "2024-03-15",
+    "closed_at": "",
+    "source_url": "https://lomore.net/jango2024/",
+    "is_featured": false,
+    "note": "旧カレー食堂ジャンゴが移転統合"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:japanesesakebar／日本酒バ祇園本店:35.0041_135.7729",
+    "shop_name": "Japanese SAKE BAR／日本酒バー 祇園本店",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "和食",
+      "居酒屋"
+    ],
+    "address": "京都府京都市東山区廿一軒町233 KONAビル2F",
+    "lat": 35.004131,
+    "lng": 135.772919,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://mori-ya.jp/pages/family",
+    "source_url": "https://www.tablecheck.com/ja/japanese-sake-bar",
     "is_featured": false,
-    "note": "本格手打もり家出身"
+    "note": "祇園四条駅すぐ。14:00から営業の日本酒バー。"
   },
   {
-    "osm_id": "imozuru:ekisoba-kinki-kyoto-tsukumoudon",
-    "shop_name": "つくもうどん 塩小路本店",
-    "category": "うどん",
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:japoジャポ國酒ニ炭火:34.6910_135.1888",
+    "shop_name": "Japo（ジャポ） 國酒ニ炭火",
+    "category": "日本酒居酒屋",
     "categories": [
-      "うどん",
-      "和食"
+      "日本酒居酒屋",
+      "居酒屋"
     ],
-    "address": "京都府京都市下京区東塩小路町901 JR京都駅構内 地下東口（改札外）",
-    "lat": 34.985458,
-    "lng": 135.757756,
+    "address": "兵庫県神戸市中央区北長狭通3丁目4-2 1F",
+    "lat": 34.691002,
+    "lng": 135.188766,
     "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.dailyservice.co.jp/shop/detail/4553",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:本格手打まつかぜ:34.8144_134.6281",
-    "shop_name": "本格手打 まつかぜ",
-    "category": "うどん",
-    "categories": [
-      "うどん"
-    ],
-    "address": "兵庫県姫路市広畑区才765",
-    "lat": 34.814423,
-    "lng": 134.628082,
-    "status": "open",
-    "first_seen_at": "",
+    "first_seen_at": "2021-01-11",
     "closed_at": "",
-    "source_url": "https://mori-ya.jp/pages/family",
+    "source_url": "https://japo-kobe.com/",
     "is_featured": false,
-    "note": "本格手打もり家出身"
+    "note": "日本のお酒（日本酒・厳選鹿児島芋焼酎・泡盛）を専門に提供するバー＆炭火料理店（店舗紹介: https://japo-kobe.com/about/）。"
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:麺処nakajimaホテルニュオタニ大阪:34.6906_135.5322",
-    "shop_name": "麺処NAKAJIMA（ホテルニューオータニ大阪）",
-    "category": "うどん",
+    "osm_id": "imozuru:seed_local_shops:kinki:mia'sbread:34.6781_135.8405",
+    "shop_name": "MIA'S BREAD",
+    "category": "パン",
     "categories": [
-      "うどん"
+      "パン"
     ],
-    "address": "大阪府大阪市中央区城見1-4-1",
-    "lat": 34.690586,
-    "lng": 135.532227,
+    "address": "奈良県奈良市高畑町1215-5",
+    "lat": 34.678139,
+    "lng": 135.840546,
     "status": "open",
-    "first_seen_at": "2026-09-01",
+    "first_seen_at": "1997",
     "closed_at": "",
-    "source_url": "https://urauchi.info/",
+    "source_url": "https://nara-gourmet.com/mias-bread/",
     "is_featured": false,
-    "note": "豊前裏打会コラボ店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:江戸川ならまち店:34.6790_135.8293",
-    "shop_name": "江戸川 ならまち店",
-    "category": "うなぎ",
-    "categories": [
-      "うなぎ"
-    ],
-    "address": "奈良県奈良市下御門町43",
-    "lat": 34.679035,
-    "lng": 135.829269,
-    "status": "open",
-    "first_seen_at": "2002-03-29",
-    "closed_at": "",
-    "source_url": "https://unagi-edogawa.com/kuranoma/",
-    "is_featured": false,
-    "note": "ならまち町家の東京風うなぎ料理店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:逢坂山かねよ本店:34.9944_135.8542",
-    "shop_name": "逢坂山かねよ 本店",
-    "category": "うなぎ",
-    "categories": [
-      "うなぎ"
-    ],
-    "address": "滋賀県大津市大谷町23-15",
-    "lat": 34.9944,
-    "lng": 135.854218,
-    "status": "open",
-    "first_seen_at": "1872-05",
-    "closed_at": "",
-    "source_url": "https://www.kaneyo.in/",
-    "is_featured": false,
-    "note": "明治5年創業、名物はきんし丼"
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-himeji-maneki-up",
-    "shop_name": "えきそば 在来線上り店（まねき食品）",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン",
-      "和食"
-    ],
-    "address": "兵庫県姫路市駅前町188-1 JR姫路駅 山陽本線 上りホーム（改札内）",
-    "lat": 34.82675,
-    "lng": 134.690917,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.maneki-co.com/shop-list/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:なにわ翁:34.6963_135.5059",
-    "shop_name": "なにわ翁",
-    "category": "そば",
-    "categories": [
-      "そば"
-    ],
-    "address": "大阪府大阪市北区西天満4-1-18",
-    "lat": 34.696266,
-    "lng": 135.50592,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://naniwa-okina.co.jp/",
-    "is_featured": false,
-    "note": "翁達磨グループ大阪"
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-kakogawa-maneki",
-    "shop_name": "マネキダイニング 加古川店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "和食"
-    ],
-    "address": "兵庫県加古川市加古川町篠原町30-1 JR加古川駅高架下（改札外）",
-    "lat": 34.767842,
-    "lng": 134.839414,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.maneki-co.com/shop-list/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-nankai-namba2f",
-    "shop_name": "南海そば なんば2階店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "大阪府大阪市中央区難波5丁目1-60（南海なんば駅2階中央改札内）",
-    "lat": 34.663321,
-    "lng": 135.502015,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0-%E3%81%AA%E3%82%93%E3%81%B02%E9%9A%8E%E5%BA%97/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-nankai-namba3f",
-    "shop_name": "南海そば なんば3階店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "大阪府大阪市中央区難波5丁目1-60（南海なんば駅3階北口改札内）",
-    "lat": 34.663321,
-    "lng": 135.502015,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0-%E3%81%AA%E3%82%93%E3%81%B03%E9%9A%8E%E5%BA%97/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-nankai-tennoji",
-    "shop_name": "南海そば 天王寺店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "大阪府大阪市天王寺区悲田院町10-45（JR天王寺駅1階改札外コンコース）",
-    "lat": 34.647275,
-    "lng": 135.513874,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0%E5%8D%97%E6%B5%B7%E5%A4%A9%E7%8E%8B%E5%AF%BA%E5%BA%97/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-nankai-shinimamiya",
-    "shop_name": "南海そば 新今宮店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "大阪府大阪市西成区萩之茶屋1-2-24（南海新今宮駅3階改札内）",
-    "lat": 34.649856,
-    "lng": 135.501983,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.nanshoji.co.jp/brand/nankaisoba/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-tarumi",
-    "shop_name": "山陽そば 垂水店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市垂水区神田町1-37（山陽垂水駅・改札外）",
-    "lat": 34.629464,
-    "lng": 135.05364,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-akashi",
-    "shop_name": "山陽そば 明石店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県明石市大明石町1丁目4-1（山陽明石駅東改札口前・改札外）",
-    "lat": 34.648668,
-    "lng": 134.993255,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-sanyo-itayado",
-    "shop_name": "山陽そば 板宿店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市須磨区平田町3丁目4-1（山陽板宿駅地上・改札外）",
-    "lat": 34.660016,
-    "lng": 135.133428,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:本家鶴喜そば手打蕎麦鶴屋喜八:35.0707_135.8703",
-    "shop_name": "本家鶴喜そば（手打蕎麦 鶴屋喜八）",
-    "category": "そば",
-    "categories": [
-      "そば"
-    ],
-    "address": "滋賀県大津市坂本4-11-40",
-    "lat": 35.070694,
-    "lng": 135.870316,
-    "status": "open",
-    "first_seen_at": "1716",
-    "closed_at": "",
-    "source_url": "http://www.tsurukisoba.com/greetings/",
-    "is_featured": false,
-    "note": "享保元年創業の比叡山延暦寺ご用達"
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-juso",
-    "shop_name": "若菜そば 阪急十三店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市淀川区十三東2丁目12-1（阪急十三駅2・3号線ホーム・改札内）",
-    "lat": 34.720508,
-    "lng": 135.482208,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-umeda3f",
-    "shop_name": "若菜そば 阪急梅田駅三階店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市北区芝田1丁目1-2（阪急大阪梅田駅・1号線ホーム・改札内）",
-    "lat": 34.705326,
-    "lng": 135.498398,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://r.gnavi.co.jp/cm9sv40w0000/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-ibaraki",
-    "shop_name": "若菜そば 阪急茨木店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府茨木市永代町1-5（阪急茨木市駅・北改札口外左手ローソン横）",
-    "lat": 34.816577,
-    "lng": 135.575784,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-nishinomiyakitaguchi",
-    "shop_name": "若菜そば 阪急西宮北口店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県西宮市高松町6-20（阪急西宮北口駅・今津線宝塚行ホーム・改札内）",
-    "lat": 34.745956,
-    "lng": 135.356597,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hanshin-amagasaki",
-    "shop_name": "阪神そば 尼崎店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県尼崎市東御園町93（阪神尼崎駅・改札内）",
-    "lat": 34.718535,
-    "lng": 135.417158,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ekinaka.hankyu-hanshin.co.jp/shop/sh399/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-sannomiya-menya",
-    "shop_name": "麺家 三ノ宮店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県神戸市中央区布引町4-1-1 JR三ノ宮駅構内 東口コンコース奥（改札外）",
-    "lat": 34.694839,
-    "lng": 135.194942,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.dailyservice.co.jp/shop/detail/4605",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-kyobashi-menya-sotomawari",
-    "shop_name": "麺家 京橋外回り",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市都島区東野田3-2-7 JR京橋駅構内 大阪環状線外回りホーム（改札内）",
-    "lat": 34.695997,
-    "lng": 135.5347,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jwfsn.com/shop-2-2/station-2-2/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-osaka-menya-osaka",
-    "shop_name": "麺家 大阪",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市北区梅田3-1-1 JR大阪駅 御堂筋口改札内",
-    "lat": 34.701889,
-    "lng": 135.494972,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jwfsn.com/news/250303_01press/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-kinki-tennoji-menya",
-    "shop_name": "麺家 天王寺",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市天王寺区悲田院町10-45 JR天王寺駅構内 阪和線ホーム（改札内）",
-    "lat": 34.647322,
-    "lng": 135.513939,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.jwfsn.com/shop-2-2/station-2-2/",
-    "rating": null,
-    "is_featured": false
+    "note": "天然酵母パンとサンドの個人ベーカリー"
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:kinki:nara.katsu:34.6815_135.8243",
@@ -504,6 +107,59 @@
     "note": "中津の旧「とんかつ乃ぐち」（2024年末閉店）の系譜を継ぐ新店。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:kinki:pizzerianapoletanaassoda:34.7074_135.5078",
+    "shop_name": "PIZZERIA NAPOLETANA ASSO DA YAMAGUCHI中崎町",
+    "category": "イタリアン",
+    "categories": [
+      "イタリアン"
+    ],
+    "address": "大阪府大阪市北区黒崎町9-5 N.95 1F",
+    "lat": 34.707436,
+    "lng": 135.507797,
+    "status": "open",
+    "first_seen_at": "2019-03-09",
+    "closed_at": "",
+    "source_url": "https://www.pretty-online.jp/news/9056/",
+    "is_featured": false,
+    "note": "中崎町駅近くの本格石窯ナポリピッツァ店。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:sakebar和～かず～:34.5064_135.7958",
+    "shop_name": "SAKE BAR 和～かず～",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "奈良県橿原市南八木町3-2-7",
+    "lat": 34.506413,
+    "lng": 135.795837,
+    "status": "open",
+    "first_seen_at": "2016-05-06",
+    "closed_at": "",
+    "source_url": "https://jp.sake-times.com/enjoy/shop/sake_g_kazu",
+    "is_featured": false,
+    "note": "奈良・橿原の町家SAKE BAR。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:sizukサケノシズク:34.9894_135.7579",
+    "shop_name": "SiZUK サケノシズク",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "京都府京都市下京区西境町162",
+    "lat": 34.989372,
+    "lng": 135.757935,
+    "status": "open",
+    "first_seen_at": "2022-12",
+    "closed_at": "",
+    "source_url": "https://note.com/kyoto_march/n/n4a21e0230ee0",
+    "is_featured": false,
+    "note": "「國酒」（日本酒・本格焼酎）専門店＋角打ちスタンディングバー。常時50種以上を揃え、昼15:00から営業。"
+  },
+  {
     "osm_id": "imozuru:seed_tonkatsu:kinki:epais:34.6975_135.4995",
     "shop_name": "epais",
     "category": "とんかつ",
@@ -520,6 +176,375 @@
     "source_url": "https://epais-kitashinchi.gorp.jp/print",
     "is_featured": false,
     "note": "食べログとんかつ百名店2026選出。北新地の高級とんかつ・ヘレカツ名店。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:いざかや粋旬西村屋:34.6931_135.1938",
+    "shop_name": "いざかや 粋旬 西村屋",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "address": "兵庫県神戸市中央区三宮町1-10-1",
+    "lat": 34.693146,
+    "lng": 135.193771,
+    "status": "open",
+    "first_seen_at": "2020-08-10",
+    "closed_at": "",
+    "source_url": "https://www.nishimuraya-fc.com/restaurants/suishun/",
+    "is_featured": false,
+    "note": "さんちか「味ののれん街」内の西村屋グループの居酒屋。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:いづう本店:34.9985_135.7796",
+    "shop_name": "いづう 本店",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "address": "京都府京都市東山区八坂新地清本町367",
+    "lat": 34.998505,
+    "lng": 135.779587,
+    "status": "open",
+    "first_seen_at": "1781",
+    "closed_at": "",
+    "source_url": "https://www.izuu.jp/",
+    "is_featured": false,
+    "note": "祇園の老舗鯖姿寿司専門店"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:うたげどころうぉっしゅ:34.6977_135.4936",
+    "shop_name": "うたげどころ うぉっしゅ",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "address": "大阪府大阪市北区曾根崎新地2丁目3-13 B1F",
+    "lat": 34.697739,
+    "lng": 135.493637,
+    "status": "open",
+    "first_seen_at": "2017",
+    "closed_at": "",
+    "source_url": "https://www.oz-company.jp/brands/uossyu/shops/umeda/",
+    "is_featured": false,
+    "note": "全国47都道府県の地酒・日本酒飲み放題プランを備える海鮮居酒屋。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:うどん蔵ふじたや:34.4634_135.3760",
+    "shop_name": "うどん蔵 ふじたや",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "address": "大阪府岸和田市筋海町8-9",
+    "lat": 34.463417,
+    "lng": 135.375977,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://mori-ya.jp/pages/family",
+    "is_featured": false,
+    "note": "本格手打もり家出身"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-himeji-maneki-up",
+    "shop_name": "えきそば 在来線上り店（まねき食品）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン",
+      "和食"
+    ],
+    "address": "兵庫県姫路市駅前町188-1 JR姫路駅 山陽本線 上りホーム（改札内）",
+    "lat": 34.82675,
+    "lng": 134.690917,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.maneki-co.com/shop-list/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:お好み焼きじ本店:34.7035_135.4977",
+    "shop_name": "お好み焼 きじ 本店",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "大阪府大阪市北区角田町9-20 新梅田食道街1F",
+    "lat": 34.703529,
+    "lng": 135.497742,
+    "status": "open",
+    "first_seen_at": "1954",
+    "closed_at": "",
+    "source_url": "https://osakalucci.jp/osaka-okonomiyaki",
+    "is_featured": false,
+    "note": "新梅田食道街の名物お好み焼き"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:お好み焼ひかり:34.6740_135.1800",
+    "shop_name": "お好み焼 ひかり",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "兵庫県神戸市兵庫区東出町3-21-2",
+    "lat": 34.674046,
+    "lng": 135.179977,
+    "status": "open",
+    "first_seen_at": "1945",
+    "closed_at": "",
+    "source_url": "https://www2.myjcom.jp/special/jch/fukuaji/shop/hyougo_hikari/",
+    "is_featured": false,
+    "note": "昭和20年創業。名物は玉子のりまき"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:お好み焼鉄板焼まま家:34.6286_135.6089",
+    "shop_name": "お好み焼 鉄板焼 まま家",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "大阪府八尾市桜ケ丘1-93 イクゼ参番館",
+    "lat": 34.628635,
+    "lng": 135.608902,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://yao.goguynet.jp/2026/12/13/mamaya-closed/",
+    "is_featured": false,
+    "note": "2026年12月31日で閉店予定"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:お蕎麦と日本酒吉芳:34.6959_135.1916",
+    "shop_name": "お蕎麦と日本酒 吉芳",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "そば",
+      "居酒屋"
+    ],
+    "address": "兵庫県神戸市中央区中山手通1-15-7 東門エースタウンビル1F",
+    "lat": 34.69585,
+    "lng": 135.191574,
+    "status": "open",
+    "first_seen_at": "2025-08",
+    "closed_at": "",
+    "source_url": "https://kobe-journal.com/archives/2834826663.html",
+    "is_featured": false,
+    "note": "基準日時点営業中（2026-12-31最終営業・閉店予定と告知）。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:お魚と日本酒七代目なお:34.7036_135.5115",
+    "shop_name": "お魚と日本酒 七代目なお",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
+    ],
+    "address": "大阪府大阪市北区天神橋4-6-19 サンプラザ井上1階",
+    "lat": 34.70359,
+    "lng": 135.51149,
+    "status": "open",
+    "first_seen_at": "2024-07-11",
+    "closed_at": "",
+    "source_url": "https://www.7daimenao.com/",
+    "is_featured": false,
+    "note": "大阪・天満の海鮮・日本酒居酒屋。日本酒30種類以上。"
+  },
+  {
+    "osm_id": "imozuru:osaka-kanbukuro-sakai",
+    "shop_name": "かん袋",
+    "category": "スイーツ",
+    "address": "大阪府堺市堺区新在家町東1-2-1",
+    "lat": 34.571894,
+    "lng": 135.468793,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-1903294",
+    "rating": 4.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:くるみの木一条店:34.6926_135.8135",
+    "shop_name": "くるみの木 一条店",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "奈良県奈良市法蓮町567-1",
+    "lat": 34.692642,
+    "lng": 135.813507,
+    "status": "open",
+    "first_seen_at": "1984",
+    "closed_at": "",
+    "source_url": "https://www.kuruminoki.co.jp/ichijyo/access/",
+    "is_featured": false,
+    "note": "奈良を代表する老舗ライフスタイルカフェ"
+  },
+  {
+    "osm_id": "imozuru:seed_regional_ff_fam:kinki:たこ焼き甲賀流大阪アメリカ村本店:34.6723_135.4978",
+    "shop_name": "たこ焼き 甲賀流 大阪アメリカ村本店",
+    "category": "ファストフード",
+    "categories": [
+      "ファストフード"
+    ],
+    "address": "大阪府大阪市中央区西心斎橋2-18-4",
+    "lat": 34.672264,
+    "lng": 135.497757,
+    "status": "open",
+    "first_seen_at": "1974",
+    "closed_at": "",
+    "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E8%B3%80%E6%B5%81_(%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D)",
+    "is_featured": false,
+    "note": "1974年創業。アメ村三角公園前のたこ焼き本店"
+  },
+  {
+    "osm_id": "imozuru:seed_regional_ff_fam:kinki:たこ焼道楽わなか千日前本店:34.6652_135.5033",
+    "shop_name": "たこ焼道楽 わなか 千日前本店",
+    "category": "ファストフード",
+    "categories": [
+      "ファストフード"
+    ],
+    "address": "大阪府大阪市中央区難波千日前11-19",
+    "lat": 34.665218,
+    "lng": 135.503342,
+    "status": "open",
+    "first_seen_at": "1986",
+    "closed_at": "",
+    "source_url": "https://takoyaki-wanaka.com/01_company.html",
+    "is_featured": false,
+    "note": "大阪・千日前発祥の人気たこ焼き本店"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:たなか屋:34.6470_134.9926",
+    "shop_name": "たなか屋",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "兵庫県明石市本町1-1-13",
+    "lat": 34.646984,
+    "lng": 134.99263,
+    "status": "open",
+    "first_seen_at": "1931",
+    "closed_at": "",
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-kansai",
+    "is_featured": false,
+    "note": "明石市本町の角打ち対応酒店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:たま木亭:34.9110_135.8033",
+    "shop_name": "たま木亭",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "京都府宇治市五ヶ庄平野57-14",
+    "lat": 34.911011,
+    "lng": 135.803345,
+    "status": "open",
+    "first_seen_at": "2001-02",
+    "closed_at": "",
+    "source_url": "http://www.tamaki-tei.com/about/",
+    "is_featured": false,
+    "note": "宇治の全国的人気ベーカリー"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:だいどこなか:34.6975_135.4852",
+    "shop_name": "だいどこ なか",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋"
+    ],
+    "address": "大阪府大阪市福島区福島7-7-7 永井ビル1階",
+    "lat": 34.697491,
+    "lng": 135.485153,
+    "status": "open",
+    "first_seen_at": "2024",
+    "closed_at": "",
+    "source_url": "https://www.amakaratecho.jp/shop/1361205_15194.html",
+    "is_featured": false,
+    "note": "山中酒の店直営居酒屋の暖簾分け"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:ちゃんぽん亭総本家本店:35.2645_136.2697",
+    "shop_name": "ちゃんぽん亭総本家 本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "滋賀県彦根市幸町74-1",
+    "lat": 35.264549,
+    "lng": 136.26973,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://r.gnavi.co.jp/4u0bj10p0000/",
+    "is_featured": false,
+    "note": "彦根発祥の近江ちゃんぽん総本家本店"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-kyoto-tsukumoudon",
+    "shop_name": "つくもうどん 塩小路本店",
+    "category": "うどん",
+    "categories": [
+      "うどん",
+      "和食"
+    ],
+    "address": "京都府京都市下京区東塩小路町901 JR京都駅構内 地下東口（改札外）",
+    "lat": 34.985458,
+    "lng": 135.757756,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.dailyservice.co.jp/shop/detail/4553",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:つるやパン木之本本店:35.5052_136.2251",
+    "shop_name": "つるやパン 木之本本店",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "滋賀県長浜市木之本町木之本1105",
+    "lat": 35.505226,
+    "lng": 136.225098,
+    "status": "open",
+    "first_seen_at": "1951",
+    "closed_at": "",
+    "source_url": "https://www.tsuruyapan.jp/%E6%9C%A8%E4%B9%8B%E6%9C%AC%E6%9C%AC%E5%BA%97.html",
+    "is_featured": false,
+    "note": "看板はサラダパン、老舗個人ベーカリー"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:とっちゃんラメン:35.0276_135.7911",
+    "shop_name": "とっちゃんラーメン",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "京都府京都市左京区浄土寺西田町63-1",
+    "lat": 35.027565,
+    "lng": 135.791092,
+    "status": "open",
+    "first_seen_at": "2026-12-18",
+    "closed_at": "",
+    "source_url": "https://osumituki.com/kyoto-ramen/226891.html",
+    "is_featured": false,
+    "note": "ますたに職人がしらかわ跡地に独立開店"
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:kinki:とんかつふじ井:34.7237_135.5542",
@@ -667,6 +692,75 @@
     "note": "1939年創業、神戸元町の老舗とんかつ"
   },
   {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:なにわ翁:34.6963_135.5059",
+    "shop_name": "なにわ翁",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "address": "大阪府大阪市北区西天満4-1-18",
+    "lat": 34.696266,
+    "lng": 135.50592,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://naniwa-okina.co.jp/",
+    "is_featured": false,
+    "note": "翁達磨グループ大阪"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:なら泉勇斎:34.6797_135.8294",
+    "shop_name": "なら泉勇斎",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "奈良県奈良市西寺林町22",
+    "lat": 34.67968,
+    "lng": 135.829391,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-kansai",
+    "is_featured": false,
+    "note": "ならまちエリアの奈良地酒角打ち・立ち飲み。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:ほうせき箱:34.6804_135.8287",
+    "shop_name": "ほうせき箱",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "奈良県奈良市餅飯殿町47",
+    "lat": 34.680351,
+    "lng": 135.82869,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://nara-kore.jp/shop/?prm=23",
+    "is_featured": false,
+    "note": "もちいどのセンター街のかき氷人気店"
+  },
+  {
+    "osm_id": "imozuru:ekiben-hyogo-maneki-himeji-chuo",
+    "shop_name": "まねき食品 JR姫路駅中央売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "兵庫県姫路市駅前町188-1 JR姫路駅新幹線乗換口横",
+    "lat": 34.82675,
+    "lng": 134.690917,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.maneki-co.com/shop-list/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_tonkatsu:kinki:まるかつ奈良本店:34.6595_135.8204",
     "shop_name": "まるかつ 奈良本店",
     "category": "とんかつ",
@@ -683,6 +777,76 @@
     "source_url": "https://marukatsu912.com/shoplist/honten/",
     "is_featured": false,
     "note": "奈良の地元名物とんかつ本店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:まるたけ近江西川:35.1385_136.0921",
+    "shop_name": "まるたけ近江西川",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "滋賀県近江八幡市仲屋町中17",
+    "lat": 35.138508,
+    "lng": 136.092117,
+    "status": "open",
+    "first_seen_at": "1947",
+    "closed_at": "",
+    "source_url": "https://www.omi8.com/restaurant/detail_1038.html",
+    "is_featured": false,
+    "note": "近江牛専門店・直営レストラン併設"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:もっこす総本店:34.6852_135.1747",
+    "shop_name": "もっこす 総本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "兵庫県神戸市中央区楠町7-1-3",
+    "lat": 34.685223,
+    "lng": 135.174652,
+    "status": "open",
+    "first_seen_at": "1977-10-15",
+    "closed_at": "",
+    "source_url": "https://moccos.jp/shop/honten/",
+    "is_featured": false,
+    "note": "神戸豚骨醤油中華そば。1977年創業"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:もてなし家とっくり:35.0036_135.8632",
+    "shop_name": "もてなし家 とっくり",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "address": "滋賀県大津市春日町2-1 COCOLAS大津 1F",
+    "lat": 35.003574,
+    "lng": 135.863205,
+    "status": "open",
+    "first_seen_at": "1989",
+    "closed_at": "",
+    "source_url": "https://www.tokkuri-otsu.com/",
+    "is_featured": false,
+    "note": "JR大津駅前。滋賀の地酒を豊富に取り揃える大衆居酒屋。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:アンデケン本店:35.1242_136.0999",
+    "shop_name": "アンデケン 本店",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "滋賀県近江八幡市鷹飼町551",
+    "lat": 35.124237,
+    "lng": 136.099915,
+    "status": "open",
+    "first_seen_at": "1965",
+    "closed_at": "",
+    "source_url": "https://www.biwako-visitors.jp/spot/detail/25655/",
+    "is_featured": false,
+    "note": "名物はチーズケーキと近江レンガ"
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:kinki:エペクプ:34.7620_135.5242",
@@ -703,219 +867,38 @@
     "note": "食べログとんかつ百名店2026選出。JR吹田駅近く。"
   },
   {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:シバケン:34.7107_135.5370",
-    "shop_name": "シバケン",
-    "category": "とんかつ",
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:カシミル:34.6895_135.5101",
+    "shop_name": "カシミール",
+    "category": "カレー",
     "categories": [
-      "とんかつ",
-      "定食"
+      "カレー"
     ],
-    "address": "大阪府大阪市都島区内代町1-13-8",
-    "lat": 34.710728,
-    "lng": 135.536972,
-    "status": "open",
-    "first_seen_at": "2019-12-20",
-    "closed_at": "",
-    "source_url": "https://award.tabelog.com/hyakumeiten/tonkatsu",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026初選出（野江内代駅近く）。銘柄豚とんかつ専門店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:ニュベイブ谷町店:34.6834_135.5124",
-    "shop_name": "ニューベイブ 谷町店",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "大阪府大阪市中央区内本町2-3-8 ダイヤパレスビル 104",
-    "lat": 34.683353,
-    "lng": 135.51239,
+    "address": "大阪府大阪市中央区東高麗橋6-2",
+    "lat": 34.689507,
+    "lng": 135.510086,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://newbabe.jp/",
+    "source_url": "https://magazine.tabist.co.jp/area/kansai/10551/",
     "is_featured": false,
-    "note": "食べログとんかつ百名店2026選出（谷町四丁目駅近く）。銘柄豚とんかつが看板。"
+    "note": "大阪スパイスカレー原点"
   },
   {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:久家:34.6871_135.8294",
-    "shop_name": "久家",
-    "category": "とんかつ",
+    "osm_id": "imozuru:seed_local_shops:kinki:カナカナ:34.6774_135.8329",
+    "shop_name": "カナカナ",
+    "category": "喫茶",
     "categories": [
-      "とんかつ",
-      "定食"
+      "喫茶"
     ],
-    "address": "奈良県奈良市鍋屋町5",
-    "lat": 34.687065,
-    "lng": 135.829376,
+    "address": "奈良県奈良市公納堂町13",
+    "lat": 34.677406,
+    "lng": 135.83287,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://nara-gourmet.com/hisaya/",
+    "source_url": "https://rurubu.jp/andmore/spot/80031436",
     "is_featured": false,
-    "note": "奈良市の老舗とんかつ・仕出し店"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:京町堀なかむら:34.6871_135.4934",
-    "shop_name": "京町堀 なかむら",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "大阪府大阪市西区京町堀1-17-9",
-    "lat": 34.68708,
-    "lng": 135.493378,
-    "status": "open",
-    "first_seen_at": "2024-06-17",
-    "closed_at": "",
-    "source_url": "https://www.navitime.co.jp/poi?spot=01378-10944664368",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026初選出。銘柄豚コースの予約困難店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:名代とんかつかつくら大津店:34.9979_135.8938",
-    "shop_name": "名代とんかつ かつくら 大津店",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "滋賀県大津市木下町9-20",
-    "lat": 34.99786,
-    "lng": 135.893845,
-    "status": "open",
-    "first_seen_at": "1998-03",
-    "closed_at": "",
-    "source_url": "https://www.katsukura.jp/shops/otsu/",
-    "is_featured": false,
-    "note": "京都三条発・名代とんかつ「かつくら」の大津店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:喰いもん屋夜食呈:34.2314_135.1935",
-    "shop_name": "喰いもん屋 夜食呈",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "和歌山県和歌山市太田1-12-8",
-    "lat": 34.231373,
-    "lng": 135.193466,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://r.gnavi.co.jp/a41ym6vf0000/",
-    "is_featured": false,
-    "note": "和歌山駅近くの個人かつ丼・食堂"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:本家かつめし亭本店:34.7382_134.8236",
-    "shop_name": "本家かつめし亭 本店",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "兵庫県加古川市尾上町池田642",
-    "lat": 34.73822,
-    "lng": 134.823563,
-    "status": "open",
-    "first_seen_at": "2012-09",
-    "closed_at": "",
-    "source_url": "https://katumesitei.com/",
-    "is_featured": false,
-    "note": "加古川名物かつめしの専門店本店"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:涿屋:34.6992_135.5013",
-    "shop_name": "涿屋",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "大阪府大阪市北区曽根崎2-5-37 1F",
-    "lat": 34.699158,
-    "lng": 135.501282,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://restaurant.ikyu.com/151769",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026選出（東梅田・北新地エリア）。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:熟成豚かわむら:34.9887_135.8156",
-    "shop_name": "熟成豚 かわむら",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "京都府京都市山科区竹鼻西ノ口町57-1",
-    "lat": 34.988682,
-    "lng": 135.815643,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.instagram.com/jyukuseibutakawamura/",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026選出。熟成豚に特化した山科の名店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:空蝉亭:35.0195_135.7361",
-    "shop_name": "空蝉亭",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "京都府京都市上京区下立売通大宮西入浮田町600",
-    "lat": 35.019508,
-    "lng": 135.73613,
-    "status": "open",
-    "first_seen_at": "2018-04-18",
-    "closed_at": "",
-    "source_url": "https://www.instagram.com/karasemitei/",
-    "is_featured": false,
-    "note": "食べログとんかつ百名店2026選出。熟成豚専門のとんかつ名店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:芦屋とんかつむ蔵:34.7335_135.3064",
-    "shop_name": "芦屋 とんかつ む蔵",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "兵庫県芦屋市業平町5-2 芦屋ハウス1階",
-    "lat": 34.733547,
-    "lng": 135.306351,
-    "status": "open",
-    "first_seen_at": "1995",
-    "closed_at": "",
-    "source_url": "https://www.tonkatsumusashi.com/",
-    "is_featured": false,
-    "note": "芦屋の老舗とんかつ専門店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:pizzerianapoletanaassoda:34.7074_135.5078",
-    "shop_name": "PIZZERIA NAPOLETANA ASSO DA YAMAGUCHI中崎町",
-    "category": "イタリアン",
-    "categories": [
-      "イタリアン"
-    ],
-    "address": "大阪府大阪市北区黒崎町9-5 N.95 1F",
-    "lat": 34.707436,
-    "lng": 135.507797,
-    "status": "open",
-    "first_seen_at": "2019-03-09",
-    "closed_at": "",
-    "source_url": "https://www.pretty-online.jp/news/9056/",
-    "is_featured": false,
-    "note": "中崎町駅近くの本格石窯ナポリピッツァ店。"
+    "note": "ならまちの町家喫茶、看板はカナカナごはん"
   },
   {
     "osm_id": "imozuru:seed_local_shops:kinki:カフェレストランペコリノ:35.1108_135.9216",
@@ -935,122 +918,6 @@
     "note": "浮御堂を望む琵琶湖畔イタリアン"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:kinki:くるみの木一条店:34.6926_135.8135",
-    "shop_name": "くるみの木 一条店",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "奈良県奈良市法蓮町567-1",
-    "lat": 34.692642,
-    "lng": 135.813507,
-    "status": "open",
-    "first_seen_at": "1984",
-    "closed_at": "",
-    "source_url": "https://www.kuruminoki.co.jp/ichijyo/access/",
-    "is_featured": false,
-    "note": "奈良を代表する老舗ライフスタイルカフェ"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:シャレ水ヶ浜:35.1638_136.0623",
-    "shop_name": "シャーレ水ヶ浜",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "滋賀県近江八幡市長命寺町水ヶ浜182-8",
-    "lat": 35.163799,
-    "lng": 136.062271,
-    "status": "open",
-    "first_seen_at": "1981",
-    "closed_at": "",
-    "source_url": "https://www.gltjp.com/ja/directory/item/12149/",
-    "is_featured": false,
-    "note": "琵琶湖畔のログハウス風老舗カフェ"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:パンとエスプレッソと福田美術館:35.0139_135.6749",
-    "shop_name": "パンとエスプレッソと福田美術館",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "京都府京都市右京区嵯峨天龍寺芒ノ馬場町3-16",
-    "lat": 35.013912,
-    "lng": 135.674866,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://bread-espresso.jp/shop/",
-    "is_featured": false,
-    "note": "公式のれんわけ店(別会社経営)"
-  },
-  {
-    "osm_id": "imozuru:kyoto-nakamura-tokichi-uji",
-    "shop_name": "中村藤吉本店",
-    "category": "カフェ",
-    "address": "京都府宇治市宇治壱番10",
-    "lat": 34.889323,
-    "lng": 135.801606,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-1700069",
-    "rating": 4.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:福菱kageroucafe:33.6782_135.3481",
-    "shop_name": "福菱 Kagerou Cafe",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "和歌山県西牟婁郡白浜町1279-3",
-    "lat": 33.678158,
-    "lng": 135.348129,
-    "status": "open",
-    "first_seen_at": "2017-05",
-    "closed_at": "",
-    "source_url": "https://tabiiro.jp/gourmet/s/312147-nishimuro-fukubishi/",
-    "is_featured": false,
-    "note": "銘菓かげろう本店の海辺カフェ"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:hikonediningジャンゴ:35.2726_136.2568",
-    "shop_name": "HIKONE DINING ジャンゴ",
-    "category": "カレー",
-    "categories": [
-      "カレー"
-    ],
-    "address": "滋賀県彦根市立花町3-3",
-    "lat": 35.272556,
-    "lng": 136.25676,
-    "status": "open",
-    "first_seen_at": "2024-03-15",
-    "closed_at": "",
-    "source_url": "https://lomore.net/jango2024/",
-    "is_featured": false,
-    "note": "旧カレー食堂ジャンゴが移転統合"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:カシミル:34.6895_135.5101",
-    "shop_name": "カシミール",
-    "category": "カレー",
-    "categories": [
-      "カレー"
-    ],
-    "address": "大阪府大阪市中央区東高麗橋6-2",
-    "lat": 34.689507,
-    "lng": 135.510086,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://magazine.tabist.co.jp/area/kansai/10551/",
-    "is_featured": false,
-    "note": "大阪スパイスカレー原点"
-  },
-  {
     "osm_id": "imozuru:seed_local_shops:kinki:カレショップバラ日赤前店:34.2212_135.1694",
     "shop_name": "カレーショップバラ 日赤前店",
     "category": "カレー",
@@ -1066,6 +933,40 @@
     "source_url": "https://pr-wakayama.jp/press/wakayamacurry/",
     "is_featured": false,
     "note": "ヘレカツ等載る名物バラカレー"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:グリルキャピタル東洋亭本店:35.0514_135.7639",
+    "shop_name": "グリルキャピタル東洋亭 本店",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "address": "京都府京都市北区上賀茂岩ケ垣内町28番地の3",
+    "lat": 35.051407,
+    "lng": 135.763916,
+    "status": "open",
+    "first_seen_at": "1897",
+    "closed_at": "",
+    "source_url": "https://www.touyoutei.co.jp/company/",
+    "is_featured": false,
+    "note": "明治30年創業。アルミ包みハンバーグの百年洋食"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:グリル一平新開地本店:34.6776_135.1700",
+    "shop_name": "グリル一平 新開地本店",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "address": "兵庫県神戸市兵庫区新開地2丁目5-5 リオ神戸2F",
+    "lat": 34.67757,
+    "lng": 135.169998,
+    "status": "open",
+    "first_seen_at": "1952",
+    "closed_at": "",
+    "source_url": "https://grill-ippei.co.jp/shop/shinkaichi/",
+    "is_featured": false,
+    "note": "神戸新開地の老舗洋食店。地元密着のデミ系"
   },
   {
     "osm_id": "imozuru:seed_lineage_inspire:kinki:コイチカレ:34.6729_135.5061",
@@ -1102,222 +1003,110 @@
     "note": "大阪スパイスカレー老舗格"
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:ボタニカリ:34.6864_135.4990",
-    "shop_name": "ボタニカリー",
-    "category": "カレー",
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:サケリゾトセントラル:34.2301_135.1749",
+    "shop_name": "サケリゾート セントラル",
+    "category": "日本酒居酒屋",
     "categories": [
-      "カレー"
+      "日本酒居酒屋",
+      "居酒屋"
     ],
-    "address": "大阪府大阪市中央区瓦町4-5-3 日宝西本町ビル1F",
-    "lat": 34.686398,
-    "lng": 135.498978,
+    "address": "和歌山県和歌山市六番丁8 SYビル B1F",
+    "lat": 34.230137,
+    "lng": 135.174896,
+    "status": "open",
+    "first_seen_at": "2020-02-22",
+    "closed_at": "",
+    "source_url": "https://www.sakeresort.jp/",
+    "is_featured": false,
+    "note": "和歌山市六番丁の日本酒バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:シバケン:34.7107_135.5370",
+    "shop_name": "シバケン",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "大阪府大阪市都島区内代町1-13-8",
+    "lat": 34.710728,
+    "lng": 135.536972,
+    "status": "open",
+    "first_seen_at": "2019-12-20",
+    "closed_at": "",
+    "source_url": "https://award.tabelog.com/hyakumeiten/tonkatsu",
+    "is_featured": false,
+    "note": "食べログとんかつ百名店2026初選出（野江内代駅近く）。銘柄豚とんかつ専門店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:シャレ水ヶ浜:35.1638_136.0623",
+    "shop_name": "シャーレ水ヶ浜",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "滋賀県近江八幡市長命寺町水ヶ浜182-8",
+    "lat": 35.163799,
+    "lng": 136.062271,
+    "status": "open",
+    "first_seen_at": "1981",
+    "closed_at": "",
+    "source_url": "https://www.gltjp.com/ja/directory/item/12149/",
+    "is_featured": false,
+    "note": "琵琶湖畔のログハウス風老舗カフェ"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:スマト珈琲店:35.0100_135.7514",
+    "shop_name": "スマート珈琲店",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "京都府京都市中京区寺町通三条上る天性寺前町537",
+    "lat": 35.009998,
+    "lng": 135.751389,
+    "status": "open",
+    "first_seen_at": "1932",
+    "closed_at": "",
+    "source_url": "https://www.smartcoffee.jp/information",
+    "is_featured": false,
+    "note": "昭和7年創業、自家焙煎の老舗喫茶"
+  },
+  {
+    "osm_id": "imozuru:seed_regional_ff_fam:kinki:トマト＆オニオン創業店:35.4596_135.3922",
+    "shop_name": "トマト＆オニオン 創業店",
+    "category": "ファミレス",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "address": "京都府舞鶴市丸山口町75-1",
+    "lat": 35.45956,
+    "lng": 135.392227,
+    "status": "open",
+    "first_seen_at": "1979",
+    "closed_at": "",
+    "source_url": "https://store-info.skylark.co.jp/map/440001/",
+    "is_featured": false,
+    "note": "京都・舞鶴発祥のアメリカンダイニング創業店"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:ニュベイブ谷町店:34.6834_135.5124",
+    "shop_name": "ニューベイブ 谷町店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "大阪府大阪市中央区内本町2-3-8 ダイヤパレスビル 104",
+    "lat": 34.683353,
+    "lng": 135.51239,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://botanicurry.com/",
+    "source_url": "https://newbabe.jp/",
     "is_featured": false,
-    "note": "大阪スパイスカレー代表格"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:旧ヤム邸空堀店:34.6736_135.5152",
-    "shop_name": "旧ヤム邸 空堀店",
-    "category": "カレー",
-    "categories": [
-      "カレー"
-    ],
-    "address": "大阪府大阪市中央区谷町6-4-23",
-    "lat": 34.673603,
-    "lng": 135.515182,
-    "status": "open",
-    "first_seen_at": "2011-10-05",
-    "closed_at": "",
-    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E3%83%A4%E3%83%A0%E9%82%B8",
-    "is_featured": false,
-    "note": "2011年開店。大阪スパイスカレーの代表格"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:若草カレ本舗:34.6804_135.8287",
-    "shop_name": "若草カレー本舗",
-    "category": "カレー",
-    "categories": [
-      "カレー"
-    ],
-    "address": "奈良県奈良市餅飯殿町38-1",
-    "lat": 34.680351,
-    "lng": 135.82869,
-    "status": "open",
-    "first_seen_at": "2011",
-    "closed_at": "",
-    "source_url": "https://www.wakakusacurry.jp/",
-    "is_featured": false,
-    "note": "ほうれん草ベースの看板若草カレー"
-  },
-  {
-    "osm_id": "imozuru:osaka-kanbukuro-sakai",
-    "shop_name": "かん袋",
-    "category": "スイーツ",
-    "address": "大阪府堺市堺区新在家町東1-2-1",
-    "lat": 34.571894,
-    "lng": 135.468793,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-1903294",
-    "rating": 4.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:ほうせき箱:34.6804_135.8287",
-    "shop_name": "ほうせき箱",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ"
-    ],
-    "address": "奈良県奈良市餅飯殿町47",
-    "lat": 34.680351,
-    "lng": 135.82869,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://nara-kore.jp/shop/?prm=23",
-    "is_featured": false,
-    "note": "もちいどのセンター街のかき氷人気店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:アンデケン本店:35.1242_136.0999",
-    "shop_name": "アンデケン 本店",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ"
-    ],
-    "address": "滋賀県近江八幡市鷹飼町551",
-    "lat": 35.124237,
-    "lng": 136.099915,
-    "status": "open",
-    "first_seen_at": "1965",
-    "closed_at": "",
-    "source_url": "https://www.biwako-visitors.jp/spot/detail/25655/",
-    "is_featured": false,
-    "note": "名物はチーズケーキと近江レンガ"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:中村軒:34.9828_135.7115",
-    "shop_name": "中村軒",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ"
-    ],
-    "address": "京都府京都市西京区桂浅原町61",
-    "lat": 34.982811,
-    "lng": 135.711548,
-    "status": "open",
-    "first_seen_at": "1883",
-    "closed_at": "",
-    "source_url": "https://brutus.jp/post-83275/",
-    "is_featured": false,
-    "note": "明治16年(1883年)創業。麦代餅・甘味の老舗茶店。"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:中谷堂:34.6817_135.8286",
-    "shop_name": "中谷堂",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ"
-    ],
-    "address": "奈良県奈良市橋本町29",
-    "lat": 34.681683,
-    "lng": 135.828613,
-    "status": "open",
-    "first_seen_at": "1992",
-    "closed_at": "",
-    "source_url": "https://nakatanidou.jp/shop/",
-    "is_featured": false,
-    "note": "高速餅つきで有名なよもぎ餅専門店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:元町ケキ元町本店:34.6850_135.1819",
-    "shop_name": "元町ケーキ 元町本店",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ"
-    ],
-    "address": "兵庫県神戸市中央区元町通5-5-1",
-    "lat": 34.685032,
-    "lng": 135.181885,
-    "status": "open",
-    "first_seen_at": "1946",
-    "closed_at": "",
-    "source_url": "https://www.premiumoutlets.co.jp/column/kobesanda/377.amp",
-    "is_featured": false,
-    "note": "看板はざくろ、神戸の老舗洋菓子店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:空気ケキ。:34.6774_135.8406",
-    "shop_name": "空気ケーキ。",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ"
-    ],
-    "address": "奈良県奈良市高畑町738-2 ふれあい会館1階",
-    "lat": 34.677372,
-    "lng": 135.840637,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://nara.jr-central.co.jp/kankou/article/0217/",
-    "is_featured": false,
-    "note": "看板はふんわり食感の空気ケーキ"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:mia'sbread:34.6781_135.8405",
-    "shop_name": "MIA'S BREAD",
-    "category": "パン",
-    "categories": [
-      "パン"
-    ],
-    "address": "奈良県奈良市高畑町1215-5",
-    "lat": 34.678139,
-    "lng": 135.840546,
-    "status": "open",
-    "first_seen_at": "1997",
-    "closed_at": "",
-    "source_url": "https://nara-gourmet.com/mias-bread/",
-    "is_featured": false,
-    "note": "天然酵母パンとサンドの個人ベーカリー"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:たま木亭:34.9110_135.8033",
-    "shop_name": "たま木亭",
-    "category": "パン",
-    "categories": [
-      "パン"
-    ],
-    "address": "京都府宇治市五ヶ庄平野57-14",
-    "lat": 34.911011,
-    "lng": 135.803345,
-    "status": "open",
-    "first_seen_at": "2001-02",
-    "closed_at": "",
-    "source_url": "http://www.tamaki-tei.com/about/",
-    "is_featured": false,
-    "note": "宇治の全国的人気ベーカリー"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:つるやパン木之本本店:35.5052_136.2251",
-    "shop_name": "つるやパン 木之本本店",
-    "category": "パン",
-    "categories": [
-      "パン"
-    ],
-    "address": "滋賀県長浜市木之本町木之本1105",
-    "lat": 35.505226,
-    "lng": 136.225098,
-    "status": "open",
-    "first_seen_at": "1951",
-    "closed_at": "",
-    "source_url": "https://www.tsuruyapan.jp/%E6%9C%A8%E4%B9%8B%E6%9C%AC%E6%9C%AC%E5%BA%97.html",
-    "is_featured": false,
-    "note": "看板はサラダパン、老舗個人ベーカリー"
+    "note": "食べログとんかつ百名店2026選出（谷町四丁目駅近く）。銘柄豚とんかつが看板。"
   },
   {
     "osm_id": "imozuru:seed_lineage_inspire:kinki:パンとエスプレッソとutsubofactory:34.6863_135.4935",
@@ -1337,6 +1126,40 @@
     "note": "公式のれんわけ店(靱公園近く)"
   },
   {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:パンとエスプレッソと福田美術館:35.0139_135.6749",
+    "shop_name": "パンとエスプレッソと福田美術館",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "京都府京都市右京区嵯峨天龍寺芒ノ馬場町3-16",
+    "lat": 35.013912,
+    "lng": 135.674866,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://bread-espresso.jp/shop/",
+    "is_featured": false,
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:ピノッキオ:34.6949_135.1886",
+    "shop_name": "ピノッキオ",
+    "category": "イタリアン",
+    "categories": [
+      "イタリアン"
+    ],
+    "address": "兵庫県神戸市中央区中山手通2丁目3-13 太洋ビル1F",
+    "lat": 34.694874,
+    "lng": 135.188599,
+    "status": "open",
+    "first_seen_at": "1962",
+    "closed_at": "",
+    "source_url": "https://collodi.co.jp/pinocchio_top/",
+    "is_featured": false,
+    "note": "1962年創業。神戸三宮の老舗イタリアン"
+  },
+  {
     "osm_id": "imozuru:seed_local_shops:kinki:フロインドリブ生田店:34.7008_135.1950",
     "shop_name": "フロインドリーブ 生田店",
     "category": "パン",
@@ -1352,6 +1175,41 @@
     "source_url": "https://rurubu.jp/andmore/spot/80029574",
     "is_featured": false,
     "note": "大正13年創業、旧教会建築のベーカリー"
+  },
+  {
+    "osm_id": "imozuru:seed_regional_ff_fam:kinki:ベビフェイスプラネッツ押熊店:34.7206_135.7731",
+    "shop_name": "ベビーフェイスプラネッツ 押熊店",
+    "category": "ファミレス",
+    "categories": [
+      "ファミレス",
+      "洋食"
+    ],
+    "address": "奈良県奈良市神功5-1-2",
+    "lat": 34.720646,
+    "lng": 135.773132,
+    "status": "open",
+    "first_seen_at": "2000-03-21",
+    "closed_at": "",
+    "source_url": "https://babyface-planets.com/shoplist/baby-face-%E6%8A%BC%E7%86%8A%E5%BA%97",
+    "is_featured": false,
+    "note": "奈良発祥。オムライスやパスタのバリ風店舗"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:ボタニカリ:34.6864_135.4990",
+    "shop_name": "ボタニカリー",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "大阪府大阪市中央区瓦町4-5-3 日宝西本町ビル1F",
+    "lat": 34.686398,
+    "lng": 135.498978,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://botanicurry.com/",
+    "is_featured": false,
+    "note": "大阪スパイスカレー代表格"
   },
   {
     "osm_id": "imozuru:seed_local_shops:kinki:ポワンプルポワン:35.0296_135.7567",
@@ -1371,35 +1229,40 @@
     "note": "京都で長年親しまれる地元密着の個人ベーカリー。"
   },
   {
-    "osm_id": "imozuru:shiga-tsuruyapan-honten",
-    "shop_name": "木之本つるやパン 本店",
-    "category": "パン",
-    "address": "滋賀県長浜市木之本町木之本1105",
-    "lat": 35.505258,
-    "lng": 136.225267,
+    "osm_id": "imozuru:ekisoba-kinki-kakogawa-maneki",
+    "shop_name": "マネキダイニング 加古川店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "和食"
+    ],
+    "address": "兵庫県加古川市加古川町篠原町30-1 JR加古川駅高架下（改札外）",
+    "lat": 34.767842,
+    "lng": 134.839414,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-4700353",
+    "source_url": "https://www.maneki-co.com/shop-list/",
     "rating": null,
-    "is_featured": true
+    "is_featured": false
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:ちゃんぽん亭総本家本店:35.2645_136.2697",
-    "shop_name": "ちゃんぽん亭総本家 本店",
-    "category": "ラーメン",
+    "osm_id": "imozuru:seed_local_shops:kinki:マルシン飯店:35.0090_135.7775",
+    "shop_name": "マルシン飯店",
+    "category": "中華",
     "categories": [
-      "ラーメン"
+      "中華"
     ],
-    "address": "滋賀県彦根市幸町74-1",
-    "lat": 35.264549,
-    "lng": 136.26973,
+    "address": "京都府京都市東山区東大路三条下ル南西海子町431-3",
+    "lat": 35.009022,
+    "lng": 135.777527,
     "status": "open",
-    "first_seen_at": "",
+    "first_seen_at": "1977-06",
     "closed_at": "",
-    "source_url": "https://r.gnavi.co.jp/4u0bj10p0000/",
+    "source_url": "https://marushinhanten.com/access/",
     "is_featured": false,
-    "note": "彦根発祥の近江ちゃんぽん総本家本店"
+    "note": "京都東山の人気町中華。天津飯・餃子が名物"
   },
   {
     "osm_id": "imozuru:seed_lineage_inspire:kinki:ラメンにっこう:35.2418_136.2268",
@@ -1487,218 +1350,52 @@
     "note": "関西二郎系を代表する歴史を刻め本店"
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:中華そば丸田屋岩出本店:34.2642_135.2847",
-    "shop_name": "中華そば 丸田屋 岩出本店",
-    "category": "ラーメン",
+    "osm_id": "imozuru:seed_local_shops:kinki:レストランフライヤ:34.2257_135.1804",
+    "shop_name": "レストラン フライヤ",
+    "category": "洋食",
     "categories": [
-      "ラーメン"
+      "洋食"
     ],
-    "address": "和歌山県岩出市中黒632-1",
-    "lat": 34.264229,
-    "lng": 135.284668,
+    "address": "和歌山県和歌山市広瀬中ノ丁1-7",
+    "lat": 34.225727,
+    "lng": 135.18042,
     "status": "open",
-    "first_seen_at": "2002-08-02",
+    "first_seen_at": "1933",
     "closed_at": "",
-    "source_url": "https://www.chukasoba.com/about",
+    "source_url": "https://rurubu.jp/andmore/spot/80031973",
     "is_featured": false,
-    "note": "井出系を継承する県内人気店"
+    "note": "昭和8年創業、和歌山の老舗洋食店"
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:井出商店:34.2285_135.1895",
-    "shop_name": "井出商店",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "和歌山県和歌山市田中町4-84",
-    "lat": 34.228464,
-    "lng": 135.189459,
-    "status": "open",
-    "first_seen_at": "1953-07",
-    "closed_at": "",
-    "source_url": "https://ideshoten.stores.jp/about",
-    "is_featured": false,
-    "note": "井出系発祥・豚骨醤油の老舗"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:元車庫前丸宮中華そば本店:34.1658_135.1878",
-    "shop_name": "元車庫前丸宮中華そば 本店",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "和歌山県和歌山市毛見1130-3",
-    "lat": 34.165844,
-    "lng": 135.18779,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.hotpepper.jp/strJ000875459/",
-    "is_featured": false,
-    "note": "車庫前系老舗の屋台発祥"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:六本木家:35.2408_136.2291",
-    "shop_name": "六本木家",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "滋賀県彦根市宇尾町894-8",
-    "lat": 35.240837,
-    "lng": 136.229141,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://ramendb.supleks.jp/s/73848.html",
-    "is_featured": false,
-    "note": "にっこう旧本店跡地へ移転営業"
-  },
-  {
-    "osm_id": "imozuru:wakayama-ide-shouten",
-    "shop_name": "和歌山中華そば 井出商店",
-    "category": "ラーメン",
-    "address": "和歌山県和歌山市田中町4-84",
-    "lat": 34.228464,
-    "lng": 135.189459,
+    "osm_id": "imozuru:kyoto-nakamura-tokichi-uji",
+    "shop_name": "中村藤吉本店",
+    "category": "カフェ",
+    "address": "京都府宇治市宇治壱番10",
+    "lat": 34.889323,
+    "lng": 135.801606,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-pn0000787",
-    "rating": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-1700069",
+    "rating": 4.4,
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:nara-tenri-stamina-ramen-honten",
-    "shop_name": "天理スタミナラーメン 本店",
-    "category": "ラーメン",
+    "osm_id": "imozuru:seed_local_shops:kinki:中村軒:34.9828_135.7115",
+    "shop_name": "中村軒",
+    "category": "スイーツ",
     "categories": [
-      "ラーメン"
+      "スイーツ"
     ],
-    "address": "奈良県天理市櫟本町3120-4",
-    "lat": 34.618029,
-    "lng": 135.832331,
+    "address": "京都府京都市西京区桂浅原町61",
+    "lat": 34.982811,
+    "lng": 135.711548,
     "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=01125-4732r",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:wakayama-yamatame-shokudo",
-    "shop_name": "山為食堂",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン",
-      "うどん",
-      "そば"
-    ],
-    "address": "和歌山県和歌山市福町12",
-    "lat": 34.233219,
-    "lng": 135.171121,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2400023n",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:幻の中華そば加藤屋にぼ次朗:35.0039_135.9506",
-    "shop_name": "幻の中華そば加藤屋 にぼ次朗",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "滋賀県草津市野路1-3-9",
-    "lat": 35.003857,
-    "lng": 135.950592,
-    "status": "open",
-    "first_seen_at": "2009-10-07",
+    "first_seen_at": "1883",
     "closed_at": "",
-    "source_url": "https://ramendb.supleks.jp/s/23185.html?viewtype=pc",
+    "source_url": "https://brutus.jp/post-83275/",
     "is_featured": false,
-    "note": "加藤屋2号店。煮干×二郎インスパイア"
-  },
-  {
-    "osm_id": "imozuru:nara-saika-ramen-honten",
-    "shop_name": "彩華ラーメン 本店",
-    "category": "ラーメン",
-    "address": "奈良県天理市岩室町91",
-    "lat": 34.595482,
-    "lng": 135.811509,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02300-1014836",
-    "rating": 4.1,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:hyogo-shinseiken-himeji",
-    "shop_name": "新生軒",
-    "category": "ラーメン",
-    "address": "兵庫県姫路市南町59",
-    "lat": 34.829363,
-    "lng": 134.690393,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=01125-J000488968",
-    "rating": 4.1,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:本家アロチ丸高:34.2326_135.1848",
-    "shop_name": "本家アロチ丸高",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "和歌山県和歌山市友田町2-50",
-    "lat": 34.232647,
-    "lng": 135.18477,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.navitime.co.jp/poi?spt=02301.pn0002638&from=walk.route.guidance",
-    "is_featured": false,
-    "note": "夜営業の車庫前系代表店"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:無鉄砲がむしゃら:34.6455_135.8144",
-    "shop_name": "無鉄砲 がむしゃら",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "奈良県大和郡山市上三橋町152-1",
-    "lat": 34.645538,
-    "lng": 135.814377,
-    "status": "open",
-    "first_seen_at": "2008-03-31",
-    "closed_at": "",
-    "source_url": "https://ramendb.supleks.jp/s/21430.html",
-    "is_featured": false,
-    "note": "豚の骨と同住所の無鉄砲グループ店"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:豚の骨:34.6455_135.8144",
-    "shop_name": "豚の骨",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "奈良県大和郡山市上三橋町152-1",
-    "lat": 34.645538,
-    "lng": 135.814377,
-    "status": "open",
-    "first_seen_at": "2007-09-24",
-    "closed_at": "",
-    "source_url": "https://www.muteppou.com/shop/",
-    "is_featured": false,
-    "note": "無鉄砲奈良店復活（年数回不定期営業）"
+    "note": "明治16年(1883年)創業。麦代餅・甘味の老舗茶店。"
   },
   {
     "osm_id": "imozuru:seed_local_shops:kinki:中華そば丸三:34.1973_135.1777",
@@ -1718,163 +1415,107 @@
     "note": "和歌山ラーメン代表格の老舗"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:kinki:老祥記:34.6881_135.1880",
-    "shop_name": "老祥記",
-    "category": "中華",
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:中華そば丸田屋岩出本店:34.2642_135.2847",
+    "shop_name": "中華そば 丸田屋 岩出本店",
+    "category": "ラーメン",
     "categories": [
-      "中華"
+      "ラーメン"
     ],
-    "address": "兵庫県神戸市中央区元町通2-1-14",
-    "lat": 34.688133,
-    "lng": 135.188019,
+    "address": "和歌山県岩出市中黒632-1",
+    "lat": 34.264229,
+    "lng": 135.284668,
     "status": "open",
-    "first_seen_at": "1915",
+    "first_seen_at": "2002-08-02",
     "closed_at": "",
-    "source_url": "https://www.roushouki.com/shop/",
+    "source_url": "https://www.chukasoba.com/about",
     "is_featured": false,
-    "note": "神戸南京町の元祖豚饅頭専門店"
+    "note": "井出系を継承する県内人気店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:kinki:カナカナ:34.6774_135.8329",
-    "shop_name": "カナカナ",
-    "category": "喫茶",
+    "osm_id": "imozuru:seed_ramen:kinki:中華そば光洋軒:34.6690_135.5611",
+    "shop_name": "中華そば 光洋軒",
+    "category": "ラーメン",
     "categories": [
-      "喫茶"
+      "ラーメン"
     ],
-    "address": "奈良県奈良市公納堂町13",
-    "lat": 34.677406,
-    "lng": 135.83287,
+    "address": "大阪府大阪市東成区深江南3-20-14",
+    "lat": 34.668972,
+    "lng": 135.561127,
+    "status": "open",
+    "first_seen_at": "1953",
+    "closed_at": "",
+    "source_url": "https://mediall.jp/food/116810",
+    "is_featured": false,
+    "note": "高井田系元祖格。濃口醤油と極太麺"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:中谷堂:34.6817_135.8286",
+    "shop_name": "中谷堂",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "奈良県奈良市橋本町29",
+    "lat": 34.681683,
+    "lng": 135.828613,
+    "status": "open",
+    "first_seen_at": "1992",
+    "closed_at": "",
+    "source_url": "https://nakatanidou.jp/shop/",
+    "is_featured": false,
+    "note": "高速餅つきで有名なよもぎ餅専門店"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:久家:34.6871_135.8294",
+    "shop_name": "久家",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "奈良県奈良市鍋屋町5",
+    "lat": 34.687065,
+    "lng": 135.829376,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://rurubu.jp/andmore/spot/80031436",
+    "source_url": "https://nara-gourmet.com/hisaya/",
     "is_featured": false,
-    "note": "ならまちの町家喫茶、看板はカナカナごはん"
+    "note": "奈良市の老舗とんかつ・仕出し店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:kinki:スマト珈琲店:35.0100_135.7514",
-    "shop_name": "スマート珈琲店",
-    "category": "喫茶",
+    "osm_id": "imozuru:seed-lineage-kinki-199",
+    "shop_name": "井出商店",
+    "category": "ラーメン",
     "categories": [
-      "喫茶"
+      "ラーメン"
     ],
-    "address": "京都府京都市中京区寺町通三条上る天性寺前町537",
-    "lat": 35.009998,
-    "lng": 135.751389,
+    "address": "和歌山県和歌山市田中町4-84",
+    "lat": 34.228464,
+    "lng": 135.189459,
     "status": "open",
-    "first_seen_at": "1932",
-    "closed_at": "",
-    "source_url": "https://www.smartcoffee.jp/information",
-    "is_featured": false,
-    "note": "昭和7年創業、自家焙煎の老舗喫茶"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:喫茶フレンド:34.6842_135.1784",
-    "shop_name": "喫茶フレンド",
-    "category": "喫茶",
-    "categories": [
-      "喫茶"
-    ],
-    "address": "兵庫県神戸市中央区北長狭通8-7-10",
-    "lat": 34.684185,
-    "lng": 135.17836,
-    "status": "open",
-    "first_seen_at": "1916",
-    "closed_at": "",
-    "source_url": "https://jun-kissa.com/friend/",
-    "is_featured": false,
-    "note": "大正5年(1916年)創業。100年超の老舗純喫茶。"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:神戸にしむら珈琲店中山手本店:34.6965_135.1909",
-    "shop_name": "神戸にしむら珈琲店 中山手本店",
-    "category": "喫茶",
-    "categories": [
-      "喫茶"
-    ],
-    "address": "兵庫県神戸市中央区中山手通1-26-3",
-    "lat": 34.696495,
-    "lng": 135.190903,
-    "status": "open",
-    "first_seen_at": "1948",
-    "closed_at": "",
-    "source_url": "https://kobe-nishimura.jp/shop/nakayamate.html",
-    "is_featured": false,
-    "note": "神戸を代表する歴史ある老舗喫茶店"
-  },
-  {
-    "osm_id": "imozuru:osaka-chikaramochi-nakazaki",
-    "shop_name": "力餅食堂 中崎店",
-    "category": "定食",
-    "categories": [
-      "定食",
-      "ラーメン",
-      "スイーツ"
-    ],
-    "address": "大阪府大阪市北区中崎1-9-2",
-    "lat": 34.707516,
-    "lng": 135.507144,
-    "status": "open",
-    "first_seen_at": null,
+    "first_seen_at": "1953-07",
     "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=01125-55985r",
+    "source_url": "https://ideshoten.stores.jp/about",
     "rating": null,
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:hyogo-horaku-kobe",
-    "shop_name": "大衆食堂 ほうらく",
-    "category": "定食",
+    "osm_id": "imozuru:seed_local_shops:kinki:京極かねよ:35.0076_135.7680",
+    "shop_name": "京極かねよ",
+    "category": "うなぎ",
     "categories": [
-      "定食",
-      "洋食",
-      "ラーメン"
+      "うなぎ"
     ],
-    "address": "兵庫県神戸市中央区八幡通4-2-9 フラワーロードビル 1F",
-    "lat": 34.690012,
-    "lng": 135.196719,
+    "address": "京都府京都市中京区六角通新京極東入ル松ヶ枝町456-2",
+    "lat": 35.007591,
+    "lng": 135.76796,
     "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02022-1227823",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:kyoto-shinodaya",
-    "shop_name": "篠田屋",
-    "category": "定食",
-    "categories": [
-      "定食",
-      "カレー",
-      "ラーメン"
-    ],
-    "address": "京都府京都市東山区大橋町111",
-    "lat": 35.009319,
-    "lng": 135.773029,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=01125-19079r",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:いづう本店:34.9985_135.7796",
-    "shop_name": "いづう 本店",
-    "category": "寿司",
-    "categories": [
-      "寿司"
-    ],
-    "address": "京都府京都市東山区八坂新地清本町367",
-    "lat": 34.998505,
-    "lng": 135.779587,
-    "status": "open",
-    "first_seen_at": "1781",
+    "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://www.izuu.jp/",
+    "source_url": "https://kyogoku-kaneyo.co.jp/",
     "is_featured": false,
-    "note": "祇園の老舗鯖姿寿司専門店"
+    "note": "明治創業、大正レトロな老舗うなぎ店"
   },
   {
     "osm_id": "imozuru:seed_local_shops:kinki:京極寿司:35.3807_136.2680",
@@ -1894,279 +1535,22 @@
     "note": "長浜で三代続く街場の老舗寿司店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:kinki:柿の葉ずし総本家平宗吉野本店:34.3941_135.8590",
-    "shop_name": "柿の葉ずし総本家 平宗 吉野本店",
-    "category": "寿司",
+    "osm_id": "imozuru:seed_tonkatsu:kinki:京町堀なかむら:34.6871_135.4934",
+    "shop_name": "京町堀 なかむら",
+    "category": "とんかつ",
     "categories": [
-      "寿司"
+      "とんかつ",
+      "定食"
     ],
-    "address": "奈良県吉野郡吉野町飯貝614",
-    "lat": 34.394135,
-    "lng": 135.859024,
+    "address": "大阪府大阪市西区京町堀1-17-9",
+    "lat": 34.68708,
+    "lng": 135.493378,
     "status": "open",
-    "first_seen_at": "1861",
+    "first_seen_at": "2024-06-17",
     "closed_at": "",
-    "source_url": "http://yamatoji.nara-kankou.or.jp/09shop/02kakinoha_sushi/04south_area/xvn3bogswg/",
+    "source_url": "https://www.navitime.co.jp/poi?spot=01378-10944664368",
     "is_featured": false,
-    "note": "吉野発祥の老舗柿の葉ずし本店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:総本家めはりや本店:33.7299_135.9857",
-    "shop_name": "総本家めはりや 本店",
-    "category": "寿司",
-    "categories": [
-      "寿司"
-    ],
-    "address": "和歌山県新宮市薬師町5-6",
-    "lat": 33.729946,
-    "lng": 135.985733,
-    "status": "open",
-    "first_seen_at": "1962",
-    "closed_at": "",
-    "source_url": "https://www.mehariya.co.jp/honten.html",
-    "is_featured": false,
-    "note": "南紀・新宮名物めはり寿司の老舗"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:japanesesakebar／日本酒バ祇園本店:35.0041_135.7729",
-    "shop_name": "Japanese SAKE BAR／日本酒バー 祇園本店",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "和食",
-      "居酒屋"
-    ],
-    "address": "京都府京都市東山区廿一軒町233 KONAビル2F",
-    "lat": 35.004131,
-    "lng": 135.772919,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.tablecheck.com/ja/japanese-sake-bar",
-    "is_featured": false,
-    "note": "祇園四条駅すぐ。14:00から営業の日本酒バー。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:japoジャポ國酒ニ炭火:34.6910_135.1888",
-    "shop_name": "Japo（ジャポ） 國酒ニ炭火",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "兵庫県神戸市中央区北長狭通3丁目4-2 1F",
-    "lat": 34.691002,
-    "lng": 135.188766,
-    "status": "open",
-    "first_seen_at": "2021-01-11",
-    "closed_at": "",
-    "source_url": "https://japo-kobe.com/",
-    "is_featured": false,
-    "note": "日本のお酒（日本酒・厳選鹿児島芋焼酎・泡盛）を専門に提供するバー＆炭火料理店（店舗紹介: https://japo-kobe.com/about/）。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:sakebar和～かず～:34.5064_135.7958",
-    "shop_name": "SAKE BAR 和～かず～",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "奈良県橿原市南八木町3-2-7",
-    "lat": 34.506413,
-    "lng": 135.795837,
-    "status": "open",
-    "first_seen_at": "2016-05-06",
-    "closed_at": "",
-    "source_url": "https://jp.sake-times.com/enjoy/shop/sake_g_kazu",
-    "is_featured": false,
-    "note": "奈良・橿原の町家SAKE BAR。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:sizukサケノシズク:34.9894_135.7579",
-    "shop_name": "SiZUK サケノシズク",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "京都府京都市下京区西境町162",
-    "lat": 34.989372,
-    "lng": 135.757935,
-    "status": "open",
-    "first_seen_at": "2022-12",
-    "closed_at": "",
-    "source_url": "https://note.com/kyoto_march/n/n4a21e0230ee0",
-    "is_featured": false,
-    "note": "「國酒」（日本酒・本格焼酎）専門店＋角打ちスタンディングバー。常時50種以上を揃え、昼15:00から営業。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:いざかや粋旬西村屋:34.6931_135.1938",
-    "shop_name": "いざかや 粋旬 西村屋",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "和食"
-    ],
-    "address": "兵庫県神戸市中央区三宮町1-10-1",
-    "lat": 34.693146,
-    "lng": 135.193771,
-    "status": "open",
-    "first_seen_at": "2020-08-10",
-    "closed_at": "",
-    "source_url": "https://www.nishimuraya-fc.com/restaurants/suishun/",
-    "is_featured": false,
-    "note": "さんちか「味ののれん街」内の西村屋グループの居酒屋。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:うたげどころうぉっしゅ:34.6977_135.4936",
-    "shop_name": "うたげどころ うぉっしゅ",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "寿司",
-      "海鮮"
-    ],
-    "address": "大阪府大阪市北区曾根崎新地2丁目3-13 B1F",
-    "lat": 34.697739,
-    "lng": 135.493637,
-    "status": "open",
-    "first_seen_at": "2017",
-    "closed_at": "",
-    "source_url": "https://www.oz-company.jp/brands/uossyu/shops/umeda/",
-    "is_featured": false,
-    "note": "全国47都道府県の地酒・日本酒飲み放題プランを備える海鮮居酒屋。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:お蕎麦と日本酒吉芳:34.6959_135.1916",
-    "shop_name": "お蕎麦と日本酒 吉芳",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "そば",
-      "居酒屋"
-    ],
-    "address": "兵庫県神戸市中央区中山手通1-15-7 東門エースタウンビル1F",
-    "lat": 34.69585,
-    "lng": 135.191574,
-    "status": "open",
-    "first_seen_at": "2025-08",
-    "closed_at": "",
-    "source_url": "https://kobe-journal.com/archives/2834826663.html",
-    "is_featured": false,
-    "note": "基準日時点営業中（2026-12-31最終営業・閉店予定と告知）。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:お魚と日本酒七代目なお:34.7036_135.5115",
-    "shop_name": "お魚と日本酒 七代目なお",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "寿司",
-      "海鮮"
-    ],
-    "address": "大阪府大阪市北区天神橋4-6-19 サンプラザ井上1階",
-    "lat": 34.70359,
-    "lng": 135.51149,
-    "status": "open",
-    "first_seen_at": "2024-07-11",
-    "closed_at": "",
-    "source_url": "https://www.7daimenao.com/",
-    "is_featured": false,
-    "note": "大阪・天満の海鮮・日本酒居酒屋。日本酒30種類以上。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:たなか屋:34.6470_134.9926",
-    "shop_name": "たなか屋",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "兵庫県明石市本町1-1-13",
-    "lat": 34.646984,
-    "lng": 134.99263,
-    "status": "open",
-    "first_seen_at": "1931",
-    "closed_at": "",
-    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-kansai",
-    "is_featured": false,
-    "note": "明石市本町の角打ち対応酒店。"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:kinki:だいどこなか:34.6975_135.4852",
-    "shop_name": "だいどこ なか",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋"
-    ],
-    "address": "大阪府大阪市福島区福島7-7-7 永井ビル1階",
-    "lat": 34.697491,
-    "lng": 135.485153,
-    "status": "open",
-    "first_seen_at": "2024",
-    "closed_at": "",
-    "source_url": "https://www.amakaratecho.jp/shop/1361205_15194.html",
-    "is_featured": false,
-    "note": "山中酒の店直営居酒屋の暖簾分け"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:なら泉勇斎:34.6797_135.8294",
-    "shop_name": "なら泉勇斎",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "奈良県奈良市西寺林町22",
-    "lat": 34.67968,
-    "lng": 135.829391,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-kansai",
-    "is_featured": false,
-    "note": "ならまちエリアの奈良地酒角打ち・立ち飲み。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:もてなし家とっくり:35.0036_135.8632",
-    "shop_name": "もてなし家 とっくり",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "和食"
-    ],
-    "address": "滋賀県大津市春日町2-1 COCOLAS大津 1F",
-    "lat": 35.003574,
-    "lng": 135.863205,
-    "status": "open",
-    "first_seen_at": "1989",
-    "closed_at": "",
-    "source_url": "https://www.tokkuri-otsu.com/",
-    "is_featured": false,
-    "note": "JR大津駅前。滋賀の地酒を豊富に取り揃える大衆居酒屋。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:サケリゾトセントラル:34.2301_135.1749",
-    "shop_name": "サケリゾート セントラル",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "和歌山県和歌山市六番丁8 SYビル B1F",
-    "lat": 34.230137,
-    "lng": 135.174896,
-    "status": "open",
-    "first_seen_at": "2020-02-22",
-    "closed_at": "",
-    "source_url": "https://www.sakeresort.jp/",
-    "is_featured": false,
-    "note": "和歌山市六番丁の日本酒バー。"
+    "note": "食べログとんかつ百名店2026初選出。銘柄豚コースの予約困難店。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:京都四条酒場神聖:35.0026_135.7633",
@@ -2206,6 +1590,205 @@
     "note": "「春鹿」蔵元直営ショップ。定番・限定酒5種のきき酒体験を常設。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:kinki:元町ケキ元町本店:34.6850_135.1819",
+    "shop_name": "元町ケーキ 元町本店",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "兵庫県神戸市中央区元町通5-5-1",
+    "lat": 34.685032,
+    "lng": 135.181885,
+    "status": "open",
+    "first_seen_at": "1946",
+    "closed_at": "",
+    "source_url": "https://www.premiumoutlets.co.jp/column/kobesanda/377.amp",
+    "is_featured": false,
+    "note": "看板はざくろ、神戸の老舗洋菓子店"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:元車庫前丸宮中華そば本店:34.1658_135.1878",
+    "shop_name": "元車庫前丸宮中華そば 本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "和歌山県和歌山市毛見1130-3",
+    "lat": 34.165844,
+    "lng": 135.18779,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.hotpepper.jp/strJ000875459/",
+    "is_featured": false,
+    "note": "車庫前系老舗の屋台発祥"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:六本木家:35.2408_136.2291",
+    "shop_name": "六本木家",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "滋賀県彦根市宇尾町894-8",
+    "lat": 35.240837,
+    "lng": 136.229141,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://ramendb.supleks.jp/s/73848.html",
+    "is_featured": false,
+    "note": "にっこう旧本店跡地へ移転営業"
+  },
+  {
+    "osm_id": "imozuru:osaka-chikaramochi-nakazaki",
+    "shop_name": "力餅食堂 中崎店",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "ラーメン",
+      "スイーツ"
+    ],
+    "address": "大阪府大阪市北区中崎1-9-2",
+    "lat": 34.707516,
+    "lng": 135.507144,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-55985r",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-shiga-nanyoken-kusatsu-sta",
+    "shop_name": "南洋軒 草津駅コンコース店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "滋賀県草津市渋川1丁目1-16 JR草津駅構内2F",
+    "lat": 35.0224,
+    "lng": 135.961636,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jwfsn.com/business-3/ekiben/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-nankai-namba2f",
+    "shop_name": "南海そば なんば2階店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "大阪府大阪市中央区難波5丁目1-60（南海なんば駅2階中央改札内）",
+    "lat": 34.663321,
+    "lng": 135.502015,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0-%E3%81%AA%E3%82%93%E3%81%B02%E9%9A%8E%E5%BA%97/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-nankai-namba3f",
+    "shop_name": "南海そば なんば3階店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "大阪府大阪市中央区難波5丁目1-60（南海なんば駅3階北口改札内）",
+    "lat": 34.663321,
+    "lng": 135.502015,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0-%E3%81%AA%E3%82%93%E3%81%B03%E9%9A%8E%E5%BA%97/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-nankai-tennoji",
+    "shop_name": "南海そば 天王寺店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "大阪府大阪市天王寺区悲田院町10-45（JR天王寺駅1階改札外コンコース）",
+    "lat": 34.647275,
+    "lng": 135.513874,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nanshoji.co.jp/shop/%E5%8D%97%E6%B5%B7%E3%81%9D%E3%81%B0%E5%8D%97%E6%B5%B7%E5%A4%A9%E7%8E%8B%E5%AF%BA%E5%BA%97/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-nankai-shinimamiya",
+    "shop_name": "南海そば 新今宮店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "大阪府大阪市西成区萩之茶屋1-2-24（南海新今宮駅3階改札内）",
+    "lat": 34.649856,
+    "lng": 135.501983,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.nanshoji.co.jp/brand/nankaisoba/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:名代とんかつかつくら三条本店:35.0090_135.7682",
+    "shop_name": "名代とんかつ かつくら 三条本店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "京都府京都市中京区三条通寺町東入ル石橋町16",
+    "lat": 35.008972,
+    "lng": 135.768173,
+    "status": "open",
+    "first_seen_at": "1995-07",
+    "closed_at": "",
+    "source_url": "https://www.katsukura.jp/shops/sanjo/",
+    "is_featured": false,
+    "note": "京都を代表する名代とんかつチェーンの本店（三条通寺町）。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:名代とんかつかつくら大津店:34.9979_135.8938",
+    "shop_name": "名代とんかつ かつくら 大津店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "滋賀県大津市木下町9-20",
+    "lat": 34.99786,
+    "lng": 135.893845,
+    "status": "open",
+    "first_seen_at": "1998-03",
+    "closed_at": "",
+    "source_url": "https://www.katsukura.jp/shops/otsu/",
+    "is_featured": false,
+    "note": "京都三条発・名代とんかつ「かつくら」の大津店。"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:吾座あざ:35.0063_135.7770",
     "shop_name": "吾座（あざ）",
     "category": "日本酒居酒屋",
@@ -2222,6 +1805,40 @@
     "source_url": "https://kobebrighten.com/ja/openings/aza-gion-shirakawa-gion-open/",
     "is_featured": false,
     "note": "2026-12-16に祇園白川にオープンした日本酒と焼酎のカクテルバー（2階は割烹「吾汝」）。"
+  },
+  {
+    "osm_id": "imozuru:wakayama-ide-shouten",
+    "shop_name": "和歌山中華そば 井出商店",
+    "category": "ラーメン",
+    "address": "和歌山県和歌山市田中町4-84",
+    "lat": 34.228464,
+    "lng": 135.189459,
+    "status": "open",
+    "first_seen_at": "1953",
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-pn0000787",
+    "rating": null,
+    "is_featured": true,
+    "categories": [
+      "ラーメン"
+    ]
+  },
+  {
+    "osm_id": "imozuru:ekiben-wakayama-suiryoken-mio",
+    "shop_name": "和歌山水了軒 和歌山MIO本館1F店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "和歌山県和歌山市美園町5丁目61-1 和歌山MIO本館1F",
+    "lat": 34.232097,
+    "lng": 135.191192,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.wakayama-mio.co.jp/shopguide/11",
+    "rating": 4.3,
+    "is_featured": true
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:和酒ダイニングrebornりぃぼん:35.0115_135.8624",
@@ -2242,6 +1859,186 @@
     "note": "芋焼酎40種、麦焼酎10種、米焼酎、黒糖焼酎、粕取焼酎、泡盛および滋賀屈指の日本酒を揃える和酒ダイニング。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:kinki:喫茶フレンド:34.6842_135.1784",
+    "shop_name": "喫茶フレンド",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "兵庫県神戸市中央区北長狭通8-7-10",
+    "lat": 34.684185,
+    "lng": 135.17836,
+    "status": "open",
+    "first_seen_at": "1916",
+    "closed_at": "",
+    "source_url": "https://jun-kissa.com/friend/",
+    "is_featured": false,
+    "note": "大正5年(1916年)創業。100年超の老舗純喫茶。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:喰いもん屋夜食呈:34.2314_135.1935",
+    "shop_name": "喰いもん屋 夜食呈",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "和歌山県和歌山市太田1-12-8",
+    "lat": 34.231373,
+    "lng": 135.193466,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://r.gnavi.co.jp/a41ym6vf0000/",
+    "is_featured": false,
+    "note": "和歌山駅近くの個人かつ丼・食堂"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:kinki:大和肉鶏613:34.5122_135.7937",
+    "shop_name": "大和肉鶏 613",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "奈良県橿原市北八木町1-5-2 2F",
+    "lat": 34.512154,
+    "lng": 135.793701,
+    "status": "open",
+    "first_seen_at": "2023-02-01",
+    "closed_at": "",
+    "source_url": "https://yamatonikudori613.owst.jp/",
+    "is_featured": false,
+    "note": "大和八木駅近く。奈良の銘柄鶏・大和肉鶏を扱う炭火焼鳥店"
+  },
+  {
+    "osm_id": "imozuru:hyogo-horaku-kobe",
+    "shop_name": "大衆食堂 ほうらく",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "洋食",
+      "ラーメン"
+    ],
+    "address": "兵庫県神戸市中央区八幡通4-2-9 フラワーロードビル 1F",
+    "lat": 34.690012,
+    "lng": 135.196719,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02022-1227823",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:大貫本店:34.7201_135.4140",
+    "shop_name": "大貫本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "中華"
+    ],
+    "address": "兵庫県尼崎市神田中通3-29",
+    "lat": 34.720146,
+    "lng": 135.414001,
+    "status": "open",
+    "first_seen_at": "1912",
+    "closed_at": "",
+    "source_url": "https://www.daikan-honten.com/",
+    "is_featured": false,
+    "note": "1912年創業。現存最古の中華そば店"
+  },
+  {
+    "osm_id": "imozuru:nara-tenri-stamina-ramen-honten",
+    "shop_name": "天理スタミナラーメン 本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "奈良県天理市櫟本町3120-4",
+    "lat": 34.618029,
+    "lng": 135.832331,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-4732r",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:wakayama-yamatame-shokudo",
+    "shop_name": "山為食堂",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "うどん",
+      "そば"
+    ],
+    "address": "和歌山県和歌山市福町12",
+    "lat": 34.233219,
+    "lng": 135.171121,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2400023n",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-tarumi",
+    "shop_name": "山陽そば 垂水店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県神戸市垂水区神田町1-37（山陽垂水駅・改札外）",
+    "lat": 34.629464,
+    "lng": 135.05364,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-akashi",
+    "shop_name": "山陽そば 明石店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県明石市大明石町1丁目4-1（山陽明石駅東改札口前・改札外）",
+    "lat": 34.648668,
+    "lng": 134.993255,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-sanyo-itayado",
+    "shop_name": "山陽そば 板宿店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県神戸市須磨区平田町3丁目4-1（山陽板宿駅地上・改札外）",
+    "lat": 34.660016,
+    "lng": 135.133428,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.sanyo-railway.co.jp/group/index.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:平和酒店:34.2360_135.1663",
     "shop_name": "平和酒店",
     "category": "日本酒居酒屋",
@@ -2258,6 +2055,156 @@
     "source_url": "https://www.heiwashuzou.co.jp/experience/heiwasakeshop/",
     "is_featured": false,
     "note": "「紀土」「鶴梅」を醸す平和酒造の蔵元直営ショップ＆スタンディングバー。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:幻の中華そば加藤屋にぼ次朗:35.0039_135.9506",
+    "shop_name": "幻の中華そば加藤屋 にぼ次朗",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "滋賀県草津市野路1-3-9",
+    "lat": 35.003857,
+    "lng": 135.950592,
+    "status": "open",
+    "first_seen_at": "2009-10-07",
+    "closed_at": "",
+    "source_url": "https://ramendb.supleks.jp/s/23185.html?viewtype=pc",
+    "is_featured": false,
+    "note": "加藤屋2号店。煮干×二郎インスパイア"
+  },
+  {
+    "osm_id": "imozuru:nara-saika-ramen-honten",
+    "shop_name": "彩華ラーメン 本店",
+    "category": "ラーメン",
+    "address": "奈良県天理市岩室町91",
+    "lat": 34.595482,
+    "lng": 135.811509,
+    "status": "open",
+    "first_seen_at": "1968-03",
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02300-1014836",
+    "rating": 4.1,
+    "is_featured": true,
+    "categories": [
+      "ラーメン"
+    ]
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:料理萬口:33.4766_135.7804",
+    "shop_name": "料理 萬口",
+    "category": "海鮮",
+    "categories": [
+      "海鮮"
+    ],
+    "address": "和歌山県東牟婁郡串本町串本42-17",
+    "lat": 33.476555,
+    "lng": 135.78038,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.kushimoto-mankou.com/",
+    "is_featured": false,
+    "note": "串本の名店、看板はかつお茶漬け"
+  },
+  {
+    "osm_id": "imozuru:hyogo-shinseiken-himeji",
+    "shop_name": "新生軒",
+    "category": "ラーメン",
+    "address": "兵庫県姫路市南町59",
+    "lat": 34.829363,
+    "lng": 134.690393,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-J000488968",
+    "rating": 4.1,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:新福菜館本店:34.9860_135.7615",
+    "shop_name": "新福菜館 本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "京都府京都市下京区東塩小路向畑町569",
+    "lat": 34.985992,
+    "lng": 135.761459,
+    "status": "open",
+    "first_seen_at": "1938",
+    "closed_at": "",
+    "source_url": "https://shinpukusaikan.net/",
+    "is_featured": false,
+    "note": "京都ラーメン老舗。濃口醤油中華そば。1938年創業"
+  },
+  {
+    "osm_id": "imozuru:ekiben-osaka-tabibento-osaka-midosuji",
+    "shop_name": "旅弁当 大阪御堂筋口",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "大阪府大阪市北区梅田3丁目1-1 JR大阪駅御堂筋口改札内",
+    "lat": 34.701889,
+    "lng": 135.494972,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.jwfsn.com/business-3/ekiben/",
+    "rating": 4.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-osaka-tabibento-ekimarche-shinosaka",
+    "shop_name": "旅弁当 駅弁にぎわい エキマルシェ新大阪店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "大阪府大阪市淀川区西中島5丁目16-1 エキマルシェ新大阪",
+    "lat": 34.733483,
+    "lng": 135.500114,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shinosaka.ekimaru.com/shopguide/detail/29",
+    "rating": 4.0,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-kyoto-tabibento-nigiwai-kyoto",
+    "shop_name": "旅弁当 駅弁にぎわい京都",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "京都府京都市下京区東塩小路町 JR京都駅橋上南北自由通路",
+    "lat": 34.985458,
+    "lng": 135.757756,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.dailyservice.co.jp/shop/detail/4522",
+    "rating": 3.8,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:kinki:日本ばしとり鹿:34.6676_135.5060",
+    "shop_name": "日本ばし とり鹿",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "大阪府大阪市中央区日本橋1-3-5",
+    "lat": 34.667553,
+    "lng": 135.506012,
+    "status": "open",
+    "first_seen_at": "1892",
+    "closed_at": "",
+    "source_url": "https://torishika.gorp.jp/",
+    "is_featured": false,
+    "note": "明治25年創業。鶏肉卸直営の老舗で水炊き・親子丼・とり焼"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:日本酒bar○△□:35.0104_135.7517",
@@ -2350,6 +2297,123 @@
     "note": "大阪・福島の立ち飲み日本酒酒場。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:kinki:旧ヤム邸空堀店:34.6736_135.5152",
+    "shop_name": "旧ヤム邸 空堀店",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "大阪府大阪市中央区谷町6-4-23",
+    "lat": 34.673603,
+    "lng": 135.515182,
+    "status": "open",
+    "first_seen_at": "2011-10-05",
+    "closed_at": "",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E3%83%A4%E3%83%A0%E9%82%B8",
+    "is_featured": false,
+    "note": "2011年開店。大阪スパイスカレーの代表格"
+  },
+  {
+    "osm_id": "imozuru:shiga-tsuruyapan-honten",
+    "shop_name": "木之本つるやパン 本店",
+    "category": "パン",
+    "address": "滋賀県長浜市木之本町木之本1105",
+    "lat": 35.505258,
+    "lng": 136.225267,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-4700353",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:本家かつめし亭本店:34.7382_134.8236",
+    "shop_name": "本家かつめし亭 本店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "兵庫県加古川市尾上町池田642",
+    "lat": 34.73822,
+    "lng": 134.823563,
+    "status": "open",
+    "first_seen_at": "2012-09",
+    "closed_at": "",
+    "source_url": "https://katumesitei.com/",
+    "is_featured": false,
+    "note": "加古川名物かつめしの専門店本店"
+  },
+  {
+    "osm_id": "imozuru:seed-lineage-kinki-201",
+    "shop_name": "本家アロチ丸高",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "和歌山県和歌山市友田町2-50",
+    "lat": 34.232647,
+    "lng": 135.18477,
+    "status": "open",
+    "first_seen_at": "2026-12-31",
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spt=02301.pn0002638&from=walk.route.guidance",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:本家第一旭本店:34.9860_135.7615",
+    "shop_name": "本家第一旭本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "京都府京都市下京区東塩小路向畑町845",
+    "lat": 34.985992,
+    "lng": 135.761459,
+    "status": "open",
+    "first_seen_at": "1947-04",
+    "closed_at": "",
+    "source_url": "https://www.honke-daiichiasahi.com/shop.html",
+    "is_featured": false,
+    "note": "京都たかばし豚骨醤油。1947年創業"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:本家鶴喜そば手打蕎麦鶴屋喜八:35.0707_135.8703",
+    "shop_name": "本家鶴喜そば（手打蕎麦 鶴屋喜八）",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "address": "滋賀県大津市坂本4-11-40",
+    "lat": 35.070694,
+    "lng": 135.870316,
+    "status": "open",
+    "first_seen_at": "1716",
+    "closed_at": "",
+    "source_url": "http://www.tsurukisoba.com/greetings/",
+    "is_featured": false,
+    "note": "享保元年創業の比叡山延暦寺ご用達"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:本格手打まつかぜ:34.8144_134.6281",
+    "shop_name": "本格手打 まつかぜ",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "address": "兵庫県姫路市広畑区才765",
+    "lat": 34.814423,
+    "lng": 134.628082,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://mori-ya.jp/pages/family",
+    "is_featured": false,
+    "note": "本格手打もり家出身"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:本格焼酎barニチヨウビ:34.6619_135.4970",
     "shop_name": "本格焼酎BAR ニチヨウビ",
     "category": "日本酒居酒屋",
@@ -2366,6 +2430,93 @@
     "source_url": "https://serai.jp/gourmet/1284440",
     "is_featured": false,
     "note": "店舗移転後（旧店舗住所未確認）。焼酎・泡盛を約400種類以上揃え、ワイングラスでも提供する大国町の本格焼酎バー。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-nara-tanaka-narahonten",
+    "shop_name": "柿の葉すし本舗たなか なら本店（併設: 柿の葉茶屋）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "奈良県奈良市東向中町5-2（近鉄奈良駅前 行基像噴水前／改札外）",
+    "lat": 34.684024,
+    "lng": 135.828808,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.kakinohasushi.co.jp/shop/nara/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-nara-hiraso-nara-honkan",
+    "shop_name": "柿の葉ずし 総本家平宗 奈良店 本館",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "寿司",
+      "和食"
+    ],
+    "address": "奈良県奈良市今御門町30-1",
+    "lat": 34.680105,
+    "lng": 135.830451,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2400108",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:柿の葉ずし総本家平宗吉野本店:34.3941_135.8590",
+    "shop_name": "柿の葉ずし総本家 平宗 吉野本店",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "address": "奈良県吉野郡吉野町飯貝614",
+    "lat": 34.394135,
+    "lng": 135.859024,
+    "status": "open",
+    "first_seen_at": "1861",
+    "closed_at": "",
+    "source_url": "http://yamatoji.nara-kankou.or.jp/09shop/02kakinoha_sushi/04south_area/xvn3bogswg/",
+    "is_featured": false,
+    "note": "吉野発祥の老舗柿の葉ずし本店"
+  },
+  {
+    "osm_id": "imozuru:ekiben-osaka-suiryoken-chubo",
+    "shop_name": "水了軒厨房（本社・予約対応）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "大阪府大阪市淀川区野中北1-16-16",
+    "lat": 34.729869,
+    "lng": 135.481614,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.suiryoken.co.jp/place.html",
+    "rating": 3.5,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:江戸川ならまち店:34.6790_135.8293",
+    "shop_name": "江戸川 ならまち店",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "奈良県奈良市下御門町43",
+    "lat": 34.679035,
+    "lng": 135.829269,
+    "status": "open",
+    "first_seen_at": "2002-03-29",
+    "closed_at": "",
+    "source_url": "https://unagi-edogawa.com/kuranoma/",
+    "is_featured": false,
+    "note": "ならまち町家の東京風うなぎ料理店"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:沖縄料理中川酒店木屋町店:35.0150_135.7662",
@@ -2386,6 +2537,23 @@
     "note": "木屋町の沖縄料理居酒屋。泡盛を常時10種類以上ラインナップ。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:kinki:洋食の朝日:34.6850_135.1789",
+    "shop_name": "洋食の朝日",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "address": "兵庫県神戸市中央区下山手通8-7-7",
+    "lat": 34.685036,
+    "lng": 135.178894,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://kobebrighten.com/ja/openings/yoshoku-no-asahi-chuo-reopen/",
+    "is_featured": false,
+    "note": "名物ビフカツ、2026年12月5日営業再開"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:浅野日本酒店sannomiya:34.6915_135.1900",
     "shop_name": "浅野日本酒店SANNOMIYA",
     "category": "日本酒居酒屋",
@@ -2402,6 +2570,93 @@
     "source_url": "https://sakestreet.com/ja/media/kakuuchi-sake-shop-in-kansai",
     "is_featured": false,
     "note": "三宮・元町エリアの角打ち日本酒スタンド。"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:涿屋:34.6992_135.5013",
+    "shop_name": "涿屋",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "大阪府大阪市北区曽根崎2-5-37 1F",
+    "lat": 34.699158,
+    "lng": 135.501282,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://restaurant.ikyu.com/151769",
+    "is_featured": false,
+    "note": "食べログとんかつ百名店2026選出（東梅田・北新地エリア）。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-hyogo-awajiya-shinkobe-gate-in",
+    "shop_name": "淡路屋 JR新神戸駅 2F改札内売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "兵庫県神戸市中央区加納町1-3-1 JR新神戸駅2F改札内",
+    "lat": 34.706722,
+    "lng": 135.196222,
+    "status": "open",
+    "first_seen_at": "2026-05-18",
+    "closed_at": null,
+    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "rating": 3.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hyogo-awajiya-kobe-sta",
+    "shop_name": "淡路屋 JR神戸駅店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "兵庫県神戸市中央区相生町3-1-1 JR神戸駅1F",
+    "lat": 34.679528,
+    "lng": 135.178025,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "rating": 3.7,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hyogo-awajiya-nishiakashi-sta",
+    "shop_name": "淡路屋 JR西明石駅（西口改札内）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "喫茶"
+    ],
+    "address": "兵庫県明石市小久保2-7-20 JR西明石駅2F西口改札内",
+    "lat": 34.666853,
+    "lng": 134.960539,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:満幸商店本店:34.2734_135.0689",
+    "shop_name": "満幸商店 本店",
+    "category": "海鮮",
+    "categories": [
+      "海鮮"
+    ],
+    "address": "和歌山県和歌山市加太118 淡嶋神社境内",
+    "lat": 34.273422,
+    "lng": 135.068909,
+    "status": "open",
+    "first_seen_at": "1960",
+    "closed_at": "",
+    "source_url": "https://www.wakayama-kanko.or.jp/features/detail_920.html",
+    "is_featured": false,
+    "note": "加太・淡嶋神社境内の名物しらす丼"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:灘五郷酒所:34.7101_135.2572",
@@ -2458,6 +2713,92 @@
     "source_url": "https://godproperty.jp/osaka-news/report/19138/",
     "is_featured": false,
     "note": "壁一面に並ぶ焼酎瓶と炭火ホルモン串の立ち飲み店。好みを伝えてスタッフが銘柄（なかむら、TROPICAL TIGER等）を選定。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:無鉄砲がむしゃら:34.6455_135.8144",
+    "shop_name": "無鉄砲 がむしゃら",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "奈良県大和郡山市上三橋町152-1",
+    "lat": 34.645538,
+    "lng": 135.814377,
+    "status": "open",
+    "first_seen_at": "2008-03-31",
+    "closed_at": "",
+    "source_url": "https://ramendb.supleks.jp/s/21430.html",
+    "is_featured": false,
+    "note": "豚の骨と同住所の無鉄砲グループ店"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:kinki:焼き鳥touichi:34.2336_135.1777",
+    "shop_name": "焼き鳥 TOUICHI",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "和歌山県和歌山市雑賀町62 ピカソ会館1F",
+    "lat": 34.233624,
+    "lng": 135.177689,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://yakitori-touichi.com/",
+    "is_featured": false,
+    "note": "丹波朝霧鶏を紀州備長炭で焼く地元店。ダッキーニ等変わり串"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:焼肉三徳土生店:34.4476_135.3797",
+    "shop_name": "焼肉 三徳 土生店",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "大阪府岸和田市土生町2-25-3",
+    "lat": 34.447594,
+    "lng": 135.379654,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://kishiwada-kaizuka.goguynet.jp/2026/12/25/sunsunsuntalk/",
+    "is_featured": false,
+    "note": "営業33年。2027年1月31日閉店予定"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:焼肉勢:34.2310_135.2191",
+    "shop_name": "焼肉 勢",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "和歌山県和歌山市鳴神344-7",
+    "lat": 34.230957,
+    "lng": 135.219116,
+    "status": "open",
+    "first_seen_at": "2001-11",
+    "closed_at": "",
+    "source_url": "https://iseya-wakayama.com/",
+    "is_featured": false,
+    "note": "創業56年の精肉卸・伊勢屋直営の焼肉店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:焼肉ホルモン空鶴橋本店:34.6657_135.5294",
+    "shop_name": "焼肉ホルモン 空 鶴橋本店",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "大阪府大阪市天王寺区下味原町1-10",
+    "lat": 34.665703,
+    "lng": 135.529434,
+    "status": "open",
+    "first_seen_at": "1981",
+    "closed_at": "",
+    "source_url": "https://www.yakinikusora.jp/accece.html",
+    "is_featured": false,
+    "note": "鶴橋の名物ホルモン・焼肉店。地元密着人気店"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:焼酎barohana:34.6213_135.5163",
@@ -2568,6 +2909,23 @@
     "note": "西天満の焼酎専門居酒屋。"
   },
   {
+    "osm_id": "imozuru:seed_yakitori:kinki:焼鳥市松:34.6959_135.4971",
+    "shop_name": "焼鳥 市松",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "大阪府大阪市北区堂島1-5-1 エスパス北新地23 1F",
+    "lat": 34.695938,
+    "lng": 135.49707,
+    "status": "open",
+    "first_seen_at": "2014-04-20",
+    "closed_at": "",
+    "source_url": "https://shotenkenchiku.com/products/detailp.php?itemid=1280",
+    "is_featured": false,
+    "note": "北新地の完全予約制焼鳥店。おまかせコースで繊細な串を提供"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:熟と燗京都:35.0060_135.7769",
     "shop_name": "熟と燗 京都",
     "category": "日本酒居酒屋",
@@ -2604,6 +2962,24 @@
     "note": "北新地・堂島エリアの熟成古酒バー。"
   },
   {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:熟成豚かわむら:34.9887_135.8156",
+    "shop_name": "熟成豚 かわむら",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "京都府京都市山科区竹鼻西ノ口町57-1",
+    "lat": 34.988682,
+    "lng": 135.815643,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.instagram.com/jyukuseibutakawamura/",
+    "is_featured": false,
+    "note": "食べログとんかつ百名店2026選出。熟成豚に特化した山科の名店。"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:燗の美穂:34.6761_135.5157",
     "shop_name": "燗の美穂",
     "category": "日本酒居酒屋",
@@ -2620,6 +2996,74 @@
     "source_url": "https://sakestreet.com/ja/media/style-of-warming-sake-nakamura-miho",
     "is_featured": false,
     "note": "南船場から谷町六丁目駅すぐへ移転した燗酒専門居酒屋。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:玉子焼ふなまち:34.6444_134.9880",
+    "shop_name": "玉子焼 ふなまち",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "兵庫県明石市材木町5-12",
+    "lat": 34.64436,
+    "lng": 134.987976,
+    "status": "open",
+    "first_seen_at": "1956",
+    "closed_at": "",
+    "source_url": "https://funamachi.jp/",
+    "is_featured": false,
+    "note": "行列ができる明石焼・玉子焼の名店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:神戸にしむら珈琲店中山手本店:34.6965_135.1909",
+    "shop_name": "神戸にしむら珈琲店 中山手本店",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "兵庫県神戸市中央区中山手通1-26-3",
+    "lat": 34.696495,
+    "lng": 135.190903,
+    "status": "open",
+    "first_seen_at": "1948",
+    "closed_at": "",
+    "source_url": "https://kobe-nishimura.jp/shop/nakayamate.html",
+    "is_featured": false,
+    "note": "神戸を代表する歴史ある老舗喫茶店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:福菱kageroucafe:33.6782_135.3481",
+    "shop_name": "福菱 Kagerou Cafe",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "和歌山県西牟婁郡白浜町1279-3",
+    "lat": 33.678158,
+    "lng": 135.348129,
+    "status": "open",
+    "first_seen_at": "2017-05",
+    "closed_at": "",
+    "source_url": "https://tabiiro.jp/gourmet/s/312147-nishimuro-fukubishi/",
+    "is_featured": false,
+    "note": "銘菓かげろう本店の海辺カフェ"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:福菱本店:33.6782_135.3481",
+    "shop_name": "福菱 本店",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "和歌山県西牟婁郡白浜町1279-3",
+    "lat": 33.678158,
+    "lng": 135.348129,
+    "status": "open",
+    "first_seen_at": "1933",
+    "closed_at": "",
+    "source_url": "https://fukubishi.co.jp/",
+    "is_featured": false,
+    "note": "1933年創業、銘菓「かげろう」の本店。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:稲田酒店:34.7076_135.5097",
@@ -2640,6 +3084,77 @@
     "note": "天満エリアの角打ち対応酒店。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:kinki:空気ケキ。:34.6774_135.8406",
+    "shop_name": "空気ケーキ。",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "奈良県奈良市高畑町738-2 ふれあい会館1階",
+    "lat": 34.677372,
+    "lng": 135.840637,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://nara.jr-central.co.jp/kankou/article/0217/",
+    "is_featured": false,
+    "note": "看板はふんわり食感の空気ケーキ"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:空蝉亭:35.0195_135.7361",
+    "shop_name": "空蝉亭",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "京都府京都市上京区下立売通大宮西入浮田町600",
+    "lat": 35.019508,
+    "lng": 135.73613,
+    "status": "open",
+    "first_seen_at": "2018-04-18",
+    "closed_at": "",
+    "source_url": "https://www.instagram.com/karasemitei/",
+    "is_featured": false,
+    "note": "食べログとんかつ百名店2026選出。熟成豚専門のとんかつ名店。"
+  },
+  {
+    "osm_id": "imozuru:kyoto-shinodaya",
+    "shop_name": "篠田屋",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "カレー",
+      "ラーメン"
+    ],
+    "address": "京都府京都市東山区大橋町111",
+    "lat": 35.009319,
+    "lng": 135.773029,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-19079r",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:総本家めはりや本店:33.7299_135.9857",
+    "shop_name": "総本家めはりや 本店",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "address": "和歌山県新宮市薬師町5-6",
+    "lat": 33.729946,
+    "lng": 135.985733,
+    "status": "open",
+    "first_seen_at": "1962",
+    "closed_at": "",
+    "source_url": "https://www.mehariya.co.jp/honten.html",
+    "is_featured": false,
+    "note": "南紀・新宮名物めはり寿司の老舗"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:美酒嘉肴せん:34.6975_135.4995",
     "shop_name": "美酒嘉肴 せん",
     "category": "日本酒居酒屋",
@@ -2658,6 +3173,130 @@
     "note": "北新地で各地の地酒・焼酎・泡盛と季節のおばんざいを提供。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:kinki:老祥記:34.6881_135.1880",
+    "shop_name": "老祥記",
+    "category": "中華",
+    "categories": [
+      "中華"
+    ],
+    "address": "兵庫県神戸市中央区元町通2-1-14",
+    "lat": 34.688133,
+    "lng": 135.188019,
+    "status": "open",
+    "first_seen_at": "1915",
+    "closed_at": "",
+    "source_url": "https://www.roushouki.com/shop/",
+    "is_featured": false,
+    "note": "神戸南京町の元祖豚饅頭専門店"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:芦屋とんかつむ蔵:34.7335_135.3064",
+    "shop_name": "芦屋 とんかつ む蔵",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "兵庫県芦屋市業平町5-2 芦屋ハウス1階",
+    "lat": 34.733547,
+    "lng": 135.306351,
+    "status": "open",
+    "first_seen_at": "1995",
+    "closed_at": "",
+    "source_url": "https://www.tonkatsumusashi.com/",
+    "is_featured": false,
+    "note": "芦屋の老舗とんかつ専門店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:若草カレ本舗:34.6804_135.8287",
+    "shop_name": "若草カレー本舗",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "奈良県奈良市餅飯殿町38-1",
+    "lat": 34.680351,
+    "lng": 135.82869,
+    "status": "open",
+    "first_seen_at": "2011",
+    "closed_at": "",
+    "source_url": "https://www.wakakusacurry.jp/",
+    "is_featured": false,
+    "note": "ほうれん草ベースの看板若草カレー"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-juso",
+    "shop_name": "若菜そば 阪急十三店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府大阪市淀川区十三東2丁目12-1（阪急十三駅2・3号線ホーム・改札内）",
+    "lat": 34.720508,
+    "lng": 135.482208,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-umeda3f",
+    "shop_name": "若菜そば 阪急梅田駅三階店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府大阪市北区芝田1丁目1-2（阪急大阪梅田駅・1号線ホーム・改札内）",
+    "lat": 34.705326,
+    "lng": 135.498398,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://r.gnavi.co.jp/cm9sv40w0000/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-ibaraki",
+    "shop_name": "若菜そば 阪急茨木店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府茨木市永代町1-5（阪急茨木市駅・北改札口外左手ローソン横）",
+    "lat": 34.816577,
+    "lng": 135.575784,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-wakana-nishinomiyakitaguchi",
+    "shop_name": "若菜そば 阪急西宮北口店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県西宮市高松町6-20（阪急西宮北口駅・今津線宝塚行ホーム・改札内）",
+    "lat": 34.745956,
+    "lng": 135.356597,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://wakana-s.com/shop-cat/all_shop/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:藤岡酒造株式会社:34.9351_135.7626",
     "shop_name": "藤岡酒造株式会社",
     "category": "日本酒居酒屋",
@@ -2674,6 +3313,127 @@
     "source_url": "https://sakestreet.com/ja/media/sake-brewery-tour-in-kansai",
     "is_featured": false,
     "note": "「蒼空」蔵元。酒蔵見学・直営テイスティング対応。"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:西脇大橋ラメン:34.9914_134.9790",
+    "shop_name": "西脇大橋ラーメン",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "兵庫県西脇市上野432-7",
+    "lat": 34.991398,
+    "lng": 134.979019,
+    "status": "open",
+    "first_seen_at": "1960",
+    "closed_at": "",
+    "source_url": "https://www.nishiwaki-kanko.jp/guide/gourmet/ohashiramen.html",
+    "is_featured": false,
+    "note": "元祖播州ラーメン。甘め醤油スープ"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:kinki:西陣鳥岩楼:35.0309_135.7466",
+    "shop_name": "西陣 鳥岩楼",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "京都府京都市上京区五辻通智恵光院西入ル五辻町75",
+    "lat": 35.030891,
+    "lng": 135.746613,
+    "status": "open",
+    "first_seen_at": "1950",
+    "closed_at": "",
+    "source_url": "https://kyoto.graphic.co.jp/guide/nishijin-toriiwaro/index.html",
+    "is_featured": false,
+    "note": "1950年創業西陣の老舗鳥料理。昼の親子丼や水炊きが名物"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:豚の骨:34.6455_135.8144",
+    "shop_name": "豚の骨",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "奈良県大和郡山市上三橋町152-1",
+    "lat": 34.645538,
+    "lng": 135.814377,
+    "status": "open",
+    "first_seen_at": "2007-09-24",
+    "closed_at": "",
+    "source_url": "https://www.muteppou.com/shop/",
+    "is_featured": false,
+    "note": "無鉄砲奈良店復活（年数回不定期営業）"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:近江熟成醤油ラメン十二分屋本店:35.3943_136.2886",
+    "shop_name": "近江熟成醤油ラーメン 十二分屋 本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "滋賀県長浜市山階町443-1",
+    "lat": 35.394279,
+    "lng": 136.288635,
+    "status": "open",
+    "first_seen_at": "2013-01",
+    "closed_at": "",
+    "source_url": "https://www.juunibunya-honten.com/access.html",
+    "is_featured": false,
+    "note": "近江熟成醤油ラーメンの本店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:近江牛毛利志満近江八幡本店:35.0950_136.1070",
+    "shop_name": "近江牛 毛利志満 近江八幡本店",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "滋賀県近江八幡市東川町866-1",
+    "lat": 35.094975,
+    "lng": 136.10701,
+    "status": "open",
+    "first_seen_at": "1879",
+    "closed_at": "",
+    "source_url": "https://www.omi8.com/about/member",
+    "is_featured": false,
+    "note": "明治12年創業。近江八幡市観光協会会員の老舗。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:逢坂山かねよ本店:34.9944_135.8542",
+    "shop_name": "逢坂山かねよ 本店",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "滋賀県大津市大谷町23-15",
+    "lat": 34.9944,
+    "lng": 135.854218,
+    "status": "open",
+    "first_seen_at": "1872-05",
+    "closed_at": "",
+    "source_url": "https://www.kaneyo.in/",
+    "is_featured": false,
+    "note": "明治5年創業、名物はきんし丼"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:酒とお料理つぐ:35.0031_135.7631",
+    "shop_name": "酒とお料理 つぐ",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "address": "京都府京都市下京区四条堺町下ル小石町120",
+    "lat": 35.003082,
+    "lng": 135.763138,
+    "status": "open",
+    "first_seen_at": "2026-03-01",
+    "closed_at": "",
+    "source_url": "https://www.d-heart-sou.com/tsugu/",
+    "is_featured": false,
+    "note": "2026年3月1日に移転オープン。京都の地酒を中心に常時15〜20種を提供。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:酒仙ひむか:35.0049_135.8638",
@@ -2712,13 +3472,66 @@
     "note": "奈良市の地酒居酒屋（「春鹿」関連店）。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:kinki:鉄板焼きさかぐら:34.1658_135.1878",
+    "shop_name": "鉄板焼き さかぐら",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "和歌山県和歌山市毛見1131-12",
+    "lat": 34.165844,
+    "lng": 135.18779,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://teppan-sakagura.com/",
+    "is_featured": false,
+    "note": "和歌山市毛見の地元鉄板焼き店。ランチ営業あり。"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hanshin-amagasaki",
+    "shop_name": "阪神そば 尼崎店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "兵庫県尼崎市東御園町93（阪神尼崎駅・改札内）",
+    "lat": 34.718535,
+    "lng": 135.417158,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://ekinaka.hankyu-hanshin.co.jp/shop/sh399/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:高井田ラメン住吉:34.6692_135.5617",
+    "shop_name": "高井田ラーメン 住吉",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "大阪府大阪市東成区深江南3-20-8",
+    "lat": 34.669186,
+    "lng": 135.561722,
+    "status": "open",
+    "first_seen_at": "1956",
+    "closed_at": "",
+    "source_url": "https://nara-gourmet.com/takaida-sumiyoshi/",
+    "is_featured": false,
+    "note": "高井田系代表格。朝営業あり"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:鳥せい本店:34.9310_135.7622",
     "shop_name": "鳥せい 本店",
     "category": "日本酒居酒屋",
     "categories": [
       "日本酒居酒屋",
       "居酒屋",
-      "和食"
+      "和食",
+      "焼鳥"
     ],
     "address": "京都府京都市伏見区上油掛町186",
     "lat": 34.931049,
@@ -2729,6 +3542,23 @@
     "source_url": "https://toriseihonten.com/",
     "is_featured": false,
     "note": "1677年創業の山本本家（「神聖」）の酒蔵を改装した蔵元直営店。"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:kinki:鳥光須磨本店:34.6450_135.1257",
+    "shop_name": "鳥光 須磨本店",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "兵庫県神戸市須磨区行幸町1-1-39",
+    "lat": 34.644981,
+    "lng": 135.125702,
+    "status": "open",
+    "first_seen_at": "1892",
+    "closed_at": "",
+    "source_url": "https://torimitsu-suma-honten.gorp.jp/",
+    "is_featured": false,
+    "note": "明治25年創業老舗。紀州備長炭と秘伝たれで焼く伝統の焼鳥"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:鳥勝駅南店:34.8254_134.6915",
@@ -2749,364 +3579,327 @@
     "note": "姫路のレア地酒に加え、焼酎・泡盛・梅酒を合わせて約100種ラインナップ。"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:kinki:グリルキャピタル東洋亭本店:35.0514_135.7639",
-    "shop_name": "グリルキャピタル東洋亭 本店",
-    "category": "洋食",
+    "osm_id": "imozuru:seed_yakitori:kinki:鳥喜多本店:35.3796_136.2671",
+    "shop_name": "鳥喜多 本店",
+    "category": "焼鳥",
     "categories": [
-      "洋食"
+      "焼鳥"
     ],
-    "address": "京都府京都市北区上賀茂岩ケ垣内町28番地の3",
-    "lat": 35.051407,
-    "lng": 135.763916,
+    "address": "滋賀県長浜市元浜町8-26",
+    "lat": 35.379623,
+    "lng": 136.26712,
     "status": "open",
-    "first_seen_at": "1897",
+    "first_seen_at": "1931",
     "closed_at": "",
-    "source_url": "https://www.touyoutei.co.jp/company/",
+    "source_url": "https://torikitanagahama.com/",
     "is_featured": false,
-    "note": "明治30年創業。アルミ包みハンバーグの百年洋食"
+    "note": "1931年創業老舗鶏料理。親子丼とかしわ鍋が名物の人気店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:kinki:グリル一平新開地本店:34.6776_135.1700",
-    "shop_name": "グリル一平 新開地本店",
-    "category": "洋食",
+    "osm_id": "imozuru:seed_lineage_inspire:kinki:麺処nakajimaホテルニュオタニ大阪:34.6906_135.5322",
+    "shop_name": "麺処NAKAJIMA（ホテルニューオータニ大阪）",
+    "category": "うどん",
     "categories": [
-      "洋食"
+      "うどん"
     ],
-    "address": "兵庫県神戸市兵庫区新開地2丁目5-5 リオ神戸2F",
-    "lat": 34.67757,
-    "lng": 135.169998,
+    "address": "大阪府大阪市中央区城見1-4-1",
+    "lat": 34.690586,
+    "lng": 135.532227,
     "status": "open",
-    "first_seen_at": "1952",
+    "first_seen_at": "2026-09-01",
     "closed_at": "",
-    "source_url": "https://grill-ippei.co.jp/shop/shinkaichi/",
+    "source_url": "https://urauchi.info/",
     "is_featured": false,
-    "note": "神戸新開地の老舗洋食店。地元密着のデミ系"
+    "note": "豊前裏打会コラボ店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:kinki:レストランフライヤ:34.2257_135.1804",
-    "shop_name": "レストラン フライヤ",
-    "category": "洋食",
+    "osm_id": "imozuru:ekisoba-kinki-sannomiya-menya",
+    "shop_name": "麺家 三ノ宮店",
+    "category": "そば",
     "categories": [
-      "洋食"
+      "そば",
+      "うどん"
     ],
-    "address": "和歌山県和歌山市広瀬中ノ丁1-7",
-    "lat": 34.225727,
-    "lng": 135.18042,
-    "status": "open",
-    "first_seen_at": "1933",
-    "closed_at": "",
-    "source_url": "https://rurubu.jp/andmore/spot/80031973",
-    "is_featured": false,
-    "note": "昭和8年創業、和歌山の老舗洋食店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:洋食の朝日:34.6850_135.1789",
-    "shop_name": "洋食の朝日",
-    "category": "洋食",
-    "categories": [
-      "洋食"
-    ],
-    "address": "兵庫県神戸市中央区下山手通8-7-7",
-    "lat": 34.685036,
-    "lng": 135.178894,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://kobebrighten.com/ja/openings/yoshoku-no-asahi-chuo-reopen/",
-    "is_featured": false,
-    "note": "名物ビフカツ、2026年12月5日営業再開"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:料理萬口:33.4766_135.7804",
-    "shop_name": "料理 萬口",
-    "category": "海鮮",
-    "categories": [
-      "海鮮"
-    ],
-    "address": "和歌山県東牟婁郡串本町串本42-17",
-    "lat": 33.476555,
-    "lng": 135.78038,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.kushimoto-mankou.com/",
-    "is_featured": false,
-    "note": "串本の名店、看板はかつお茶漬け"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:満幸商店本店:34.2734_135.0689",
-    "shop_name": "満幸商店 本店",
-    "category": "海鮮",
-    "categories": [
-      "海鮮"
-    ],
-    "address": "和歌山県和歌山市加太118 淡嶋神社境内",
-    "lat": 34.273422,
-    "lng": 135.068909,
-    "status": "open",
-    "first_seen_at": "1960",
-    "closed_at": "",
-    "source_url": "https://www.wakayama-kanko.or.jp/features/detail_920.html",
-    "is_featured": false,
-    "note": "加太・淡嶋神社境内の名物しらす丼"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:まるたけ近江西川:35.1385_136.0921",
-    "shop_name": "まるたけ近江西川",
-    "category": "焼肉",
-    "categories": [
-      "焼肉"
-    ],
-    "address": "滋賀県近江八幡市仲屋町中17",
-    "lat": 35.138508,
-    "lng": 136.092117,
-    "status": "open",
-    "first_seen_at": "1947",
-    "closed_at": "",
-    "source_url": "https://www.omi8.com/restaurant/detail_1038.html",
-    "is_featured": false,
-    "note": "近江牛専門店・直営レストラン併設"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:焼肉ホルモン空鶴橋本店:34.6657_135.5294",
-    "shop_name": "焼肉ホルモン 空 鶴橋本店",
-    "category": "焼肉",
-    "categories": [
-      "焼肉"
-    ],
-    "address": "大阪府大阪市天王寺区下味原町1-10",
-    "lat": 34.665703,
-    "lng": 135.529434,
-    "status": "open",
-    "first_seen_at": "1981",
-    "closed_at": "",
-    "source_url": "https://www.yakinikusora.jp/accece.html",
-    "is_featured": false,
-    "note": "鶴橋の名物ホルモン・焼肉店。地元密着人気店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:玉子焼ふなまち:34.6444_134.9880",
-    "shop_name": "玉子焼 ふなまち",
-    "category": "鉄板",
-    "categories": [
-      "鉄板"
-    ],
-    "address": "兵庫県明石市材木町5-12",
-    "lat": 34.64436,
-    "lng": 134.987976,
-    "status": "open",
-    "first_seen_at": "1956",
-    "closed_at": "",
-    "source_url": "https://funamachi.jp/",
-    "is_featured": false,
-    "note": "行列ができる明石焼・玉子焼の名店"
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-maneki-himeji-chuo",
-    "shop_name": "まねき食品 JR姫路駅中央売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "兵庫県姫路市駅前町188-1 JR姫路駅新幹線乗換口横",
-    "lat": 34.82675,
-    "lng": 134.690917,
+    "address": "兵庫県神戸市中央区布引町4-1-1 JR三ノ宮駅構内 東口コンコース奥（改札外）",
+    "lat": 34.694839,
+    "lng": 135.194942,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.maneki-co.com/shop-list/",
+    "source_url": "https://www.dailyservice.co.jp/shop/detail/4605",
     "rating": null,
-    "is_featured": true
+    "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekiben-shiga-nanyoken-kusatsu-sta",
-    "shop_name": "南洋軒 草津駅コンコース店",
-    "category": "駅弁",
+    "osm_id": "imozuru:ekisoba-kinki-kyobashi-menya-sotomawari",
+    "shop_name": "麺家 京橋外回り",
+    "category": "そば",
     "categories": [
-      "駅弁"
+      "そば",
+      "うどん"
     ],
-    "address": "滋賀県草津市渋川1丁目1-16 JR草津駅構内2F",
-    "lat": 35.0224,
-    "lng": 135.961636,
+    "address": "大阪府大阪市都島区東野田3-2-7 JR京橋駅構内 大阪環状線外回りホーム（改札内）",
+    "lat": 34.695997,
+    "lng": 135.5347,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.jwfsn.com/business-3/ekiben/",
+    "source_url": "https://www.jwfsn.com/shop-2-2/station-2-2/",
     "rating": null,
-    "is_featured": true
+    "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekiben-wakayama-suiryoken-mio",
-    "shop_name": "和歌山水了軒 和歌山MIO本館1F店",
-    "category": "駅弁",
+    "osm_id": "imozuru:ekisoba-kinki-osaka-menya-osaka",
+    "shop_name": "麺家 大阪",
+    "category": "そば",
     "categories": [
-      "駅弁"
+      "そば",
+      "うどん"
     ],
-    "address": "和歌山県和歌山市美園町5丁目61-1 和歌山MIO本館1F",
-    "lat": 34.232097,
-    "lng": 135.191192,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.wakayama-mio.co.jp/shopguide/11",
-    "rating": 4.3,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-osaka-tabibento-osaka-midosuji",
-    "shop_name": "旅弁当 大阪御堂筋口",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "大阪府大阪市北区梅田3丁目1-1 JR大阪駅御堂筋口改札内",
+    "address": "大阪府大阪市北区梅田3-1-1 JR大阪駅 御堂筋口改札内",
     "lat": 34.701889,
     "lng": 135.494972,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.jwfsn.com/business-3/ekiben/",
-    "rating": 4.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-osaka-tabibento-ekimarche-shinosaka",
-    "shop_name": "旅弁当 駅弁にぎわい エキマルシェ新大阪店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "大阪府大阪市淀川区西中島5丁目16-1 エキマルシェ新大阪",
-    "lat": 34.733483,
-    "lng": 135.500114,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://shinosaka.ekimaru.com/shopguide/detail/29",
-    "rating": 4.0,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-kyoto-tabibento-nigiwai-kyoto",
-    "shop_name": "旅弁当 駅弁にぎわい京都",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "京都府京都市下京区東塩小路町 JR京都駅橋上南北自由通路",
-    "lat": 34.985458,
-    "lng": 135.757756,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.dailyservice.co.jp/shop/detail/4522",
-    "rating": 3.8,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-nara-tanaka-narahonten",
-    "shop_name": "柿の葉すし本舗たなか なら本店（併設: 柿の葉茶屋）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "奈良県奈良市東向中町5-2（近鉄奈良駅前 行基像噴水前／改札外）",
-    "lat": 34.684024,
-    "lng": 135.828808,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.kakinohasushi.co.jp/shop/nara/",
+    "source_url": "https://www.jwfsn.com/news/250303_01press/",
     "rating": null,
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:ekiben-nara-hiraso-nara-honkan",
-    "shop_name": "柿の葉ずし 総本家平宗 奈良店 本館",
-    "category": "駅弁",
+    "osm_id": "imozuru:ekisoba-kinki-tennoji-menya",
+    "shop_name": "麺家 天王寺",
+    "category": "そば",
     "categories": [
-      "駅弁",
-      "寿司",
-      "和食"
+      "そば",
+      "うどん"
     ],
-    "address": "奈良県奈良市今御門町30-1",
-    "lat": 34.680105,
-    "lng": 135.830451,
+    "address": "大阪府大阪市天王寺区悲田院町10-45 JR天王寺駅構内 阪和線ホーム（改札内）",
+    "lat": 34.647322,
+    "lng": 135.513939,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2400108",
-    "rating": 4.2,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-osaka-suiryoken-chubo",
-    "shop_name": "水了軒厨房（本社・予約対応）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "大阪府大阪市淀川区野中北1-16-16",
-    "lat": 34.729869,
-    "lng": 135.481614,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.suiryoken.co.jp/place.html",
-    "rating": 3.5,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-awajiya-shinkobe-gate-in",
-    "shop_name": "淡路屋 JR新神戸駅 2F改札内売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "兵庫県神戸市中央区加納町1-3-1 JR新神戸駅2F改札内",
-    "lat": 34.706722,
-    "lng": 135.196222,
-    "status": "open",
-    "first_seen_at": "2026-05-18",
-    "closed_at": null,
-    "source_url": "https://www.awajiya.co.jp/260517-2/",
-    "rating": 3.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-awajiya-kobe-sta",
-    "shop_name": "淡路屋 JR神戸駅店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "兵庫県神戸市中央区相生町3-1-1 JR神戸駅1F",
-    "lat": 34.679528,
-    "lng": 135.178025,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.awajiya.co.jp/260517-2/",
-    "rating": 3.7,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-awajiya-nishiakashi-sta",
-    "shop_name": "淡路屋 JR西明石駅（西口改札内）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "喫茶"
-    ],
-    "address": "兵庫県明石市小久保2-7-20 JR西明石駅2F西口改札内",
-    "lat": 34.666853,
-    "lng": 134.960539,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "source_url": "https://www.jwfsn.com/shop-2-2/station-2-2/",
     "rating": null,
     "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:fornoitalico:34.4747_135.4702",
+    "shop_name": "FORNO ITALICO",
+    "category": "イタリアン",
+    "categories": [
+      "イタリアン"
+    ],
+    "address": "大阪府和泉市伏屋町3-5-57 進化第16ビル1F",
+    "lat": 34.474709,
+    "lng": 135.470169,
+    "status": "closed",
+    "first_seen_at": "2019",
+    "closed_at": "2026-10-31",
+    "source_url": "https://izumi.goguynet.jp/2026/10/26/post-88254/",
+    "is_featured": false,
+    "note": "2026年10月31日閉店。本町へ展開予定"
+  },
+  {
+    "osm_id": "imozuru:hyogo-araya-motomachi-closed",
+    "shop_name": "あら家",
+    "category": "和食",
+    "address": "兵庫県神戸市中央区元町通2-3-17",
+    "lat": 34.688053,
+    "lng": 135.187477,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://magazine.tabelog.com/articles/503392",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:お好み焼美舟:34.7026_135.5009",
+    "shop_name": "お好み焼 美舟",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "大阪府大阪市北区小松原町1-17",
+    "lat": 34.702572,
+    "lng": 135.500916,
+    "status": "closed",
+    "first_seen_at": "1948",
+    "closed_at": "2026",
+    "source_url": "https://yakitan.info/archives/mifune",
+    "is_featured": false,
+    "note": "1948年創業の阪急東通りの老舗。2026年閉店確認。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-shiga-izutsuya-maibara-closed",
+    "shop_name": "お弁当の井筒屋 米原駅西口店（旧・井筒屋）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "滋賀県米原市下多良2丁目1番（米原駅西口周辺）",
+    "lat": 35.314722,
+    "lng": 136.29,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2025-02-28",
+    "source_url": "https://rail.hobidas.com/rmnews/511194/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:ただの珈琲:34.7856_134.8116",
+    "shop_name": "ただの珈琲",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "兵庫県高砂市神爪1丁目12-7 前田ビル1B",
+    "lat": 34.785591,
+    "lng": 134.811554,
+    "status": "closed",
+    "first_seen_at": "2024-10",
+    "closed_at": "2026-08-31",
+    "source_url": "https://takasago-mania.com/closed-tadano-coffee2/",
+    "is_featured": false,
+    "note": "曽根町から移転した自家焙煎店。2026年8月末閉店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:カレショップバラ本店:34.2333_135.1747",
+    "shop_name": "カレーショップバラ 本店",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "和歌山県和歌山市本町1-43 和歌山京橋ビル1F",
+    "lat": 34.233292,
+    "lng": 135.174698,
+    "status": "closed",
+    "first_seen_at": "1960",
+    "closed_at": "2013-08-21",
+    "source_url": "https://wakayamashimpo.co.jp/2013/08/20130830_28790.html",
+    "is_featured": false,
+    "note": "ご当地バラカレー本店（閉店済） / わかやま新報(2013-08-30)で2013-08-21夜の火災焼失・休業確認"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:キッチン1番星:35.0080_135.9340",
+    "shop_name": "キッチン1番星",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "address": "滋賀県草津市矢橋町97-1 ビストロコートE",
+    "lat": 35.008034,
+    "lng": 135.933975,
+    "status": "closed",
+    "first_seen_at": "2026-01-09",
+    "closed_at": "2026-12-27",
+    "source_url": "https://kusatsuritto.goguynet.jp/2026/12/07/ichibanboshi/",
+    "is_featured": false,
+    "note": "手ごねハンバーグ店、2026年12月閉店"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:キンシ正宗堀野記念館:35.0100_135.7514",
+    "shop_name": "キンシ正宗 堀野記念館",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "京都府京都市中京区堺町通二条上ル亀屋町172",
+    "lat": 35.009998,
+    "lng": 135.751389,
+    "status": "closed",
+    "first_seen_at": "1995",
+    "closed_at": "2023-07",
+    "source_url": "https://sakestreet.com/ja/media/sake-brewery-tour-in-kansai",
+    "is_featured": false,
+    "note": "町家・文庫蔵見学と有料試飲が可能な記念館。"
+  },
+  {
+    "osm_id": "imozuru:kyoto-ramen-fukuya-old",
+    "shop_name": "ラーメン ふくや（旧店舗）",
+    "category": "ラーメン",
+    "address": "京都府向日市寺戸町渋川1-4",
+    "lat": 34.952576,
+    "lng": 135.705125,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-12-09 00:00:00+09",
+    "source_url": "https://kansai-kaiten.com/ramenfukuya-higashimuko2612/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:レストランasa:34.9757_135.7513",
+    "shop_name": "レストラン ASA",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "address": "京都府京都市南区西九条西柳ノ内町36-5",
+    "lat": 34.975735,
+    "lng": 135.751266,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-03-31",
+    "source_url": "https://kyotopi.jp/articles/vsAFd",
+    "is_featured": false,
+    "note": "60年以上続いた町洋食、2026年3月閉店"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:中華そばますたに北白川本店:35.0284_135.7904",
+    "shop_name": "中華そば ますたに 北白川本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "京都府京都市左京区北白川久保田町26",
+    "lat": 35.028439,
+    "lng": 135.790359,
+    "status": "closed",
+    "first_seen_at": "1948",
+    "closed_at": "2026-07-19",
+    "source_url": "https://kyotopi.jp/articles/masutani-lastday",
+    "is_featured": false,
+    "note": "背脂醤油始祖。老朽化で2026/7/19無期限休業"
+  },
+  {
+    "osm_id": "imozuru:ekiben-wakayama-marushin-shingu",
+    "shop_name": "丸新（有限会社丸新・新宮駅弁）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "和歌山県新宮市徐福2丁目1-1（販売駅: JR新宮駅／旧調製元: 新宮市新宮7032）",
+    "lat": 33.725166,
+    "lng": 135.994111,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://kfm.sakura.ne.jp/ekiben/30wakayama_sing.htm",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:佳酒真楽まゆのあな:34.6767_135.5084",
+    "shop_name": "佳酒真楽 まゆのあな",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "大阪府大阪市中央区南船場1-9-23",
+    "lat": 34.67672,
+    "lng": 135.508423,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2019-04-27",
+    "source_url": "https://yamanaka-sake.jp/news/12502",
+    "is_featured": false,
+    "note": "山中酒の店直営だった南船場の名店（4月27日閉店・天神橋へ移行）。"
   },
   {
     "osm_id": "imozuru:ekisoba-nankai-mikunigaoka",
@@ -3124,6 +3917,20 @@
     "first_seen_at": null,
     "closed_at": "2020-09-30",
     "source_url": "https://sakai-news.jp/newface/20200928_a031_mikuni",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:wakayama-wa-dining-kiyono-honten-closed",
+    "shop_name": "和 dining 清乃 本店",
+    "category": "ラーメン",
+    "address": "和歌山県有田市野510 パーラーキング1F",
+    "lat": 34.078654,
+    "lng": 135.131407,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-11-30 00:00:00+09",
+    "source_url": "https://kansai-kaiten.com/chukasobaharada-wakayamaarida2612/",
     "rating": null,
     "is_featured": false
   },
@@ -3254,56 +4061,16 @@
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekisoba-kinki-shinosaka-naniwasoba-closed",
-    "shop_name": "浪花そば エキマルシェ新大阪店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "大阪府大阪市淀川区西中島5-16-1 JR新大阪駅3F 在来線改札内（エキマルシェ新大阪）",
-    "lat": 34.733483,
-    "lng": 135.500114,
+    "osm_id": "imozuru:osaka-hiraoka-coffee-old",
+    "shop_name": "平岡珈琲店（旧店舗）",
+    "category": "喫茶",
+    "address": "大阪府大阪市中央区瓦町3-6-11",
+    "lat": 34.685959,
+    "lng": 135.501443,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2026-01-31",
-    "source_url": "https://rsj.co.jp/1828/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-nishinomiyakitaguchi-ekimae",
-    "shop_name": "若菜そば 阪急西宮北口駅前店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "兵庫県西宮市高松町6-20（阪急西宮北口駅・東改札口外階段下りてすぐ）",
-    "lat": 34.745956,
-    "lng": 135.356597,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2024-03-31",
-    "source_url": "https://wakana-s.com/%E3%80%8E%E8%8B%A5%E8%8F%9C%E3%81%9D%E3%81%B0-%E9%98%AA%E6%80%A5%E8%A5%BF%E5%AE%AE%E5%8C%97%E5%8F%A3%E9%A7%85%E5%89%8D%E5%BA%97%E3%80%8F%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-wakana-nagaokatenjin",
-    "shop_name": "若菜そば 阪急長岡天神店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "京都府長岡京市天神1丁目30-1（阪急長岡天神駅）",
-    "lat": 34.925346,
-    "lng": 135.692704,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2024-05-06",
-    "source_url": "https://wakana-s.com/%E3%80%8E%E8%8B%A5%E8%8F%9C%E3%81%9D%E3%81%B0-%E9%98%AA%E6%80%A5%E9%95%B7%E5%B2%A1%E5%A4%A9%E7%A5%9E%E5%BA%97%E3%80%8F%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "closed_at": "2025-12-28 00:00:00+09",
+    "source_url": "https://www.cafe-hiraoka.jp/news/338",
     "rating": null,
     "is_featured": false
   },
@@ -3324,150 +4091,6 @@
     "source_url": "https://higashinada-journal.com/spot/other/110418/",
     "is_featured": false,
     "note": "神戸山手幹線沿い、2025/12/29閉店"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:kinki:熟旨かつ丼よし平田辺店:33.7361_135.3654",
-    "shop_name": "熟旨かつ丼 よし平 田辺店",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "和歌山県田辺市上の山1丁目6-14",
-    "lat": 33.736122,
-    "lng": 135.365402,
-    "status": "closed",
-    "first_seen_at": "2009-10",
-    "closed_at": "2014-07",
-    "source_url": "https://kurukuru-q.jp/store/1910.html",
-    "is_featured": false,
-    "note": "田辺発祥・有限会社よし平のローカル店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:ただの珈琲:34.7856_134.8116",
-    "shop_name": "ただの珈琲",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "兵庫県高砂市神爪1丁目12-7 前田ビル1B",
-    "lat": 34.785591,
-    "lng": 134.811554,
-    "status": "closed",
-    "first_seen_at": "2024-10",
-    "closed_at": "2026-08-31",
-    "source_url": "https://takasago-mania.com/closed-tadano-coffee2/",
-    "is_featured": false,
-    "note": "曽根町から移転した自家焙煎店。2026年8月末閉店。"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:カレショップバラ本店:34.2333_135.1747",
-    "shop_name": "カレーショップバラ 本店",
-    "category": "カレー",
-    "categories": [
-      "カレー"
-    ],
-    "address": "和歌山県和歌山市本町1-43 和歌山京橋ビル1F",
-    "lat": 34.233292,
-    "lng": 135.174698,
-    "status": "closed",
-    "first_seen_at": "1960",
-    "closed_at": "2013-08-21",
-    "source_url": "https://wakayamashimpo.co.jp/2013/08/20130830_28790.html",
-    "is_featured": false,
-    "note": "ご当地バラカレー本店（閉店済） / わかやま新報(2013-08-30)で2013-08-21夜の火災焼失・休業確認"
-  },
-  {
-    "osm_id": "imozuru:kyoto-ramen-fukuya-old",
-    "shop_name": "ラーメン ふくや（旧店舗）",
-    "category": "ラーメン",
-    "address": "京都府向日市寺戸町渋川1-4",
-    "lat": 34.952576,
-    "lng": 135.705125,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-12-09 00:00:00+09",
-    "source_url": "https://kansai-kaiten.com/ramenfukuya-higashimuko2612/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:wakayama-wa-dining-kiyono-honten-closed",
-    "shop_name": "和 dining 清乃 本店",
-    "category": "ラーメン",
-    "address": "和歌山県有田市野510 パーラーキング1F",
-    "lat": 34.078654,
-    "lng": 135.131407,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-11-30 00:00:00+09",
-    "source_url": "https://kansai-kaiten.com/chukasobaharada-wakayamaarida2612/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:hyogo-araya-motomachi-closed",
-    "shop_name": "あら家",
-    "category": "和食",
-    "address": "兵庫県神戸市中央区元町通2-3-17",
-    "lat": 34.688053,
-    "lng": 135.187477,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://magazine.tabelog.com/articles/503392",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:osaka-hiraoka-coffee-old",
-    "shop_name": "平岡珈琲店（旧店舗）",
-    "category": "喫茶",
-    "address": "大阪府大阪市中央区瓦町3-6-11",
-    "lat": 34.685959,
-    "lng": 135.501443,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2025-12-28 00:00:00+09",
-    "source_url": "https://www.cafe-hiraoka.jp/news/338",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:キンシ正宗堀野記念館:35.0100_135.7514",
-    "shop_name": "キンシ正宗 堀野記念館",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "京都府京都市中京区堺町通二条上ル亀屋町172",
-    "lat": 35.009998,
-    "lng": 135.751389,
-    "status": "closed",
-    "first_seen_at": "1995",
-    "closed_at": "2023-07",
-    "source_url": "https://sakestreet.com/ja/media/sake-brewery-tour-in-kansai",
-    "is_featured": false,
-    "note": "町家・文庫蔵見学と有料試飲が可能な記念館。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:佳酒真楽まゆのあな:34.6767_135.5084",
-    "shop_name": "佳酒真楽 まゆのあな",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "大阪府大阪市中央区南船場1-9-23",
-    "lat": 34.67672,
-    "lng": 135.508423,
-    "status": "closed",
-    "first_seen_at": "",
-    "closed_at": "2019-04-27",
-    "source_url": "https://yamanaka-sake.jp/news/12502",
-    "is_featured": false,
-    "note": "山中酒の店直営だった南船場の名店（4月27日閉店・天神橋へ移行）。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:日本酒と串揚げ蔵:34.8324_134.6865",
@@ -3542,6 +4165,75 @@
     "note": "兵庫県内60蔵から約300種類の日本酒を扱う姫路駅直結の日本酒バー。"
   },
   {
+    "osm_id": "imozuru:ekiben-osaka-suiryoken-old-closed",
+    "shop_name": "旧・水了軒（大阪駅・新大阪駅 駅弁事業）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "大阪府大阪市淀川区野中北1-16-16",
+    "lat": 34.729869,
+    "lng": 135.481614,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2010-04-20",
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E4%BA%86%E8%BB%92",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:kinki:洋食春:34.6774_135.8329",
+    "shop_name": "洋食 春",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "address": "奈良県奈良市公納堂町14",
+    "lat": 34.677406,
+    "lng": 135.83287,
+    "status": "closed",
+    "first_seen_at": "2011-10",
+    "closed_at": "2026-11-23",
+    "source_url": "https://nara.goguynet.jp/2026/11/13/post-58770/",
+    "is_featured": false,
+    "note": "ならまちで15年営業、2026年11月閉店"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-kinki-shinosaka-naniwasoba-closed",
+    "shop_name": "浪花そば エキマルシェ新大阪店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "大阪府大阪市淀川区西中島5-16-1 JR新大阪駅3F 在来線改札内（エキマルシェ新大阪）",
+    "lat": 34.733483,
+    "lng": 135.500114,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-01-31",
+    "source_url": "https://rsj.co.jp/1828/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hyogo-awajiya-shinkobe-old-out-closed",
+    "shop_name": "淡路屋 JR新神戸駅 旧2Fコンコース改札外売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "兵庫県神戸市中央区加納町1-3-1 JR新神戸駅2F改札外コンコース",
+    "lat": 34.706722,
+    "lng": 135.196222,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-05-17",
+    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:焼酎bar麦家:34.6709_135.5024",
     "shop_name": "焼酎BAR 麦家",
     "category": "日本酒居酒屋",
@@ -3614,6 +4306,24 @@
     "note": "東寺駅近くの焼酎バー。2016年7月閉店（閉店時期裏取り: https://kyoto-sakurakomachi.com/_m/cafe/）。"
   },
   {
+    "osm_id": "imozuru:seed_tonkatsu:kinki:熟旨かつ丼よし平田辺店:33.7361_135.3654",
+    "shop_name": "熟旨かつ丼 よし平 田辺店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "和歌山県田辺市上の山1丁目6-14",
+    "lat": 33.736122,
+    "lng": 135.365402,
+    "status": "closed",
+    "first_seen_at": "2009-10",
+    "closed_at": "2014-07",
+    "source_url": "https://kurukuru-q.jp/store/1910.html",
+    "is_featured": false,
+    "note": "田辺発祥・有限会社よし平のローカル店"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:kinki:燗の美穂南船場旧店舗:34.6782_135.5044",
     "shop_name": "燗の美穂（南船場・旧店舗）",
     "category": "日本酒居酒屋",
@@ -3650,156 +4360,38 @@
     "note": "2026-03-01開店、2026-10-30営業終了。"
   },
   {
-    "osm_id": "imozuru:seed_sake_izakaya:kinki:酒菜房おためしや:34.8082_135.4454",
-    "shop_name": "酒菜房 おためしや",
-    "category": "日本酒居酒屋",
+    "osm_id": "imozuru:ekisoba-wakana-nishinomiyakitaguchi-ekimae",
+    "shop_name": "若菜そば 阪急西宮北口駅前店",
+    "category": "そば",
     "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
+      "そば",
+      "うどん"
     ],
-    "address": "大阪府池田市石橋1-2-17",
-    "lat": 34.808243,
-    "lng": 135.445389,
-    "status": "closed",
-    "first_seen_at": "",
-    "closed_at": "2025-08",
-    "source_url": "https://jiro.garden/spot/otameshiya/",
-    "is_featured": false,
-    "note": "石橋阪大前駅西口近くで30年営業した日本酒居酒屋。2025年8月初めに営業終了。"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:キッチン1番星:35.0080_135.9340",
-    "shop_name": "キッチン1番星",
-    "category": "洋食",
-    "categories": [
-      "洋食"
-    ],
-    "address": "滋賀県草津市矢橋町97-1 ビストロコートE",
-    "lat": 35.008034,
-    "lng": 135.933975,
-    "status": "closed",
-    "first_seen_at": "2026-01-09",
-    "closed_at": "2026-12-27",
-    "source_url": "https://kusatsuritto.goguynet.jp/2026/12/07/ichibanboshi/",
-    "is_featured": false,
-    "note": "手ごねハンバーグ店、2026年12月閉店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:レストランasa:34.9757_135.7513",
-    "shop_name": "レストラン ASA",
-    "category": "洋食",
-    "categories": [
-      "洋食"
-    ],
-    "address": "京都府京都市南区西九条西柳ノ内町36-5",
-    "lat": 34.975735,
-    "lng": 135.751266,
-    "status": "closed",
-    "first_seen_at": "",
-    "closed_at": "2026-03-31",
-    "source_url": "https://kyotopi.jp/articles/vsAFd",
-    "is_featured": false,
-    "note": "60年以上続いた町洋食、2026年3月閉店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:洋食春:34.6774_135.8329",
-    "shop_name": "洋食 春",
-    "category": "洋食",
-    "categories": [
-      "洋食"
-    ],
-    "address": "奈良県奈良市公納堂町14",
-    "lat": 34.677406,
-    "lng": 135.83287,
-    "status": "closed",
-    "first_seen_at": "2011-10",
-    "closed_at": "2026-11-23",
-    "source_url": "https://nara.goguynet.jp/2026/11/13/post-58770/",
-    "is_featured": false,
-    "note": "ならまちで15年営業、2026年11月閉店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:kinki:お好み焼美舟:34.7026_135.5009",
-    "shop_name": "お好み焼 美舟",
-    "category": "鉄板",
-    "categories": [
-      "鉄板"
-    ],
-    "address": "大阪府大阪市北区小松原町1-17",
-    "lat": 34.702572,
-    "lng": 135.500916,
-    "status": "closed",
-    "first_seen_at": "1948",
-    "closed_at": "2026",
-    "source_url": "https://yakitan.info/archives/mifune",
-    "is_featured": false,
-    "note": "1948年創業の阪急東通りの老舗。2026年閉店確認。"
-  },
-  {
-    "osm_id": "imozuru:ekiben-shiga-izutsuya-maibara-closed",
-    "shop_name": "お弁当の井筒屋 米原駅西口店（旧・井筒屋）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "滋賀県米原市下多良2丁目1番（米原駅西口周辺）",
-    "lat": 35.314722,
-    "lng": 136.29,
+    "address": "兵庫県西宮市高松町6-20（阪急西宮北口駅・東改札口外階段下りてすぐ）",
+    "lat": 34.745956,
+    "lng": 135.356597,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2025-02-28",
-    "source_url": "https://rail.hobidas.com/rmnews/511194/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-wakayama-marushin-shingu",
-    "shop_name": "丸新（有限会社丸新・新宮駅弁）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "和歌山県新宮市徐福2丁目1-1（販売駅: JR新宮駅／旧調製元: 新宮市新宮7032）",
-    "lat": 33.725166,
-    "lng": 135.994111,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://kfm.sakura.ne.jp/ekiben/30wakayama_sing.htm",
+    "closed_at": "2024-03-31",
+    "source_url": "https://wakana-s.com/%E3%80%8E%E8%8B%A5%E8%8F%9C%E3%81%9D%E3%81%B0-%E9%98%AA%E6%80%A5%E8%A5%BF%E5%AE%AE%E5%8C%97%E5%8F%A3%E9%A7%85%E5%89%8D%E5%BA%97%E3%80%8F%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
     "rating": null,
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekiben-osaka-suiryoken-old-closed",
-    "shop_name": "旧・水了軒（大阪駅・新大阪駅 駅弁事業）",
-    "category": "駅弁",
+    "osm_id": "imozuru:ekisoba-wakana-nagaokatenjin",
+    "shop_name": "若菜そば 阪急長岡天神店",
+    "category": "そば",
     "categories": [
-      "駅弁"
+      "そば",
+      "うどん"
     ],
-    "address": "大阪府大阪市淀川区野中北1-16-16",
-    "lat": 34.729869,
-    "lng": 135.481614,
+    "address": "京都府長岡京市天神1丁目30-1（阪急長岡天神駅）",
+    "lat": 34.925346,
+    "lng": 135.692704,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2010-04-20",
-    "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E4%BA%86%E8%BB%92",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hyogo-awajiya-shinkobe-old-out-closed",
-    "shop_name": "淡路屋 JR新神戸駅 旧2Fコンコース改札外売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "兵庫県神戸市中央区加納町1-3-1 JR新神戸駅2F改札外コンコース",
-    "lat": 34.706722,
-    "lng": 135.196222,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-05-17",
-    "source_url": "https://www.awajiya.co.jp/260517-2/",
+    "closed_at": "2024-05-06",
+    "source_url": "https://wakana-s.com/%E3%80%8E%E8%8B%A5%E8%8F%9C%E3%81%9D%E3%81%B0-%E9%98%AA%E6%80%A5%E9%95%B7%E5%B2%A1%E5%A4%A9%E7%A5%9E%E5%BA%97%E3%80%8F%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
     "rating": null,
     "is_featured": false
   },
@@ -3819,5 +4411,40 @@
     "source_url": "https://kfm.sakura.ne.jp/ekiben/26kyoto_kyotosus.htm",
     "rating": null,
     "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:kinki:酒菜房おためしや:34.8082_135.4454",
+    "shop_name": "酒菜房 おためしや",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "大阪府池田市石橋1-2-17",
+    "lat": 34.808243,
+    "lng": 135.445389,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2025-08",
+    "source_url": "https://jiro.garden/spot/otameshiya/",
+    "is_featured": false,
+    "note": "石橋阪大前駅西口近くで30年営業した日本酒居酒屋。2025年8月初めに営業終了。"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:kinki:銀閣寺ラメンしらかわ:35.0276_135.7911",
+    "shop_name": "銀閣寺ラーメン しらかわ",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "京都府京都市左京区浄土寺西田町63-1",
+    "lat": 35.027565,
+    "lng": 135.791092,
+    "status": "closed",
+    "first_seen_at": "1993",
+    "closed_at": "2026-08",
+    "source_url": "https://kyotopi.jp/articles/ramen-shirakawa-close",
+    "is_featured": false,
+    "note": "ますたに系譜。2026年8月末閉店"
   }
 ]

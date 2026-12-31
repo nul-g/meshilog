@@ -1,34 +1,320 @@
 [
   {
-    "osm_id": "imozuru:sato-yosuke-sohonten",
-    "shop_name": "佐藤養助 総本店",
-    "category": "うどん",
-    "address": "秋田県湯沢市稲庭町字稲庭80",
-    "lat": 39.107041,
-    "lng": 140.582432,
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:alldaydining月のみち:38.9207_139.8442",
+    "shop_name": "ALL DAY DINING 月のみち",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋",
+      "和食"
+    ],
+    "address": "山形県酒田市幸町1丁目10-20",
+    "lat": 38.920727,
+    "lng": 139.844223,
     "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-3600035",
-    "rating": 4.4,
-    "is_featured": true
+    "first_seen_at": "2020-11-28",
+    "closed_at": "",
+    "source_url": "https://tsukinohotel.jp/news/1147/",
+    "is_featured": false,
+    "note": "酒田駅前・月のホテル内ダイニング。山形の地酒を提供。"
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:麺屋稲庭養助本店:39.0969_140.5958",
-    "shop_name": "麺屋 稲庭養助本店",
-    "category": "うどん",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:branzinoakita:39.7165_140.1245",
+    "shop_name": "Branzi-no Akita",
+    "category": "イタリアン",
     "categories": [
-      "うどん"
+      "イタリアン"
     ],
-    "address": "秋田県湯沢市稲庭町字稲庭20",
-    "lat": 39.096867,
-    "lng": 140.595795,
+    "address": "秋田県秋田市中通2丁目2-7 トラストワンビル21 B1階",
+    "lat": 39.716454,
+    "lng": 140.124466,
+    "status": "open",
+    "first_seen_at": "2020-09",
+    "closed_at": "",
+    "source_url": "https://www.akitacci.or.jp/company/branzi-no-akita/",
+    "is_featured": false,
+    "note": "秋田食材とイタリア郷土料理の創作店"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:cafébohne:43.0659_141.3059",
+    "shop_name": "CAFÉ BOHNE",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "北海道札幌市中央区宮の森4条4丁目1-43",
+    "lat": 43.065853,
+    "lng": 141.305862,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://www.sato-yoske.co.jp/shop/info-2/",
+    "source_url": "https://coffee-otaku.com/archives/3884",
     "is_featured": false,
-    "note": "佐藤養助商店直営の稲庭うどん店"
+    "note": "東京カフェ・バッハ修業の独立店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:coffeerestaurant&boutiqu:38.2170_140.3483",
+    "shop_name": "Coffee Restaurant & Boutique mari",
+    "category": "喫茶",
+    "categories": [
+      "喫茶",
+      "カレー"
+    ],
+    "address": "山形県山形市大字上桜田29-4",
+    "lat": 38.216969,
+    "lng": 140.348282,
+    "status": "open",
+    "first_seen_at": "2023-01",
+    "closed_at": "",
+    "source_url": "https://bongheiberg.yamagata.jp/yamagatashi-mari/",
+    "is_featured": false,
+    "note": "1972年創業、2023年にあこや町より移転"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:curryandspicedishes笑夢:37.7656_140.4597",
+    "shop_name": "Curry and Spice dishes 笑夢",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "address": "福島県福島市森合字西養山1",
+    "lat": 37.765648,
+    "lng": 140.459717,
+    "status": "open",
+    "first_seen_at": "2006",
+    "closed_at": "",
+    "source_url": "https://www.fukushima-iju.jp/spot/detail_47.html",
+    "is_featured": false,
+    "note": "福島県立美術館内のスパイスカレー店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:frutto:39.7088_140.1152",
+    "shop_name": "FRUTTO",
+    "category": "イタリアン",
+    "categories": [
+      "イタリアン"
+    ],
+    "address": "秋田県秋田市楢山登町3-5",
+    "lat": 39.708771,
+    "lng": 140.115219,
+    "status": "open",
+    "first_seen_at": "2018",
+    "closed_at": "",
+    "source_url": "https://frutto-akita.com/",
+    "is_featured": false,
+    "note": "秋田市楢山登町の薪火イタリアン個人店"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:kokushuば美酒家:37.3973_140.3850",
+    "shop_name": "KOKUSHUばー 美酒家",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "福島県郡山市駅前1丁目4-1 クイーンビル102",
+    "lat": 37.397324,
+    "lng": 140.38501,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.hotpepper.jp/strJ004445086/",
+    "is_featured": false,
+    "note": "郡山駅徒歩3分。「全国銘酒の旅」を掲げる日本酒バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:owl:40.6017_140.4712",
+    "shop_name": "OWL",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "青森県弘前市新鍛冶町7-5 山本店舗1F",
+    "lat": 40.601734,
+    "lng": 140.471161,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://towada-mania.jp/store/restaurant/g4msmtk7n5",
+    "is_featured": false,
+    "note": "弘前市新鍛冶町の立ち飲み地酒バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:restauranthachi仙台本店:38.2603_140.8817",
+    "shop_name": "Restaurant HACHI 仙台本店",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "address": "宮城県仙台市青葉区中央1丁目1-1 JR仙台駅3F",
+    "lat": 38.260338,
+    "lng": 140.881699,
+    "status": "open",
+    "first_seen_at": "2015-12-25",
+    "closed_at": "",
+    "source_url": "https://www.maido-8.com/hachisendaieki/",
+    "is_featured": false,
+    "note": "ハンバーグとナポリタンの仙台地元洋食"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:rtable:39.7098_140.1220",
+    "shop_name": "Rtable",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "秋田県秋田市南通みその町4-57",
+    "lat": 39.709827,
+    "lng": 140.122009,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://rtable.fun/",
+    "is_featured": false,
+    "note": "米粉パン等を扱う秋田市内のベーカリー"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:sakeつなぐ:40.5078_141.4928",
+    "shop_name": "SAKEつなぐ",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "青森県八戸市鷹匠小路8-3 P01ビル2F",
+    "lat": 40.507771,
+    "lng": 141.492767,
+    "status": "open",
+    "first_seen_at": "2021-06",
+    "closed_at": "",
+    "source_url": "https://towada-mania.jp/store/restaurant/jg0ressbjk19",
+    "is_featured": false,
+    "note": "3種飲み比べセット等を提供する八戸市鷹匠小路の日本酒バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:shochubarあきば〜:43.0536_141.3542",
+    "shop_name": "SHOCHU BAR あきば〜",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "北海道札幌市中央区南6条西3丁目6-22 秋水ビル 3F",
+    "lat": 43.053623,
+    "lng": 141.354187,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.shochuakibar.com/",
+    "is_featured": false,
+    "note": "常時100種以上の焼酎を揃える隠れ家焼酎バー。2026年12月時点で森伊蔵・八幡・甑州 白纏・GLOW EP05等の入荷情報あり。"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:yamagatamarket＆kakuuchi凹:38.2466_140.3355",
+    "shop_name": "YAMAGATA MARKET＆KAKUUCHI 凹BOCO",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "山形県山形市十日町2丁目1-8",
+    "lat": 38.246632,
+    "lng": 140.33551,
+    "status": "open",
+    "first_seen_at": "2026-12-17",
+    "closed_at": "",
+    "source_url": "https://beninokura.com/14590",
+    "is_featured": false,
+    "note": "2026年12月17日開業。山形まるごと館紅の蔵内の角打ち＆マーケット。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:boulangeriecoron本店:43.0650_141.3600",
+    "shop_name": "boulangerie coron 本店",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "北海道札幌市中央区北2条東3-2-4 prod.23 1F",
+    "lat": 43.064957,
+    "lng": 141.359985,
+    "status": "open",
+    "first_seen_at": "2012",
+    "closed_at": "",
+    "source_url": "https://tsplus.asahi.co.jp/spot/1503494",
+    "is_featured": false,
+    "note": "シニフィアン出身シェフの札幌店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:parfumcoffee:37.3687_140.3780",
+    "shop_name": "parfum coffee",
+    "category": "喫茶",
+    "categories": [
+      "喫茶",
+      "カフェ"
+    ],
+    "address": "福島県郡山市安積町日出山3-37",
+    "lat": 37.36871,
+    "lng": 140.378021,
+    "status": "open",
+    "first_seen_at": "2020-08",
+    "closed_at": "",
+    "source_url": "https://www.fukulabo.net/shop/shop.shtml?s=9253",
+    "is_featured": false,
+    "note": "郡山市南部の個人経営喫茶・カフェ"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:sapporowashudokoro林家:43.0580_141.3519",
+    "shop_name": "sapporo washu dokoro 林家",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "北海道札幌市中央区南2条西4丁目12-5 乙井ビル B1F",
+    "lat": 43.058033,
+    "lng": 141.351929,
+    "status": "open",
+    "first_seen_at": "2013-06-01",
+    "closed_at": "",
+    "source_url": "http://sapporo-hayashiya.com/",
+    "is_featured": false,
+    "note": "和酒専門店。豊富な日本酒に加え、樽仕込み焼酎など各種焼酎を揃える。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:sushi力:38.9161_139.8379",
+    "shop_name": "sushi力",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "address": "山形県酒田市中町1-10-23",
+    "lat": 38.916107,
+    "lng": 139.837921,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://sakata.mypl.net/shop/00000360491/",
+    "is_featured": false,
+    "note": "酒田市中町に構える地域密着の寿司店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:toarucafe:38.2520_140.3352",
+    "shop_name": "toaru Cafe",
+    "category": "カフェ",
+    "categories": [
+      "カフェ",
+      "スイーツ"
+    ],
+    "address": "山形県山形市木の実町10-36 1F",
+    "lat": 38.252022,
+    "lng": 140.335175,
+    "status": "open",
+    "first_seen_at": "2022-01-15",
+    "closed_at": "",
+    "source_url": "https://bongheiberg.yamagata.jp/yamagatashi-toarucafe/",
+    "is_featured": false,
+    "note": "クレープが評判の山形市木の実町カフェ"
   },
   {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:うなぎ竹亭本店:38.2966_140.9072",
@@ -48,287 +334,74 @@
     "note": "昭和40年創業。仙台の老舗うなぎ専門店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:川よし:40.8286_140.7466",
-    "shop_name": "川よし",
-    "category": "うなぎ",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:うろこや総本店:38.5939_140.3900",
+    "shop_name": "うろこや総本店",
+    "category": "スイーツ",
     "categories": [
-      "うなぎ"
+      "スイーツ"
     ],
-    "address": "青森県青森市本町3丁目2-4",
-    "lat": 40.828632,
-    "lng": 140.746613,
+    "address": "山形県尾花沢市尾花沢1524",
+    "lat": 38.593933,
+    "lng": 140.389999,
     "status": "open",
-    "first_seen_at": "1935",
+    "first_seen_at": "1684",
     "closed_at": "",
-    "source_url": "https://4travel.jp/dm_shisetsu/10188287",
+    "source_url": "https://www.e-urokoya.com/company/",
     "is_featured": false,
-    "note": "青森市本町の地元で人気のうなぎ専門店"
+    "note": "1684年創業、山形の老舗和洋菓子店。"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:開盛庵:38.2576_140.8731",
-    "shop_name": "開盛庵",
-    "category": "うなぎ",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:お好み焼き鉄板barかぐら:43.1130_141.2452",
+    "shop_name": "お好み焼き 鉄板BAR かぐら",
+    "category": "鉄板",
     "categories": [
-      "うなぎ"
+      "鉄板"
     ],
-    "address": "宮城県仙台市青葉区一番町1丁目2-21",
-    "lat": 38.257622,
-    "lng": 140.873077,
-    "status": "open",
-    "first_seen_at": "1880",
-    "closed_at": "",
-    "source_url": "https://unagi-kaiseian.jp/",
-    "is_featured": false,
-    "note": "明治13年創業、仙台一番町の老舗うなぎ店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:鰻のえびや:37.4972_139.9304",
-    "shop_name": "鰻のえびや",
-    "category": "うなぎ",
-    "categories": [
-      "うなぎ"
-    ],
-    "address": "福島県会津若松市馬場町1番21号",
-    "lat": 37.497234,
-    "lng": 139.930405,
-    "status": "open",
-    "first_seen_at": "1902",
-    "closed_at": "",
-    "source_url": "https://unaginoebiya.co.jp/",
-    "is_featured": false,
-    "note": "明治35年創業、会津若松の老舗うなぎ店"
-  },
-  {
-    "osm_id": "imozuru:pairon-morioka-honten",
-    "shop_name": "白龍 本店",
-    "category": "その他",
-    "address": "岩手県盛岡市内丸5-15",
-    "lat": 39.702257,
-    "lng": 141.152121,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-1300211",
-    "rating": 4.0,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tohoku-akita-shirakamian",
-    "shop_name": "しらかみ庵",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "秋田県秋田市中通7丁目1-2 JR秋田駅 中央改札口前",
-    "lat": 39.716842,
-    "lng": 140.129747,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://sekineya.jp/shop_category/shirakamian/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-hokkaido-sapporo-bensaitei-56",
-    "shop_name": "そば処 弁菜亭 5・6番ホーム売店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "駅弁"
-    ],
-    "address": "北海道札幌市北区北6条西4丁目1-1 JR札幌駅 改札内 5・6番ホーム",
-    "lat": 43.068611,
-    "lng": 141.350778,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ekiben-sapporo.net/corporate",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-aoimori-misawa-toutetsu",
-    "shop_name": "とうてつ駅そば 三沢駅前店",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "ラーメン"
-    ],
-    "address": "青森県三沢市犬落瀬古間木355-2 駅前交流プラザみーくる1F（改札外・西口側）",
-    "lat": 40.669428,
-    "lng": 141.353664,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://aomori-tourism.com/blog/2020/08/22371.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-sanriku-kuji-riastei",
-    "shop_name": "三陸リアス亭",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "駅弁"
-    ],
-    "address": "岩手県久慈市中央3-38-2 三陸鉄道久慈駅舎内（改札外）",
-    "lat": 40.190278,
-    "lng": 141.770722,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.sanrikutetsudou.com/%E9%A7%85%E6%83%85%E5%A0%B1/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:伊達翁:42.4584_140.8864",
-    "shop_name": "伊達 翁",
-    "category": "そば",
-    "categories": [
-      "そば"
-    ],
-    "address": "北海道伊達市弄月町239-3",
-    "lat": 42.458427,
-    "lng": 140.886368,
+    "address": "北海道札幌市手稲区富丘3条7丁目1-68 リンデンビル1F",
+    "lat": 43.113049,
+    "lng": 141.245209,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://okina-daruma.com/group/201403171738_15",
+    "source_url": "https://oshimachi.jp/spots/85567",
     "is_featured": false,
-    "note": "翁達磨グループ公式掲載"
+    "note": "札幌・手稲区の地域密着お好み焼き・鉄板焼き店。"
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:帯広お福:42.8906_143.1865",
-    "shop_name": "帯広 お福",
-    "category": "そば",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:お寿司と旬彩料理たちばな:38.2604_140.8719",
+    "shop_name": "お寿司と旬彩料理たちばな",
+    "category": "寿司",
     "categories": [
-      "そば"
+      "寿司"
     ],
-    "address": "北海道帯広市西十四条南35-1-16 野々村ビル",
-    "lat": 42.890587,
-    "lng": 143.186508,
+    "address": "宮城県仙台市青葉区一番町3-3-25 たちばなビル",
+    "lat": 38.26041,
+    "lng": 140.871857,
     "status": "open",
-    "first_seen_at": "",
+    "first_seen_at": "1946",
     "closed_at": "",
-    "source_url": "https://okina-daruma.com/group/201407021551_223",
+    "source_url": "https://tachibana.foodre.jp/",
     "is_featured": false,
-    "note": "翁達磨グループ公式掲載"
+    "note": "創業約1世紀、仙台づけ丼が名物の寿司店"
   },
   {
-    "osm_id": "imozuru:ekisoba-hokkaido-asahikawa-tachuri",
-    "shop_name": "旭川駅立売商会 旭川駅構内コンコース売店",
-    "category": "そば",
+    "osm_id": "imozuru:aomori-osanai",
+    "shop_name": "お食事処 おさない",
+    "category": "定食",
     "categories": [
-      "そば",
-      "駅弁"
-    ],
-    "address": "北海道旭川市宮下通8丁目3-1 JR旭川駅構内 コンコース",
-    "lat": 43.762694,
-    "lng": 142.358556,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ekiben.ne.jp/asahikawa",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:札幌喜香庵:43.0543_141.3309",
-    "shop_name": "札幌 喜香庵",
-    "category": "そば",
-    "categories": [
-      "そば"
-    ],
-    "address": "北海道札幌市中央区南三条西17-291 すずかけビル2F",
-    "lat": 43.054283,
-    "lng": 141.330856,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://okina-daruma.com/group/201403171739_19",
-    "is_featured": false,
-    "note": "翁達磨グループ加盟店"
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tohoku-sendai-mori",
-    "shop_name": "立ちそば処 杜",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
+      "定食",
+      "海鮮",
       "カレー"
     ],
-    "address": "宮城県仙台市青葉区中央1-1-1 JR仙台駅 2F 在来線中央改札口となり",
-    "lat": 38.260278,
-    "lng": 140.882222,
+    "address": "青森県青森市新町1-1-17 1F",
+    "lat": 40.82799,
+    "lng": 140.735975,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.kobayashibento.com/shop/mori/",
+    "source_url": "https://www.ippinshinmachi.com/shop-info/osanai/",
     "rating": null,
     "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tohoku-fukushima-taka",
-    "shop_name": "立ちそば処鷹 福島",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "福島県福島市栄町1-1 JR福島駅 2F 新幹線改札内",
-    "lat": 37.754094,
-    "lng": 140.460294,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.livit.jregroup.ne.jp/detail/351",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-tohoku-koriyama-taka",
-    "shop_name": "立ちそば処鷹 郡山",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん",
-      "カレー"
-    ],
-    "address": "福島県郡山市燧田195 JR郡山駅 2F 新幹線改札内外",
-    "lat": 37.397778,
-    "lng": 140.388333,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.livit.jregroup.ne.jp/detail/283",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-aoimori-noheji-pakupaku",
-    "shop_name": "駅そばパクパク",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "青森県上北郡野辺地町字上小中野49-2 野辺地駅構内",
-    "lat": 40.855419,
-    "lng": 141.119761,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://terekurashi.com/matsuko-curry-soba-shops/",
-    "rating": null,
-    "is_featured": false
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:かつ徳平岸店:43.0245_141.3669",
@@ -385,6 +458,40 @@
     "note": "精養軒運営の地元老舗とんかつ専門店"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:かど屋四条店:43.0559_141.3557",
+    "shop_name": "かど屋 四条店",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "北海道札幌市中央区南四条西2丁目 わたなべビル1F",
+    "lat": 43.055874,
+    "lng": 141.355698,
+    "status": "open",
+    "first_seen_at": "1957",
+    "closed_at": "",
+    "source_url": "https://www.unagi.co.jp/shops/h02",
+    "is_featured": false,
+    "note": "昭和32年創業。札幌の老舗うなぎ店"
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-kanaya-oshamambe",
+    "shop_name": "かにめし本舗かなや 本店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道山越郡長万部町字長万部40-2",
+    "lat": 42.513127,
+    "lng": 140.376997,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://www.e-kanaya.com/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:かねまる食堂:37.0912_139.5326",
     "shop_name": "かねまる食堂",
     "category": "とんかつ",
@@ -401,6 +508,113 @@
     "source_url": "https://www.tobu.co.jp/odekake/enjoy/aizu/01.html/",
     "is_featured": false,
     "note": "南会津エリアで知られるソースカツ丼の名店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:きくよ食堂函館朝市本店:41.7726_140.7249",
+    "shop_name": "きくよ食堂 函館朝市本店",
+    "category": "海鮮",
+    "categories": [
+      "海鮮"
+    ],
+    "address": "北海道函館市若松町11番15号",
+    "lat": 41.772629,
+    "lng": 140.724899,
+    "status": "open",
+    "first_seen_at": "1956",
+    "closed_at": "",
+    "source_url": "https://hakodate-kikuyo.com/",
+    "is_featured": false,
+    "note": "昭和31年創業。函館朝市の老舗海鮮食堂"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tohoku-akita-shirakamian",
+    "shop_name": "しらかみ庵",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "秋田県秋田市中通7丁目1-2 JR秋田駅 中央改札口前",
+    "lat": 39.716842,
+    "lng": 140.129747,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://sekineya.jp/shop_category/shirakamian/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:すし善本店:43.0568_141.3158",
+    "shop_name": "すし善 本店",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "address": "北海道札幌市中央区北1条西27丁目2-7",
+    "lat": 43.056847,
+    "lng": 141.315765,
+    "status": "open",
+    "first_seen_at": "1971",
+    "closed_at": "",
+    "source_url": "https://sushizen.co.jp/store/honten/",
+    "is_featured": false,
+    "note": "札幌円山の老舗寿司店。円山公園駅徒歩3分"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:そばの店ひらま:37.9535_140.1554",
+    "shop_name": "そばの店 ひらま",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "山形県米沢市浅川1314-16",
+    "lat": 37.953487,
+    "lng": 140.155396,
+    "status": "open",
+    "first_seen_at": "1972",
+    "closed_at": "",
+    "source_url": "https://tsplus.asahi.co.jp/spot/14401304",
+    "is_featured": false,
+    "note": "米沢ラーメン名店。自家製細縮れ麺・煮干し醤油。"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hokkaido-sapporo-bensaitei-56",
+    "shop_name": "そば処 弁菜亭 5・6番ホーム売店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "駅弁"
+    ],
+    "address": "北海道札幌市北区北6条西4丁目1-1 JR札幌駅 改札内 5・6番ホーム",
+    "lat": 43.068611,
+    "lng": 141.350778,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekiben-sapporo.net/corporate",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-aoimori-misawa-toutetsu",
+    "shop_name": "とうてつ駅そば 三沢駅前店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "ラーメン"
+    ],
+    "address": "青森県三沢市犬落瀬古間木355-2 駅前交流プラザみーくる1F（改札外・西口側）",
+    "lat": 40.669428,
+    "lng": 141.353664,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://aomori-tourism.com/blog/2020/08/22371.html",
+    "rating": null,
+    "is_featured": true
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:とんかつとん八本店:38.2400_140.3147",
@@ -602,6 +816,40 @@
     "note": "会津ソースカツ丼で知られる地元人気とんかつ店。"
   },
   {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:ぴょんぴょん舎盛岡駅前店:39.7022_141.1380",
+    "shop_name": "ぴょんぴょん舎 盛岡駅前店",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "岩手県盛岡市盛岡駅前通9-3",
+    "lat": 39.702206,
+    "lng": 141.137985,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.pyonpyonsya.co.jp/shop/shop02/",
+    "is_featured": false,
+    "note": "盛岡冷麺・焼肉の代表格"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:まるかいらめん:40.8285_140.7408",
+    "shop_name": "まるかいらーめん",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "青森県青森市安方2-2-16",
+    "lat": 40.828514,
+    "lng": 140.740799,
+    "status": "open",
+    "first_seen_at": "1956",
+    "closed_at": "",
+    "source_url": "https://tsplus.asahi.co.jp/spot/pn0003054",
+    "is_featured": false,
+    "note": "津軽煮干し醤油の老舗。1956年創業。"
+  },
+  {
     "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:まるやま郡山本店:37.3717_140.3587",
     "shop_name": "まるやま 郡山本店",
     "category": "とんかつ",
@@ -618,6 +866,109 @@
     "source_url": "https://www.maruzu.com/company/",
     "is_featured": false,
     "note": "郡山市安積エリアの定番とんかつ専門店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:みなと食堂:40.5231_141.5270",
+    "shop_name": "みなと食堂",
+    "category": "海鮮",
+    "categories": [
+      "海鮮"
+    ],
+    "address": "青森県八戸市湊町久保45-1",
+    "lat": 40.523136,
+    "lng": 141.526962,
+    "status": "open",
+    "first_seen_at": "2001",
+    "closed_at": "",
+    "source_url": "https://rurubu.jp/andmore/article/20278",
+    "is_featured": false,
+    "note": "八戸陸奥湊駅近く、ひらめ丼が看板の食堂"
+  },
+  {
+    "osm_id": "imozuru:seed_regional_ff_fam:hokkaido_tohoku:みよしの狸小路店:43.0573_141.3553",
+    "shop_name": "みよしの 狸小路店",
+    "category": "ファストフード",
+    "categories": [
+      "ファストフード"
+    ],
+    "address": "北海道札幌市中央区南3条西2丁目16-4",
+    "lat": 43.057285,
+    "lng": 141.355255,
+    "status": "open",
+    "first_seen_at": "1967-05",
+    "closed_at": "",
+    "source_url": "http://www.tenfood.co.jp/e2_annai.htm",
+    "is_featured": false,
+    "note": "昭和42年5月創業。札幌のぎょうざ＆カレー名物店"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:やきとりの一平本店:42.3530_141.0161",
+    "shop_name": "やきとりの一平 本店",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "北海道室蘭市中島町1-17-3",
+    "lat": 42.353004,
+    "lng": 141.016068,
+    "status": "open",
+    "first_seen_at": "1950",
+    "closed_at": "",
+    "source_url": "https://www.e-ippei.com/about/",
+    "is_featured": false,
+    "note": "室蘭やきとり老舗。豚肉と玉ねぎに洋からし。1950年輪西創業"
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:アマクチホノカamakuchihonoca:40.8241_140.7505",
+    "shop_name": "アマクチホノカ AMAKUCHI HONOCA",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "青森県青森市橋本1丁目2-23 浦町はしもと館2階204",
+    "lat": 40.824062,
+    "lng": 140.750458,
+    "status": "open",
+    "first_seen_at": "2021-08-03",
+    "closed_at": "",
+    "source_url": "https://aomori-tourism.com/blog/2019/09/21191.html",
+    "is_featured": false,
+    "note": "約200銘柄を揃える青森市の日本酒バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:アルケッチァノ:38.7081_139.8421",
+    "shop_name": "アル・ケッチァーノ",
+    "category": "イタリアン",
+    "categories": [
+      "イタリアン"
+    ],
+    "address": "山形県鶴岡市遠賀原字稲荷43",
+    "lat": 38.708111,
+    "lng": 139.842072,
+    "status": "open",
+    "first_seen_at": "2022-07-07",
+    "closed_at": "",
+    "source_url": "https://mokkedano.net/spot/31069",
+    "is_featured": false,
+    "note": "2022年7月に移転、庄内食材のコース料理"
+  },
+  {
+    "osm_id": "imozuru:ekiben-fukushima-fukumameya-koriyama",
+    "shop_name": "エキナカスタンド福豆屋（郡山駅構内）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "福島県郡山市燧田195 郡山駅構内",
+    "lat": 37.39815,
+    "lng": 140.38846,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.fukumameya.co.jp/",
+    "rating": 3.9,
+    "is_featured": true
   },
   {
     "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:カツ亭松川本店:37.6365_140.4870",
@@ -638,164 +989,40 @@
     "note": "福島市南部の大型とんかつ専門店（全100席・駐車場60台）。"
   },
   {
-    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:元祖煮込みソスカツ丼なかじま:37.4973_139.9329",
-    "shop_name": "元祖煮込みソースカツ丼 なかじま",
-    "category": "とんかつ",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:コヒ&パスタチコ:39.1409_141.1382",
+    "shop_name": "コーヒー&パスタ チコ",
+    "category": "カフェ",
     "categories": [
-      "とんかつ",
-      "定食"
+      "カフェ",
+      "洋食",
+      "カレー"
     ],
-    "address": "福島県会津若松市上町2-39",
-    "lat": 37.497314,
-    "lng": 139.932938,
-    "status": "open",
-    "first_seen_at": "1948",
-    "closed_at": "",
-    "source_url": "https://www.aizukanko.com/spot/1193",
-    "is_featured": false,
-    "note": "会津ソースカツ丼の代表格。ソースカツ丼・煮込みソースカツ丼が看板。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:十文字屋:37.5528_139.9520",
-    "shop_name": "十文字屋",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "福島県会津若松市河東町浅山字堂ヶ入丙1602",
-    "lat": 37.552799,
-    "lng": 139.952026,
-    "status": "open",
-    "first_seen_at": "1989",
-    "closed_at": "",
-    "source_url": "https://jumonjiya-bandaikatsu.com/",
-    "is_featured": false,
-    "note": "ボリューム満点の会津ソースカツ丼（磐梯カツ丼）で有名な人気店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:原食堂:40.8215_140.7623",
-    "shop_name": "原食堂",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "青森県青森市松原1-14-6",
-    "lat": 40.821533,
-    "lng": 140.762253,
+    "address": "岩手県奥州市水沢大畑小路41-41",
+    "lat": 39.140938,
+    "lng": 141.138184,
     "status": "open",
     "first_seen_at": "",
     "closed_at": "",
-    "source_url": "http://niboshikai.com/gallery/%E5%8E%9F%E9%A3%9F%E5%A0%82/",
+    "source_url": "https://oshu.mypl.net/shop/00000346837/",
     "is_featured": false,
-    "note": "創業60年超の老舗食堂、かつ丼が人気"
+    "note": "奥州市水沢で洋食とカレーを出す喫茶店"
   },
   {
-    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:和風とんかつ専門店とん悦:41.7618_140.7197",
-    "shop_name": "和風とんかつ専門店 とん悦",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食",
-      "和食"
-    ],
-    "address": "北海道函館市宝来町22-2",
-    "lat": 41.761826,
-    "lng": 140.71965,
-    "status": "open",
-    "first_seen_at": "1971",
-    "closed_at": "",
-    "source_url": "https://iko-yo.net/facilities/7921",
-    "is_featured": false,
-    "note": "函館の和風とんかつ専門店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:平田牧場ホテルメトロポリタン山形店:38.2484_140.3280",
-    "shop_name": "平田牧場 ホテルメトロポリタン山形店",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "山形県山形市香澄町1-1-1 ホテルメトロポリタン山形2F",
-    "lat": 38.248405,
-    "lng": 140.327972,
-    "status": "open",
-    "first_seen_at": "2010-02",
-    "closed_at": "",
-    "source_url": "https://www.hiraboku.info/shop/metropolitan/",
-    "is_featured": false,
-    "note": "山形ブランド豚（平田牧場三元豚・金華豚）の直営とんかつ・豚肉料理店。"
-  },
-  {
-    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:白孔雀食堂:37.4944_139.9404",
-    "shop_name": "白孔雀食堂",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "福島県会津若松市宮町10-37",
-    "lat": 37.494381,
-    "lng": 139.940414,
-    "status": "open",
-    "first_seen_at": "1945",
-    "closed_at": "",
-    "source_url": "https://www.tobu.co.jp/odekake/enjoy/aizu/01.html/",
-    "is_featured": false,
-    "note": "会津若松の名物ソースカツ丼老舗。売り切れ次第終了。"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:branzinoakita:39.7165_140.1245",
-    "shop_name": "Branzi-no Akita",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:チロル仙台店:38.2617_140.8780",
+    "shop_name": "チロル仙台店",
     "category": "イタリアン",
     "categories": [
       "イタリアン"
     ],
-    "address": "秋田県秋田市中通2丁目2-7 トラストワンビル21 B1階",
-    "lat": 39.716454,
-    "lng": 140.124466,
+    "address": "宮城県仙台市青葉区中央2-6-6 多楽茶屋B1F",
+    "lat": 38.261669,
+    "lng": 140.878006,
     "status": "open",
-    "first_seen_at": "2020-09",
+    "first_seen_at": "1970",
     "closed_at": "",
-    "source_url": "https://www.akitacci.or.jp/company/branzi-no-akita/",
+    "source_url": "https://tirol-sendai.gorp.jp/",
     "is_featured": false,
-    "note": "秋田食材とイタリア郷土料理の創作店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:frutto:39.7088_140.1152",
-    "shop_name": "FRUTTO",
-    "category": "イタリアン",
-    "categories": [
-      "イタリアン"
-    ],
-    "address": "秋田県秋田市楢山登町3-5",
-    "lat": 39.708771,
-    "lng": 140.115219,
-    "status": "open",
-    "first_seen_at": "2018",
-    "closed_at": "",
-    "source_url": "https://frutto-akita.com/",
-    "is_featured": false,
-    "note": "秋田市楢山登町の薪火イタリアン個人店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:アルケッチァノ:38.7081_139.8421",
-    "shop_name": "アル・ケッチァーノ",
-    "category": "イタリアン",
-    "categories": [
-      "イタリアン"
-    ],
-    "address": "山形県鶴岡市遠賀原字稲荷43",
-    "lat": 38.708111,
-    "lng": 139.842072,
-    "status": "open",
-    "first_seen_at": "2022-07-07",
-    "closed_at": "",
-    "source_url": "https://mokkedano.net/spot/31069",
-    "is_featured": false,
-    "note": "2022年7月に移転、庄内食材のコース料理"
+    "note": "創業47年を数える仙台老舗イタリアン"
   },
   {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:トラットリアテルツィナ:43.0582_141.3486",
@@ -815,6 +1042,43 @@
     "note": "レンガ館から移転した道産食材イタリアン名店。"
   },
   {
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:トリとヤサイとサケともやん:38.2731_140.8687",
+    "shop_name": "トリとヤサイとサケ ともやん",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "居酒屋"
+    ],
+    "address": "宮城県仙台市青葉区木町通2丁目1-55 101号",
+    "lat": 38.273106,
+    "lng": 140.868652,
+    "status": "open",
+    "first_seen_at": "2015",
+    "closed_at": "",
+    "source_url": "https://tomoyan-sendai.com/",
+    "is_featured": false,
+    "note": "利酒師・酒匠・日本酒学講師在籍。宮城を中心とした全国の地酒を提供。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-kanaya-drivein",
+    "shop_name": "ドライブインかなや（かにめし本舗かなや直営）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "和食",
+      "定食"
+    ],
+    "address": "北海道山越郡長万部町字平里12-7",
+    "lat": 42.492711,
+    "lng": 140.360267,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://www.e-kanaya.com/",
+    "rating": 3.8,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:ナチュルカフェ:40.8225_140.7543",
     "shop_name": "ナチュールカフェ",
     "category": "イタリアン",
@@ -831,78 +1095,6 @@
     "source_url": "https://nature-cafe.shop/",
     "is_featured": false,
     "note": "生パスタとクロワッサンが名物の個人カフェ"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:健食学レストランエルマル:37.4307_140.3739",
-    "shop_name": "健食学レストラン エルマール",
-    "category": "イタリアン",
-    "categories": [
-      "イタリアン",
-      "洋食"
-    ],
-    "address": "福島県郡山市八山田3丁目8",
-    "lat": 37.430653,
-    "lng": 140.373856,
-    "status": "open",
-    "first_seen_at": "2008-09",
-    "closed_at": "",
-    "source_url": "https://www.l-marl.jp/",
-    "is_featured": false,
-    "note": "郡山市八山田のイタリアンレストラン"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:cafébohne:43.0659_141.3059",
-    "shop_name": "CAFÉ BOHNE",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "北海道札幌市中央区宮の森4条4丁目1-43",
-    "lat": 43.065853,
-    "lng": 141.305862,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://coffee-otaku.com/archives/3884",
-    "is_featured": false,
-    "note": "東京カフェ・バッハ修業の独立店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:toarucafe:38.2520_140.3352",
-    "shop_name": "toaru Cafe",
-    "category": "カフェ",
-    "categories": [
-      "カフェ",
-      "スイーツ"
-    ],
-    "address": "山形県山形市木の実町10-36 1F",
-    "lat": 38.252022,
-    "lng": 140.335175,
-    "status": "open",
-    "first_seen_at": "2022-01-15",
-    "closed_at": "",
-    "source_url": "https://bongheiberg.yamagata.jp/yamagatashi-toarucafe/",
-    "is_featured": false,
-    "note": "クレープが評判の山形市木の実町カフェ"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:コヒ&パスタチコ:39.1409_141.1382",
-    "shop_name": "コーヒー&パスタ チコ",
-    "category": "カフェ",
-    "categories": [
-      "カフェ",
-      "洋食",
-      "カレー"
-    ],
-    "address": "岩手県奥州市水沢大畑小路41-41",
-    "lat": 39.140938,
-    "lng": 141.138184,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://oshu.mypl.net/shop/00000346837/",
-    "is_featured": false,
-    "note": "奥州市水沢で洋食とカレーを出す喫茶店"
   },
   {
     "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:パンとエスプレッソとひとやすみ:38.2291_140.7214",
@@ -939,38 +1131,21 @@
     "note": "公式のれんわけ店(別会社経営)"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:自家焙煎珈琲まめ坊:38.2550_140.8694",
-    "shop_name": "自家焙煎 珈琲まめ坊",
-    "category": "カフェ",
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:パンとエスプレッソと樹の下で:40.8265_140.7377",
+    "shop_name": "パンとエスプレッソと樹の下で",
+    "category": "パン",
     "categories": [
-      "カフェ"
+      "パン"
     ],
-    "address": "宮城県仙台市青葉区米ヶ袋1-1-12",
-    "lat": 38.255043,
-    "lng": 140.869446,
+    "address": "青森県青森市新町1-7-1 THREE内1F",
+    "lat": 40.826462,
+    "lng": 140.737656,
     "status": "open",
-    "first_seen_at": "2009-10",
+    "first_seen_at": "2023-04-25",
     "closed_at": "",
-    "source_url": "https://s-style.machico.mu/pickup/25468",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000047.000035358.html",
     "is_featured": false,
-    "note": "仙台・米ヶ袋の個人経営自家焙煎カフェ。"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:curryandspicedishes笑夢:37.7656_140.4597",
-    "shop_name": "Curry and Spice dishes 笑夢",
-    "category": "カレー",
-    "categories": [
-      "カレー"
-    ],
-    "address": "福島県福島市森合字西養山1",
-    "lat": 37.765648,
-    "lng": 140.459717,
-    "status": "open",
-    "first_seen_at": "2006",
-    "closed_at": "",
-    "source_url": "https://www.fukushima-iju.jp/spot/detail_47.html",
-    "is_featured": false,
-    "note": "福島県立美術館内のスパイスカレー店"
+    "note": "公式のれんわけ店(青森市中心街)"
   },
   {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:ピカンティ本店:43.0769_141.3488",
@@ -990,109 +1165,6 @@
     "note": "1996年開店の札幌スープカレー老舗"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:乃し梅本舗佐藤屋本店:38.2425_140.3332",
-    "shop_name": "乃し梅本舗 佐藤屋 本店",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ"
-    ],
-    "address": "山形県山形市十日町3-10-36",
-    "lat": 38.242508,
-    "lng": 140.333237,
-    "status": "open",
-    "first_seen_at": "1821",
-    "closed_at": "",
-    "source_url": "https://satoya-matsubei.com/access.html",
-    "is_featured": false,
-    "note": "銘菓乃し梅の老舗和菓子店本店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:北の和菓子四代嘉心:43.0556_141.3265",
-    "shop_name": "北の和菓子 四代 嘉心",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ"
-    ],
-    "address": "北海道札幌市中央区南2条西20丁目2-20",
-    "lat": 43.055611,
-    "lng": 141.326462,
-    "status": "open",
-    "first_seen_at": "1901",
-    "closed_at": "",
-    "source_url": "https://sitakke.jp/post/23790/4/",
-    "is_featured": false,
-    "note": "札幌・円山エリアの老舗系個人和菓子店。"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:広栄堂:39.7085_140.1208",
-    "shop_name": "広栄堂",
-    "category": "スイーツ",
-    "categories": [
-      "スイーツ",
-      "カフェ"
-    ],
-    "address": "秋田県秋田市南通みその町6-21",
-    "lat": 39.7085,
-    "lng": 140.120773,
-    "status": "open",
-    "first_seen_at": "1931",
-    "closed_at": "",
-    "source_url": "https://4travel.jp/dm_shisetsu/10132036",
-    "is_featured": false,
-    "note": "秋田名物かき氷で親しまれる地元甘味処"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:rtable:39.7098_140.1220",
-    "shop_name": "Rtable",
-    "category": "パン",
-    "categories": [
-      "パン"
-    ],
-    "address": "秋田県秋田市南通みその町4-57",
-    "lat": 39.709827,
-    "lng": 140.122009,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://rtable.fun/",
-    "is_featured": false,
-    "note": "米粉パン等を扱う秋田市内のベーカリー"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:boulangeriecoron本店:43.0650_141.3600",
-    "shop_name": "boulangerie coron 本店",
-    "category": "パン",
-    "categories": [
-      "パン"
-    ],
-    "address": "北海道札幌市中央区北2条東3-2-4 prod.23 1F",
-    "lat": 43.064957,
-    "lng": 141.359985,
-    "status": "open",
-    "first_seen_at": "2012",
-    "closed_at": "",
-    "source_url": "https://tsplus.asahi.co.jp/spot/1503494",
-    "is_featured": false,
-    "note": "シニフィアン出身シェフの札幌店"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:パンとエスプレッソと樹の下で:40.8265_140.7377",
-    "shop_name": "パンとエスプレッソと樹の下で",
-    "category": "パン",
-    "categories": [
-      "パン"
-    ],
-    "address": "青森県青森市新町1-7-1 THREE内1F",
-    "lat": 40.826462,
-    "lng": 140.737656,
-    "status": "open",
-    "first_seen_at": "2023-04-25",
-    "closed_at": "",
-    "source_url": "https://prtimes.com/main/html/rd/p/000000047.000035358.html",
-    "is_featured": false,
-    "note": "公式のれんわけ店(青森市中心街)"
-  },
-  {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:プティフル:43.0521_141.3982",
     "shop_name": "プティ・フール",
     "category": "パン",
@@ -1110,39 +1182,60 @@
     "note": "創業45年の個人老舗ベーカリー。定番パンが人気。"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:甘食茶屋結:37.7664_140.4565",
-    "shop_name": "甘食・茶屋 結",
-    "category": "パン",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:ホシヤマ珈琲店本店:38.2648_140.8705",
+    "shop_name": "ホシヤマ珈琲店 本店",
+    "category": "喫茶",
     "categories": [
-      "パン",
-      "スイーツ"
+      "喫茶"
     ],
-    "address": "福島県福島市森合字台7-1",
-    "lat": 37.766384,
-    "lng": 140.456543,
+    "address": "宮城県仙台市青葉区一番町4-9-1 かき徳玉澤ビル3F",
+    "lat": 38.264751,
+    "lng": 140.870514,
     "status": "open",
-    "first_seen_at": "2018-11",
+    "first_seen_at": "1974",
     "closed_at": "",
-    "source_url": "https://www.amashoku-pan.com/",
+    "source_url": "https://www.hoshiyama.co.jp/store/hoshiyama-honten/",
     "is_featured": false,
-    "note": "焼きたて無添加甘食の専門店"
+    "note": "仙台一番町の地元名門コーヒー専門店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:福田パン長田町本店:39.7083_141.1419",
-    "shop_name": "福田パン 長田町本店",
-    "category": "パン",
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:マグロ日本酒専門吟醸マグロ仙台:38.2567_140.8807",
+    "shop_name": "マグロ・日本酒専門 吟醸マグロ 仙台",
+    "category": "日本酒居酒屋",
     "categories": [
-      "パン"
+      "日本酒居酒屋",
+      "居酒屋",
+      "寿司",
+      "海鮮"
     ],
-    "address": "岩手県盛岡市長田町12-11",
-    "lat": 39.70826,
-    "lng": 141.141907,
+    "address": "宮城県仙台市青葉区中央4丁目9-14 lamroN仙台 1F",
+    "lat": 38.256687,
+    "lng": 140.880722,
     "status": "open",
-    "first_seen_at": "1948",
+    "first_seen_at": "2026-10-20",
     "closed_at": "",
-    "source_url": "https://iwatetabi.jp/spots/69414/",
+    "source_url": "https://nihonshu-ginjyo-maguro-sendai.jproject-shop.jp/",
     "is_featured": false,
-    "note": "盛岡ソウルフードの老舗コッペパン本店"
+    "note": "伯楽星・田酒・南部美人・写楽など約50種のセルフ日本酒利き酒飲み放題を実施。"
+  },
+  {
+    "osm_id": "imozuru:iwate-marukan-bldg-restaurant",
+    "shop_name": "マルカンビル大食堂",
+    "category": "洋食",
+    "categories": [
+      "洋食",
+      "ラーメン",
+      "スイーツ"
+    ],
+    "address": "岩手県花巻市上町6-2 マルカンビル6F",
+    "lat": 39.38588,
+    "lng": 141.11698,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.kamichoyamori.com/marukan-bldg-restaurant/menu",
+    "rating": null,
+    "is_featured": true
   },
   {
     "osm_id": "imozuru:lucky-pierrot-bayarea",
@@ -1152,11 +1245,31 @@
     "lat": 41.76574,
     "lng": 140.714864,
     "status": "open",
-    "first_seen_at": null,
+    "first_seen_at": "1987",
     "closed_at": null,
     "source_url": "https://www.navitime.co.jp/poi?spot=02301-1501370",
     "rating": 4.3,
-    "is_featured": true
+    "is_featured": true,
+    "categories": [
+      "ファストフード"
+    ]
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:ラメンの蜂屋本店:43.7645_142.3717",
+    "shop_name": "ラーメンの蜂屋 本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "北海道旭川市3条通15丁目左8号",
+    "lat": 43.764458,
+    "lng": 142.371704,
+    "status": "open",
+    "first_seen_at": "1947",
+    "closed_at": "",
+    "source_url": "https://www.atca.jp/menberinfo/%E8%9C%82%E5%B1%8B%E3%80%80%E6%9C%AC%E5%BA%97/",
+    "is_featured": false,
+    "note": "旭川醤油老舗。焦がしラード・アジ豚骨Wスープ。"
   },
   {
     "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:ラメンマシンガン:39.7247_140.1439",
@@ -1176,201 +1289,109 @@
     "note": "大崎凛の姉妹店。広面昼寝より移転"
   },
   {
-    "osm_id": "imozuru:ekisoba-local-konan-chuo-hirosaki-mazesoba",
-    "shop_name": "中央弘前混ぜそばセンター",
-    "category": "ラーメン",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:リストランテアリ:43.0433_141.3098",
+    "shop_name": "リストランテ アリ",
+    "category": "イタリアン",
     "categories": [
-      "ラーメン"
+      "イタリアン"
     ],
-    "address": "青森県弘前市大字吉野町1-6 弘南鉄道大鰐線 中央弘前駅舎内",
-    "lat": 40.599589,
-    "lng": 140.472664,
+    "address": "北海道札幌市中央区円山西町7丁目8-1",
+    "lat": 43.04335,
+    "lng": 141.309769,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.poroco.co.jp/gourmet/2108/",
+    "is_featured": false,
+    "note": "札幌円山のイタリア料理店"
+  },
+  {
+    "osm_id": "imozuru:hokkaido-kushiro-izumiya-sohonten",
+    "shop_name": "レストラン泉屋 総本店",
+    "category": "洋食",
+    "categories": [
+      "洋食",
+      "カレー"
+    ],
+    "address": "北海道釧路市末広町2-2-28",
+    "lat": 42.982602,
+    "lng": 144.386687,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://konantetsudo.jp/2026/07/25/57cafe20260725/",
+    "source_url": "https://izumiya946.jp/menu.html",
     "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:仙台大勝軒:38.3173_140.9000",
-    "shop_name": "仙台大勝軒",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "宮城県仙台市泉区市名坂字楢町174-5",
-    "lat": 38.317303,
-    "lng": 140.90004,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.hotpepper.jp/strJ000978809/",
-    "is_featured": false,
-    "note": "東池袋大勝軒の東北展開店舗"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:名代三角そばや十文字本店:39.2353_140.5245",
-    "shop_name": "名代三角そばや 十文字本店",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "秋田県横手市十文字町梨木字羽場下63-1",
-    "lat": 39.235313,
-    "lng": 140.52446,
-    "status": "open",
-    "first_seen_at": "1950",
-    "closed_at": "",
-    "source_url": "http://www.sankakusobaya.jp/",
-    "is_featured": false,
-    "note": "昭和25年創業の十文字中華そば老舗"
-  },
-  {
-    "osm_id": "imozuru:ajinosapporo-onishi",
-    "shop_name": "味の札幌 大西",
-    "category": "ラーメン",
-    "address": "青森県青森市古川1-15-6 大西クリエイトビル1F",
-    "lat": 40.824739,
-    "lng": 140.7368,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2600188n",
-    "rating": 4.0,
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:bannai-shokudo-kitakata",
-    "shop_name": "坂内食堂 本店",
-    "category": "ラーメン",
-    "address": "福島県喜多方市字細田7230",
-    "lat": 37.651058,
-    "lng": 139.873509,
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:レトロカフェ異人館:39.7227_140.1003",
+    "shop_name": "レトロカフェ異人館",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "秋田県秋田市八橋本町1-1-46",
+    "lat": 39.722694,
+    "lng": 140.100266,
+    "status": "open",
+    "first_seen_at": "1979",
+    "closed_at": "",
+    "source_url": "https://umaten.jp/akita/retro-cafe-ijin-kan/",
+    "is_featured": false,
+    "note": "秋田市八橋本町の昭和レトロ喫茶店"
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-wakkanai-select",
+    "shop_name": "ワッカナイセレクト（稚内駅立売 駅弁取扱店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道稚内市中央3丁目6-1 キタカラビル1階（稚内駅隣接・改札外）",
+    "lat": 45.416769,
+    "lng": 141.676654,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2600262",
-    "rating": 4.2,
+    "source_url": "https://www.wakkanai.ekiben.ne.jp/blank-2",
+    "rating": null,
     "is_featured": true
   },
   {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:末廣ラメン本舗秋田駅前分店:39.7155_140.1274",
-    "shop_name": "末廣ラーメン本舗 秋田駅前分店",
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:ワンタンメンの満月酒田本店:38.9121_139.8449",
+    "shop_name": "ワンタンメンの満月 酒田本店",
     "category": "ラーメン",
     "categories": [
       "ラーメン"
     ],
-    "address": "秋田県秋田市中通4-15-1",
-    "lat": 39.715542,
-    "lng": 140.127396,
+    "address": "山形県酒田市東中の口町2-1",
+    "lat": 38.912067,
+    "lng": 139.844894,
     "status": "open",
-    "first_seen_at": "",
+    "first_seen_at": "1960",
     "closed_at": "",
-    "source_url": "https://suehiro-ramen-honpo.com/pages/shop",
+    "source_url": "https://www.sakata-mangetsu.com/",
     "is_featured": false,
-    "note": "末廣ラーメン本舗の秋田駅前分店"
+    "note": "酒田ラーメン老舗。極薄ワンタン、1960年創業。"
   },
   {
-    "osm_id": "imozuru:yamagata-sakaeya-honten",
-    "shop_name": "栄屋本店",
-    "category": "ラーメン",
+    "osm_id": "imozuru:ekisoba-local-sanriku-kuji-riastei",
+    "shop_name": "三陸リアス亭",
+    "category": "そば",
     "categories": [
-      "ラーメン",
       "そば",
-      "うどん"
+      "うどん",
+      "駅弁"
     ],
-    "address": "山形県山形市本町2-3-21",
-    "lat": 38.251376,
-    "lng": 140.339929,
+    "address": "岩手県久慈市中央3-38-2 三陸鉄道久慈駅舎内（改札外）",
+    "lat": 40.190278,
+    "lng": 141.770722,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://yamagata-sakaeyahonten.com/fr/33",
+    "source_url": "https://www.sanrikutetsudou.com/%E9%A7%85%E6%83%85%E5%A0%B1/",
     "rating": null,
     "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:自家製麺千石や:38.7469_139.8264",
-    "shop_name": "自家製麺 千石や",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "山形県鶴岡市大宝寺日本国378-10",
-    "lat": 38.746922,
-    "lng": 139.826355,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://ramendb.supleks.jp/s/24533.html",
-    "is_featured": false,
-    "note": "佐野実氏のもとで修業した鶴岡名店"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:豪めん青山店:39.7153_141.1288",
-    "shop_name": "豪ーめん 青山店",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "岩手県盛岡市前九年2-2-2",
-    "lat": 39.715309,
-    "lng": 141.128754,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://ramendb.supleks.jp/s/28010.html",
-    "is_featured": false,
-    "note": "岩手拠点の二郎インスパイア系"
-  },
-  {
-    "osm_id": "imozuru:ryushanghai-akayu-honten",
-    "shop_name": "赤湯ラーメン 龍上海 赤湯本店",
-    "category": "ラーメン",
-    "address": "山形県南陽市二色根6-18",
-    "lat": 38.050373,
-    "lng": 140.163194,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-3400125",
-    "rating": 4.0,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:踊ろうサンダバド:39.7170_141.1314",
-    "shop_name": "踊ろうサンダーバード",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "岩手県盛岡市館向町3-6 太陽リーハA棟1-C",
-    "lat": 39.716972,
-    "lng": 141.131439,
-    "status": "open",
-    "first_seen_at": "2011-08",
-    "closed_at": "",
-    "source_url": "https://www.susurulab.co.jp/iwate-jiro/",
-    "is_featured": false,
-    "note": "盛岡の二郎系名店。2011年8月開店"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:麺屋はつがい大通店:39.7039_141.1441",
-    "shop_name": "麺屋 はつがい 大通店",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "岩手県盛岡市中央通2-11-7",
-    "lat": 39.703915,
-    "lng": 141.144119,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://ramendb.supleks.jp/s/63928.html",
-    "is_featured": false,
-    "note": "盛岡市中央通のつけ麺・ラーメン店"
   },
   {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:中国料理龍鳳閣:40.8267_140.7413",
@@ -1407,6 +1428,40 @@
     "note": "秋田市南通築地の広東・中国料理店"
   },
   {
+    "osm_id": "imozuru:ekisoba-local-konan-chuo-hirosaki-mazesoba",
+    "shop_name": "中央弘前混ぜそばセンター",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "青森県弘前市大字吉野町1-6 弘南鉄道大鰐線 中央弘前駅舎内",
+    "lat": 40.599589,
+    "lng": 140.472664,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://konantetsudo.jp/2026/07/25/57cafe20260725/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:中華そば富士屋:38.2645_140.8741",
+    "shop_name": "中華そば 富士屋",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "宮城県仙台市青葉区本町2-14-26 保坂ビル1F",
+    "lat": 38.264523,
+    "lng": 140.874084,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://machi-kuru.com/sh/1428",
+    "is_featured": false,
+    "note": "仙台の老舗中華そば。澄んだ醤油スープ。"
+  },
+  {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:中華厨房しのあ:43.0710_141.3588",
     "shop_name": "中華厨房しのあ",
     "category": "中華",
@@ -1424,91 +1479,153 @@
     "note": "札幌東区の個人経営・地域密着中華店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:餃子の店山女:37.7526_140.4619",
-    "shop_name": "餃子の店 山女",
-    "category": "中華",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:乃し梅本舗佐藤屋本店:38.2425_140.3332",
+    "shop_name": "乃し梅本舗 佐藤屋 本店",
+    "category": "スイーツ",
     "categories": [
-      "中華"
+      "スイーツ"
     ],
-    "address": "福島県福島市早稲町5-23",
-    "lat": 37.752609,
-    "lng": 140.461853,
+    "address": "山形県山形市十日町3-10-36",
+    "lat": 38.242508,
+    "lng": 140.333237,
     "status": "open",
-    "first_seen_at": "1964-09",
+    "first_seen_at": "1821",
     "closed_at": "",
-    "source_url": "https://fukushima-gyoza.com/shop/yamame/",
+    "source_url": "https://satoya-matsubei.com/access.html",
     "is_featured": false,
-    "note": "福島名物円盤餃子の人気専門店"
+    "note": "銘菓乃し梅の老舗和菓子店本店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:coffeerestaurant&boutiqu:38.2170_140.3483",
-    "shop_name": "Coffee Restaurant & Boutique mari",
-    "category": "喫茶",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:五島軒本店レストラン雪河亭:41.7634_140.7160",
+    "shop_name": "五島軒本店・レストラン雪河亭",
+    "category": "洋食",
     "categories": [
-      "喫茶",
-      "カレー"
+      "洋食"
     ],
-    "address": "山形県山形市大字上桜田29-4",
-    "lat": 38.216969,
-    "lng": 140.348282,
+    "address": "北海道函館市末広町4-5",
+    "lat": 41.763355,
+    "lng": 140.716034,
     "status": "open",
-    "first_seen_at": "2023-01",
+    "first_seen_at": "1879",
     "closed_at": "",
-    "source_url": "https://bongheiberg.yamagata.jp/yamagatashi-mari/",
+    "source_url": "https://gotoken1879.jp/shop/",
     "is_featured": false,
-    "note": "1972年創業、2023年にあこや町より移転"
+    "note": "明治12年創業。函館を代表する老舗洋食"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:parfumcoffee:37.3687_140.3780",
-    "shop_name": "parfum coffee",
-    "category": "喫茶",
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:仙台大勝軒:38.3173_140.9000",
+    "shop_name": "仙台大勝軒",
+    "category": "ラーメン",
     "categories": [
-      "喫茶",
-      "カフェ"
+      "ラーメン"
     ],
-    "address": "福島県郡山市安積町日出山3-37",
-    "lat": 37.36871,
-    "lng": 140.378021,
+    "address": "宮城県仙台市泉区市名坂字楢町174-5",
+    "lat": 38.317303,
+    "lng": 140.90004,
     "status": "open",
-    "first_seen_at": "2020-08",
+    "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://www.fukulabo.net/shop/shop.shtml?s=9253",
+    "source_url": "https://www.hotpepper.jp/strJ000978809/",
     "is_featured": false,
-    "note": "郡山市南部の個人経営喫茶・カフェ"
+    "note": "東池袋大勝軒の東北展開店舗"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:ホシヤマ珈琲店本店:38.2648_140.8705",
-    "shop_name": "ホシヤマ珈琲店 本店",
-    "category": "喫茶",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:仙台牛一頭買い焼肉明月苑一番町店:38.2645_140.8707",
+    "shop_name": "仙台牛一頭買い焼肉 明月苑 一番町店",
+    "category": "焼肉",
     "categories": [
-      "喫茶"
+      "焼肉"
     ],
-    "address": "宮城県仙台市青葉区一番町4-9-1 かき徳玉澤ビル3F",
-    "lat": 38.264751,
-    "lng": 140.870514,
+    "address": "宮城県仙台市青葉区一番町4丁目4-27",
+    "lat": 38.264492,
+    "lng": 140.870651,
     "status": "open",
-    "first_seen_at": "1974",
+    "first_seen_at": "1980",
     "closed_at": "",
-    "source_url": "https://www.hoshiyama.co.jp/store/hoshiyama-honten/",
+    "source_url": "https://www.meigetsuen1980.com/shop-ichibancho/",
     "is_featured": false,
-    "note": "仙台一番町の地元名門コーヒー専門店"
+    "note": "昭和55年創業。仙台牛雌牛にこだわる"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:レトロカフェ異人館:39.7227_140.1003",
-    "shop_name": "レトロカフェ異人館",
-    "category": "喫茶",
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:伊達翁:42.4584_140.8864",
+    "shop_name": "伊達 翁",
+    "category": "そば",
     "categories": [
-      "喫茶"
+      "そば"
     ],
-    "address": "秋田県秋田市八橋本町1-1-46",
-    "lat": 39.722694,
-    "lng": 140.100266,
+    "address": "北海道伊達市弄月町239-3",
+    "lat": 42.458427,
+    "lng": 140.886368,
     "status": "open",
-    "first_seen_at": "1979",
+    "first_seen_at": "",
     "closed_at": "",
-    "source_url": "https://umaten.jp/akita/retro-cafe-ijin-kan/",
+    "source_url": "https://okina-daruma.com/group/201403171738_15",
     "is_featured": false,
-    "note": "秋田市八橋本町の昭和レトロ喫茶店"
+    "note": "翁達磨グループ公式掲載"
+  },
+  {
+    "osm_id": "imozuru:sato-yosuke-sohonten",
+    "shop_name": "佐藤養助 総本店",
+    "category": "うどん",
+    "address": "秋田県湯沢市稲庭町字稲庭80",
+    "lat": 39.107041,
+    "lng": 140.582432,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-3600035",
+    "rating": 4.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:健食学レストランエルマル:37.4307_140.3739",
+    "shop_name": "健食学レストラン エルマール",
+    "category": "イタリアン",
+    "categories": [
+      "イタリアン",
+      "洋食"
+    ],
+    "address": "福島県郡山市八山田3丁目8",
+    "lat": 37.430653,
+    "lng": 140.373856,
+    "status": "open",
+    "first_seen_at": "2008-09",
+    "closed_at": "",
+    "source_url": "https://www.l-marl.jp/",
+    "is_featured": false,
+    "note": "郡山市八山田のイタリアンレストラン"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:元祖煮込みソスカツ丼なかじま:37.4973_139.9329",
+    "shop_name": "元祖煮込みソースカツ丼 なかじま",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "福島県会津若松市上町2-39",
+    "lat": 37.497314,
+    "lng": 139.932938,
+    "status": "open",
+    "first_seen_at": "1948",
+    "closed_at": "",
+    "source_url": "https://www.aizukanko.com/spot/1193",
+    "is_featured": false,
+    "note": "会津ソースカツ丼の代表格。ソースカツ丼・煮込みソースカツ丼が看板。"
+  },
+  {
+    "osm_id": "imozuru:pancho-obihiro",
+    "shop_name": "元祖豚丼のぱんちょう",
+    "category": "定食",
+    "address": "北海道帯広市西1条南11丁目19番地",
+    "lat": 42.919214,
+    "lng": 143.203322,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-pn0002223",
+    "rating": null,
+    "is_featured": true
   },
   {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:光原社可否館:39.7061_141.1382",
@@ -1526,326 +1643,6 @@
     "source_url": "https://iwatetabi.jp/spots/4018/",
     "is_featured": false,
     "note": "光原社本店内のくるみクッキー名物喫茶"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:土手の珈琲屋万茶ン:40.6024_140.4714",
-    "shop_name": "土手の珈琲屋 万茶ン",
-    "category": "喫茶",
-    "categories": [
-      "喫茶"
-    ],
-    "address": "青森県弘前市土手町36-6",
-    "lat": 40.602383,
-    "lng": 140.47142,
-    "status": "open",
-    "first_seen_at": "1929",
-    "closed_at": "",
-    "source_url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00405121442563561",
-    "is_featured": false,
-    "note": "初代からの味を守る弘前土手町の老舗喫茶"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:純喫茶オリンピア:43.0654_141.3468",
-    "shop_name": "純喫茶オリンピア",
-    "category": "喫茶",
-    "categories": [
-      "喫茶"
-    ],
-    "address": "北海道札幌市中央区北4条西6丁目1-3 北4条ビルB1F",
-    "lat": 43.065353,
-    "lng": 141.346848,
-    "status": "open",
-    "first_seen_at": "1964",
-    "closed_at": "",
-    "source_url": "https://www.poroco.co.jp/shop/17092/",
-    "is_featured": false,
-    "note": "1964年創業の昭和レトロな老舗純喫茶。"
-  },
-  {
-    "osm_id": "imozuru:aomori-osanai",
-    "shop_name": "お食事処 おさない",
-    "category": "定食",
-    "categories": [
-      "定食",
-      "海鮮",
-      "カレー"
-    ],
-    "address": "青森県青森市新町1-1-17 1F",
-    "lat": 40.82799,
-    "lng": 140.735975,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ippinshinmachi.com/shop-info/osanai/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:pancho-obihiro",
-    "shop_name": "元祖豚丼のぱんちょう",
-    "category": "定食",
-    "address": "北海道帯広市西1条南11丁目19番地",
-    "lat": 42.919214,
-    "lng": 143.203322,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.navitime.co.jp/poi?spot=02301-pn0002223",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:hokkaido-otaru-naruto-honten",
-    "shop_name": "若鶏時代なると 本店",
-    "category": "定食",
-    "categories": [
-      "定食",
-      "海鮮",
-      "ラーメン"
-    ],
-    "address": "北海道小樽市稲穂3丁目16番13号",
-    "lat": 43.20033,
-    "lng": 140.99502,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://otaru-naruto.jp/naruto/menu.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:sushi力:38.9161_139.8379",
-    "shop_name": "sushi力",
-    "category": "寿司",
-    "categories": [
-      "寿司"
-    ],
-    "address": "山形県酒田市中町1-10-23",
-    "lat": 38.916107,
-    "lng": 139.837921,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://sakata.mypl.net/shop/00000360491/",
-    "is_featured": false,
-    "note": "酒田市中町に構える地域密着の寿司店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:お寿司と旬彩料理たちばな:38.2604_140.8719",
-    "shop_name": "お寿司と旬彩料理たちばな",
-    "category": "寿司",
-    "categories": [
-      "寿司"
-    ],
-    "address": "宮城県仙台市青葉区一番町3-3-25 たちばなビル",
-    "lat": 38.26041,
-    "lng": 140.871857,
-    "status": "open",
-    "first_seen_at": "1946",
-    "closed_at": "",
-    "source_url": "https://tachibana.foodre.jp/",
-    "is_featured": false,
-    "note": "創業約1世紀、仙台づけ丼が名物の寿司店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:すし善本店:43.0568_141.3158",
-    "shop_name": "すし善 本店",
-    "category": "寿司",
-    "categories": [
-      "寿司"
-    ],
-    "address": "北海道札幌市中央区北1条西27丁目2-7",
-    "lat": 43.056847,
-    "lng": 141.315765,
-    "status": "open",
-    "first_seen_at": "1971",
-    "closed_at": "",
-    "source_url": "https://sushizen.co.jp/store/honten/",
-    "is_featured": false,
-    "note": "札幌円山の老舗寿司店。円山公園駅徒歩3分"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:alldaydining月のみち:38.9207_139.8442",
-    "shop_name": "ALL DAY DINING 月のみち",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "和食"
-    ],
-    "address": "山形県酒田市幸町1丁目10-20",
-    "lat": 38.920727,
-    "lng": 139.844223,
-    "status": "open",
-    "first_seen_at": "2020-11-28",
-    "closed_at": "",
-    "source_url": "https://tsukinohotel.jp/news/1147/",
-    "is_featured": false,
-    "note": "酒田駅前・月のホテル内ダイニング。山形の地酒を提供。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:kokushuば美酒家:37.3973_140.3850",
-    "shop_name": "KOKUSHUばー 美酒家",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "福島県郡山市駅前1丁目4-1 クイーンビル102",
-    "lat": 37.397324,
-    "lng": 140.38501,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.hotpepper.jp/strJ004445086/",
-    "is_featured": false,
-    "note": "郡山駅徒歩3分。「全国銘酒の旅」を掲げる日本酒バー。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:owl:40.6017_140.4712",
-    "shop_name": "OWL",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "青森県弘前市新鍛冶町7-5 山本店舗1F",
-    "lat": 40.601734,
-    "lng": 140.471161,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://towada-mania.jp/store/restaurant/g4msmtk7n5",
-    "is_featured": false,
-    "note": "弘前市新鍛冶町の立ち飲み地酒バー。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:sakeつなぐ:40.5078_141.4928",
-    "shop_name": "SAKEつなぐ",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "青森県八戸市鷹匠小路8-3 P01ビル2F",
-    "lat": 40.507771,
-    "lng": 141.492767,
-    "status": "open",
-    "first_seen_at": "2021-06",
-    "closed_at": "",
-    "source_url": "https://towada-mania.jp/store/restaurant/jg0ressbjk19",
-    "is_featured": false,
-    "note": "3種飲み比べセット等を提供する八戸市鷹匠小路の日本酒バー。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:shochubarあきば〜:43.0536_141.3542",
-    "shop_name": "SHOCHU BAR あきば〜",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "北海道札幌市中央区南6条西3丁目6-22 秋水ビル 3F",
-    "lat": 43.053623,
-    "lng": 141.354187,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.shochuakibar.com/",
-    "is_featured": false,
-    "note": "常時100種以上の焼酎を揃える隠れ家焼酎バー。2026年12月時点で森伊蔵・八幡・甑州 白纏・GLOW EP05等の入荷情報あり。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:yamagatamarket＆kakuuchi凹:38.2466_140.3355",
-    "shop_name": "YAMAGATA MARKET＆KAKUUCHI 凹BOCO",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "山形県山形市十日町2丁目1-8",
-    "lat": 38.246632,
-    "lng": 140.33551,
-    "status": "open",
-    "first_seen_at": "2026-12-17",
-    "closed_at": "",
-    "source_url": "https://beninokura.com/14590",
-    "is_featured": false,
-    "note": "2026年12月17日開業。山形まるごと館紅の蔵内の角打ち＆マーケット。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:sapporowashudokoro林家:43.0580_141.3519",
-    "shop_name": "sapporo washu dokoro 林家",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "北海道札幌市中央区南2条西4丁目12-5 乙井ビル B1F",
-    "lat": 43.058033,
-    "lng": 141.351929,
-    "status": "open",
-    "first_seen_at": "2013-06-01",
-    "closed_at": "",
-    "source_url": "http://sapporo-hayashiya.com/",
-    "is_featured": false,
-    "note": "和酒専門店。豊富な日本酒に加え、樽仕込み焼酎など各種焼酎を揃える。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:アマクチホノカamakuchihonoca:40.8241_140.7505",
-    "shop_name": "アマクチホノカ AMAKUCHI HONOCA",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "青森県青森市橋本1丁目2-23 浦町はしもと館2階204",
-    "lat": 40.824062,
-    "lng": 140.750458,
-    "status": "open",
-    "first_seen_at": "2021-08-03",
-    "closed_at": "",
-    "source_url": "https://aomori-tourism.com/blog/2019/09/21191.html",
-    "is_featured": false,
-    "note": "約200銘柄を揃える青森市の日本酒バー。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:トリとヤサイとサケともやん:38.2731_140.8687",
-    "shop_name": "トリとヤサイとサケ ともやん",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋"
-    ],
-    "address": "宮城県仙台市青葉区木町通2丁目1-55 101号",
-    "lat": 38.273106,
-    "lng": 140.868652,
-    "status": "open",
-    "first_seen_at": "2015",
-    "closed_at": "",
-    "source_url": "https://tomoyan-sendai.com/",
-    "is_featured": false,
-    "note": "利酒師・酒匠・日本酒学講師在籍。宮城を中心とした全国の地酒を提供。"
-  },
-  {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:マグロ日本酒専門吟醸マグロ仙台:38.2567_140.8807",
-    "shop_name": "マグロ・日本酒専門 吟醸マグロ 仙台",
-    "category": "日本酒居酒屋",
-    "categories": [
-      "日本酒居酒屋",
-      "居酒屋",
-      "寿司",
-      "海鮮"
-    ],
-    "address": "宮城県仙台市青葉区中央4丁目9-14 lamroN仙台 1F",
-    "lat": 38.256687,
-    "lng": 140.880722,
-    "status": "open",
-    "first_seen_at": "2026-10-20",
-    "closed_at": "",
-    "source_url": "https://nihonshu-ginjyo-maguro-sendai.jproject-shop.jp/",
-    "is_featured": false,
-    "note": "伯楽星・田酒・南部美人・写楽など約50種のセルフ日本酒利き酒飲み放題を実施。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:刺身と日本酒波に千鳥:39.7040_141.1466",
@@ -1866,6 +1663,40 @@
     "source_url": "https://matineta.com/nami-ni-chidori-iten-open-morioka-202608/",
     "is_featured": false,
     "note": "盛岡市菜園1-12-6から店舗拡大のため2026-08-10移転グランドオープン。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:割烹蒲焼大観楼:38.2609_140.8714",
+    "shop_name": "割烹蒲焼 大観楼",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "宮城県仙台市青葉区一番町3-9-5",
+    "lat": 38.260914,
+    "lng": 140.871399,
+    "status": "open",
+    "first_seen_at": "1822",
+    "closed_at": "",
+    "source_url": "https://daikanrou.jp/access-information/",
+    "is_featured": false,
+    "note": "仙台一番町の割烹蒲焼・うなぎ老舗"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:北の和菓子四代嘉心:43.0556_141.3265",
+    "shop_name": "北の和菓子 四代 嘉心",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "address": "北海道札幌市中央区南2条西20丁目2-20",
+    "lat": 43.055611,
+    "lng": 141.326462,
+    "status": "open",
+    "first_seen_at": "1901",
+    "closed_at": "",
+    "source_url": "https://sitakke.jp/post/23790/4/",
+    "is_featured": false,
+    "note": "札幌・円山エリアの老舗系個人和菓子店。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:北海道のワインと日本酒の酒場函館魚販:41.7711_140.7275",
@@ -1906,6 +1737,24 @@
     "note": "すすきのの北海道産酒専門BAR・居酒屋。"
   },
   {
+    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:十文字屋:37.5528_139.9520",
+    "shop_name": "十文字屋",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "福島県会津若松市河東町浅山字堂ヶ入丙1602",
+    "lat": 37.552799,
+    "lng": 139.952026,
+    "status": "open",
+    "first_seen_at": "1989",
+    "closed_at": "",
+    "source_url": "https://jumonjiya-bandaikatsu.com/",
+    "is_featured": false,
+    "note": "ボリューム満点の会津ソースカツ丼（磐梯カツ丼）で有名な人気店。"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:千歳鶴吉翔:43.0625_141.3508",
     "shop_name": "千歳鶴 吉翔",
     "category": "日本酒居酒屋",
@@ -1925,6 +1774,142 @@
     "source_url": "https://www.kissyo-sapporo.jp/",
     "is_featured": false,
     "note": "札幌の地酒「千歳鶴」蔵元直営居酒屋（平成20年オープン）。期間限定酒・十一州などを提供。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-ujiie-akkeshi",
+    "shop_name": "厚岸駅前 氏家待合所",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道厚岸郡厚岸町字宮園町12",
+    "lat": 43.055626,
+    "lng": 144.840902,
+    "status": "open",
+    "first_seen_at": "1917-12-01",
+    "closed_at": null,
+    "source_url": "https://www.kakimeshi.com/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:原食堂:40.8215_140.7623",
+    "shop_name": "原食堂",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "青森県青森市松原1-14-6",
+    "lat": 40.821533,
+    "lng": 140.762253,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "http://niboshikai.com/gallery/%E5%8E%9F%E9%A3%9F%E5%A0%82/",
+    "is_featured": false,
+    "note": "創業60年超の老舗食堂、かつ丼が人気"
+  },
+  {
+    "osm_id": "imozuru:ekiben-aomori-yoshidaya-hachinohe",
+    "shop_name": "吉田屋 本店・本社",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "青森県八戸市一番町1丁目2-1",
+    "lat": 40.509109,
+    "lng": 141.432932,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://yoshida-ya.net/",
+    "rating": 3.5,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:名代三角そばや十文字本店:39.2353_140.5245",
+    "shop_name": "名代三角そばや 十文字本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "秋田県横手市十文字町梨木字羽場下63-1",
+    "lat": 39.235313,
+    "lng": 140.52446,
+    "status": "open",
+    "first_seen_at": "1950",
+    "closed_at": "",
+    "source_url": "http://www.sankakusobaya.jp/",
+    "is_featured": false,
+    "note": "昭和25年創業の十文字中華そば老舗"
+  },
+  {
+    "osm_id": "imozuru:seed_regional_ff_fam:hokkaido_tohoku:味のまるまつ茂庭店:38.2225_140.7933",
+    "shop_name": "味のまるまつ 茂庭店",
+    "category": "ファミレス",
+    "categories": [
+      "ファミレス"
+    ],
+    "address": "宮城県仙台市太白区茂庭1丁目2番地",
+    "lat": 38.222496,
+    "lng": 140.793289,
+    "status": "open",
+    "first_seen_at": "2017-11-23",
+    "closed_at": "",
+    "source_url": "http://www.re-marumatu.co.jp/information/restaurant_list.html",
+    "is_featured": false,
+    "note": "東北中心のカルラ運営和風ファミリーレストラン"
+  },
+  {
+    "osm_id": "imozuru:ajinosapporo-onishi",
+    "shop_name": "味の札幌 大西",
+    "category": "ラーメン",
+    "address": "青森県青森市古川1-15-6 大西クリエイトビル1F",
+    "lat": 40.824739,
+    "lng": 140.7368,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2600188n",
+    "rating": 4.0,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:和風とんかつ専門店とん悦:41.7618_140.7197",
+    "shop_name": "和風とんかつ専門店 とん悦",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食",
+      "和食"
+    ],
+    "address": "北海道函館市宝来町22-2",
+    "lat": 41.761826,
+    "lng": 140.71965,
+    "status": "open",
+    "first_seen_at": "1971",
+    "closed_at": "",
+    "source_url": "https://iko-yo.net/facilities/7921",
+    "is_featured": false,
+    "note": "函館の和風とんかつ専門店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:土手の珈琲屋万茶ン:40.6024_140.4714",
+    "shop_name": "土手の珈琲屋 万茶ン",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "青森県弘前市土手町36-6",
+    "lat": 40.602383,
+    "lng": 140.47142,
+    "status": "open",
+    "first_seen_at": "1929",
+    "closed_at": "",
+    "source_url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00405121442563561",
+    "is_featured": false,
+    "note": "初代からの味を守る弘前土手町の老舗喫茶"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:地酒と肴ウマスケ:37.7562_140.4619",
@@ -1967,6 +1952,57 @@
     "note": "基準日2026-12-29時点では現店舗営業中。2026-12-30をもって現店舗を閉店し2027-02-01移転予定。"
   },
   {
+    "osm_id": "imozuru:bannai-shokudo-kitakata",
+    "shop_name": "坂内食堂 本店",
+    "category": "ラーメン",
+    "address": "福島県喜多方市字細田7230",
+    "lat": 37.651058,
+    "lng": 139.873509,
+    "status": "open",
+    "first_seen_at": "1958-05",
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-2600262",
+    "rating": 4.2,
+    "is_featured": true,
+    "categories": [
+      "ラーメン"
+    ]
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:大友パン店:37.3993_140.3782",
+    "shop_name": "大友パン店",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "福島県郡山市虎丸町24-9",
+    "lat": 37.399342,
+    "lng": 140.378174,
+    "status": "open",
+    "first_seen_at": "1924",
+    "closed_at": "",
+    "source_url": "https://koriyama-monodukuri.jp/companydetail.php?cd=167",
+    "is_featured": false,
+    "note": "1924年創業、郡山クリームボックスの名店。"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:室蘭やきとり一平若草店:42.3689_141.0546",
+    "shop_name": "室蘭やきとり 一平 若草店",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "北海道登別市若草町2-1-7",
+    "lat": 42.368862,
+    "lng": 141.054581,
+    "status": "open",
+    "first_seen_at": "1951",
+    "closed_at": "",
+    "source_url": "https://muroran-yakitori.com/company.html",
+    "is_featured": false,
+    "note": "1951年創業の室蘭やきとり老舗。秘伝タレと洋からしが特徴"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:寄り処連:39.7019_141.1467",
     "shop_name": "寄り処 連",
     "category": "日本酒居酒屋",
@@ -1985,6 +2021,178 @@
     "source_url": "https://izakaya-muraji.net/",
     "is_featured": false,
     "note": "AKABU・一白水成などの銘柄を含む日本酒飲み放題プランや鮮魚料理を提供。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-otaru-ajisai",
+    "shop_name": "小樽駅構内立売商会 直営店「味彩」",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道小樽市稲穂2丁目22-8 小樽駅前第一ビル1階（改札外）",
+    "lat": 43.19685,
+    "lng": 140.994589,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://tachiuri.com/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:山田湾ベカリ:39.4684_141.9523",
+    "shop_name": "山田湾ベーカリー",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "岩手県下閉伊郡山田町中央町4番13号",
+    "lat": 39.46838,
+    "lng": 141.952255,
+    "status": "open",
+    "first_seen_at": "2013-04-06",
+    "closed_at": "",
+    "source_url": "https://yamadaone.com/",
+    "is_featured": false,
+    "note": "三陸食材や石割桜酵母を使う地元パン店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:川よし:40.8286_140.7466",
+    "shop_name": "川よし",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "青森県青森市本町3丁目2-4",
+    "lat": 40.828632,
+    "lng": 140.746613,
+    "status": "open",
+    "first_seen_at": "1935",
+    "closed_at": "",
+    "source_url": "https://4travel.jp/dm_shisetsu/10188287",
+    "is_featured": false,
+    "note": "青森市本町の地元で人気のうなぎ専門店"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:帯広お福:42.8906_143.1865",
+    "shop_name": "帯広 お福",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "address": "北海道帯広市西十四条南35-1-16 野々村ビル",
+    "lat": 42.890587,
+    "lng": 143.186508,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://okina-daruma.com/group/201407021551_223",
+    "is_featured": false,
+    "note": "翁達磨グループ公式掲載"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:平田牧場ホテルメトロポリタン山形店:38.2484_140.3280",
+    "shop_name": "平田牧場 ホテルメトロポリタン山形店",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "山形県山形市香澄町1-1-1 ホテルメトロポリタン山形2F",
+    "lat": 38.248405,
+    "lng": 140.327972,
+    "status": "open",
+    "first_seen_at": "2010-02",
+    "closed_at": "",
+    "source_url": "https://www.hiraboku.info/shop/metropolitan/",
+    "is_featured": false,
+    "note": "山形ブランド豚（平田牧場三元豚・金華豚）の直営とんかつ・豚肉料理店。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:広栄堂:39.7085_140.1208",
+    "shop_name": "広栄堂",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ",
+      "カフェ"
+    ],
+    "address": "秋田県秋田市南通みその町6-21",
+    "lat": 39.7085,
+    "lng": 140.120773,
+    "status": "open",
+    "first_seen_at": "1931",
+    "closed_at": "",
+    "source_url": "https://4travel.jp/dm_shisetsu/10132036",
+    "is_featured": false,
+    "note": "秋田名物かき氷で親しまれる地元甘味処"
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-bensai-honten",
+    "shop_name": "弁菜亭 本店（株式会社札幌駅立売商会）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道札幌市東区北8条東2丁目1-35",
+    "lat": 43.071549,
+    "lng": 141.357498,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekiben-sapporo.net/corporate",
+    "rating": 3.7,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-bensai-sapporo",
+    "shop_name": "弁菜亭（札幌駅構内売店）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道札幌市北区北6条西4丁目 JR札幌駅構内",
+    "lat": 43.068649,
+    "lng": 141.350799,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekiben-sapporo.net/corporate",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:手打中華そばとら食堂:37.1121_140.2599",
+    "shop_name": "手打中華そば とら食堂",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "福島県白河市双石滝ノ尻1",
+    "lat": 37.112129,
+    "lng": 140.259933,
+    "status": "open",
+    "first_seen_at": "1969",
+    "closed_at": "",
+    "source_url": "https://shirakawa315.com/recommendcp/%E3%81%A8%E3%82%89%E9%A3%9F%E5%A0%82/",
+    "is_featured": false,
+    "note": "白河ラーメン総本山。手打ち麺、1969年創業。"
+  },
+  {
+    "osm_id": "imozuru:ekiben-yamagata-shinkineya-yonezawa",
+    "shop_name": "新杵屋 本社工場直売店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "山形県米沢市東3丁目1-1",
+    "lat": 37.909208,
+    "lng": 140.12735,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shinkineya.com/store/index.html",
+    "rating": 4.1,
+    "is_featured": true
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:日本酒diningkuro:39.7124_140.1197",
@@ -2135,6 +2343,58 @@
     "note": "青森の田酒・豊盃・八仙など県内外の希少地酒を常時100種以上取り揃える居酒屋。"
   },
   {
+    "osm_id": "imozuru:ekisoba-hokkaido-asahikawa-tachuri",
+    "shop_name": "旭川駅立売商会 旭川駅構内コンコース売店",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "駅弁"
+    ],
+    "address": "北海道旭川市宮下通8丁目3-1 JR旭川駅構内 コンコース",
+    "lat": 43.762694,
+    "lng": 142.358556,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.ekiben.ne.jp/asahikawa",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:末廣ラメン本舗秋田山王本店:39.7201_140.1050",
+    "shop_name": "末廣ラーメン本舗 秋田山王本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "秋田県秋田市山王2-2-4 日興ビル1F",
+    "lat": 39.720116,
+    "lng": 140.105011,
+    "status": "open",
+    "first_seen_at": "1938",
+    "closed_at": "",
+    "source_url": "https://suehiro-ramen-honpo.com/pages/shop",
+    "is_featured": false,
+    "note": "新福菜館系濃口醤油。昭和13年創業。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:末廣ラメン本舗秋田駅前分店:39.7155_140.1274",
+    "shop_name": "末廣ラーメン本舗 秋田駅前分店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "秋田県秋田市中通4-15-1",
+    "lat": 39.715542,
+    "lng": 140.127396,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://suehiro-ramen-honpo.com/pages/shop",
+    "is_featured": false,
+    "note": "末廣ラーメン本舗の秋田駅前分店"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:本格焼酎diningゆむら:38.2657_140.8647",
     "shop_name": "本格焼酎 DINING ゆむら",
     "category": "日本酒居酒屋",
@@ -2169,6 +2429,335 @@
     "source_url": "https://www.shopship.jp/sapporo/open-close/harbor_shochu/",
     "is_featured": false,
     "note": "2026年6月5日オープンの本格焼酎酒場・バー。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:札幌喜香庵:43.0543_141.3309",
+    "shop_name": "札幌 喜香庵",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "address": "北海道札幌市中央区南三条西17-291 すずかけビル2F",
+    "lat": 43.054283,
+    "lng": 141.330856,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://okina-daruma.com/group/201403171739_19",
+    "is_featured": false,
+    "note": "翁達磨グループ加盟店"
+  },
+  {
+    "osm_id": "imozuru:ekiben-yamagata-matsukawa-yonezawa",
+    "shop_name": "松川弁当店 駅前店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "山形県米沢市駅前2-1-29",
+    "lat": 37.909908,
+    "lng": 140.125436,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://yonezawaekiben.jp/shopinfo/",
+    "rating": 4.3,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:柳家総本店:39.7026_141.1465",
+    "shop_name": "柳家 総本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "岩手県盛岡市大通2丁目1-23 サンクイーンビル1F",
+    "lat": 39.702553,
+    "lng": 141.146545,
+    "status": "open",
+    "first_seen_at": "1975",
+    "closed_at": "",
+    "source_url": "https://ramen-yanagiyagroup.com/about/",
+    "is_featured": false,
+    "note": "盛岡ご当地キムチ納豆。1975年創業、2020年移転。"
+  },
+  {
+    "osm_id": "imozuru:yamagata-sakaeya-honten",
+    "shop_name": "栄屋本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン",
+      "そば",
+      "うどん"
+    ],
+    "address": "山形県山形市本町2-3-21",
+    "lat": 38.251376,
+    "lng": 140.339929,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://yamagata-sakaeyahonten.com/fr/33",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-abeshoten-mori",
+    "shop_name": "株式会社いかめし阿部商店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道茅部郡森町御幸町112",
+    "lat": 42.106777,
+    "lng": 140.576338,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://ikameshi.co.jp/",
+    "rating": 3.9,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-miyagi-kobayashi-sendai",
+    "shop_name": "株式会社こばやし 本社",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "宮城県仙台市宮城野区小田原3丁目2-3",
+    "lat": 38.268512,
+    "lng": 140.893953,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://www.ekiben.or.jp/kobayashi/",
+    "rating": 3.4,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekiben-miyagi-hakuyoken-sendai",
+    "shop_name": "株式会社ウェルネス伯養軒 仙台支店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "宮城県名取市植松字入生346-1",
+    "lat": 38.154034,
+    "lng": 140.887637,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://hakuyoken.com/company",
+    "rating": 4.3,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-hokkaido-otaru-tachiuri-hq",
+    "shop_name": "株式会社小樽駅構内立売商会（本社）",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "北海道小樽市稲穂2丁目22-1",
+    "lat": 43.196006,
+    "lng": 140.994746,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://tachiuri.com/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekiben-iwate-saitoshogetsudo-ichinoseki",
+    "shop_name": "株式会社斎藤松月堂",
+    "category": "駅弁",
+    "categories": [
+      "駅弁"
+    ],
+    "address": "岩手県一関市上大槻街2-37",
+    "lat": 38.927156,
+    "lng": 141.136864,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "http://www.ekiben.or.jp/saitho/",
+    "rating": 4.0,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:森彦本店:43.0533_141.3187",
+    "shop_name": "森彦本店",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "北海道札幌市中央区南2条西26丁目2-18",
+    "lat": 43.053322,
+    "lng": 141.31868,
+    "status": "open",
+    "first_seen_at": "1996",
+    "closed_at": "",
+    "source_url": "https://www.morihico.com/shop/morihico/",
+    "is_featured": false,
+    "note": "1996年創業、円山の古民家改装カフェ。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:海鮮創作海坊厨:40.8254_140.7365",
+    "shop_name": "海鮮創作 海坊厨",
+    "category": "海鮮",
+    "categories": [
+      "海鮮",
+      "洋食"
+    ],
+    "address": "青森県青森市古川1-13-12",
+    "lat": 40.825359,
+    "lng": 140.736481,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://ta30600.gorp.jp/",
+    "is_featured": false,
+    "note": "青森駅周辺の創作海鮮・洋食料理店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:満寿屋商店満寿屋本店:42.9209_143.2043",
+    "shop_name": "満寿屋商店 満寿屋本店",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "北海道帯広市西1条南10丁目2",
+    "lat": 42.920933,
+    "lng": 143.204254,
+    "status": "open",
+    "first_seen_at": "1950",
+    "closed_at": "",
+    "source_url": "https://www.masuyapan.com/outline/",
+    "is_featured": false,
+    "note": "1950年創業、十勝産食材にこだわる帯広1号店。"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:滋養軒:41.7731_140.7308",
+    "shop_name": "滋養軒",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "北海道函館市松風町7-12",
+    "lat": 41.77314,
+    "lng": 140.730835,
+    "status": "open",
+    "first_seen_at": "1947",
+    "closed_at": "",
+    "source_url": "https://www.hakobura.jp/spots/162",
+    "is_featured": false,
+    "note": "函館塩ラーメン老舗。自家製麺、1947年創業。"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:炭火焼鳥八総本店:39.7039_141.1453",
+    "shop_name": "炭火焼 鳥八 総本店",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "岩手県盛岡市大通2丁目5-10 JJビル 2F",
+    "lat": 39.703857,
+    "lng": 141.145325,
+    "status": "open",
+    "first_seen_at": "1974",
+    "closed_at": "",
+    "source_url": "https://torihachi-souhonten.com/",
+    "is_featured": false,
+    "note": "1974年創業。紀州備長炭で焼く元祖ジャンボ串と黄身つくね"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:炭火焼肉久:39.7147_140.1280",
+    "shop_name": "炭火焼肉 久",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "秋田県秋田市中通4-17-15 1F",
+    "lat": 39.714672,
+    "lng": 140.12796,
+    "status": "open",
+    "first_seen_at": "2019-08-29",
+    "closed_at": "",
+    "source_url": "https://www.akita-kyu.com/",
+    "is_featured": false,
+    "note": "秋田牛を備長炭で焼く秋田駅前の焼肉店"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:焼きとりくろ田:38.2647_140.8699",
+    "shop_name": "焼きとり くろ田",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "宮城県仙台市青葉区国分町2-11-23",
+    "lat": 38.264675,
+    "lng": 140.869934,
+    "status": "open",
+    "first_seen_at": "1972",
+    "closed_at": "",
+    "source_url": "https://syupo.com/archives/70582",
+    "is_featured": false,
+    "note": "1972年創業、国分町の老舗やきとり酒場。名物はハラミ等"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:焼とりたつみ:43.3326_141.8591",
+    "shop_name": "焼とり たつみ",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "北海道美唄市西1条南1丁目1-15",
+    "lat": 43.332645,
+    "lng": 141.859085,
+    "status": "open",
+    "first_seen_at": "1968",
+    "closed_at": "",
+    "source_url": "https://bibai-shoppingst.com/tatsumi/",
+    "is_featured": false,
+    "note": "美唄やきとり名店。親鶏もつ串と精肉串が看板。1968年創業"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:焼肉冷麺盛楼閣:39.7029_141.1369",
+    "shop_name": "焼肉・冷麺 盛楼閣",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "岩手県盛岡市盛岡駅前通15-5 ワールドインGENプラザ2F",
+    "lat": 39.702915,
+    "lng": 141.136902,
+    "status": "open",
+    "first_seen_at": "1981-12-12",
+    "closed_at": "",
+    "source_url": "https://iwatetabi.jp/spots/71313/",
+    "is_featured": false,
+    "note": "盛岡駅前の老舗焼肉・盛岡冷麺店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:焼肉冷麺こま食堂:39.6878_141.1321",
+    "shop_name": "焼肉冷麺こま食堂",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "岩手県盛岡市本宮4-20-26",
+    "lat": 39.68784,
+    "lng": 141.132095,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://iwatetabi.jp/spots/70072/",
+    "is_featured": false,
+    "note": "盛岡市本宮の地元焼肉・冷麺店。県観光サイト掲載。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:焼酎の店いおり:38.2628_140.8699",
@@ -2243,6 +2832,56 @@
     "note": "泡盛マイスターが在籍し、咲元・照島など多様な泡盛と沖縄料理を提供するバル。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:甘食茶屋結:37.7664_140.4565",
+    "shop_name": "甘食・茶屋 結",
+    "category": "パン",
+    "categories": [
+      "パン",
+      "スイーツ"
+    ],
+    "address": "福島県福島市森合字台7-1",
+    "lat": 37.766384,
+    "lng": 140.456543,
+    "status": "open",
+    "first_seen_at": "2018-11",
+    "closed_at": "",
+    "source_url": "https://www.amashoku-pan.com/",
+    "is_featured": false,
+    "note": "焼きたて無添加甘食の専門店"
+  },
+  {
+    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:白孔雀食堂:37.4944_139.9404",
+    "shop_name": "白孔雀食堂",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ",
+      "定食"
+    ],
+    "address": "福島県会津若松市宮町10-37",
+    "lat": 37.494381,
+    "lng": 139.940414,
+    "status": "open",
+    "first_seen_at": "1945",
+    "closed_at": "",
+    "source_url": "https://www.tobu.co.jp/odekake/enjoy/aizu/01.html/",
+    "is_featured": false,
+    "note": "会津若松の名物ソースカツ丼老舗。売り切れ次第終了。"
+  },
+  {
+    "osm_id": "imozuru:pairon-morioka-honten",
+    "shop_name": "白龍 本店",
+    "category": "その他",
+    "address": "岩手県盛岡市内丸5-15",
+    "lat": 39.702257,
+    "lng": 141.152121,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-1300211",
+    "rating": 4.0,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:直営千歳鶴:43.0548_141.3544",
     "shop_name": "直営 千歳鶴",
     "category": "日本酒居酒屋",
@@ -2261,6 +2900,58 @@
     "note": "北海道酒造組合掲載の「千歳鶴」蔵元直営店（すすきの）。"
   },
   {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:福住本店:37.0579_140.8945",
+    "shop_name": "福住 本店",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "福島県いわき市平字白銀町9-1",
+    "lat": 37.057873,
+    "lng": 140.89447,
+    "status": "open",
+    "first_seen_at": "1912",
+    "closed_at": "",
+    "source_url": "https://www.gurutto-iwaki.com/detail/2734/news/news-690439.html",
+    "is_featured": false,
+    "note": "いわき駅近の老舗焼鳥店。大正ロマン風空間で焼き鳥が名物"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:福田パン長田町本店:39.7083_141.1419",
+    "shop_name": "福田パン 長田町本店",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "岩手県盛岡市長田町12-11",
+    "lat": 39.70826,
+    "lng": 141.141907,
+    "status": "open",
+    "first_seen_at": "1948",
+    "closed_at": "",
+    "source_url": "https://iwatetabi.jp/spots/69414/",
+    "is_featured": false,
+    "note": "盛岡ソウルフードの老舗コッペパン本店"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:秋田比内や大館本店:40.2838_140.5562",
+    "shop_name": "秋田比内や 大館本店",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "秋田県大館市中道1-7-12",
+    "lat": 40.283817,
+    "lng": 140.556168,
+    "status": "open",
+    "first_seen_at": "1996-02-08",
+    "closed_at": "",
+    "source_url": "https://akitahinaiya.co.jp/pages/company",
+    "is_featured": false,
+    "note": "比内地鶏専門店。1996年開店、2026年4月19日移転"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:秋田駅前酒房ぐらん炭:39.7155_140.1270",
     "shop_name": "秋田駅前酒房 ぐらん炭",
     "category": "日本酒居酒屋",
@@ -2277,6 +2968,114 @@
     "source_url": "https://www.gurantan.jp/",
     "is_featured": false,
     "note": "秋田の地酒を中心に全国の銘酒を厳選して提供する秋田駅前の居酒屋。"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tohoku-sendai-mori",
+    "shop_name": "立ちそば処 杜",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "カレー"
+    ],
+    "address": "宮城県仙台市青葉区中央1-1-1 JR仙台駅 2F 在来線中央改札口となり",
+    "lat": 38.260278,
+    "lng": 140.882222,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.kobayashibento.com/shop/mori/",
+    "rating": null,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tohoku-fukushima-taka",
+    "shop_name": "立ちそば処鷹 福島",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "福島県福島市栄町1-1 JR福島駅 2F 新幹線改札内",
+    "lat": 37.754094,
+    "lng": 140.460294,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.livit.jregroup.ne.jp/detail/351",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-tohoku-koriyama-taka",
+    "shop_name": "立ちそば処鷹 郡山",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん",
+      "カレー"
+    ],
+    "address": "福島県郡山市燧田195 JR郡山駅 2F 新幹線改札内外",
+    "lat": 37.397778,
+    "lng": 140.388333,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.livit.jregroup.ne.jp/detail/283",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:米沢牛登起波:37.9192_140.1091",
+    "shop_name": "米沢牛 登起波",
+    "category": "焼肉",
+    "categories": [
+      "焼肉",
+      "鉄板"
+    ],
+    "address": "山形県米沢市中央7丁目2-3",
+    "lat": 37.919197,
+    "lng": 140.10907,
+    "status": "open",
+    "first_seen_at": "1894",
+    "closed_at": "",
+    "source_url": "https://gourmet-kanko.com/yonezawagyu-tokiwa/",
+    "is_featured": false,
+    "note": "米沢市中央の老舗米沢牛ステーキ・焼肉店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:米沢牛登起波本店:37.9192_140.1091",
+    "shop_name": "米沢牛 登起波 本店",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "address": "山形県米沢市中央7-2-3",
+    "lat": 37.919197,
+    "lng": 140.10907,
+    "status": "open",
+    "first_seen_at": "1894",
+    "closed_at": "",
+    "source_url": "https://www.yonezawabeef.co.jp/",
+    "is_featured": false,
+    "note": "明治27年創業。米沢最古の米沢牛専門店2階飲食。"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:純喫茶オリンピア:43.0654_141.3468",
+    "shop_name": "純喫茶オリンピア",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "北海道札幌市中央区北4条西6丁目1-3 北4条ビルB1F",
+    "lat": 43.065353,
+    "lng": 141.346848,
+    "status": "open",
+    "first_seen_at": "1964",
+    "closed_at": "",
+    "source_url": "https://www.poroco.co.jp/shop/17092/",
+    "is_featured": false,
+    "note": "1964年創業の昭和レトロな老舗純喫茶。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:美酒王国秋田sakenavi:39.7143_140.1158",
@@ -2298,6 +3097,95 @@
     "note": "「秋田35蔵の蔵人が集う店」を掲げる地酒居酒屋・バー。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:自家焙煎珈琲まめ坊:38.2550_140.8694",
+    "shop_name": "自家焙煎 珈琲まめ坊",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "宮城県仙台市青葉区米ヶ袋1-1-12",
+    "lat": 38.255043,
+    "lng": 140.869446,
+    "status": "open",
+    "first_seen_at": "2009-10",
+    "closed_at": "",
+    "source_url": "https://s-style.machico.mu/pickup/25468",
+    "is_featured": false,
+    "note": "仙台・米ヶ袋の個人経営自家焙煎カフェ。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:自家製麺千石や:38.7469_139.8264",
+    "shop_name": "自家製麺 千石や",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "山形県鶴岡市大宝寺日本国378-10",
+    "lat": 38.746922,
+    "lng": 139.826355,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://ramendb.supleks.jp/s/24533.html",
+    "is_featured": false,
+    "note": "佐野実氏のもとで修業した鶴岡名店"
+  },
+  {
+    "osm_id": "imozuru:ekiben-akita-hanazen-odate",
+    "shop_name": "花善 本店",
+    "category": "駅弁",
+    "categories": [
+      "駅弁",
+      "和食",
+      "定食"
+    ],
+    "address": "秋田県大館市御成町1丁目10-2",
+    "lat": 40.287434,
+    "lng": 140.556984,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://hanazen.co.jp/",
+    "rating": 4.2,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:若鶏やきとり平亀:37.3983_140.3835",
+    "shop_name": "若鶏やきとり 平亀",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥"
+    ],
+    "address": "福島県郡山市中町9-8",
+    "lat": 37.398308,
+    "lng": 140.383545,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://koriyama.welcome-fukushima.com/p/hiraki-yakitori/",
+    "is_featured": false,
+    "note": "伊勢廣の孫店。福島ブランド鶏「伊達鶏」使用の老舗焼鳥"
+  },
+  {
+    "osm_id": "imozuru:hokkaido-otaru-naruto-honten",
+    "shop_name": "若鶏時代なると 本店",
+    "category": "定食",
+    "categories": [
+      "定食",
+      "海鮮",
+      "ラーメン"
+    ],
+    "address": "北海道小樽市稲穂3丁目16番13号",
+    "lat": 43.20033,
+    "lng": 140.99502,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://otaru-naruto.jp/naruto/menu.html",
+    "rating": null,
+    "is_featured": true
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:蔵元直営鶴の蔵:43.0662_141.3483",
     "shop_name": "蔵元直営 鶴の蔵",
     "category": "日本酒居酒屋",
@@ -2316,6 +3204,23 @@
     "note": "北海道酒造組合掲載の蔵元直営居酒屋（日本清酒系）。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:藤春食堂:39.2759_140.5577",
+    "shop_name": "藤春食堂",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "address": "秋田県横手市大屋新町堂ノ前22-3",
+    "lat": 39.275948,
+    "lng": 140.557709,
+    "status": "open",
+    "first_seen_at": "1945",
+    "closed_at": "",
+    "source_url": "https://travel.yahoo.co.jp/kanko/spot-00038671/",
+    "is_featured": false,
+    "note": "横手やきそばの人気食堂"
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:角打ち試飲ができるbarneighbor:37.3973_140.3837",
     "shop_name": "角打ち試飲ができるBAR NEIGHBOR",
     "category": "日本酒居酒屋",
@@ -2332,6 +3237,71 @@
     "source_url": "https://liquor-sato.com/",
     "is_featured": false,
     "note": "酒屋経営の角打ち試飲バー。700種以上の酒を揃え、福島放送『焼酎って、自由だわ。』でも焼酎を楽しめるバーとして紹介。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:豪めん青山店:39.7153_141.1288",
+    "shop_name": "豪ーめん 青山店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "岩手県盛岡市前九年2-2-2",
+    "lat": 39.715309,
+    "lng": 141.128754,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://ramendb.supleks.jp/s/28010.html",
+    "is_featured": false,
+    "note": "岩手拠点の二郎インスパイア系"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:赤湯ラメン龍上海本店:38.0576_140.1754",
+    "shop_name": "赤湯ラーメン 龍上海 本店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "山形県南陽市赤湯二色根6-18",
+    "lat": 38.057613,
+    "lng": 140.175369,
+    "status": "open",
+    "first_seen_at": "1958-07",
+    "closed_at": "",
+    "source_url": "https://ryushanhai.com/company/",
+    "is_featured": false,
+    "note": "赤湯からみそラーメン本家。1958年創業。"
+  },
+  {
+    "osm_id": "imozuru:ryushanghai-akayu-honten",
+    "shop_name": "赤湯ラーメン 龍上海 赤湯本店",
+    "category": "ラーメン",
+    "address": "山形県南陽市二色根6-18",
+    "lat": 38.050373,
+    "lng": 140.163194,
+    "status": "open",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://www.navitime.co.jp/poi?spot=02301-3400125",
+    "rating": 4.0,
+    "is_featured": true
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:踊ろうサンダバド:39.7170_141.1314",
+    "shop_name": "踊ろうサンダーバード",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "岩手県盛岡市館向町3-6 太陽リーハA棟1-C",
+    "lat": 39.716972,
+    "lng": 141.131439,
+    "status": "open",
+    "first_seen_at": "2011-08",
+    "closed_at": "",
+    "source_url": "https://www.susurulab.co.jp/iwate-jiro/",
+    "is_featured": false,
+    "note": "盛岡の二郎系名店。2011年8月開店"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:酒処丹の:42.9209_143.2035",
@@ -2465,231 +3435,38 @@
     "note": "蔵元直送の「十四代」を常時在庫する山形の名店。"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:restauranthachi仙台本店:38.2603_140.8817",
-    "shop_name": "Restaurant HACHI 仙台本店",
-    "category": "洋食",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:開盛庵:38.2576_140.8731",
+    "shop_name": "開盛庵",
+    "category": "うなぎ",
     "categories": [
-      "洋食"
+      "うなぎ"
     ],
-    "address": "宮城県仙台市青葉区中央1丁目1-1 JR仙台駅3F",
-    "lat": 38.260338,
-    "lng": 140.881699,
+    "address": "宮城県仙台市青葉区一番町1丁目2-21",
+    "lat": 38.257622,
+    "lng": 140.873077,
     "status": "open",
-    "first_seen_at": "2015-12-25",
+    "first_seen_at": "1880",
     "closed_at": "",
-    "source_url": "https://www.maido-8.com/hachisendaieki/",
+    "source_url": "https://unagi-kaiseian.jp/",
     "is_featured": false,
-    "note": "ハンバーグとナポリタンの仙台地元洋食"
+    "note": "明治13年創業、仙台一番町の老舗うなぎ店"
   },
   {
-    "osm_id": "imozuru:iwate-marukan-bldg-restaurant",
-    "shop_name": "マルカンビル大食堂",
-    "category": "洋食",
+    "osm_id": "imozuru:ekiben-akita-sekineya-honten",
+    "shop_name": "関根屋 本社直営売店",
+    "category": "駅弁",
     "categories": [
-      "洋食",
-      "ラーメン",
-      "スイーツ"
+      "駅弁"
     ],
-    "address": "岩手県花巻市上町6-2 マルカンビル6F",
-    "lat": 39.38588,
-    "lng": 141.11698,
+    "address": "秋田県秋田市東通1丁目1-26",
+    "lat": 39.716896,
+    "lng": 140.13378,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "https://www.kamichoyamori.com/marukan-bldg-restaurant/menu",
+    "source_url": "https://sekineya.jp/2022/02/26/%E3%83%88%E3%83%94%E3%82%B3%E5%BA%97%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
     "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:hokkaido-kushiro-izumiya-sohonten",
-    "shop_name": "レストラン泉屋 総本店",
-    "category": "洋食",
-    "categories": [
-      "洋食",
-      "カレー"
-    ],
-    "address": "北海道釧路市末広町2-2-28",
-    "lat": 42.982602,
-    "lng": 144.386687,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://izumiya946.jp/menu.html",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:五島軒本店レストラン雪河亭:41.7634_140.7160",
-    "shop_name": "五島軒本店・レストラン雪河亭",
-    "category": "洋食",
-    "categories": [
-      "洋食"
-    ],
-    "address": "北海道函館市末広町4-5",
-    "lat": 41.763355,
-    "lng": 140.716034,
-    "status": "open",
-    "first_seen_at": "1879",
-    "closed_at": "",
-    "source_url": "https://gotoken1879.jp/shop/",
-    "is_featured": false,
-    "note": "明治12年創業。函館を代表する老舗洋食"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:きくよ食堂函館朝市本店:41.7726_140.7249",
-    "shop_name": "きくよ食堂 函館朝市本店",
-    "category": "海鮮",
-    "categories": [
-      "海鮮"
-    ],
-    "address": "北海道函館市若松町11番15号",
-    "lat": 41.772629,
-    "lng": 140.724899,
-    "status": "open",
-    "first_seen_at": "1956",
-    "closed_at": "",
-    "source_url": "https://hakodate-kikuyo.com/",
-    "is_featured": false,
-    "note": "昭和31年創業。函館朝市の老舗海鮮食堂"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:みなと食堂:40.5231_141.5270",
-    "shop_name": "みなと食堂",
-    "category": "海鮮",
-    "categories": [
-      "海鮮"
-    ],
-    "address": "青森県八戸市湊町久保45-1",
-    "lat": 40.523136,
-    "lng": 141.526962,
-    "status": "open",
-    "first_seen_at": "2001",
-    "closed_at": "",
-    "source_url": "https://rurubu.jp/andmore/article/20278",
-    "is_featured": false,
-    "note": "八戸陸奥湊駅近く、ひらめ丼が看板の食堂"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:海鮮創作海坊厨:40.8254_140.7365",
-    "shop_name": "海鮮創作 海坊厨",
-    "category": "海鮮",
-    "categories": [
-      "海鮮",
-      "洋食"
-    ],
-    "address": "青森県青森市古川1-13-12",
-    "lat": 40.825359,
-    "lng": 140.736481,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://ta30600.gorp.jp/",
-    "is_featured": false,
-    "note": "青森駅周辺の創作海鮮・洋食料理店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:魚市場食堂:39.6405_141.9677",
-    "shop_name": "魚市場食堂",
-    "category": "海鮮",
-    "categories": [
-      "海鮮",
-      "定食"
-    ],
-    "address": "岩手県宮古市臨港通2番1号",
-    "lat": 39.640514,
-    "lng": 141.967743,
-    "status": "open",
-    "first_seen_at": "2017",
-    "closed_at": "",
-    "source_url": "https://jfmiyako.net/cafeteria/",
-    "is_featured": false,
-    "note": "宮古市魚市場併設の漁港食堂。朝昼の鮮魚定食"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:鶴亀屋食堂:40.8937_140.8613",
-    "shop_name": "鶴亀屋食堂",
-    "category": "海鮮",
-    "categories": [
-      "海鮮"
-    ],
-    "address": "青森県青森市浅虫字蛍谷293-14",
-    "lat": 40.893707,
-    "lng": 140.861267,
-    "status": "open",
-    "first_seen_at": "1945",
-    "closed_at": "",
-    "source_url": "https://rurubu.jp/andmore/spot/80001976",
-    "is_featured": false,
-    "note": "浅虫温泉のマグロ丼で知られる名物食堂"
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:ぴょんぴょん舎盛岡駅前店:39.7022_141.1380",
-    "shop_name": "ぴょんぴょん舎 盛岡駅前店",
-    "category": "焼肉",
-    "categories": [
-      "焼肉"
-    ],
-    "address": "岩手県盛岡市盛岡駅前通9-3",
-    "lat": 39.702206,
-    "lng": 141.137985,
-    "status": "open",
-    "first_seen_at": "",
-    "closed_at": "",
-    "source_url": "https://www.pyonpyonsya.co.jp/shop/shop02/",
-    "is_featured": false,
-    "note": "盛岡冷麺・焼肉の代表格"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:炭火焼肉久:39.7147_140.1280",
-    "shop_name": "炭火焼肉 久",
-    "category": "焼肉",
-    "categories": [
-      "焼肉"
-    ],
-    "address": "秋田県秋田市中通4-17-15 1F",
-    "lat": 39.714672,
-    "lng": 140.12796,
-    "status": "open",
-    "first_seen_at": "2019-08-29",
-    "closed_at": "",
-    "source_url": "https://www.akita-kyu.com/",
-    "is_featured": false,
-    "note": "秋田牛を備長炭で焼く秋田駅前の焼肉店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:焼肉冷麺盛楼閣:39.7029_141.1369",
-    "shop_name": "焼肉・冷麺 盛楼閣",
-    "category": "焼肉",
-    "categories": [
-      "焼肉"
-    ],
-    "address": "岩手県盛岡市盛岡駅前通15-5 ワールドインGENプラザ2F",
-    "lat": 39.702915,
-    "lng": 141.136902,
-    "status": "open",
-    "first_seen_at": "1981-12-12",
-    "closed_at": "",
-    "source_url": "https://iwatetabi.jp/spots/71313/",
-    "is_featured": false,
-    "note": "盛岡駅前の老舗焼肉・盛岡冷麺店"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:米沢牛登起波:37.9192_140.1091",
-    "shop_name": "米沢牛 登起波",
-    "category": "焼肉",
-    "categories": [
-      "焼肉",
-      "鉄板"
-    ],
-    "address": "山形県米沢市中央7丁目2-3",
-    "lat": 37.919197,
-    "lng": 140.10907,
-    "status": "open",
-    "first_seen_at": "1894",
-    "closed_at": "",
-    "source_url": "https://gourmet-kanko.com/yonezawagyu-tokiwa/",
-    "is_featured": false,
-    "note": "米沢市中央の老舗米沢牛ステーキ・焼肉店"
+    "is_featured": false
   },
   {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:食道園:39.7033_141.1481",
@@ -2709,329 +3486,37 @@
     "note": "昭和29年創業。盛岡冷麺発祥の老舗焼肉店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:お好み焼き鉄板barかぐら:43.1130_141.2452",
-    "shop_name": "お好み焼き 鉄板BAR かぐら",
-    "category": "鉄板",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:餃子の店山女:37.7526_140.4619",
+    "shop_name": "餃子の店 山女",
+    "category": "中華",
     "categories": [
-      "鉄板"
+      "中華"
     ],
-    "address": "北海道札幌市手稲区富丘3条7丁目1-68 リンデンビル1F",
-    "lat": 43.113049,
-    "lng": 141.245209,
+    "address": "福島県福島市早稲町5-23",
+    "lat": 37.752609,
+    "lng": 140.461853,
     "status": "open",
-    "first_seen_at": "",
+    "first_seen_at": "1964-09",
     "closed_at": "",
-    "source_url": "https://oshimachi.jp/spots/85567",
+    "source_url": "https://fukushima-gyoza.com/shop/yamame/",
     "is_featured": false,
-    "note": "札幌・手稲区の地域密着お好み焼き・鉄板焼き店。"
+    "note": "福島名物円盤餃子の人気専門店"
   },
   {
-    "osm_id": "imozuru:ekiben-hokkaido-kanaya-oshamambe",
-    "shop_name": "かにめし本舗かなや 本店",
-    "category": "駅弁",
+    "osm_id": "imozuru:ekisoba-local-aoimori-noheji-pakupaku",
+    "shop_name": "駅そばパクパク",
+    "category": "そば",
     "categories": [
-      "駅弁"
+      "そば",
+      "うどん"
     ],
-    "address": "北海道山越郡長万部町字長万部40-2",
-    "lat": 42.513127,
-    "lng": 140.376997,
+    "address": "青森県上北郡野辺地町字上小中野49-2 野辺地駅構内",
+    "lat": 40.855419,
+    "lng": 141.119761,
     "status": "open",
     "first_seen_at": null,
     "closed_at": null,
-    "source_url": "http://www.e-kanaya.com/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-fukushima-fukumameya-koriyama",
-    "shop_name": "エキナカスタンド福豆屋（郡山駅構内）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "福島県郡山市燧田195 郡山駅構内",
-    "lat": 37.39815,
-    "lng": 140.38846,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.fukumameya.co.jp/",
-    "rating": 3.9,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-kanaya-drivein",
-    "shop_name": "ドライブインかなや（かにめし本舗かなや直営）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "和食",
-      "定食"
-    ],
-    "address": "北海道山越郡長万部町字平里12-7",
-    "lat": 42.492711,
-    "lng": 140.360267,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://www.e-kanaya.com/",
-    "rating": 3.8,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-wakkanai-select",
-    "shop_name": "ワッカナイセレクト（稚内駅立売 駅弁取扱店）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道稚内市中央3丁目6-1 キタカラビル1階（稚内駅隣接・改札外）",
-    "lat": 45.416769,
-    "lng": 141.676654,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.wakkanai.ekiben.ne.jp/blank-2",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-ujiie-akkeshi",
-    "shop_name": "厚岸駅前 氏家待合所",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道厚岸郡厚岸町字宮園町12",
-    "lat": 43.055626,
-    "lng": 144.840902,
-    "status": "open",
-    "first_seen_at": "1917-12-01",
-    "closed_at": null,
-    "source_url": "https://www.kakimeshi.com/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-aomori-yoshidaya-hachinohe",
-    "shop_name": "吉田屋 本店・本社",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "青森県八戸市一番町1丁目2-1",
-    "lat": 40.509109,
-    "lng": 141.432932,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://yoshida-ya.net/",
-    "rating": 3.5,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-otaru-ajisai",
-    "shop_name": "小樽駅構内立売商会 直営店「味彩」",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道小樽市稲穂2丁目22-8 小樽駅前第一ビル1階（改札外）",
-    "lat": 43.19685,
-    "lng": 140.994589,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://tachiuri.com/",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-bensai-honten",
-    "shop_name": "弁菜亭 本店（株式会社札幌駅立売商会）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道札幌市東区北8条東2丁目1-35",
-    "lat": 43.071549,
-    "lng": 141.357498,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ekiben-sapporo.net/corporate",
-    "rating": 3.7,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-bensai-sapporo",
-    "shop_name": "弁菜亭（札幌駅構内売店）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道札幌市北区北6条西4丁目 JR札幌駅構内",
-    "lat": 43.068649,
-    "lng": 141.350799,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://www.ekiben-sapporo.net/corporate",
-    "rating": null,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-yamagata-shinkineya-yonezawa",
-    "shop_name": "新杵屋 本社工場直売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "山形県米沢市東3丁目1-1",
-    "lat": 37.909208,
-    "lng": 140.12735,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://shinkineya.com/store/index.html",
-    "rating": 4.1,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-yamagata-matsukawa-yonezawa",
-    "shop_name": "松川弁当店 駅前店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "山形県米沢市駅前2-1-29",
-    "lat": 37.909908,
-    "lng": 140.125436,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://yonezawaekiben.jp/shopinfo/",
-    "rating": 4.3,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-abeshoten-mori",
-    "shop_name": "株式会社いかめし阿部商店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道茅部郡森町御幸町112",
-    "lat": 42.106777,
-    "lng": 140.576338,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://ikameshi.co.jp/",
-    "rating": 3.9,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-miyagi-kobayashi-sendai",
-    "shop_name": "株式会社こばやし 本社",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "宮城県仙台市宮城野区小田原3丁目2-3",
-    "lat": 38.268512,
-    "lng": 140.893953,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://www.ekiben.or.jp/kobayashi/",
-    "rating": 3.4,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-miyagi-hakuyoken-sendai",
-    "shop_name": "株式会社ウェルネス伯養軒 仙台支店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "宮城県名取市植松字入生346-1",
-    "lat": 38.154034,
-    "lng": 140.887637,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://hakuyoken.com/company",
-    "rating": 4.3,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-hokkaido-otaru-tachiuri-hq",
-    "shop_name": "株式会社小樽駅構内立売商会（本社）",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "北海道小樽市稲穂2丁目22-1",
-    "lat": 43.196006,
-    "lng": 140.994746,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://tachiuri.com/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekiben-iwate-saitoshogetsudo-ichinoseki",
-    "shop_name": "株式会社斎藤松月堂",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "岩手県一関市上大槻街2-37",
-    "lat": 38.927156,
-    "lng": 141.136864,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "http://www.ekiben.or.jp/saitho/",
-    "rating": 4.0,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-akita-hanazen-odate",
-    "shop_name": "花善 本店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁",
-      "和食",
-      "定食"
-    ],
-    "address": "秋田県大館市御成町1丁目10-2",
-    "lat": 40.287434,
-    "lng": 140.556984,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://hanazen.co.jp/",
-    "rating": 4.2,
-    "is_featured": true
-  },
-  {
-    "osm_id": "imozuru:ekiben-akita-sekineya-honten",
-    "shop_name": "関根屋 本社直営売店",
-    "category": "駅弁",
-    "categories": [
-      "駅弁"
-    ],
-    "address": "秋田県秋田市東通1丁目1-26",
-    "lat": 39.716896,
-    "lng": 140.13378,
-    "status": "open",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://sekineya.jp/2022/02/26/%E3%83%88%E3%83%94%E3%82%B3%E5%BA%97%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "source_url": "https://terekurashi.com/matsuko-curry-soba-shops/",
     "rating": null,
     "is_featured": false
   },
@@ -3070,6 +3555,197 @@
     "is_featured": true
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:魚市場食堂:39.6405_141.9677",
+    "shop_name": "魚市場食堂",
+    "category": "海鮮",
+    "categories": [
+      "海鮮",
+      "定食"
+    ],
+    "address": "岩手県宮古市臨港通2番1号",
+    "lat": 39.640514,
+    "lng": 141.967743,
+    "status": "open",
+    "first_seen_at": "2017",
+    "closed_at": "",
+    "source_url": "https://jfmiyako.net/cafeteria/",
+    "is_featured": false,
+    "note": "宮古市魚市場併設の漁港食堂。朝昼の鮮魚定食"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:鰻のえびや:37.4972_139.9304",
+    "shop_name": "鰻のえびや",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "address": "福島県会津若松市馬場町1番21号",
+    "lat": 37.497234,
+    "lng": 139.930405,
+    "status": "open",
+    "first_seen_at": "1902",
+    "closed_at": "",
+    "source_url": "https://unaginoebiya.co.jp/",
+    "is_featured": false,
+    "note": "明治35年創業、会津若松の老舗うなぎ店"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:鳥せん:38.2482_140.3329",
+    "shop_name": "鳥せん",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "山形県山形市香澄町2-8-29",
+    "lat": 38.248203,
+    "lng": 140.332886,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://syupo.com/archives/56028",
+    "is_featured": false,
+    "note": "山形駅前の飲み屋街に佇む地元密着のやきとり酒場"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:鳥ふじ:40.6021_140.4688",
+    "shop_name": "鳥ふじ",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "青森県弘前市大字親方町1-9",
+    "lat": 40.602089,
+    "lng": 140.468826,
+    "status": "open",
+    "first_seen_at": "1980",
+    "closed_at": "",
+    "source_url": "https://bs.tbs.co.jp/sakaba/shop/513.html",
+    "is_featured": false,
+    "note": "1980年創業。大ぶり串焼きと秘伝タレ、コブクロみそ炒め"
+  },
+  {
+    "osm_id": "imozuru:seed_yakitori:hokkaido_tohoku:鳥舟:38.7612_140.3019",
+    "shop_name": "鳥舟",
+    "category": "焼鳥",
+    "categories": [
+      "焼鳥",
+      "居酒屋"
+    ],
+    "address": "山形県新庄市若葉町14-4",
+    "lat": 38.761242,
+    "lng": 140.30188,
+    "status": "open",
+    "first_seen_at": "2014",
+    "closed_at": "",
+    "source_url": "https://syupo.com/archives/73106",
+    "is_featured": false,
+    "note": "2014年創業。やきとりの街・最上新庄の人気焼鳥店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:鶴亀屋食堂:40.8937_140.8613",
+    "shop_name": "鶴亀屋食堂",
+    "category": "海鮮",
+    "categories": [
+      "海鮮"
+    ],
+    "address": "青森県青森市浅虫字蛍谷293-14",
+    "lat": 40.893707,
+    "lng": 140.861267,
+    "status": "open",
+    "first_seen_at": "1945",
+    "closed_at": "",
+    "source_url": "https://rurubu.jp/andmore/spot/80001976",
+    "is_featured": false,
+    "note": "浅虫温泉のマグロ丼で知られる名物食堂"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:麺屋はつがい大通店:39.7039_141.1441",
+    "shop_name": "麺屋 はつがい 大通店",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "岩手県盛岡市中央通2-11-7",
+    "lat": 39.703915,
+    "lng": 141.144119,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://ramendb.supleks.jp/s/63928.html",
+    "is_featured": false,
+    "note": "盛岡市中央通のつけ麺・ラーメン店"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:麺屋彩未:43.0352_141.3820",
+    "shop_name": "麺屋 彩未",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "北海道札幌市豊平区美園10条5丁目3-12",
+    "lat": 43.035233,
+    "lng": 141.381989,
+    "status": "open",
+    "first_seen_at": "2000-11-03",
+    "closed_at": "",
+    "source_url": "https://www.menya-saimi.com/about",
+    "is_featured": false,
+    "note": "札幌味噌名店。すみれ出身、2000年創業。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:麺屋稲庭養助本店:39.0969_140.5958",
+    "shop_name": "麺屋 稲庭養助本店",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "address": "秋田県湯沢市稲庭町字稲庭20",
+    "lat": 39.096867,
+    "lng": 140.595795,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "source_url": "https://www.sato-yoske.co.jp/shop/info-2/",
+    "is_featured": false,
+    "note": "佐藤養助商店直営の稲庭うどん店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:jun'scafe:37.7549_140.4672",
+    "shop_name": "Jun's Cafe",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "address": "福島県福島市大町9-9",
+    "lat": 37.75486,
+    "lng": 140.467239,
+    "status": "closed",
+    "first_seen_at": "2025-11-27",
+    "closed_at": "2026-09-24",
+    "source_url": "https://www.f-kankou.jp/pickup/40003",
+    "is_featured": false,
+    "note": "朝営業の個人カフェ、2026年9月24日閉店"
+  },
+  {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:panto弘前店:40.6047_140.5133",
+    "shop_name": "PANTO 弘前店",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "address": "青森県弘前市早稲田1丁目2-4",
+    "lat": 40.604706,
+    "lng": 140.51329,
+    "status": "closed",
+    "first_seen_at": "2025-01-17",
+    "closed_at": "2026-11-30",
+    "source_url": "https://panto-bakery.com/news/posts/r5vPt_Ct",
+    "is_featured": false,
+    "note": "2026年11月末に全店舗営業終了し閉店。"
+  },
+  {
     "osm_id": "imozuru:ekisoba-tohoku-morioka-hayate",
     "shop_name": "そば処 はやて 盛岡駅店",
     "category": "そば",
@@ -3088,37 +3764,16 @@
     "is_featured": false
   },
   {
-    "osm_id": "imozuru:ekisoba-hokkaido-otoineppu-tokiwaken",
-    "shop_name": "常盤軒（音威子府駅）",
-    "category": "そば",
-    "categories": [
-      "そば"
-    ],
-    "address": "北海道中川郡音威子府村字音威子府509番地 JR音威子府駅 駅舎内（改札外）",
-    "lat": 44.729167,
-    "lng": 142.26,
+    "osm_id": "imozuru:iwate-chihiro-kashikobo-morioka-closed",
+    "shop_name": "ちひろ菓子工房",
+    "category": "スイーツ",
+    "address": "岩手県盛岡市上田1丁目20-5",
+    "lat": 39.711568,
+    "lng": 141.139863,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2021-02-08",
-    "source_url": "https://hokkaidofan.com/otoineppu-tokiwaken/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:ekisoba-local-sanriku-kamaishi-sobadokoro-old",
-    "shop_name": "立ち食いそば・そば処釜石（旧運営）",
-    "category": "そば",
-    "categories": [
-      "そば",
-      "うどん"
-    ],
-    "address": "岩手県釜石市鈴子町22-5 釜石駅構内",
-    "lat": 39.27275,
-    "lng": 141.873056,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2020-11-30",
-    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E7%9F%B3%E9%A7%85",
+    "closed_at": "2026-12-25 00:00:00+09",
+    "source_url": "https://matineta.com/morioka-chihiro-kashikobo-close-2026/",
     "rating": null,
     "is_featured": false
   },
@@ -3213,24 +3868,6 @@
     "note": "テイクアウト店舗として営業後、2025年3月17日をもって完全閉店。同年8月には建物解体を確認。"
   },
   {
-    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:ミナトノトウヤ旧店舗ムカエル1f:38.9056_141.5748",
-    "shop_name": "ミナトノトウヤ（旧店舗・ムカエル1F）",
-    "category": "とんかつ",
-    "categories": [
-      "とんかつ",
-      "定食"
-    ],
-    "address": "宮城県気仙沼市南町海岸1-14 ムカエル1F",
-    "lat": 38.905579,
-    "lng": 141.574753,
-    "status": "closed",
-    "first_seen_at": "2017",
-    "closed_at": "2026-10-15",
-    "source_url": "https://sendai-tushin.jp/2026/10/16/post-536042/",
-    "is_featured": false,
-    "note": "9年間営業したムカエル1Fでの営業を2026年10月15日で終了。気仙沼市上田中1-2-9（唐や別館）へ移転予定。"
-  },
-  {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:アルケッチァノ旧店舗:38.6961_139.8345",
     "shop_name": "アル・ケッチァーノ（旧店舗）",
     "category": "イタリアン",
@@ -3246,96 +3883,6 @@
     "source_url": "https://www.alchecciano.com/al-checciano.html",
     "is_featured": false,
     "note": "庄内イタリアン名店の移転前旧住所"
-  },
-  {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:jun'scafe:37.7549_140.4672",
-    "shop_name": "Jun's Cafe",
-    "category": "カフェ",
-    "categories": [
-      "カフェ"
-    ],
-    "address": "福島県福島市大町9-9",
-    "lat": 37.75486,
-    "lng": 140.467239,
-    "status": "closed",
-    "first_seen_at": "2025-11-27",
-    "closed_at": "2026-09-24",
-    "source_url": "https://www.f-kankou.jp/pickup/40003",
-    "is_featured": false,
-    "note": "朝営業の個人カフェ、2026年9月24日閉店"
-  },
-  {
-    "osm_id": "imozuru:iwate-chihiro-kashikobo-morioka-closed",
-    "shop_name": "ちひろ菓子工房",
-    "category": "スイーツ",
-    "address": "岩手県盛岡市上田1丁目20-5",
-    "lat": 39.711568,
-    "lng": 141.139863,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-12-25 00:00:00+09",
-    "source_url": "https://matineta.com/morioka-chihiro-kashikobo-close-2026/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:hokkaido-rokkatei-hokudai-elm-closed",
-    "shop_name": "六花亭 北大エルム店",
-    "category": "スイーツ",
-    "address": "北海道札幌市北区北21条西8丁目3-5",
-    "lat": 43.0851,
-    "lng": 141.338241,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-11-15 00:00:00+09",
-    "source_url": "https://sapporo.8agarage.co.jp/rokkatei-hokudai-elm-closing-1115-2026/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:夢を語れ札幌:43.0794_141.3550",
-    "shop_name": "夢を語れ 札幌",
-    "category": "ラーメン",
-    "categories": [
-      "ラーメン"
-    ],
-    "address": "北海道札幌市東区北15条東2-1-40",
-    "lat": 43.079353,
-    "lng": 141.355011,
-    "status": "closed",
-    "first_seen_at": "2019-11",
-    "closed_at": "2022-11-27",
-    "source_url": "https://sapporo-list.info/shop/yumekatasapporo/",
-    "is_featured": false,
-    "note": "契約満了で閉店、跡地は夢みてなんぼ"
-  },
-  {
-    "osm_id": "imozuru:hokkaido-asahikawa-ramen-aoba-honten-old-closed",
-    "shop_name": "旭川らぅめん青葉 本店（旧店舗）",
-    "category": "ラーメン",
-    "address": "北海道旭川市2条通8丁目 二条ビル名店街",
-    "lat": 43.766733,
-    "lng": 142.361096,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": null,
-    "source_url": "https://shoku-tabi.net/asahikawa-aoba-new-shop/",
-    "rating": null,
-    "is_featured": false
-  },
-  {
-    "osm_id": "imozuru:miyagi-sendai-jinya-closed",
-    "shop_name": "自家製麺 仙台中華蕎麦 仁屋",
-    "category": "ラーメン",
-    "address": "宮城県仙台市青葉区本町1丁目12-12 GMビル1F",
-    "lat": 38.266506,
-    "lng": 140.878487,
-    "status": "closed",
-    "first_seen_at": null,
-    "closed_at": "2026-08-25 00:00:00+09",
-    "source_url": "https://sendai-tushin.jp/2026/08/01/post-520419/",
-    "rating": null,
-    "is_featured": false
   },
   {
     "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:スパゲティハウス馬鈴薯:38.2621_140.8805",
@@ -3356,33 +3903,51 @@
     "note": "45年営業の老舗喫茶、2026年11月閉店"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:喫茶プリモナ旧店舗:43.0576_141.3156",
-    "shop_name": "喫茶プリモナ（旧店舗）",
-    "category": "喫茶",
+    "osm_id": "imozuru:seed_tonkatsu:hokkaido_tohoku:ミナトノトウヤ旧店舗ムカエル1f:38.9056_141.5748",
+    "shop_name": "ミナトノトウヤ（旧店舗・ムカエル1F）",
+    "category": "とんかつ",
     "categories": [
-      "喫茶"
+      "とんかつ",
+      "定食"
     ],
-    "address": "北海道札幌市中央区北1条西27丁目2-15 ユエニビル1F",
-    "lat": 43.057552,
-    "lng": 141.315598,
+    "address": "宮城県気仙沼市南町海岸1-14 ムカエル1F",
+    "lat": 38.905579,
+    "lng": 141.574753,
     "status": "closed",
-    "first_seen_at": "2025-09-10",
-    "closed_at": "2026-09",
-    "source_url": "https://www.poroco.co.jp/newsreport/3755/",
+    "first_seen_at": "2017",
+    "closed_at": "2026-10-15",
+    "source_url": "https://sendai-tushin.jp/2026/10/16/post-536042/",
     "is_featured": false,
-    "note": "円山公園近くの個人純喫茶。南6条へ移転のため旧店閉業。"
+    "note": "9年間営業したムカエル1Fでの営業を2026年10月15日で終了。気仙沼市上田中1-2-9（唐や別館）へ移転予定。"
   },
   {
-    "osm_id": "imozuru:iwate-polaire-kitakami-closed",
-    "shop_name": "珈琲&軽食 POLAIRE（ポレール）",
-    "category": "喫茶",
-    "address": "岩手県北上市大通り1丁目2-12 K&Kビル2F",
-    "lat": 39.282638,
-    "lng": 141.121014,
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:レストランセブル:40.5927_140.4813",
+    "shop_name": "レストラン セーブル",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "address": "青森県弘前市松森町73 キングビル2F",
+    "lat": 40.592697,
+    "lng": 140.481308,
+    "status": "closed",
+    "first_seen_at": "1979",
+    "closed_at": "2026-11-03",
+    "source_url": "https://kaiten-heiten.com/restaurant-sable/",
+    "is_featured": false,
+    "note": "1979年創業の老舗、2026年11月3日閉店"
+  },
+  {
+    "osm_id": "imozuru:hokkaido-rokkatei-hokudai-elm-closed",
+    "shop_name": "六花亭 北大エルム店",
+    "category": "スイーツ",
+    "address": "北海道札幌市北区北21条西8丁目3-5",
+    "lat": 43.0851,
+    "lng": 141.338241,
     "status": "closed",
     "first_seen_at": null,
-    "closed_at": "2026-12-25 00:00:00+09",
-    "source_url": "https://hanamaki-kitakami-tono.goguynet.jp/2026/12/24/polaire-closing/",
+    "closed_at": "2026-11-15 00:00:00+09",
+    "source_url": "https://sapporo.8agarage.co.jp/rokkatei-hokudai-elm-closing-1115-2026/",
     "rating": null,
     "is_featured": false
   },
@@ -3425,6 +3990,71 @@
     "note": "2026-08-28開店、2026-11-30閉店。円山公園・西28丁目エリア。"
   },
   {
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:喫茶プリモナ旧店舗:43.0576_141.3156",
+    "shop_name": "喫茶プリモナ（旧店舗）",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "address": "北海道札幌市中央区北1条西27丁目2-15 ユエニビル1F",
+    "lat": 43.057552,
+    "lng": 141.315598,
+    "status": "closed",
+    "first_seen_at": "2025-09-10",
+    "closed_at": "2026-09",
+    "source_url": "https://www.poroco.co.jp/newsreport/3755/",
+    "is_featured": false,
+    "note": "円山公園近くの個人純喫茶。南6条へ移転のため旧店閉業。"
+  },
+  {
+    "osm_id": "imozuru:seed_lineage_inspire:hokkaido_tohoku:夢を語れ札幌:43.0794_141.3550",
+    "shop_name": "夢を語れ 札幌",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "北海道札幌市東区北15条東2-1-40",
+    "lat": 43.079353,
+    "lng": 141.355011,
+    "status": "closed",
+    "first_seen_at": "2019-11",
+    "closed_at": "2022-11-27",
+    "source_url": "https://sapporo-list.info/shop/yumekatasapporo/",
+    "is_featured": false,
+    "note": "契約満了で閉店、跡地は夢みてなんぼ"
+  },
+  {
+    "osm_id": "imozuru:ekisoba-hokkaido-otoineppu-tokiwaken",
+    "shop_name": "常盤軒（音威子府駅）",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "address": "北海道中川郡音威子府村字音威子府509番地 JR音威子府駅 駅舎内（改札外）",
+    "lat": 44.729167,
+    "lng": 142.26,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2021-02-08",
+    "source_url": "https://hokkaidofan.com/otoineppu-tokiwaken/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:hokkaido-asahikawa-ramen-aoba-honten-old-closed",
+    "shop_name": "旭川らぅめん青葉 本店（旧店舗）",
+    "category": "ラーメン",
+    "address": "北海道旭川市2条通8丁目 二条ビル名店街",
+    "lat": 43.766733,
+    "lng": 142.361096,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": null,
+    "source_url": "https://shoku-tabi.net/asahikawa-aoba-new-shop/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:東北地酒とうめぇもん酒barむっしゅ:38.2706_140.8710",
     "shop_name": "東北地酒とうめぇもん酒BAR むっしゅ",
     "category": "日本酒居酒屋",
@@ -3441,6 +4071,23 @@
     "source_url": "https://sendai-tushin.jp/2023/12/15/post-338030/",
     "is_featured": false,
     "note": "東北地酒の日本酒バー。閉店済み（正確な閉店日非公開）。"
+  },
+  {
+    "osm_id": "imozuru:seed_ramen:hokkaido_tohoku:東日本ラメン研究所:38.2864_141.0116",
+    "shop_name": "東日本ラーメン研究所",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "address": "宮城県多賀城市桜木3-3-52 1階北側裏口",
+    "lat": 38.286449,
+    "lng": 141.011581,
+    "status": "closed",
+    "first_seen_at": "2023-11",
+    "closed_at": "2026-11-15",
+    "source_url": "https://sendai-tushin.jp/2026/10/17/post-536351/",
+    "is_featured": false,
+    "note": "煮干し系。2026年11月15日閉業。"
   },
   {
     "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:泡盛とワイン月桃:43.0565_141.3539",
@@ -3499,40 +4146,35 @@
     "note": "本格芋焼酎80種以上を売りにしていた薩摩料理・焼肉店。閉店確認済み。"
   },
   {
-    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:蕎麦に銘酒蔵美庭gravity:43.0585_141.3357",
-    "shop_name": "蕎麦に銘酒 蔵美庭gravity",
-    "category": "日本酒居酒屋",
+    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:猫雑貨と喫茶tabby:38.9231_141.1462",
+    "shop_name": "猫雑貨と喫茶 Tabby",
+    "category": "喫茶",
     "categories": [
-      "日本酒居酒屋",
-      "そば",
-      "居酒屋"
+      "喫茶"
     ],
-    "address": "北海道札幌市中央区大通西14丁目3-28 SSTビル1F",
-    "lat": 43.058483,
-    "lng": 141.335678,
+    "address": "岩手県一関市三関神田23-3",
+    "lat": 38.923115,
+    "lng": 141.146179,
     "status": "closed",
-    "first_seen_at": "2021-03",
-    "closed_at": "2023-03",
-    "source_url": "https://ameblo.jp/ma555esx/entry-12979614027.html",
+    "first_seen_at": "2022",
+    "closed_at": "2026-10",
+    "source_url": "https://kaiten-heiten.com/nekozakka-kissa-tabby/",
     "is_featured": false,
-    "note": "蕎麦と全国銘酒の店（移転リニューアル）。現在閉店（閉店日非公開）。 / 2021-03移転開店後、2023-03に南1西4へ移転・改称"
+    "note": "一関市の猫雑貨併設喫茶、2026年10月末閉店。"
   },
   {
-    "osm_id": "imozuru:seed_local_shops:hokkaido_tohoku:レストランセブル:40.5927_140.4813",
-    "shop_name": "レストラン セーブル",
-    "category": "洋食",
-    "categories": [
-      "洋食"
-    ],
-    "address": "青森県弘前市松森町73 キングビル2F",
-    "lat": 40.592697,
-    "lng": 140.481308,
+    "osm_id": "imozuru:iwate-polaire-kitakami-closed",
+    "shop_name": "珈琲&軽食 POLAIRE（ポレール）",
+    "category": "喫茶",
+    "address": "岩手県北上市大通り1丁目2-12 K&Kビル2F",
+    "lat": 39.282638,
+    "lng": 141.121014,
     "status": "closed",
-    "first_seen_at": "1979",
-    "closed_at": "2026-11-03",
-    "source_url": "https://kaiten-heiten.com/restaurant-sable/",
-    "is_featured": false,
-    "note": "1979年創業の老舗、2026年11月3日閉店"
+    "first_seen_at": null,
+    "closed_at": "2026-12-25 00:00:00+09",
+    "source_url": "https://hanamaki-kitakami-tono.goguynet.jp/2026/12/24/polaire-closing/",
+    "rating": null,
+    "is_featured": false
   },
   {
     "osm_id": "imozuru:ekiben-hokkaido-wakkanai-tachiuri-office",
@@ -3550,6 +4192,57 @@
     "source_url": "https://www.wakkanai.ekiben.ne.jp/blank-5",
     "rating": null,
     "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:ekisoba-local-sanriku-kamaishi-sobadokoro-old",
+    "shop_name": "立ち食いそば・そば処釜石（旧運営）",
+    "category": "そば",
+    "categories": [
+      "そば",
+      "うどん"
+    ],
+    "address": "岩手県釜石市鈴子町22-5 釜石駅構内",
+    "lat": 39.27275,
+    "lng": 141.873056,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2020-11-30",
+    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E7%9F%B3%E9%A7%85",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:miyagi-sendai-jinya-closed",
+    "shop_name": "自家製麺 仙台中華蕎麦 仁屋",
+    "category": "ラーメン",
+    "address": "宮城県仙台市青葉区本町1丁目12-12 GMビル1F",
+    "lat": 38.266506,
+    "lng": 140.878487,
+    "status": "closed",
+    "first_seen_at": null,
+    "closed_at": "2026-08-25 00:00:00+09",
+    "source_url": "https://sendai-tushin.jp/2026/08/01/post-520419/",
+    "rating": null,
+    "is_featured": false
+  },
+  {
+    "osm_id": "imozuru:seed_sake_izakaya:hokkaido_tohoku:蕎麦に銘酒蔵美庭gravity:43.0585_141.3357",
+    "shop_name": "蕎麦に銘酒 蔵美庭gravity",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋",
+      "そば",
+      "居酒屋"
+    ],
+    "address": "北海道札幌市中央区大通西14丁目3-28 SSTビル1F",
+    "lat": 43.058483,
+    "lng": 141.335678,
+    "status": "closed",
+    "first_seen_at": "2021-03",
+    "closed_at": "2023-03",
+    "source_url": "https://ameblo.jp/ma555esx/entry-12979614027.html",
+    "is_featured": false,
+    "note": "蕎麦と全国銘酒の店（移転リニューアル）。現在閉店（閉店日非公開）。 / 2021-03移転開店後、2023-03に南1西4へ移転・改称"
   },
   {
     "osm_id": "imozuru:ekiben-hokkaido-senshokan-kushiro",
