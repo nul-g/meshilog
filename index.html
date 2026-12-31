@@ -335,7 +335,8 @@
         SUPABASE_URL: 'https://YOUR_PROJECT_ID.supabase.co',
         SUPABASE_ANON_KEY: 'YOUR_SUPABASE_ANON_KEY',
         STORAGE_BUCKET: 'review-images',
-        GOOGLE_MAPS_API_KEY: 'YOUR_GOOGLE_MAPS_API_KEY'
+        GOOGLE_MAPS_API_KEY: 'YOUR_GOOGLE_MAPS_API_KEY',
+        GOURMET_PROXY_URL: '' // 将来Cloudflare Workers経由で無料グルメAPIを接続する時に設定
       };
 
       const POST_CATEGORIES = ['ラーメン', 'うどん', 'そば', 'レストラン', '居酒屋', '日本酒居酒屋', 'カフェ', '喫茶', 'スイーツ', 'パン', '和食', '定食', 'とんかつ', '焼肉', '鉄板', '寿司', '海鮮', 'うなぎ', 'カレー', 'エスニック', '中華', '洋食', 'イタリアン', 'ファストフード', '駅弁', 'その他'];
@@ -3100,6 +3101,59 @@
         }
       }
 
+      async function upsertMasterPlaceFromUser({ shopName, category, address, lat, lng, status = 'open', closedAt = '', osmPrefix = 'user_spot' } = {}) {
+        const cleanName = String(shopName || '').trim();
+        const numLat = Number(lat), numLng = Number(lng);
+        if (!cleanName || !Number.isFinite(numLat) || !Number.isFinite(numLng)) return null;
+        const safeCat = POST_CATEGORIES.includes(category) ? category : 'その他';
+        const todayStr = new Date().toISOString().slice(0, 10);
+        const normName = cleanName.toLowerCase().replace(/[\s\u3000・‐\-ー_（）()]+/g, '').slice(0, 24) || 'shop';
+        const osmId = `${osmPrefix}:${normName}:${numLat.toFixed(4)}_${numLng.toFixed(4)}`;
+        const cleanClosedAt = status === 'closed' ? (String(closedAt || '').trim() || null) : null;
+        const payload = {
+          osm_id: osmId,
+          shop_name: cleanName,
+          category: safeCat,
+          address: String(address || '').trim(),
+          lat: numLat,
+          lng: numLng,
+          status: status === 'closed' ? 'closed' : 'open',
+          first_seen_at: todayStr,
+          last_seen_at: todayStr,
+          closed_at: cleanClosedAt,
+          source_url: '',
+          rating: null,
+          is_featured: false
+        };
+
+        // ローカル状態へ即時反映（UIデバッグ・未認証時でも地図上ですぐ居抜き履歴を確認可能）
+        if (!Array.isArray(state.supabaseMasterPlaces)) state.supabaseMasterPlaces = [];
+        const existingLocal = state.supabaseMasterPlaces.find(x => x.osm_id === osmId);
+        if (existingLocal) {
+          Object.assign(existingLocal, payload);
+        } else {
+          state.supabaseMasterPlaces.push({ ...payload });
+        }
+        if (typeof rebuildMergedMasterPlaces === 'function') rebuildMergedMasterPlaces();
+
+        if (!sb) return null;
+        try {
+          const { data, error } = await sb
+            .from('master_places')
+            .upsert(payload, { onConflict: 'osm_id' })
+            .select('id')
+            .single();
+          if (error) {
+            console.warn('master_places auto-upsert skipped:', error.message || error);
+            return null;
+          }
+          return data && data.id ? data.id : null;
+        } catch (err) {
+          console.warn('master_places auto-upsert error:', err);
+          return null;
+        }
+      }
+
       function openPostEditModal(opts) {
         if (state.editingPost) {
           showToast('編集中の内容があります。先に「キャンセル」または「保存」してください');
@@ -3125,6 +3179,7 @@
           comment: post.comment,
           visitDate: post.visitDate, address: post.address || '', lat: post.lat, lng: post.lng,
           isClosed: editClosedStatus, closedAt: editClosedAt,
+          prevShopName: '', prevClosedAt: '',
           sharedGroupIds: [...(post.sharedGroupIds || [])]
         } : {
           shopName: gray ? gray.name : '', category: (gray && gray.category && POST_CATEGORIES.includes(gray.category)) ? gray.category : 'ラーメン', rating: 5,
@@ -3133,6 +3188,7 @@
           address: gray ? gray.address : '', lat: gray ? gray.lat : 33.5898, lng: gray ? gray.lng : 130.4080,
           isClosed: (gray && gray.isClosed !== undefined && gray.isClosed !== null) ? Boolean(gray.isClosed) : null,
           closedAt: (gray && gray.closedAt) ? gray.closedAt : '',
+          prevShopName: '', prevClosedAt: '',
           sharedGroupIds: []
         };
         let verifyCandidates = [];
@@ -3236,6 +3292,20 @@
                   <label class="block text-xs font-semibold text-stone-700 mb-1">コメント・感想</label>
                   <textarea id="m-comment" rows="3" class="w-full border border-stone-200 rounded-xl px-3 py-2 text-xs">${escapeHtml(formState.comment)}</textarea>
                 </div>
+                <details class="bg-stone-50 rounded-xl border border-stone-200 px-3 py-2" ${formState.prevShopName ? 'open' : ''}>
+                  <summary class="text-[11px] font-bold text-stone-700 cursor-pointer select-none">◆ 居抜き・前身店舗を紐づける（任意）</summary>
+                  <div class="mt-2 space-y-2">
+                    <div>
+                      <label class="block text-[10px] font-semibold text-stone-600 mb-0.5">前にあったお店の名前</label>
+                      <input id="m-prev-shop" type="text" value="${escapeHtml(formState.prevShopName)}" placeholder="例：旧・〇〇ラーメン" class="w-full bg-white border border-stone-200 rounded-lg px-2.5 py-1.5 text-xs" />
+                    </div>
+                    <div>
+                      <label class="block text-[10px] font-semibold text-stone-600 mb-0.5">閉店時期（任意）</label>
+                      <input id="m-prev-closed-at" type="text" value="${escapeHtml(formState.prevClosedAt)}" placeholder="例：2025-12 または 2025-12-31" class="w-full bg-white border border-stone-200 rounded-lg px-2.5 py-1.5 text-xs" />
+                    </div>
+                    <p class="text-[10px] text-stone-500 leading-snug">保存すると同じ座標に「閉店（過去物件）」として登録され、地図上で居抜き履歴（◆N）として見返せます。</p>
+                  </div>
+                </details>
                 <button type="button" id="btn-goto-image-tab" class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl border-2 border-dashed border-amber-400 bg-amber-50/60 text-xs font-bold text-amber-800">
                   <span>📷 画像アップロードを開く（最大${MAX_IMAGES}枚）</span>
                   <span class="px-2 py-0.5 rounded-full bg-amber-600 text-white text-[10px]">${imgCount}/${MAX_IMAGES} →</span>
@@ -3292,10 +3362,14 @@
             const elCat = document.getElementById('m-cat');
             const elDate = document.getElementById('m-date');
             const elComment = document.getElementById('m-comment');
+            const elPrevShop = document.getElementById('m-prev-shop');
+            const elPrevClosed = document.getElementById('m-prev-closed-at');
             if (elShop) formState.shopName = elShop.value;
             if (elCat) formState.category = elCat.value;
             if (elDate) formState.visitDate = elDate.value;
             if (elComment) formState.comment = elComment.value;
+            if (elPrevShop) formState.prevShopName = elPrevShop.value;
+            if (elPrevClosed) formState.prevClosedAt = elPrevClosed.value;
           };
 
           document.querySelectorAll('.m-tab-btn').forEach(b => b.addEventListener('click', () => {
@@ -3485,9 +3559,23 @@
                 }).eq('id', reviewId);
                 if (error) throw error;
               } else {
+                let resolvedMasterId = (gray && isValidUuid(gray.masterPlaceId)) ? gray.masterPlaceId : null;
+                if (!resolvedMasterId) {
+                  const upId = await upsertMasterPlaceFromUser({
+                    shopName: formState.shopName.trim(),
+                    category: formState.category,
+                    address: formState.address,
+                    lat: formState.lat,
+                    lng: formState.lng,
+                    status: formState.isClosed === true ? 'closed' : 'open',
+                    closedAt: formState.closedAt || '',
+                    osmPrefix: 'user_spot'
+                  });
+                  if (upId && isValidUuid(upId)) resolvedMasterId = upId;
+                }
                 const { data: inserted, error } = await sb.from('spot_reviews').insert({
                   author_id: state.currentUser.id,
-                  master_place_id: (gray && isValidUuid(gray.masterPlaceId)) ? gray.masterPlaceId : null,
+                  master_place_id: resolvedMasterId,
                   shop_name: formState.shopName.trim(),
                   category: formState.category,
                   address: formState.address,
@@ -3505,6 +3593,20 @@
                 if (gray) state.grayCandidates = state.grayCandidates.filter(c => c.id !== gray.id);
               }
 
+              const hasPrevInuki = Boolean(String(formState.prevShopName || '').trim());
+              if (hasPrevInuki) {
+                await upsertMasterPlaceFromUser({
+                  shopName: formState.prevShopName.trim(),
+                  category: formState.category,
+                  address: formState.address,
+                  lat: formState.lat,
+                  lng: formState.lng,
+                  status: 'closed',
+                  closedAt: formState.prevClosedAt.trim(),
+                  osmPrefix: 'user_inuki'
+                });
+              }
+
               await sb.from('review_group_shares').delete().eq('review_id', reviewId);
               if (formState.sharedGroupIds.length > 0) {
                 await sb.from('review_group_shares').insert(
@@ -3516,7 +3618,7 @@
               state.activeTapGrayId = null;
               await fetchAllData();
               closeModal();
-              showToast('保存しました');
+              showToast(hasPrevInuki ? '保存しました（居抜き履歴も登録）' : '保存しました');
               render();
             } catch (err) {
               showToast('保存エラー: ' + (err.message || err));
