@@ -1,59 +1,57 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T19:56:13+09:00",
-  "total_count": 330,
-  "open_count": 250,
-  "closed_count": 80,
+  "updated_at": "2026-12-31T15:48:24+09:00",
+  "total_count": 2060,
+  "open_count": 1825,
+  "closed_count": 235,
   "blocks": [
     {
       "id": "hokkaido_tohoku",
       "label": "北海道・東北",
       "file": "data/places_hokkaido_tohoku.json",
-      "count": 53,
-      "open_count": 42,
-      "closed_count": 11
+      "count": 204,
+      "open_count": 174,
+      "closed_count": 30
     },
     {
       "id": "kanto_koshinetsu",
       "label": "関東・甲信越",
       "file": "data/places_kanto_koshinetsu.json",
-      "count": 82,
-      "open_count": 66,
-      "closed_count": 16
+      "count": 371,
+      "open_count": 323,
+      "closed_count": 48
     },
     {
       "id": "hokuriku_tokai",
       "label": "北陸・東海",
       "file": "data/places_hokuriku_tokai.json",
-      "count": 47,
-      "open_count": 37,
-      "closed_count": 10
+      "count": 173,
+      "open_count": 145,
+      "closed_count": 28
     },
     {
       "id": "kinki",
       "label": "近畿",
       "file": "data/places_kinki.json",
-      "count": 62,
-      "open_count": 42,
-      "closed_count": 20
+      "count": 218,
+      "open_count": 177,
+      "closed_count": 41
     },
     {
       "id": "chugoku_shikoku",
       "label": "中国・四国",
       "file": "data/places_chugoku_shikoku.json",
-      "count": 43,
-      "open_count": 29,
-      "closed_count": 14
+      "count": 202,
+      "open_count": 168,
+      "closed_count": 34
     },
     {
       "id": "kyushu_okinawa",
       "label": "九州・沖縄",
       "file": "data/places_kyushu_okinawa.json",
-      "count": 43,
-      "open_count": 34,
-      "closed_count": 9
+      "count": 892,
+      "open_count": 838,
+      "closed_count": 54
     }
-  ],
-  "total": 330,
-  "generated_at": "2026-12-28T19:56:13+09:00"
+  ]
 }
