@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-31T08:56:00+09:00",
+  "policy": {
+    "require_cross_check": true,
+    "min_sources_for_closed_flip": 2,
+    "exclude_future_openings": true,
+    "note": "単一まとめサイトのみで営業/廃業を断定せず、一次出典・公式・複数DBで交差検証する"
+  },
+  "source_groups": [
+    {
+      "group": "official_primary",
+      "label": "店舗公式・一次発信",
+      "tier": 1,
+      "roles": [
+        "open_detect",
+        "closed_detect",
+        "relocation",
+        "verify_primary"
+      ],
+      "examples": [
+        "店舗公式サイト",
+        "運営会社リリース",
+        "公式Instagram / X / Threads",
+        "店頭休業・閉店告知"
+      ]
+    },
+    {
+      "group": "open_close_aggregators",
+      "label": "開店・閉店専門まとめメディア",
+      "tier": 2,
+      "roles": [
+        "open_detect",
+        "closed_detect",
+        "relocation"
+      ],
+      "examples": [
+        "開店閉店.com (kaiten-heiten.com)",
+        "号外NET 各地域版 (goguynet.jp)",
+        "地域定点メディア（フクリパ / CIZZ / 仙台つーしん / がたチラ 等）"
+      ]
+    },
+    {
+      "group": "regional_biz_press",
+      "label": "地域経済・商業施設・PRリリース",
+      "tier": 2,
+      "roles": [
+        "open_detect",
+        "closed_detect",
+        "relocation"
+      ],
+      "examples": [
+        "みんなの経済新聞ネットワーク (keizai.biz)",
+        "PR TIMES (prtimes.jp)",
+        "百貨店・駅ビル・SC公式フロア入替ニュース（大丸・JRシティ・イオン等）"
+      ]
+    },
+    {
+      "group": "gourmet_portals_status",
+      "label": "大手グルメDB（営業中/掲載保留/閉店フラグ）",
+      "tier": 2,
+      "roles": [
+        "status_audit",
+        "closed_detect",
+        "verify_secondary"
+      ],
+      "examples": [
+        "食べログ（閉業 / 閉店 / 掲載保留）",
+        "Retty（閉店 / 休業）",
+        "Googleマップ（閉業 / 臨時休業）",
+        "ぐるなび / ホットペッパー"
+      ]
+    },
+    {
+      "group": "specialty_databases",
+      "label": "業種別専門DB・組合・月刊閉店リスト",
+      "tier": 2,
+      "roles": [
+        "open_detect",
+        "closed_detect",
+        "relocation",
+        "lineage"
+      ],
+      "examples": [
+        "ラーメンデータベース (ramendb.supleks.jp)",
+        "カレーデータベース (currydb.supleks.jp)",
+        "一門会・暖簾分け公式リスト（豊前裏打会 / 翁達磨 / パンとエスプレッソと 等）",
+        "業種評論家の月刊閉店まとめ"
+      ]
+    },
+    {
+      "group": "map_and_geo_base",
+      "label": "地図基盤・自動測位API",
+      "tier": 1,
+      "roles": [
+        "base_universe",
+        "geocoding"
+      ],
+      "examples": [
+        "OpenStreetMap Overpass API (scripts/imozuru_sync.py)",
+        "国土地理院 AddressSearch API (scripts/geocode_seeds.py)",
+        "NAVITIME（座標・営業状況補助確認）"
+      ]
+    },
+    {
+      "group": "corporate_distress_signals",
+      "label": "法人閉鎖・破産・撤退（補助シグナル）",
+      "tier": 3,
+      "roles": [
+        "closed_signal_only"
+      ],
+      "examples": [
+        "倒産・破産ニュース（チェーン一括撤退検知）",
+        "自治体・保健所・官報・法人登記閉鎖情報"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4988 @@
+[
+  {
+    "shop_name": "パンとエスプレッソと福田美術館",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "lineage": "パンとエスプレッソと系",
+    "address": "京都府京都市右京区嵯峨天龍寺芒ノ馬場町3-16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "パンとエスプレッソとまちあわせ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "パンとエスプレッソと系",
+    "address": "東京都渋谷区神宮前6-20-10 MIYASHITA PARK South 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "パンとエスプレッソとゆふいんと",
+    "block": "kyushu_okinawa",
+    "prefecture": "大分県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "大分県由布市湯布院町川上1524-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://prtimes.com/main/html/rd/p/000000041.000035358.html",
+    "note": "公式のれんわけ店(湯の坪横丁内)"
+  },
+  {
+    "shop_name": "パンとエスプレッソと博多っと",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "福岡県福岡市博多区博多駅前2-8-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-09-25",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/hakata.html",
+    "note": "公式のれんわけ店(九州初上陸)"
+  },
+  {
+    "shop_name": "パンとエスプレッソと樹の下で",
+    "block": "hokkaido_tohoku",
+    "prefecture": "青森県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "青森県青森市新町1-7-1 THREE内1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-04-25",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://prtimes.com/main/html/rd/p/000000047.000035358.html",
+    "note": "公式のれんわけ店(青森市中心街)"
+  },
+  {
+    "shop_name": "パンとエスプレッソとUTSUBO FACTORY",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "パンとエスプレッソと系",
+    "address": "大阪府大阪市西区京町堀1-14-27",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(靱公園近く)"
+  },
+  {
+    "shop_name": "パンとエスプレッソと桑名工房",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "三重県桑名市桑栄町1-2 サンファーレ2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "パンとエスプレッソとおもろまち",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "沖縄県那覇市おもろまち1-1-12 新都心センタービル1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(那覇新都心)"
+  },
+  {
+    "shop_name": "パンとエスプレッソとひとやすみ",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "宮城県仙台市太白区秋保町湯向25-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(秋保温泉エリア)"
+  },
+  {
+    "shop_name": "パンとエスプレッソと犬山城",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "愛知県犬山市大字犬山字東古券57番地",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "パンとエスプレッソと土佐喫茶",
+    "block": "chugoku_shikoku",
+    "prefecture": "高知県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "高知県高知市本町2丁目2-38",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "喫茶",
+    "categories": [
+      "喫茶"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "パンとエスプレッソと小峰城",
+    "block": "hokkaido_tohoku",
+    "prefecture": "福島県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "福島県白河市郭内1-168",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "パンとエスプレッソと天文館",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "鹿児島県鹿児島市金生町6-10 キューブ鹿児島金生町1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "パンとエスプレッソと匠宿",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "静岡県静岡市駿河区丸子2990-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "パンとエスプレッソとNaGaNoTo",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "長野県長野市南石堂町1326-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "クレープとエスプレッソと時の鐘",
+    "block": "kanto_koshinetsu",
+    "prefecture": "埼玉県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "埼玉県川越市末広町2-1-23",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(クレープ業態)"
+  },
+  {
+    "shop_name": "クレープとエスプレッソと広島八丁堀",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "lineage": "パンとエスプレッソと系",
+    "address": "広島県広島市中区新天地1-23 時正堂ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(クレープ業態)"
+  },
+  {
+    "shop_name": "onkā",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "パンとエスプレッソと系",
+    "address": "東京都世田谷区経堂5-29-20",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://bread-espresso.jp/shop/",
+    "note": "公式のれんわけ店(別会社経営)"
+  },
+  {
+    "shop_name": "dacō 福岡",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "アマムダコタン系",
+    "address": "福岡県福岡市中央区今泉2-5-23 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-07-18",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://prtimes.com/main/html/rd/p/000000006.000129324.html",
+    "note": "アマムダコタン平子氏派生ブランド"
+  },
+  {
+    "shop_name": "AMAM DACOTAN cafe&bake",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "アマムダコタン系",
+    "address": "東京都港区北青山3-6-23",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-12-06",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://www.wwdjapan.com/articles/2275012",
+    "note": "アマムダコタン発カフェブランド"
+  },
+  {
+    "shop_name": "ルヴァン 信州上田店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "lineage": "ルヴァン系",
+    "address": "長野県上田市中央4-7-31",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "http://bread-lab.com/bakeries/215",
+    "note": "富ヶ谷ルヴァンの姉妹・展開店"
+  },
+  {
+    "shop_name": "Boulangerie Queue",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "lineage": "ツオップ系",
+    "address": "千葉県船橋市坪井東2-14-27",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://www.e-sousyoku.com/pages/guest/column/woman/vol_52/",
+    "note": "松戸ツオップ修業後の独立店"
+  },
+  {
+    "shop_name": "boulangerie coron 本店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "lineage": "シニフィアン・シニフィエ系",
+    "address": "北海道札幌市中央区北2条東3-2-4 prod.23 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2012",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://tsplus.asahi.co.jp/spot/1503494",
+    "note": "シニフィアン出身シェフの札幌店"
+  },
+  {
+    "shop_name": "PANIFICIO VIVIANI",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "シニフィアン・シニフィエ系",
+    "address": "東京都杉並区永福4-5-18 1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2021-09-28",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://dancyu.jp/join/2023_00007132.html",
+    "note": "シニフィアン出身・閉業済"
+  },
+  {
+    "shop_name": "BOULANGERIE ianak!",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "メゾンカイザー系",
+    "address": "東京都荒川区西日暮里4-22-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://www.e-sousyoku.com/pages/guest/column/boulanger/vol_12.html",
+    "note": "メゾンカイザー出身金井氏独立店"
+  },
+  {
+    "shop_name": "ル・ルソール",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "メゾンカイザー系",
+    "address": "東京都目黒区駒場3-11-14 明和ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://www.e-sousyoku.com/pages/guest/column/boulanger/vol_10.html",
+    "note": "メゾンカイザー出身清水氏独立店"
+  },
+  {
+    "shop_name": "CAFÉ BOHNE",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "lineage": "カフェ・バッハ系",
+    "address": "北海道札幌市中央区宮の森4条4丁目1-43",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://coffee-otaku.com/archives/3884",
+    "note": "東京カフェ・バッハ修業の独立店"
+  },
+  {
+    "shop_name": "かわもと珈琲舎",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "lineage": "カフェ・バッハ系",
+    "address": "広島県廿日市市串戸4-15-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://syunsai-kura.jp/2013/05/11094536.html",
+    "note": "バッハ田口護氏師事の自家焙煎店"
+  },
+  {
+    "shop_name": "cafe space barva",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "カフェ・バッハ系",
+    "address": "福岡県福岡市中央区白金1-11-25",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://cafesnap.me/store/1168/map",
+    "note": "元カフェ・バッハ勤務店主の店"
+  },
+  {
+    "shop_name": "Jalk Coffee",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "堀口珈琲系",
+    "address": "東京都杉並区永福4-19-4 安藤氷室ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-11",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://brutus.jp/post-447396/",
+    "note": "堀口珈琲修業後の独立店"
+  },
+  {
+    "shop_name": "EDIT COFFEE ROASTERY",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "lineage": "丸山珈琲系",
+    "address": "長野県佐久市臼田67-15 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://mediall.jp/food/87177",
+    "note": "丸山珈琲修業後のUターン独立店"
+  },
+  {
+    "shop_name": "SAMAA_",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "ブルーボトル独立系",
+    "address": "東京都世田谷区上馬1丁目33-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-10",
+    "closed_at": "",
+    "category": "カフェ",
+    "categories": [
+      "カフェ"
+    ],
+    "source_url": "https://magazine.tabelog.com/articles/474251",
+    "note": "元ブルーボトル抽出家による独立店"
+  },
+  {
+    "shop_name": "鳥佳",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥しき一門",
+    "address": "東京都渋谷区恵比寿西1-8-13 エムロード戸田 2F奥",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2014",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://omakaseje.com/ja/articles/ys864163",
+    "note": "鳥しき支店1号店・飯田氏"
+  },
+  {
+    "shop_name": "鳥かぜ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥しき一門",
+    "address": "東京都目黒区青葉台1-15-3 AK-4ビルディング B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://omakaseje.com/ja/articles/ys864163",
+    "note": "鳥しき一門支店・中目黒"
+  },
+  {
+    "shop_name": "鳥焼き小花",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥しき一門",
+    "address": "東京都渋谷区恵比寿3-28-2 SP15 EBISU 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2022",
+    "closed_at": "",
+    "category": "レストラン",
+    "categories": [
+      "レストラン"
+    ],
+    "source_url": "https://omakaseje.com/ja/articles/ys864163",
+    "note": "鳥しきグループ3号店・佐藤氏"
+  },
+  {
+    "shop_name": "赤坂ひめの",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥しき一門",
+    "address": "東京都港区赤坂2-18-5 FUN ART AKASAKA 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-02",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://omakaseje.com/ja/articles/ys864163",
+    "note": "鳥しき・鳥かぜ出身の姫野氏独立"
+  },
+  {
+    "shop_name": "鳥おか",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥しき一門",
+    "address": "東京都港区麻布台1-2-4 麻布台ヒルズガーデンプラザC B1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024",
+    "closed_at": "",
+    "category": "レストラン",
+    "categories": [
+      "レストラン"
+    ],
+    "source_url": "https://omakaseje.com/ja/articles/ys864163",
+    "note": "鳥しき麻布台ヒルズ出店"
+  },
+  {
+    "shop_name": "芝浦 とりまち",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥しき一門",
+    "address": "東京都港区芝浦3-6-14 Expert Tamachi 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-12-01",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://www.ldh.co.jp/news/detail.php?lang=jpn&site=OFFICIAL&newsid=0000100209",
+    "note": "鳥しきICHIMON新業態"
+  },
+  {
+    "shop_name": "焼鳥 おみ乃",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥しき一門",
+    "address": "東京都墨田区押上1-38-4 清流ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://www.sapporobreweries.com/newsroom/release/detail/20250530000001.html",
+    "note": "鳥しき8年修業・小美野氏独立店"
+  },
+  {
+    "shop_name": "おみ乃 神谷町",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥しき一門",
+    "address": "東京都港区虎ノ門3-17-1 TOKYU REIT虎ノ門ビル 104",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-03",
+    "closed_at": "",
+    "category": "レストラン",
+    "categories": [
+      "レストラン"
+    ],
+    "source_url": "https://www.sapporobreweries.com/newsroom/release/detail/20250530000001.html",
+    "note": "おみ乃2店舗目・日本料理融合"
+  },
+  {
+    "shop_name": "おみ乃 椿",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥しき一門",
+    "address": "東京都中央区京橋2-5-17 京橋SKビルB1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-10",
+    "closed_at": "",
+    "category": "レストラン",
+    "categories": [
+      "レストラン"
+    ],
+    "source_url": "https://afflu.jp/magazine/gourmet_baton/gb202404/",
+    "note": "おみ乃3店舗目・京橋"
+  },
+  {
+    "shop_name": "鳥焼 笹や",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鳥よし一門",
+    "address": "東京都目黒区目黒1-24-6 室井ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://ikkos-films.com/%E3%80%90%E7%9B%AE%E9%BB%92%E3%80%91%E9%B3%A5%E7%84%BC-%E7%AC%B9%E3%82%84%E3%80%8C%E9%B3%A5%E3%82%88%E3%81%97%E3%82%A4%E3%82%BA%E3%83%A0%E3%82%92%E5%8F%97%E3%81%91%E7%B6%99%E3%81%90%E3%81%84%E3%81%B6/",
+    "note": "中目黒鳥よし15年修業・独立"
+  },
+  {
+    "shop_name": "阿佐ヶ谷 バードランド",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "バードランド系",
+    "address": "東京都杉並区阿佐谷南3-37-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1999",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://www.asagaya-bird-land.com/stuff",
+    "note": "バードランド修業野島氏独立"
+  },
+  {
+    "shop_name": "バードランド丸の内",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "バードランド系",
+    "address": "東京都千代田区丸の内1-4-1 iiyo!! B1F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000999104/",
+    "note": "バードランド丸の内店(閉店)"
+  },
+  {
+    "shop_name": "焼肉 井とう",
+    "block": "kyushu_okinawa",
+    "prefecture": "大分県",
+    "lineage": "スタミナ苑系",
+    "address": "大分県佐伯市駅前2-2-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "source_url": "https://retty.me/area/PRE44/ARE237/SUB23701/100000668172/",
+    "note": "東京スタミナ苑公認弟子店"
+  },
+  {
+    "shop_name": "焼肉すどう 春吉店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "焼肉くにもと系",
+    "address": "福岡県福岡市中央区春吉3-11-19",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "source_url": "https://getnews.jp/archives/3588381",
+    "note": "東京焼肉くにもと修業後九州独立"
+  },
+  {
+    "shop_name": "焼肉 ジャンボ はなれ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "焼肉ジャンボ系",
+    "address": "東京都文京区本郷3-27-9",
+    "lat": 35.706625,
+    "lng": 139.762403,
+    "status": "open",
+    "first_seen_at": "2017",
+    "closed_at": "",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-ggep500",
+    "note": "篠崎本店から派生した本郷はなれ"
+  },
+  {
+    "shop_name": "薬研堀 八昌",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "lineage": "八昌系",
+    "address": "広島県広島市中区薬研堀10-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "source_url": "https://hread.home-tv.co.jp/post-272244/",
+    "note": "元祖八昌からのれん分け青暖簾"
+  },
+  {
+    "shop_name": "八誠",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "lineage": "八昌系",
+    "address": "広島県広島市中区富士見町4-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "source_url": "https://www.tohoho-web.com/ot/hiroshima-hassho.html",
+    "note": "八昌系・広島お好み焼き店"
+  },
+  {
+    "shop_name": "みっちゃん いせや 紙屋町本店",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "lineage": "みっちゃん系",
+    "address": "広島県広島市中区紙屋町1-6-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "鉄板",
+    "categories": [
+      "鉄板"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000521354/",
+    "note": "みっちゃんのれん分けいせや系"
+  },
+  {
+    "shop_name": "やきとん一国",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "秋元屋系",
+    "address": "東京都西東京市南町4-1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://akaboshi-tanteidan.com/gendaibusiness/marathon/marathon-no63/",
+    "note": "野方秋元屋系のもつ焼き店"
+  },
+  {
+    "shop_name": "もつ焼 丸松",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "秋元屋系",
+    "address": "東京都中野区東中野1-56-4 第一ビル1-D",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://otonano-shumatsu.com/articles/231426",
+    "note": "野方秋元屋出身の独立店"
+  },
+  {
+    "shop_name": "やきとんひなた 上板橋店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "秋元屋系",
+    "address": "東京都板橋区常盤台4-25-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2010-01-05",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://yakiton-hinata.com/kamiita-new/",
+    "note": "秋元屋修業後の1号独立店"
+  },
+  {
+    "shop_name": "もつ焼き いとや",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "秋元屋・新宿系",
+    "address": "東京都大田区西蒲田7-29-3 久保井ビル1F",
+    "lat": 35.563251,
+    "lng": 139.714862,
+    "status": "open",
+    "first_seen_at": "2016-04-15",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-gg2e100",
+    "note": "新宿人気もつ焼き店流れの独立店"
+  },
+  {
+    "shop_name": "だいどこ なか",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "山中酒の店系",
+    "address": "大阪府大阪市福島区福島7-7-7 永井ビル1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024",
+    "closed_at": "",
+    "category": "日本酒居酒屋",
+    "categories": [
+      "日本酒居酒屋"
+    ],
+    "source_url": "https://www.amakaratecho.jp/shop/1361205_15194.html",
+    "note": "山中酒の店直営居酒屋の暖簾分け"
+  },
+  {
+    "shop_name": "夢を語れ 札幌",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "lineage": "二郎系/夢を語れ系",
+    "address": "北海道札幌市東区北15条東2-1-40",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2019-11",
+    "closed_at": "2022-11-27",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://sapporo-list.info/shop/yumekatasapporo/",
+    "note": "契約満了で閉店、跡地は夢みてなんぼ"
+  },
+  {
+    "shop_name": "ラーメン富士丸 神谷本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "二郎系/富士丸系",
+    "address": "東京都北区神谷3-29-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/1954.html?viewtype=pc",
+    "note": "旧二郎赤羽・○二郎の流れを汲む本店"
+  },
+  {
+    "shop_name": "千里眼",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "二郎系インスパイア",
+    "address": "東京都目黒区駒場4-6-8 佐藤ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-11-01",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/23650.html?viewtype=pc",
+    "note": "辛揚げと夏限定冷やし中華が名物"
+  },
+  {
+    "shop_name": "ラーメン豚山 町田店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "二郎系インスパイア",
+    "address": "東京都町田市原町田6-20-3 あさのビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-07-01",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://shop.butayama.com/detail/111042/",
+    "note": "ギフトHD展開の二郎系1号店"
+  },
+  {
+    "shop_name": "ちばから 市原本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "lineage": "二郎系インスパイア",
+    "address": "千葉県市原市西国分寺台1-3-16 藤原ビル",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2004-10-08",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/4227.html",
+    "note": "濃厚乳化スープで知られる名店"
+  },
+  {
+    "shop_name": "ラーメン 赤ひげ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "二郎系インスパイア",
+    "address": "神奈川県横浜市磯子区中原2-3-33",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://ma-ko64.com/sinjinouten2011.html",
+    "note": "横浜新杉田の二郎系人気店"
+  },
+  {
+    "shop_name": "赤ひげラーメン 那覇松山店",
+    "block": "kyushu_okinawa",
+    "prefecture": "沖縄県",
+    "lineage": "二郎系/赤ひげ系",
+    "address": "沖縄県那覇市松山2-21-16",
+    "lat": 26.220869,
+    "lng": 127.680438,
+    "status": "open",
+    "first_seen_at": "2015-09-10",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/86187.html?viewtype=pc",
+    "note": "横浜赤ひげ支店・沖縄二郎系先駆け"
+  },
+  {
+    "shop_name": "ラーメン荘 歴史を刻め 新栄店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "lineage": "二郎系/ラーメン荘系",
+    "address": "愛知県名古屋市中区新栄2-27-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-02-20",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/107587.html",
+    "note": "東桜から移転、歴史を刻めの東海拠点"
+  },
+  {
+    "shop_name": "ラーメン荘 夢を語れ 一乗寺",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "lineage": "二郎系/ラーメン荘系",
+    "address": "京都府京都市左京区一乗寺西杉ノ宮町48-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://jiro-db.com/shop/ramenso-yume-ichijoji/",
+    "note": "富士丸出身の関西二郎系火付け役"
+  },
+  {
+    "shop_name": "ラーメン荘 地球規模で考えろ 伏見本店",
+    "block": "kinki",
+    "prefecture": "京都府",
+    "lineage": "二郎系/ラーメン荘系",
+    "address": "京都府京都市伏見区撞木町1153-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-03-06",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/19155.html?viewtype=pc",
+    "note": "ラーメン荘夢を語れの2号店"
+  },
+  {
+    "shop_name": "ラーメン荘 歴史を刻め 下新庄本店",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "二郎系/ラーメン荘系",
+    "address": "大阪府大阪市東淀川区下新庄5-1-59",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://r.gnavi.co.jp/byf7ba4f0000/",
+    "note": "関西二郎系を代表する歴史を刻め本店"
+  },
+  {
+    "shop_name": "ラーメン荘 これが好きだから",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "lineage": "二郎系/ラーメン荘系",
+    "address": "兵庫県西宮市津門稲荷町5-3 水野ビル1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011-10-10",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/53230.html?viewtype=pc",
+    "note": "兵庫西宮のラーメン荘系直系人気店"
+  },
+  {
+    "shop_name": "応援系ラーメン 夢みてなんぼ 福岡本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "二郎系/夢みてなんぼ系",
+    "address": "福岡県福岡市早良区飯倉2-1-11 釜堀ビル1階",
+    "lat": 33.567962,
+    "lng": 130.355709,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://yoisho-yume.com/shops/",
+    "note": "ヨイショ運営の夢みてなんぼ福岡本店"
+  },
+  {
+    "shop_name": "夢みてなんぼ 九産大前店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "二郎系/夢みてなんぼ系",
+    "address": "福岡県福岡市東区松香台2-6-1 﨑村ビル",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-08",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://jiro-ramen.jp/shops/yumemite-nambo-kyusandai-mae/",
+    "note": "2026年8月開業の学生街店舗"
+  },
+  {
+    "shop_name": "夢みてなんぼ 筑紫野店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "二郎系/夢みてなんぼ系",
+    "address": "福岡県筑紫野市塔原東5-4-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-08-02",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://meshinavi.jp/fukuoka/open-close/?paged=2",
+    "note": "移転のため2026年8月2日営業終了"
+  },
+  {
+    "shop_name": "杉田家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "家系直系",
+    "address": "神奈川県横浜市磯子区新杉田町3-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1999-09",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%91%E5%AE%B6",
+    "note": "吉村家一番弟子による直系1号店"
+  },
+  {
+    "shop_name": "杉田家 千葉祐光店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "lineage": "家系直系/杉田家系",
+    "address": "千葉県千葉市中央区祐光4-17-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011-01-27",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://sugitaya.com/shop/",
+    "note": "杉田家2号店・吉村家直系"
+  },
+  {
+    "shop_name": "厚木家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "家系直系",
+    "address": "神奈川県厚木市妻田東2-25-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2005-11",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%91%E5%AE%B6",
+    "note": "吉村実次男が営む吉村家直系店"
+  },
+  {
+    "shop_name": "環2家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "家系直系",
+    "address": "神奈川県横浜市港南区下永谷3-3-21",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2000-12-08",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/1614.html?viewtype=pc",
+    "note": "玉G経営下で2021年直系復帰"
+  },
+  {
+    "shop_name": "末廣家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "家系直系",
+    "address": "神奈川県横浜市神奈川区六角橋1-14-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2013-07-16",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/69021.html?viewtype=pc",
+    "note": "吉村家直系・釜焼き焼豚で著名"
+  },
+  {
+    "shop_name": "はじめ家",
+    "block": "hokuriku_tokai",
+    "prefecture": "富山県",
+    "lineage": "家系直系",
+    "address": "富山県魚津市吉島67-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2001-03",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%91%E5%AE%B6",
+    "note": "北陸唯一の吉村家直系店"
+  },
+  {
+    "shop_name": "高松家",
+    "block": "chugoku_shikoku",
+    "prefecture": "香川県",
+    "lineage": "家系直系",
+    "address": "香川県高松市屋島西町1992-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2005-09",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.ku-zou.com/shop/iekei/",
+    "note": "四国で唯一の吉村家直系店"
+  },
+  {
+    "shop_name": "上越家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "新潟県",
+    "lineage": "家系直系",
+    "address": "新潟県上越市下源入173-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-07-13",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/21712.html",
+    "note": "はじめ家・吉村家修業の直系店"
+  },
+  {
+    "shop_name": "まつり家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "家系直系",
+    "address": "神奈川県藤沢市遠藤937-6",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/1615.html",
+    "note": "初の女性店主直系、閉店後藤澤家"
+  },
+  {
+    "shop_name": "王道家 柏店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "lineage": "家系/王道家系",
+    "address": "千葉県柏市明原1-7-26",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2003-01",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%8B%E9%81%93%E5%AE%B6",
+    "note": "旧吉村家直系から独立し自家製麺化"
+  },
+  {
+    "shop_name": "王道家直系 IEKEI TOKYO",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "家系/王道家系",
+    "address": "東京都千代田区外神田5-2-7 外神田下村ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-07-20",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://akiba.reload.co.jp/spots/oudouya-iekei-tokyo/",
+    "note": "王道家直系の東京初進出店舗"
+  },
+  {
+    "shop_name": "家系ラーメン とらきち家",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "家系/王道家系",
+    "address": "神奈川県横浜市神奈川区西神奈川3-1-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2014-01-24",
+    "closed_at": "2024-06-02",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/72495/review?u=159171&viewtype=pc",
+    "note": "東白楽で閉店、平塚へ移転復活"
+  },
+  {
+    "shop_name": "とらきち家 光",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "家系/王道家系",
+    "address": "神奈川県横浜市神奈川区西神奈川3-1-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-06-27",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ibaraki-ramendb.supleks.jp/s/158718.html?viewtype=pc",
+    "note": "とらきち家跡地を二代目店主が継承"
+  },
+  {
+    "shop_name": "武蔵家 中野本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "家系/武蔵家系",
+    "address": "東京都中野区中央4-4-1 藤晃ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1997-11-27",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://nagagutsu-ramen.com/musashiya-honten/",
+    "note": "たかさご家出身の武蔵家系総本山"
+  },
+  {
+    "shop_name": "東池袋大勝軒 本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "東池袋大勝軒系",
+    "address": "東京都豊島区南池袋2-42-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/12571.html?viewtype=pc",
+    "note": "特製もりそば発祥の東池袋大勝軒"
+  },
+  {
+    "shop_name": "仙台大勝軒",
+    "block": "hokkaido_tohoku",
+    "prefecture": "宮城県",
+    "lineage": "東池袋大勝軒系",
+    "address": "宮城県仙台市泉区市名坂字楢町174-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000978809/",
+    "note": "東池袋大勝軒の東北展開店舗"
+  },
+  {
+    "shop_name": "永福町大勝軒",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "永福町大勝軒系",
+    "address": "東京都杉並区和泉3-5-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1955-03-04",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/1086.html",
+    "note": "煮干し醤油・大盛り丼の永福町本店"
+  },
+  {
+    "shop_name": "保谷大勝軒",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "永福町大勝軒系",
+    "address": "東京都練馬区南大泉3-31-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://shoaikai.com/shop.php?shop_id=60",
+    "note": "草村商店系譜の永福町暖簾分け店"
+  },
+  {
+    "shop_name": "ラーメン星印",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "支那そばや系",
+    "address": "神奈川県横浜市神奈川区反町1-3-4 ルミノ反町1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2014-03-24",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/74419.html",
+    "note": "支那そばや7年修業の独立人気店"
+  },
+  {
+    "shop_name": "自家製麺 千石や",
+    "block": "hokkaido_tohoku",
+    "prefecture": "山形県",
+    "lineage": "支那そばや系",
+    "address": "山形県鶴岡市大宝寺日本国378-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/24533.html",
+    "note": "佐野実氏のもとで修業した鶴岡名店"
+  },
+  {
+    "shop_name": "支那そば 福々亭",
+    "block": "hokuriku_tokai",
+    "prefecture": "静岡県",
+    "lineage": "支那そばや系",
+    "address": "静岡県伊東市湯川2-17-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.at-s.com/feed/article/mopeco/1351793.html",
+    "note": "佐野実氏の魂を継ぐ伊豆の名店"
+  },
+  {
+    "shop_name": "神田ちえちゃんラーメン",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "ちゃん系",
+    "address": "東京都千代田区鍛冶町2-13-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-06-08",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://nagagutsu-ramen.com/chiechan/",
+    "note": "ちゃんのれん組合のちゃん系創業店"
+  },
+  {
+    "shop_name": "ともちんラーメン",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "ちゃん系",
+    "address": "東京都杉並区高円寺北2-21-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-05-20",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/131834.html?viewtype=pc",
+    "note": "切りたて焼豚が特徴の高円寺ちゃん系"
+  },
+  {
+    "shop_name": "麺屋 一燈",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "麺屋こうじ系",
+    "address": "東京都葛飾区東新小岩1-4-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2010-06-18",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/27327.html",
+    "note": "麺屋こうじ系出身・濃厚魚介鶏白湯"
+  },
+  {
+    "shop_name": "博多一幸舎 総本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "博多豚骨/一幸舎系",
+    "address": "福岡県福岡市博多区博多駅前3-23-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2018-07-11",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000003.000033016.html",
+    "note": "泡系元祖・本店から総本店へ改装"
+  },
+  {
+    "shop_name": "博多一双 博多駅東本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "博多豚骨/一幸舎系",
+    "address": "福岡県福岡市博多区博多駅東3-1-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2012-11-27",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/63641.html?viewtype=pc",
+    "note": "一幸舎修業の兄弟が開業・豚骨泡系"
+  },
+  {
+    "shop_name": "幸ちゃんラーメン 博多本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "博多豚骨/一幸舎系",
+    "address": "福岡県福岡市博多区博多駅前3-18-1 曽根崎ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://r.gnavi.co.jp/835h7ma70000/",
+    "note": "一幸舎プロデュースの町豚骨ブランド"
+  },
+  {
+    "shop_name": "博多長浜らーめん 田中商店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "長浜豚骨/田中商店系",
+    "address": "東京都足立区花畑1-16-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-08-05",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://takenotsuka-topic.com/move/7389-20250811",
+    "note": "2025年8月保塚町から花畑へ移転"
+  },
+  {
+    "shop_name": "秀ちゃんラーメン とんぼ店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "博多豚骨/だるま系",
+    "address": "福岡県福岡市中央区警固2-13-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-03-01",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/116441.html?viewtype=pc",
+    "note": "博多だるま2代目が手掛ける系譜店"
+  },
+  {
+    "shop_name": "久留米ラーメン清陽軒 本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "久留米豚骨/清陽軒系",
+    "address": "福岡県久留米市諏訪野町1798-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.crossroadfukuoka.jp/inbound-shop/15156",
+    "note": "久留米源流・常連客の支援で復活"
+  },
+  {
+    "shop_name": "ラーメン龍の家 上津本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "久留米豚骨系",
+    "address": "福岡県久留米市上津1-2-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://welcome-kurume.com/spots/detail/3d39d9b0-b20d-45d5-8edc-42e4f68705ec",
+    "note": "純味・こく味の久留米豚骨実力店"
+  },
+  {
+    "shop_name": "熊本ラーメン ひごもんず 西荻窪店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "熊本豚骨/桂花系",
+    "address": "東京都杉並区西荻北3-19-13 岡田ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1997-05",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.higomonzu.com/",
+    "note": "桂花ラーメン出身の首都圏熊本豚骨"
+  },
+  {
+    "shop_name": "津田屋官兵衛",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "豊前裏打会",
+    "address": "福岡県北九州市小倉南区津田新町3丁目3-20",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2025-03-20",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "総本山(休業中・新天地再開予定)"
+  },
+  {
+    "shop_name": "麺屋三新",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "豊前裏打会",
+    "address": "福岡県北九州市小倉南区津田新町3-3-20",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-09-04",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://kitakyushukokuraminami.goguynet.jp/2025/08/22/menya-sanshinopen-20250904/",
+    "note": "津田屋官兵衛跡地・味継承"
+  },
+  {
+    "shop_name": "大地のうどん 本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "豊前裏打会",
+    "address": "福岡県福岡市西区上山門2-1-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "津田屋官兵衛系・代表格"
+  },
+  {
+    "shop_name": "大地のうどん 東京馬場店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "豊前裏打会",
+    "address": "東京都新宿区高田馬場3-22-14 アビテヒデミ101",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "大地のうどん東京進出店"
+  },
+  {
+    "shop_name": "うどん 和助",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "豊前裏打会",
+    "address": "福岡県福岡市城南区鳥飼5-2-54",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "津田屋流豊前裏打会加盟"
+  },
+  {
+    "shop_name": "萬田うどん",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "豊前裏打会",
+    "address": "福岡県福岡市中央区薬院2-13-33 VIP薬院",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "津田屋流豊前裏打会加盟"
+  },
+  {
+    "shop_name": "うどん 萬田次郎",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "豊前裏打会",
+    "address": "東京都新宿区新宿1-12-1 サンサーラ代3御苑1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "萬田うどん系東京店"
+  },
+  {
+    "shop_name": "麺処NAKAJIMA（ホテルニューオータニ大阪）",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "豊前裏打会",
+    "address": "大阪府大阪市中央区城見1-4-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-09-01",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "豊前裏打会コラボ店"
+  },
+  {
+    "shop_name": "タカネコヤ",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "lineage": "豊前裏打会",
+    "address": "愛知県名古屋市西区那古野2-8-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-03",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "豊前裏打会加盟"
+  },
+  {
+    "shop_name": "うどん はな明かり",
+    "block": "hokuriku_tokai",
+    "prefecture": "三重県",
+    "lineage": "豊前裏打会",
+    "address": "三重県松阪市内五曲町46",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "豊前裏打会東海加盟店"
+  },
+  {
+    "shop_name": "細切りうどん いしば志",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "lineage": "豊前裏打会",
+    "address": "岡山県岡山市北区東古松五丁目7番30号",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "豊前裏打会加盟"
+  },
+  {
+    "shop_name": "うどん 三薫三沐",
+    "block": "kyushu_okinawa",
+    "prefecture": "鹿児島県",
+    "lineage": "豊前裏打会",
+    "address": "鹿児島県霧島市国分中央3-11-21",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://urauchi.info/",
+    "note": "豊前裏打会南九州加盟店"
+  },
+  {
+    "shop_name": "本格手打うどん はゆか",
+    "block": "chugoku_shikoku",
+    "prefecture": "香川県",
+    "lineage": "もり家一門会",
+    "address": "香川県綾歌郡綾川町羽床下2222-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://mori-ya.jp/pages/family",
+    "note": "もり家出身・一門会初代会長"
+  },
+  {
+    "shop_name": "谷や",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "もり家一門会",
+    "address": "東京都中央区日本橋浜町3-2-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://mori-ya.jp/pages/family",
+    "note": "もり家出身・一門会2代目会長"
+  },
+  {
+    "shop_name": "うどん蔵 ふじたや",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "もり家一門会",
+    "address": "大阪府岸和田市筋海町8-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://mori-ya.jp/pages/family",
+    "note": "本格手打もり家出身"
+  },
+  {
+    "shop_name": "本格手打 まつかぜ",
+    "block": "kinki",
+    "prefecture": "兵庫県",
+    "lineage": "もり家一門会",
+    "address": "兵庫県姫路市広畑区才765",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://mori-ya.jp/pages/family",
+    "note": "本格手打もり家出身"
+  },
+  {
+    "shop_name": "讃岐うどん てる山",
+    "block": "kyushu_okinawa",
+    "prefecture": "熊本県",
+    "lineage": "おか泉系",
+    "address": "熊本県熊本市画図町下無田1159-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://www.okasen.com/honten/more/relation.php",
+    "note": "おか泉修業生・1日200食限定"
+  },
+  {
+    "shop_name": "本格手打ちうどん とも作",
+    "block": "chugoku_shikoku",
+    "prefecture": "岡山県",
+    "lineage": "おか泉系",
+    "address": "岡山県倉敷市二子26-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://www.okasen.com/honten/more/relation.php",
+    "note": "おか泉修業生独立店"
+  },
+  {
+    "shop_name": "札幌 喜香庵",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "lineage": "翁達磨系",
+    "address": "北海道札幌市中央区南三条西17-291 すずかけビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://okina-daruma.com/group/201403171739_19",
+    "note": "翁達磨グループ加盟店"
+  },
+  {
+    "shop_name": "竹やぶ 柏本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "千葉県",
+    "lineage": "竹やぶ系",
+    "address": "千葉県柏市柏1144-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1967",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://mido-world.com/content/takeyabu",
+    "note": "池の端藪蕎麦出身・竹やぶ総本山"
+  },
+  {
+    "shop_name": "竹やぶ 箱根店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "竹やぶ系",
+    "address": "神奈川県足柄下郡箱根町元箱根160-80",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2002",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://magazine.tabelog.com/articles/26009",
+    "note": "竹やぶ柏本店長男が継承"
+  },
+  {
+    "shop_name": "手打ち蕎麦 じゆうさん",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "竹やぶ系",
+    "address": "東京都中野区江原町3丁目1-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2004",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://magazine.tabelog.com/articles/26009",
+    "note": "竹やぶ柏本店修業・命名"
+  },
+  {
+    "shop_name": "千寿竹やぶ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "竹やぶ系",
+    "address": "東京都足立区千住河原町7-12",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://magazine.tabelog.com/articles/26009",
+    "note": "竹やぶ暖簾分け・弟子系"
+  },
+  {
+    "shop_name": "足利一茶庵本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "栃木県",
+    "lineage": "一茶庵系",
+    "address": "栃木県足利市柳原町862-11",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://issa-an.co.jp/",
+    "note": "片倉康雄流・一茶庵総本店"
+  },
+  {
+    "shop_name": "禅味 一茶庵",
+    "block": "kanto_koshinetsu",
+    "prefecture": "埼玉県",
+    "lineage": "一茶庵系",
+    "address": "埼玉県さいたま市南区南浦和2丁目14-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://issa-an.co.jp/",
+    "note": "一茶庵系譜店"
+  },
+  {
+    "shop_name": "東方遊酒菜 ヌワラエリヤ",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡スリランカカレー系",
+    "address": "福岡県福岡市中央区赤坂1-1-5 鶴田けやきビル2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1988",
+    "closed_at": "",
+    "category": "エスニック",
+    "categories": [
+      "エスニック"
+    ],
+    "source_url": "https://fanfun.jp/268480/",
+    "note": "福岡スリランカカレー発祥系"
+  },
+  {
+    "shop_name": "不思議香菜ツナパハ+2",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡スリランカカレー系",
+    "address": "福岡県福岡市中央区天神2丁目11-3 ソラリアステージB2F",
+    "lat": 33.589972,
+    "lng": 130.399,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-12-25",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://fanfun.jp/334587/",
+    "note": "ツナパハ姉妹店・約8年で閉店"
+  },
+  {
+    "shop_name": "ボタニカリー",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "大阪スパイスカレー系",
+    "address": "大阪府大阪市中央区瓦町4-5-3 日宝西本町ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://botanicurry.com/",
+    "note": "大阪スパイスカレー代表格"
+  },
+  {
+    "shop_name": "コロンビア8 北浜本店",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "大阪スパイスカレー系",
+    "address": "大阪府大阪市中央区道修町1-3-3 エビス道修町ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://magazine.tabist.co.jp/area/kansai/10551/",
+    "note": "大阪スパイスカレー老舗格"
+  },
+  {
+    "shop_name": "カシミール",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "大阪スパイスカレー系",
+    "address": "大阪府大阪市中央区東高麗橋6-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://magazine.tabist.co.jp/area/kansai/10551/",
+    "note": "大阪スパイスカレー原点"
+  },
+  {
+    "shop_name": "コイチカレー",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "大阪スパイスカレー系",
+    "address": "大阪府大阪市中央区東心斎橋1-4-7 第3松野ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://dancyu.jp/read/2022_00006077.html",
+    "note": "旧ヤム邸出身独立店"
+  },
+  {
+    "shop_name": "旧ヤム邸 シモキタ荘",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "大阪スパイスカレー系",
+    "address": "東京都世田谷区代沢5丁目29-9 ナイスビル1階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E3%83%A4%E3%83%A0%E9%82%B8",
+    "note": "空堀旧ヤム邸東京進出店"
+  },
+  {
+    "shop_name": "ボンディ 神保町本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "神田欧風カレー系",
+    "address": "東京都千代田区神田神保町2丁目3 神田古書センタービル2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1973",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://www.tokyocurrymagazine.com/tokyo-23/chiyoda/jimbocho-kaneshima-authentic-european-curry/",
+    "note": "インディラ出身・欧風カレー発祥"
+  },
+  {
+    "shop_name": "ガヴィアル",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "神田欧風カレー系",
+    "address": "東京都千代田区神田神保町1丁目9 稲垣ビル2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1982",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://www.tokyocurrymagazine.com/tokyo-23/chiyoda/jimbocho-kaneshima-authentic-european-curry/",
+    "note": "ボンディ独立系欧風カレー"
+  },
+  {
+    "shop_name": "Authentic Curry KANESHIMA",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "神田欧風カレー系",
+    "address": "東京都千代田区神田神保町1丁目13-3 Dice神保町ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://www.tokyocurrymagazine.com/tokyo-23/chiyoda/jimbocho-kaneshima-authentic-european-curry/",
+    "note": "ガヴィアル初代料理長独立店"
+  },
+  {
+    "shop_name": "Bay&Leaf 横浜",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "デリー系",
+    "address": "神奈川県横浜市戸塚区戸塚町120 斉藤ビル2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2005",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://currydb.supleks.jp/s/40623.html",
+    "note": "旧横浜ボンベイ・デリー/柏系"
+  },
+  {
+    "shop_name": "カレーのチャンピオン 野々市本店",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "lineage": "金沢カレー系",
+    "address": "石川県野々市市高橋町20-17",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://chancurry.com/history/",
+    "note": "ターバンカレーから分離独立"
+  },
+  {
+    "shop_name": "ターバンカレー 総本店",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "lineage": "金沢カレー系",
+    "address": "石川県金沢市広坂1-1-48",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://chancurry.com/history/",
+    "note": "金沢カレー系譜の中核店"
+  },
+  {
+    "shop_name": "ゴーゴーカレー 金沢駅総本山",
+    "block": "hokuriku_tokai",
+    "prefecture": "石川県",
+    "lineage": "金沢カレー系",
+    "address": "石川県金沢市木ノ新保町1-1 金沢百番街あんと内",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://shop.gogocurry.com/stores/3",
+    "note": "ターバンカレー修業生創業"
+  },
+  {
+    "shop_name": "まるやま食堂",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "とんかつ檍系",
+    "address": "東京都大田区蒲田5丁目2-7 ムーンシャイニー弐番館",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1971",
+    "closed_at": "",
+    "category": "定食",
+    "categories": [
+      "定食"
+    ],
+    "source_url": "https://note.com/kyonogohan/n/ndcfc4a494548",
+    "note": "檍創業者の原点・二代目継承"
+  },
+  {
+    "shop_name": "とんかつ檍 五反田店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "とんかつ檍系",
+    "address": "東京都品川区西五反田2-10-8 ドルミ五反田ドゥメゾン",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-12",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ"
+    ],
+    "source_url": "https://shinagawa.keizai.biz/headline/4425/",
+    "note": "大門本店元店長が社内独立"
+  },
+  {
+    "shop_name": "とんかつ檍のカレー屋 いっぺこっぺ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "とんかつ檍系",
+    "address": "東京都大田区蒲田5丁目43-7 102",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "カレー",
+    "categories": [
+      "カレー"
+    ],
+    "source_url": "https://note.com/kyonogohan/n/ndcfc4a494548",
+    "note": "檍発祥のカツカレー派生店"
+  },
+  {
+    "shop_name": "鮨 青空",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "すきやばし次郎系",
+    "address": "東京都中央区銀座8-3-1 GINZA TOKIDEN 6F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2006",
+    "closed_at": "",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "source_url": "https://shokunoren.com/ja/guides/jiro-school",
+    "note": "すきやばし次郎12年修業独立"
+  },
+  {
+    "shop_name": "鮨 あお",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "すきやばし次郎系",
+    "address": "東京都港区北青山3丁目10-13 FPG links OMOTESANDO B棟2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020",
+    "closed_at": "",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "source_url": "https://shokunoren.com/ja/guides/jiro-school",
+    "note": "すきやばし次郎約10年修業独立"
+  },
+  {
+    "shop_name": "鮨 水谷",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "すきやばし次郎系",
+    "address": "東京都中央区銀座8-7-7 Juno銀座誠和ビル9F",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2016",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000242818/",
+    "note": "与志乃・次郎出身(2016年引退閉店)"
+  },
+  {
+    "shop_name": "天ぷら やぐち",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "みかわ是山居系",
+    "address": "東京都中央区日本橋人形町2-9-7 大江戸アクセス2 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-07-01",
+    "closed_at": "",
+    "category": "和食",
+    "categories": [
+      "和食"
+    ],
+    "source_url": "https://gomashiki.gomaabura.jp/guide/article-7188/",
+    "note": "みかわ出身・谷口一樹氏独立店"
+  },
+  {
+    "shop_name": "オ・ボルドー・フクオカ",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡定点巡回(2026-12)",
+    "address": "福岡県福岡市中央区天神2-2-43 ソラリア西鉄ホテル福岡 17F",
+    "lat": 33.588972,
+    "lng": 130.398833,
+    "status": "open",
+    "first_seen_at": "2026-12-01",
+    "closed_at": "",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://fukuoka-leapup.jp/city/202612.94017",
+    "note": "ソラリア西鉄ホテル17Fワインバー"
+  },
+  {
+    "shop_name": "メゾンカイザー 大丸福岡天神店（旧・本館B2F）",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡定点巡回(移転履歴)",
+    "address": "福岡県福岡市中央区天神1-4-1 大丸福岡天神店 本館B2F",
+    "lat": 33.588833,
+    "lng": 130.401139,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://fanfun.jp/342517/",
+    "note": "東館B2Fへ移転前の旧区画"
+  },
+  {
+    "shop_name": "メゾンカイザー 大丸福岡天神店（東館B2F）",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡定点巡回(2026-12)",
+    "address": "福岡県福岡市中央区天神1-4-1 大丸福岡天神店 東館B2F",
+    "lat": 33.588833,
+    "lng": 130.401139,
+    "status": "open",
+    "first_seen_at": "2026-12-18",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://fukuoka-leapup.jp/city/202612.94017",
+    "note": "本館B2Fから東館B2Fへ移転開業"
+  },
+  {
+    "shop_name": "かつヰ 大丸福岡天神店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡定点巡回(2026-12)",
+    "address": "福岡県福岡市中央区天神1-4-1 大丸福岡天神店 東館B2F",
+    "lat": 33.588833,
+    "lng": 130.401139,
+    "status": "open",
+    "first_seen_at": "2026-12-02",
+    "closed_at": "",
+    "category": "和食",
+    "categories": [
+      "和食"
+    ],
+    "source_url": "https://fukuoka-leapup.jp/city/202612.94017",
+    "note": "大丸福岡天神店 東館B2F新店"
+  },
+  {
+    "shop_name": "魚惣菜きわみ 大丸福岡天神店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡定点巡回(2026-12)",
+    "address": "福岡県福岡市中央区天神1-4-1 大丸福岡天神店 東館B2F",
+    "lat": 33.588833,
+    "lng": 130.401139,
+    "status": "open",
+    "first_seen_at": "2026-12-02",
+    "closed_at": "",
+    "category": "和食",
+    "categories": [
+      "和食"
+    ],
+    "source_url": "https://fukuoka-leapup.jp/city/202612.94017",
+    "note": "大丸福岡天神店 東館B2F新店"
+  },
+  {
+    "shop_name": "台湾好吃 大丸福岡天神店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡定点巡回(2026-12)",
+    "address": "福岡県福岡市中央区天神1-4-1 大丸福岡天神店 東館B2F",
+    "lat": 33.588833,
+    "lng": 130.401139,
+    "status": "open",
+    "first_seen_at": "2026-12-09",
+    "closed_at": "",
+    "category": "中華",
+    "categories": [
+      "中華"
+    ],
+    "source_url": "https://fukuoka-leapup.jp/city/202612.94017",
+    "note": "大丸福岡天神店 東館B2F新店"
+  },
+  {
+    "shop_name": "SMAAK by Jacob Jan Boerma 博多",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡定点巡回(2026-12)",
+    "address": "福岡県福岡市博多区博多駅中央街1-1 JR博多シティ シティダイニングくうてん 9F",
+    "lat": 33.590444,
+    "lng": 130.419889,
+    "status": "open",
+    "first_seen_at": "2026-12-10",
+    "closed_at": "",
+    "category": "レストラン",
+    "categories": [
+      "レストラン"
+    ],
+    "source_url": "https://fukuoka-leapup.jp/city/202612.94017",
+    "note": "くうてん9F新店レストラン"
+  },
+  {
+    "shop_name": "長浜ラーメン じろう。（旧店舗）",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡居抜き逆引き(西新)",
+    "address": "福岡県福岡市早良区西新5丁目4-1",
+    "lat": 33.581825,
+    "lng": 130.357548,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://note.com/duhduhduhdadada/n/n6378a5602ed0",
+    "note": "西新5-4-1・跡地はマルコウ"
+  },
+  {
+    "shop_name": "ちゃんぽんマルコウ",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡居抜き逆引き(西新)",
+    "address": "福岡県福岡市早良区西新5丁目4-1",
+    "lat": 33.581825,
+    "lng": 130.357548,
+    "status": "open",
+    "first_seen_at": "2025-07-24",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://chanpon-marukou.com/",
+    "note": "長浜ラーメンじろう。跡地居抜き"
+  },
+  {
+    "shop_name": "台湾カステラ九份（旧店舗）",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡居抜き逆引き(西新)",
+    "address": "福岡県福岡市早良区西新4丁目8-11",
+    "lat": 33.582029,
+    "lng": 130.359605,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "source_url": "https://fukuokachuo.goguynet.jp/2026/02/24/pandomou/",
+    "note": "西新4-8-11・跡地はpan do mou"
+  },
+  {
+    "shop_name": "pan do mou（パンドムウ）",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡居抜き逆引き(西新)",
+    "address": "福岡県福岡市早良区西新4丁目8-11",
+    "lat": 33.582029,
+    "lng": 130.359605,
+    "status": "closed",
+    "first_seen_at": "2026-01-10",
+    "closed_at": "",
+    "category": "パン",
+    "categories": [
+      "パン"
+    ],
+    "source_url": "https://kbc.co.jp/wish/article/44805/",
+    "note": "台湾カステラ九份跡地・その後閉店"
+  },
+  {
+    "shop_name": "あけぼの いいかげん",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡定点巡回(閉店監査)",
+    "address": "福岡県久留米市六ツ門町7-35 秋山ビル 1F 奥",
+    "lat": 33.312924,
+    "lng": 130.513352,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-12-30",
+    "category": "居酒屋",
+    "categories": [
+      "居酒屋"
+    ],
+    "source_url": "https://kaiten-heiten.com/akebono-iikagen/",
+    "note": "2026-12-30閉店(開店閉店.com)"
+  },
+  {
+    "shop_name": "博多ラーメン はむ太",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡地域網羅補完",
+    "address": "福岡県福岡市城南区荒江1-23-27",
+    "lat": 33.569702,
+    "lng": 130.356531,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-159877r",
+    "note": "荒江交差点近くの博多ラーメン店"
+  },
+  {
+    "shop_name": "踊ろうサンダーバード",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "lineage": "二郎系",
+    "address": "岩手県盛岡市館向町3-6 太陽リーハA棟1-C",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011-08",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.susurulab.co.jp/iwate-jiro/",
+    "note": "盛岡の二郎系名店。2011年8月開店"
+  },
+  {
+    "shop_name": "豪ーめん 青山店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "lineage": "二郎系",
+    "address": "岩手県盛岡市前九年2-2-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/28010.html",
+    "note": "岩手拠点の二郎インスパイア系"
+  },
+  {
+    "shop_name": "ぴょんぴょん舎 盛岡駅前店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "lineage": "盛岡冷麺系",
+    "address": "岩手県盛岡市盛岡駅前通9-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "焼肉",
+    "categories": [
+      "焼肉"
+    ],
+    "source_url": "https://www.pyonpyonsya.co.jp/shop/shop02/",
+    "note": "盛岡冷麺・焼肉の代表格"
+  },
+  {
+    "shop_name": "麺屋 はつがい 大通店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "岩手県",
+    "lineage": "大勝軒系",
+    "address": "岩手県盛岡市中央通2-11-7",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/63928.html",
+    "note": "盛岡市中央通のつけ麺・ラーメン店"
+  },
+  {
+    "shop_name": "麺屋 稲庭養助本店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "lineage": "稲庭うどん系",
+    "address": "秋田県湯沢市稲庭町字稲庭20",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://www.sato-yoske.co.jp/shop/info-2/",
+    "note": "佐藤養助商店直営の稲庭うどん店"
+  },
+  {
+    "shop_name": "末廣ラーメン本舗 秋田駅前分店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "lineage": "新福菜館・末廣系",
+    "address": "秋田県秋田市中通4-15-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://suehiro-ramen-honpo.com/pages/shop",
+    "note": "末廣ラーメン本舗の秋田駅前分店"
+  },
+  {
+    "shop_name": "名代三角そばや 十文字本店",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "lineage": "十文字ラーメン系",
+    "address": "秋田県横手市十文字町梨木字羽場下63-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1950",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://www.sankakusobaya.jp/",
+    "note": "昭和25年創業の十文字中華そば老舗"
+  },
+  {
+    "shop_name": "ラーメンマシンガン",
+    "block": "hokkaido_tohoku",
+    "prefecture": "秋田県",
+    "lineage": "二郎系",
+    "address": "秋田県秋田市広面土手下114-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-09-20",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/23234.html",
+    "note": "大崎凛の姉妹店。広面昼寝より移転"
+  },
+  {
+    "shop_name": "王道家 取手店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "茨城県",
+    "lineage": "王道家・家系",
+    "address": "茨城県取手市寺田4988 フジ取手ボウル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-07-14",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://kaiten-heiten.com/ojdoya-toride/",
+    "note": "王道家グループの取手進出店"
+  },
+  {
+    "shop_name": "ラーメン二郎 ひたちなか店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "茨城県",
+    "lineage": "二郎系",
+    "address": "茨城県ひたちなか市田彦1648-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021-12-12",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://kaiten-heiten.com/ramen-jiro-hitachinaka/",
+    "note": "茨城県内のラーメン二郎直系店"
+  },
+  {
+    "shop_name": "活龍 本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "茨城県",
+    "lineage": "龍神麺・活龍系",
+    "address": "茨城県つくば市筑穂1-10-27",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011-01-12",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/12081.html",
+    "note": "龍神麺2ndブランド。現住所へ移転"
+  },
+  {
+    "shop_name": "特級鶏蕎麦 龍介",
+    "block": "kanto_koshinetsu",
+    "prefecture": "茨城県",
+    "lineage": "活龍・龍介系",
+    "address": "茨城県土浦市永国778",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-06-02",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/97496.html",
+    "note": "活龍プロデュース派生。2017年移転"
+  },
+  {
+    "shop_name": "ラーメン 龍郎",
+    "block": "kanto_koshinetsu",
+    "prefecture": "茨城県",
+    "lineage": "龍神麺・二郎系",
+    "address": "茨城県つくば市吾妻3-8-1 吾妻ハイツ105",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-10-30",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/23697.html",
+    "note": "龍神麺3rdブランドの二郎インスパイア"
+  },
+  {
+    "shop_name": "ラーメン二郎 前橋千代田町店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "lineage": "二郎系",
+    "address": "群馬県前橋市千代田町4-12-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2019-10-27",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/120613.html?viewtype=pc",
+    "note": "群馬県内のラーメン二郎直系店"
+  },
+  {
+    "shop_name": "景勝軒 高崎総本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "lineage": "景勝軒系",
+    "address": "群馬県高崎市飯塚町381-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2012-06-25",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/58649.html",
+    "note": "群馬拠点の景勝軒グループ総本店"
+  },
+  {
+    "shop_name": "極濃湯麺 フタツメ 貝沢店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "lineage": "フタツメ系",
+    "address": "群馬県高崎市貝沢町974-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2016-10-17",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/95622.html",
+    "note": "品川二郎系発祥グループのタンメン業態"
+  },
+  {
+    "shop_name": "手打ちラーメン清仁軒",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "lineage": "清華軒継承系",
+    "address": "群馬県高崎市本町117-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2017-03",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://zetsumeshi-takasaki.jp/list/archives/29",
+    "note": "1956年創業の清華軒の弟子が味を継承"
+  },
+  {
+    "shop_name": "おおぎやラーメン 群馬町店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "lineage": "おおぎや系",
+    "address": "群馬県高崎市三ツ寺町1197-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.oogiya.com/shop/%E7%BE%A4%E9%A6%AC%E7%94%BA%E5%BA%97/",
+    "note": "群馬発祥の味噌ラーメンチェーン店舗"
+  },
+  {
+    "shop_name": "ヨーロッパ軒 豊島分店",
+    "block": "hokuriku_tokai",
+    "prefecture": "福井県",
+    "lineage": "ヨーロッパ軒暖簾分け",
+    "address": "福井県福井市豊島2-3-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "source_url": "https://yo-roppaken.gourmet.coocan.jp/sub3.htm",
+    "note": "福井市内のヨーロッパ軒分店"
+  },
+  {
+    "shop_name": "けんぞう蕎麦",
+    "block": "hokuriku_tokai",
+    "prefecture": "福井県",
+    "lineage": "越前おろしそば系",
+    "address": "福井県吉田郡永平寺町松岡春日3-26",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://www.kenzousoba.com/",
+    "note": "手打ち十割の越前おろし蕎麦名店"
+  },
+  {
+    "shop_name": "岩本屋 福井本店",
+    "block": "hokuriku_tokai",
+    "prefecture": "福井県",
+    "lineage": "岩本屋系",
+    "address": "福井県福井市光陽2-10-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2001-11",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/3634.html",
+    "note": "福井発祥ラーメンチェーン1号店"
+  },
+  {
+    "shop_name": "中華蕎麦うゑず",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "lineage": "とみ田弟子独立",
+    "address": "山梨県中巨摩郡昭和町清水新居59-1 サンシャイン平岩103号",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-04-06",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/81619.html",
+    "note": "松戸・中華蕎麦とみ田出身の名店"
+  },
+  {
+    "shop_name": "夢を語れ 山梨",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "lineage": "夢を語れ・二郎系",
+    "address": "山梨県甲斐市中下条1232-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "2021-10-17",
+    "closed_at": "2024-11",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ore-ramen.com/yumeyamanashi",
+    "note": "3年限定営業後、太宰本店へ屋号変更"
+  },
+  {
+    "shop_name": "自家製麺 太宰本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "lineage": "夢を語れ継承・二郎系",
+    "address": "山梨県甲斐市中下条1232-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-11-15",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://webdesign-gourmet.com/yamanashi-325",
+    "note": "旧夢を語れ山梨跡地の屋号変更継承店"
+  },
+  {
+    "shop_name": "元祖 みうらうどん",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "lineage": "吉田のうどん系",
+    "address": "山梨県富士吉田市下吉田1-22-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1981",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://fujiyoshida.net/gourmet/index.php?p=97",
+    "note": "昭和56年創業の吉田うどん代表店"
+  },
+  {
+    "shop_name": "横浜家系ラーメン 大黒家 甲府向町店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "lineage": "大黒家・家系",
+    "address": "山梨県甲府市向町503-11",
+    "lat": 35.646113,
+    "lng": 138.613818,
+    "status": "open",
+    "first_seen_at": "2026-09-14",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.porta-y.jp/gourmet/6712614",
+    "note": "2026年9月開店の山梨展開家系新店"
+  },
+  {
+    "shop_name": "豆天狗 高山本店",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "lineage": "高山ラーメン系",
+    "address": "岐阜県高山市下一之町3-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1948",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://mametengu.com/",
+    "note": "1948年創業。2020年八軒町より移転"
+  },
+  {
+    "shop_name": "麺屋 白神",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "lineage": "白神系",
+    "address": "岐阜県関市巾2-144-6 巾コーポ1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2004-11-08",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/9633.html",
+    "note": "白海老スープ名店。2023年6月新体制"
+  },
+  {
+    "shop_name": "二代目 白神",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "lineage": "白神系",
+    "address": "岐阜県関市小瀬2611-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-08-21",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/22418.html",
+    "note": "麺屋白神の2号店（濃厚豚骨部門）"
+  },
+  {
+    "shop_name": "中国料理 香蘭",
+    "block": "hokuriku_tokai",
+    "prefecture": "岐阜県",
+    "lineage": "ベトコン系",
+    "address": "岐阜県岐阜市川部5-30",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2025-05",
+    "category": "中華",
+    "categories": [
+      "中華"
+    ],
+    "source_url": "https://gifu.goguynet.jp/2025/05/13/kouran/",
+    "note": "ベトコンラーメン店。2025年5月末閉店"
+  },
+  {
+    "shop_name": "ちゃんぽん亭総本家 本店",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "lineage": "近江ちゃんぽん系",
+    "address": "滋賀県彦根市幸町74-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://r.gnavi.co.jp/4u0bj10p0000/",
+    "note": "彦根発祥の近江ちゃんぽん総本家本店"
+  },
+  {
+    "shop_name": "ラーメン にっこう",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "lineage": "にっこう系",
+    "address": "滋賀県彦根市宇尾町1366-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/79534.html",
+    "note": "鶏白湯名店。宇尾町894-8より移転"
+  },
+  {
+    "shop_name": "六本木家",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "lineage": "居抜き継承・家系",
+    "address": "滋賀県彦根市宇尾町894-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/73848.html",
+    "note": "にっこう旧本店跡地へ移転営業"
+  },
+  {
+    "shop_name": "幻の中華そば加藤屋 にぼ次朗",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "lineage": "加藤屋・二郎系",
+    "address": "滋賀県草津市野路1-3-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2009-10-07",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/23185.html?viewtype=pc",
+    "note": "加藤屋2号店。煮干×二郎インスパイア"
+  },
+  {
+    "shop_name": "本家鶴喜そば（手打蕎麦 鶴屋喜八）",
+    "block": "kinki",
+    "prefecture": "滋賀県",
+    "lineage": "鶴喜そば系",
+    "address": "滋賀県大津市坂本4-11-40",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1716",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "http://www.tsurukisoba.com/greetings/",
+    "note": "享保元年創業の比叡山延暦寺ご用達"
+  },
+  {
+    "shop_name": "豚の骨",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "lineage": "無鉄砲系",
+    "address": "奈良県大和郡山市上三橋町152-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2007-09-24",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.muteppou.com/shop/",
+    "note": "無鉄砲奈良店復活（年数回不定期営業）"
+  },
+  {
+    "shop_name": "無鉄砲 がむしゃら",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "lineage": "無鉄砲系",
+    "address": "奈良県大和郡山市上三橋町152-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2008-03-31",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/21430.html",
+    "note": "豚の骨と同住所の無鉄砲グループ店"
+  },
+  {
+    "shop_name": "ほうせき箱",
+    "block": "kinki",
+    "prefecture": "奈良県",
+    "lineage": "奈良かき氷系",
+    "address": "奈良県奈良市餅飯殿町47",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "スイーツ",
+    "categories": [
+      "スイーツ"
+    ],
+    "source_url": "https://nara-kore.jp/shop/?prm=23",
+    "note": "もちいどのセンター街のかき氷人気店"
+  },
+  {
+    "shop_name": "井出商店",
+    "block": "kinki",
+    "prefecture": "和歌山県",
+    "lineage": "井出商店系",
+    "address": "和歌山県和歌山市田中町4-84",
+    "lat": 34.228464,
+    "lng": 135.189459,
+    "status": "open",
+    "first_seen_at": "1953-07",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ideshoten.stores.jp/about",
+    "note": "井出系発祥・豚骨醤油の老舗"
+  },
+  {
+    "shop_name": "元車庫前丸宮中華そば 本店",
+    "block": "kinki",
+    "prefecture": "和歌山県",
+    "lineage": "車庫前系",
+    "address": "和歌山県和歌山市毛見1130-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.hotpepper.jp/strJ000875459/",
+    "note": "車庫前系老舗の屋台発祥"
+  },
+  {
+    "shop_name": "本家アロチ丸高",
+    "block": "kinki",
+    "prefecture": "和歌山県",
+    "lineage": "車庫前系",
+    "address": "和歌山県和歌山市友田町2-50",
+    "lat": 34.232647,
+    "lng": 135.18477,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spt=02301.pn0002638&from=walk.route.guidance",
+    "note": "夜営業の車庫前系代表店"
+  },
+  {
+    "shop_name": "中華そば 丸田屋 岩出本店",
+    "block": "kinki",
+    "prefecture": "和歌山県",
+    "lineage": "井出商店系",
+    "address": "和歌山県岩出市中黒632-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2002-08-02",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.chukasoba.com/about",
+    "note": "井出系を継承する県内人気店"
+  },
+  {
+    "shop_name": "満洲味",
+    "block": "chugoku_shikoku",
+    "prefecture": "鳥取県",
+    "lineage": "鳥取牛骨ラーメン系",
+    "address": "鳥取県米子市西福原9-21-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1946",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://gyuukotsuramen.jp/member/%E6%BA%80%E6%B4%B2%E5%91%B3/",
+    "note": "鳥取牛骨ラーメン発祥の老舗"
+  },
+  {
+    "shop_name": "お食事処 香味徳 赤碕店",
+    "block": "chugoku_shikoku",
+    "prefecture": "鳥取県",
+    "lineage": "鳥取牛骨ラーメン系",
+    "address": "鳥取県東伯郡琴浦町赤碕1979",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.kotoura-kankou.com/spot/kamitoku",
+    "note": "創業60年超の牛骨老舗"
+  },
+  {
+    "shop_name": "牛骨ラーメン たかうな 琴浦本店",
+    "block": "chugoku_shikoku",
+    "prefecture": "鳥取県",
+    "lineage": "鳥取牛骨ラーメン系",
+    "address": "鳥取県東伯郡琴浦町下伊勢527-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://brutus.jp/post-99844/",
+    "note": "長時間炊き牛骨スープ専門店"
+  },
+  {
+    "shop_name": "ごっつおらーめん",
+    "block": "chugoku_shikoku",
+    "prefecture": "鳥取県",
+    "lineage": "鳥取牛骨ラーメン系",
+    "address": "鳥取県倉吉市上井町1-370",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.kurayoshi-kankou.jp/gottsuoramen/",
+    "note": "倉吉を代表する牛骨ラーメン"
+  },
+  {
+    "shop_name": "出雲そば 荒木屋",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "lineage": "出雲そば系",
+    "address": "島根県出雲市大社町杵築東409-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://arakiya-izumo.com/about",
+    "note": "天明年間創業の最古参老舗"
+  },
+  {
+    "shop_name": "そば処 田中屋",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "lineage": "出雲そば系",
+    "address": "島根県出雲市大社町杵築東3286-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://www.kankou-shimane.com/family-travel/restaurant/229",
+    "note": "出雲大社正門前の名物割子店"
+  },
+  {
+    "shop_name": "出雲そば処 八雲庵",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "lineage": "出雲そば系",
+    "address": "島根県松江市北堀町308",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://na-na.media/yakumoan_matsue/",
+    "note": "松江城近くの鴨南蛮老舗"
+  },
+  {
+    "shop_name": "天空",
+    "block": "chugoku_shikoku",
+    "prefecture": "島根県",
+    "lineage": "松江ラーメン系",
+    "address": "島根県松江市学園2-23-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/71051.html?viewtype=pc",
+    "note": "松江市学園の人気ラーメン店"
+  },
+  {
+    "shop_name": "一久 新川店",
+    "block": "chugoku_shikoku",
+    "prefecture": "山口県",
+    "lineage": "宇部ラーメン系",
+    "address": "山口県宇部市中央町1-9-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1970",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://www.ikkyuu.com/shop.html",
+    "note": "宇部ラーメン代表チェーン本店"
+  },
+  {
+    "shop_name": "三久ラーメン",
+    "block": "chugoku_shikoku",
+    "prefecture": "山口県",
+    "lineage": "宇部ラーメン系",
+    "address": "山口県宇部市山中割木松141",
+    "lat": 34.056809,
+    "lng": 131.335517,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-99802r",
+    "note": "くさうま系宇部豚骨の老舗"
+  },
+  {
+    "shop_name": "三久ラーメン 常盤店",
+    "block": "chugoku_shikoku",
+    "prefecture": "山口県",
+    "lineage": "宇部ラーメン系",
+    "address": "山口県宇部市野中1-5-3",
+    "lat": 33.952109,
+    "lng": 131.275724,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-15059r",
+    "note": "三久系の正統派暖簾分け店舗"
+  },
+  {
+    "shop_name": "元祖 瓦そば たかせ 川棚本館",
+    "block": "chugoku_shikoku",
+    "prefecture": "山口県",
+    "lineage": "瓦そば系",
+    "address": "山口県下関市豊浦町川棚5437",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1961-12-06",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://www.kawarasoba.jp/company.php",
+    "note": "川棚温泉発祥の元祖瓦そば店"
+  },
+  {
+    "shop_name": "市場食堂 よし",
+    "block": "chugoku_shikoku",
+    "prefecture": "山口県",
+    "lineage": "下関唐戸海鮮系",
+    "address": "山口県下関市唐戸町5-50 唐戸市場2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "source_url": "https://www.karatoichiba.com/stores/261/",
+    "note": "唐戸市場場内の海鮮・寿司名店"
+  },
+  {
+    "shop_name": "ラーメン東大 大道本店",
+    "block": "chugoku_shikoku",
+    "prefecture": "徳島県",
+    "lineage": "徳島ラーメン系(茶系)",
+    "address": "徳島県徳島市大道1-36",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1999",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramen-todai.com/topics/shop/43/",
+    "note": "生卵無料・茶系徳島大手本店"
+  },
+  {
+    "shop_name": "支那そば 王王軒 本店",
+    "block": "chugoku_shikoku",
+    "prefecture": "徳島県",
+    "lineage": "徳島ラーメン系(茶系)",
+    "address": "徳島県板野郡藍住町徳命牛ノ瀬446-15",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1998-05",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://wanwanken.com/about-us/",
+    "note": "濃厚豚骨醤油の藍住町人気店"
+  },
+  {
+    "shop_name": "岡本中華 小松島本店",
+    "block": "chugoku_shikoku",
+    "prefecture": "徳島県",
+    "lineage": "徳島ラーメン系(白系)",
+    "address": "徳島県小松島市中田町奥林60-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1951",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://okamoto1951.jp/store/",
+    "note": "白系徳島ラーメン発祥の老舗"
+  },
+  {
+    "shop_name": "ラーメン豚乃家",
+    "block": "chugoku_shikoku",
+    "prefecture": "徳島県",
+    "lineage": "二郎系インスパイア",
+    "address": "徳島県徳島市中常三島町3-9-1 野崎ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020-09",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://kaeroom-toku.com/townmap/archives/6159",
+    "note": "徳島市初の二郎系ラーメン店"
+  },
+  {
+    "shop_name": "瓢太",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "lineage": "松山ラーメン系",
+    "address": "愛媛県松山市三番町6-1-10",
+    "lat": 33.838391,
+    "lng": 132.761279,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-5510897",
+    "note": "甘いスープが名物の松山中華そば"
+  },
+  {
+    "shop_name": "豚珍行",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "lineage": "松山ラーメン系",
+    "address": "愛媛県松山市二番町1-10-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1974",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://retty.me/area/PRE38/ARE145/SUB14501/100000696046/49277487/",
+    "note": "深夜営業の松山老舗中華そば"
+  },
+  {
+    "shop_name": "重松飯店",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "lineage": "今治焼豚玉子飯系",
+    "address": "愛媛県今治市大正町5-4-47",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "中華",
+    "categories": [
+      "中華"
+    ],
+    "source_url": "https://h-kikusui.jp/shigematsu-hanten/",
+    "note": "今治焼豚玉子飯の老舗人気店"
+  },
+  {
+    "shop_name": "大黒屋 本町店",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "lineage": "松山うどん系",
+    "address": "愛媛県松山市本町6-9-5",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1977",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://ehime-epuri.jp/66711",
+    "note": "昭和52年創業の松山老舗うどん"
+  },
+  {
+    "shop_name": "幸陽閣",
+    "block": "kyushu_okinawa",
+    "prefecture": "佐賀県",
+    "lineage": "一休軒系(佐賀ラーメン)",
+    "address": "佐賀県佐賀市下田町3-31",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://saga-ramen.jp/history/",
+    "note": "旧幸陽軒・一休軒の流れ継承"
+  },
+  {
+    "shop_name": "らーめんもとむら",
+    "block": "kyushu_okinawa",
+    "prefecture": "佐賀県",
+    "lineage": "一休軒系(佐賀ラーメン)",
+    "address": "佐賀県佐賀市鍋島町八戸1144-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "1980",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://saga-ramen.jp/history/",
+    "note": "旧一休軒鍋島店から独立継承"
+  },
+  {
+    "shop_name": "一竜軒",
+    "block": "kyushu_okinawa",
+    "prefecture": "佐賀県",
+    "lineage": "唐津一竜軒系",
+    "address": "佐賀県唐津市菜畑4070-2",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2016-12-29",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/3578.html?viewtype=pc",
+    "note": "唐津伝説の豚骨老舗(跡地竜里)"
+  },
+  {
+    "shop_name": "竜里",
+    "block": "kyushu_okinawa",
+    "prefecture": "佐賀県",
+    "lineage": "唐津一竜軒系",
+    "address": "佐賀県唐津市菜畑4070-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ascii.jp/elem/000/004/187/4187414/",
+    "note": "一竜軒跡地居抜き・味を継承"
+  },
+  {
+    "shop_name": "中国料理館 会楽園",
+    "block": "kyushu_okinawa",
+    "prefecture": "長崎県",
+    "lineage": "長崎ちゃんぽん系",
+    "address": "長崎県長崎市新地町10-16",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "中華",
+    "categories": [
+      "中華"
+    ],
+    "source_url": "https://www.kairakuen.tv/company/",
+    "note": "新地中華街のちゃんぽん老舗"
+  },
+  {
+    "shop_name": "中国料理 康楽",
+    "block": "kyushu_okinawa",
+    "prefecture": "長崎県",
+    "lineage": "長崎ちゃんぽん系",
+    "address": "長崎県長崎市本石灰町2-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "中華",
+    "categories": [
+      "中華"
+    ],
+    "source_url": "https://www.nagasaki-tabinet.com/eat/64968",
+    "note": "思案橋の老舗ちゃんぽん名店"
+  },
+  {
+    "shop_name": "ログキット 本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "長崎県",
+    "lineage": "佐世保バーガー系",
+    "address": "長崎県佐世保市矢岳町1-1 2F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ファストフード",
+    "categories": [
+      "ファストフード"
+    ],
+    "source_url": "https://web.logkit.co.jp/free/shop",
+    "note": "ヒカリ2Fのジャンボバーガー"
+  },
+  {
+    "shop_name": "きむらラーメン 大淀店",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "lineage": "宮崎ラーメン系",
+    "address": "宮崎県宮崎市大字恒久4942-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://kimura-ramen.com/shop.php",
+    "note": "地元人気の宮崎豚骨ラーメン"
+  },
+  {
+    "shop_name": "辛麺屋 桝元 延岡本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "lineage": "宮崎辛麺(桝元系)",
+    "address": "宮崎県延岡市本町1-1-8",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.karamenya-masumoto.com/area/kenhoku/",
+    "note": "宮崎辛麺最大手チェーンの本店"
+  },
+  {
+    "shop_name": "辛麺屋 輪 宮崎本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "lineage": "宮崎辛麺(輪系)",
+    "address": "宮崎県宮崎市中央通6-5-106",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2026-01",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/32480.html?viewtype=pc",
+    "note": "中央通2-29へ移転前の旧本店"
+  },
+  {
+    "shop_name": "辛麺屋 輪 宮崎店",
+    "block": "kyushu_okinawa",
+    "prefecture": "宮崎県",
+    "lineage": "宮崎辛麺(輪系)",
+    "address": "宮崎県宮崎市中央通2-29 大阪屋第2ビル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-01",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://myzkc.jp/karamenrin20260212/",
+    "note": "輪宮崎本店の2026年移転先"
+  },
+  {
+    "shop_name": "手打ちそば しながわ翁",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "翁達磨系",
+    "address": "東京都品川区北品川1-8-14",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://shinagawa-kanko.or.jp/spot/teuchisobashinagawaokina/",
+    "note": "翁達磨グループ"
+  },
+  {
+    "shop_name": "なにわ翁",
+    "block": "kinki",
+    "prefecture": "大阪府",
+    "lineage": "翁達磨系",
+    "address": "大阪府大阪市北区西天満4-1-18",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://naniwa-okina.co.jp/",
+    "note": "翁達磨グループ大阪"
+  },
+  {
+    "shop_name": "長坂 翁",
+    "block": "kanto_koshinetsu",
+    "prefecture": "山梨県",
+    "lineage": "翁達磨系",
+    "address": "山梨県北杜市長坂町中丸2205",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://okina-yamanashi.com/",
+    "note": "翁達磨グループ山梨"
+  },
+  {
+    "shop_name": "達磨 雪花山房",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "lineage": "翁達磨系",
+    "address": "広島県山県郡北広島町長笹636-1",
+    "lat": null,
+    "lng": null,
+    "status": "closed",
+    "first_seen_at": "",
+    "closed_at": "2015-05-06",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://tabetainjya.com/archives/yamagata2/post_3855/",
+    "note": "高橋邦弘氏旧本店・大分移転"
+  },
+  {
+    "shop_name": "みやじま達磨",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "lineage": "翁達磨系",
+    "address": "広島県廿日市市大野中央4-5-20",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2015-07",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://tabetainjya.com/archives/hatsukaichi1/post_4219/",
+    "note": "高橋名人弟子独立店"
+  },
+  {
+    "shop_name": "狭山 翁",
+    "block": "kanto_koshinetsu",
+    "prefecture": "埼玉県",
+    "lineage": "翁達磨系",
+    "address": "埼玉県所沢市小手指南1-17-34",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://okina-daruma.com/group/201403171740_29",
+    "note": "翁達磨グループ公式掲載"
+  },
+  {
+    "shop_name": "あしがら 翁",
+    "block": "kanto_koshinetsu",
+    "prefecture": "神奈川県",
+    "lineage": "翁達磨系",
+    "address": "神奈川県足柄上郡開成町延沢2508-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://okina-daruma.com/group/201403171741_39",
+    "note": "翁達磨グループ公式掲載"
+  },
+  {
+    "shop_name": "伊達 翁",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "lineage": "翁達磨系",
+    "address": "北海道伊達市弄月町239-3",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://okina-daruma.com/group/201403171738_15",
+    "note": "翁達磨グループ公式掲載"
+  },
+  {
+    "shop_name": "長野 蕎麦にしざわ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "長野県",
+    "lineage": "翁達磨系",
+    "address": "長野県長野市大字高田1943",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://okina-daruma.com/group/201403171743_59",
+    "note": "翁達磨グループ公式掲載"
+  },
+  {
+    "shop_name": "帯広 お福",
+    "block": "hokkaido_tohoku",
+    "prefecture": "北海道",
+    "lineage": "翁達磨系",
+    "address": "北海道帯広市西十四条南35-1-16 野々村ビル",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "そば",
+    "categories": [
+      "そば"
+    ],
+    "source_url": "https://okina-daruma.com/group/201407021551_223",
+    "note": "翁達磨グループ公式掲載"
+  },
+  {
+    "shop_name": "資さんうどん 一枝店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "資さんうどん系",
+    "address": "福岡県北九州市戸畑区土取町1-19",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://www.sukesanudon.com/history/",
+    "note": "旧さぬきやうどん本店"
+  },
+  {
+    "shop_name": "資さんうどん 小倉東インター店（本店）",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "資さんうどん系",
+    "address": "福岡県北九州市小倉南区上葛原2-18-50",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://ikikatsu.com/2021/10/sukesan/",
+    "note": "資さんうどん本社併設本店"
+  },
+  {
+    "shop_name": "元祖 どきどきうどん 本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "北九州どきどきうどん系",
+    "address": "福岡県北九州市小倉南区葛原5-6-40",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://r.gnavi.co.jp/s3sw3ekk0000/",
+    "note": "小倉南区どきどきうどん"
+  },
+  {
+    "shop_name": "今浪うどん 本店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "北九州どきどきうどん系",
+    "address": "福岡県北九州市小倉南区北方3-49-29",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://kitakyu-travel.com/gourmet/kokura-nikuudon",
+    "note": "小倉肉うどん代表格"
+  },
+  {
+    "shop_name": "今浪うどん 蒲生店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "北九州どきどきうどん系",
+    "address": "福岡県北九州市小倉南区蒲生4-2-31",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://kitakyu-travel.com/gourmet/kokura-nikuudon",
+    "note": "今浪うどん支店"
+  },
+  {
+    "shop_name": "うどん 久野",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "北九州どきどきうどん系",
+    "address": "福岡県北九州市小倉南区北方3-47-22",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://kitakyu-travel.com/gourmet/kokura-nikuudon",
+    "note": "小倉肉うどん人気店"
+  },
+  {
+    "shop_name": "めん処たけや",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "北九州どきどきうどん系",
+    "address": "福岡県北九州市小倉南区八重洲町10-9",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うどん",
+    "categories": [
+      "うどん"
+    ],
+    "source_url": "https://kitakyu-travel.com/gourmet/kokura-nikuudon",
+    "note": "小倉南区早朝肉うどん"
+  },
+  {
+    "shop_name": "うなぎ中嶋",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "かぶと出身系",
+    "address": "東京都文京区白山1-18-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "source_url": "https://unaginakajima.com/access.html",
+    "note": "池袋かぶと出身独立店"
+  },
+  {
+    "shop_name": "うなぎ処かとう 大府店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "lineage": "あつた蓬莱軒出身系",
+    "address": "愛知県大府市宮内町6-300",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "source_url": "https://www.unagi-kato.com/information.html",
+    "note": "あつた蓬莱軒11年修行"
+  },
+  {
+    "shop_name": "うなぎ処かとう 天白店",
+    "block": "hokuriku_tokai",
+    "prefecture": "愛知県",
+    "lineage": "あつた蓬莱軒出身系",
+    "address": "愛知県名古屋市天白区島田4-2908",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "source_url": "https://www.unagi-kato.com/information.html",
+    "note": "あつた蓬莱軒出身系2号店"
+  },
+  {
+    "shop_name": "五代目 野田岩 麻布飯倉本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "野田岩系",
+    "address": "東京都港区東麻布1-5-4",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "source_url": "https://gourmet.suntory.co.jp/shop/0X00519158/",
+    "note": "野田岩本店"
+  },
+  {
+    "shop_name": "川越いちのや 本店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "埼玉県",
+    "lineage": "いちのや系",
+    "address": "埼玉県川越市松江町1-18-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "うなぎ",
+    "categories": [
+      "うなぎ"
+    ],
+    "source_url": "https://www.enjoytokyo.jp/spot/l_20003039/",
+    "note": "天保年間創業の川越老舗"
+  },
+  {
+    "shop_name": "ラーメン 我馬 三篠本店",
+    "block": "chugoku_shikoku",
+    "prefecture": "広島県",
+    "lineage": "一風堂出身系",
+    "address": "広島県広島市西区三篠町3-22-4 フレア21 1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.gaba-2000.com/shop/misasa/",
+    "note": "一風堂出身広島本店"
+  },
+  {
+    "shop_name": "ラーメン一興 松山本店",
+    "block": "chugoku_shikoku",
+    "prefecture": "愛媛県",
+    "lineage": "一風堂出身系",
+    "address": "愛媛県松山市立花5-2-4",
+    "lat": 33.826799,
+    "lng": 132.770928,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-2042r",
+    "note": "一風堂出身松山本店"
+  },
+  {
+    "shop_name": "ソラノイロ ARTISAN NOODLES",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "一風堂出身系",
+    "address": "東京都千代田区平河町1-3-10 ブルービル本館1B",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2011-06-14",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://soranoiro-vege.com/company/",
+    "note": "一風堂出身宮崎千尋氏"
+  },
+  {
+    "shop_name": "博多らーめん 虎",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "一風堂出身系",
+    "address": "東京都北区神谷3-43-17",
+    "lat": 35.770755,
+    "lng": 139.733661,
+    "status": "open",
+    "first_seen_at": "2002",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-2853r",
+    "note": "一風堂出身老舗"
+  },
+  {
+    "shop_name": "麺処 M",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "一風堂出身系",
+    "address": "東京都北区上十条1-27-1 岡上ビル101",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "http://blog.livedoor.jp/dalesmivis/archives/cat_1280368.html",
+    "note": "一風堂14年勤務独立"
+  },
+  {
+    "shop_name": "麺屋 喜々",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "一風堂出身系",
+    "address": "東京都大田区大森本町2-32-2 市川ビル101",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2026-03",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://ramendb.supleks.jp/s/172402.html",
+    "note": "一風堂12年在籍独立"
+  },
+  {
+    "shop_name": "らあめん わや",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "一風堂出身系",
+    "address": "福岡県小郡市乙隈537-1",
+    "lat": 33.432449,
+    "lng": 130.584064,
+    "status": "open",
+    "first_seen_at": "2023",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-151038r",
+    "note": "一風堂勤務を経て独立"
+  },
+  {
+    "shop_name": "本場の味 長崎亭 薬院店",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "長崎亭系",
+    "address": "福岡県福岡市中央区薬院1-7-1",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://tenjinsite.jp/topics/topics/33626",
+    "note": "福重長崎亭2号店"
+  },
+  {
+    "shop_name": "鮨しゅんじ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "鮨さいとう暖簾分け系",
+    "address": "東京都港区元麻布3-6-34 カーム元麻布1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2020",
+    "closed_at": "",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "source_url": "https://www.sushi-shunji.tokyo/",
+    "note": "鮨さいとう初の暖簾分け"
+  },
+  {
+    "shop_name": "鮨竹",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "新ばししみづ出身系",
+    "address": "東京都中央区銀座7-6-5 石井紀州屋ビル4F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "source_url": "https://retty.me/area/PRE13/ARE2/SUB201/100000927670/reports/",
+    "note": "新ばししみづ8年修行"
+  },
+  {
+    "shop_name": "鮨 こばやし",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "新ばししみづ出身系",
+    "address": "東京都中央区銀座8-2-10 誠和シルバービル1F",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "寿司",
+    "categories": [
+      "寿司"
+    ],
+    "source_url": "https://sushi-blog.com/ginza-kobayashi/",
+    "note": "新ばししみづ出身独立"
+  },
+  {
+    "shop_name": "天ぷら北川",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "てんぷら近藤出身系",
+    "address": "東京都渋谷区恵比寿南1-17-15 EX恵比寿南ビルB1-A",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-01",
+    "closed_at": "",
+    "category": "和食",
+    "categories": [
+      "和食"
+    ],
+    "source_url": "https://gourmet-calendar.com/articles/893",
+    "note": "てんぷら近藤1年研鑽"
+  },
+  {
+    "shop_name": "天麩羅 なかがわ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "みかわ是山居出身系",
+    "address": "東京都中央区築地2-14-2",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2004",
+    "closed_at": "",
+    "category": "和食",
+    "categories": [
+      "和食"
+    ],
+    "source_url": "https://ikkos-films.com/mikawa-zezankyo-keifu-deshi/",
+    "note": "みかわ是山居17年修行"
+  },
+  {
+    "shop_name": "天ぷら あらたみかわ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "みかわ是山居出身系",
+    "address": "東京都港区西新橋2-15-6 FACE虎ノ門2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2024-08",
+    "closed_at": "",
+    "category": "和食",
+    "categories": [
+      "和食"
+    ],
+    "source_url": "https://ikkos-films.com/mikawa-zezankyo-keifu-deshi/",
+    "note": "みかわ是山居11年修行"
+  },
+  {
+    "shop_name": "天々蕎々 うめ庵",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "みかわ是山居出身系",
+    "address": "東京都文京区湯島3-10-10",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2025-03",
+    "closed_at": "",
+    "category": "和食",
+    "categories": [
+      "和食"
+    ],
+    "source_url": "https://ikkos-films.com/mikawa-zezankyo-keifu-deshi/",
+    "note": "みかわ是山居8年修行"
+  },
+  {
+    "shop_name": "とんかつ憲進",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "成蔵出身系",
+    "address": "東京都新宿区神楽坂3-1-23 Ami神楽坂2階",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2023-03",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ"
+    ],
+    "source_url": "https://blog.33inc.jp/2024/05/05/70908/",
+    "note": "なりくら3代目店長独立"
+  },
+  {
+    "shop_name": "揚げもの処 かつひろ",
+    "block": "kanto_koshinetsu",
+    "prefecture": "群馬県",
+    "lineage": "成蔵出身系",
+    "address": "群馬県前橋市青柳町259-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "2021",
+    "closed_at": "",
+    "category": "とんかつ",
+    "categories": [
+      "とんかつ"
+    ],
+    "source_url": "https://we-love.gunma.jp/gourmet/katsuhiro",
+    "note": "なりくら2代目店長独立"
+  },
+  {
+    "shop_name": "キッチン南海 駒場店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "キッチン南海系",
+    "address": "東京都目黒区駒場1-27-10",
+    "lat": 35.657672,
+    "lng": 139.685641,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-0019780",
+    "note": "キッチン南海暖簾分け"
+  },
+  {
+    "shop_name": "キッチン南海 上井草店",
+    "block": "kanto_koshinetsu",
+    "prefecture": "東京都",
+    "lineage": "キッチン南海系",
+    "address": "東京都杉並区上井草5-19-6",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "source_url": "https://curry-train.com/kitchen-nankai/",
+    "note": "キッチン南海暖簾分け"
+  },
+  {
+    "shop_name": "キッチンニュー南海",
+    "block": "kanto_koshinetsu",
+    "prefecture": "埼玉県",
+    "lineage": "キッチン南海系",
+    "address": "埼玉県川口市西川口4-1-20",
+    "lat": null,
+    "lng": null,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "洋食",
+    "categories": [
+      "洋食"
+    ],
+    "source_url": "https://curry-hunter.jp/articles/kanda-jimbocho-recommended-curry-shops/",
+    "note": "キッチン南海派生店"
+  }
+]
