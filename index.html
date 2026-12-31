@@ -936,6 +936,8 @@
           closedAt: mp.closed_at || '',
           periodLabel,
           sourceUrl: mp.source_url || '',
+          lineage: mp.lineage || '',
+          note: mp.note || '',
           rating: mp.rating != null ? Number(mp.rating) : null,
           isFeatured: Boolean(mp.is_featured),
           statusLabel: periodLabel
@@ -2627,6 +2629,52 @@
         return dp[a.length][b.length];
       }
 
+      const LINEAGE_KEYWORD_MAP = {
+        '二郎系': ['二郎', '夢を語れ', '歴史を刻め', 'これが好きだから', '地球規模で考えろ', '夢みてなんぼ', '富士丸', '千里眼', '豚山', 'ちばから', '赤ひげ', 'サンダーバード', '豪ーめん', 'マシンガン', '龍郎', '太宰本店', 'にぼ次朗', '豚乃家'],
+        '家系': ['吉村家', '杉田家', '厚木家', '環2家', '末廣家', 'はじめ家', '高松家', '上越家', 'まつり家', '王道家', 'とらきち家', '武蔵家', '大黒家', '六本木家', 'IEKEI'],
+        '大勝軒系': ['大勝軒', 'とみ田', 'うゑず', '一燈', 'はつがい'],
+        '支那そばや系': ['支那そばや', '星印', '千石や', '福々亭'],
+        'ちゃん系': ['ちえちゃんラーメン', 'ともちんラーメン'],
+        '一幸舎系': ['一幸舎', '一双', '幸ちゃんラーメン'],
+        '一風堂系': ['一風堂', '我馬', '一興', 'ソラノイロ', '博多らーめん虎', '麺処M', '麺屋喜々', 'わや'],
+        '豊前裏打会': ['津田屋官兵衛', '麺屋三新', '大地のうどん', 'うどん和助', '萬田うどん', '萬田次郎', 'タカネコヤ', 'はな明かり', 'いしば志', '三薫三沐'],
+        '翁達磨系': ['翁', '達磨', '喜香庵', '蕎麦にしざわ', '帯広お福'],
+        '竹やぶ系': ['竹やぶ', 'じゆうさん'],
+        'スリランカカレー系': ['ヌワラエリヤ', 'ツナパハ'],
+        'スパイスカレー系': ['ボタニカリー', 'コロンビア8', 'カシミール', 'コイチカレー', '旧ヤム邸'],
+        '欧風カレー系': ['ボンディ', 'ガヴィアル', 'KANESHIMA'],
+        '金沢カレー系': ['カレーのチャンピオン', 'ターバンカレー', 'ゴーゴーカレー'],
+        'とんかつ檍系': ['とんかつ檍', 'まるやま食堂', 'いっぺこっぺ'],
+        '成蔵系': ['成蔵', '憲進', 'かつひろ'],
+        'キッチン南海系': ['キッチン南海', 'キッチンニュー南海'],
+        'パンとエスプレッソと系': ['パンとエスプレッソと', 'クレープとエスプレッソと', 'onka'],
+        'アマムダコタン系': ['アマムダコタン', 'amamdacotan', 'daco'],
+        '鳥しき一門': ['鳥しき', '鳥佳', '鳥かぜ', '鳥焼き小花', '赤坂ひめの', '鳥おか', 'とりまち', 'おみ乃'],
+        '秋元屋系': ['秋元屋', 'やきとん一国', '丸松', 'やきとんひなた', 'いとや'],
+        '井出商店系': ['井出商店', '丸田屋', '丸三'],
+        '徳島ラーメン系': ['いのたに', 'ラーメン東大', '王王軒', '岡本中華'],
+        '佐賀ラーメン系': ['幸陽閣', 'もとむら', 'いちげん', '一竜軒', '竜里']
+      };
+
+      function getLineageTermsForQuery(rawQuery, normQuery) {
+        const terms = [];
+        const qBase = normQuery.replace(/(系|インスパイア|一門|暖簾分け|出身|派生)$/, '');
+        for (const [label, kwList] of Object.entries(LINEAGE_KEYWORD_MAP)) {
+          const nLabel = normalizeSearchKey(label);
+          const nLabelBase = nLabel.replace(/(系|一門|会)$/, '');
+          const hit = nLabel === normQuery ||
+            nLabel.includes(normQuery) ||
+            (qBase.length >= 2 && (nLabelBase.includes(qBase) || qBase.includes(nLabelBase))) ||
+            (normQuery === 'じろうけい' && label === '二郎系') ||
+            (normQuery === 'いえけい' && label === '家系') ||
+            (normQuery === 'うらうちかい' && label === '豊前裏打会');
+          if (hit) {
+            kwList.forEach(kw => terms.push(normalizeSearchKey(kw)));
+          }
+        }
+        return Array.from(new Set(terms));
+      }
+
       async function runPlaceSearch(query) {
         state.mapSearchQuery = query;
         if (!query) return showToast('検索キーワードを入力してください');
@@ -2648,6 +2696,8 @@
         //    異体字（冨/富等）・かな（とみちゃん/トミチャン等）・読み仮名エイリアス・曖昧一致に対応
         //    カテゴリー一致・エリア/現在地に近い店舗を優先してスコアリング
         const qVariants = expandReadingAliases(normQ);
+        const lineageTerms = getLineageTermsForQuery(query, normQ);
+        const isLineageQuery = lineageTerms.length > 0 || /(系|インスパイア|一門|暖簾分け|裏打会|出身)$/.test(query.trim());
         const viewCenter = captureCurrentMapView() || state.userGeo || null;
         const viewBounds = getVisibleBounds(0.25);
         const scoredExactHits = [];
@@ -2660,15 +2710,24 @@
           const catMatched = selectedCats.length === 0 || (mpCats.length > 0 && mpCats.some(c => selectedCats.includes(c)));
           const normName = normalizeSearchKey(mp.name || '');
           const nameVariants = expandReadingAliases(normName);
-          const fullHay = normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mpCats.join(' ')}`);
+          const normLineage = normalizeSearchKey(`${mp.lineage || ''} ${mp.note || ''}`);
+          const fullHay = normalizeSearchKey(`${mp.name || ''} ${mp.address || ''} ${mpCats.join(' ')} ${mp.lineage || ''} ${mp.note || ''}`);
 
           let directHit = false;
           let aliasHit = false;
+          let lineageHit = false;
           for (const qv of qVariants) {
             if (!qv) continue;
             if (normName.includes(qv)) directHit = true;
             else if (nameVariants.some(nv => nv.includes(qv))) aliasHit = true;
+            else if (normLineage && normLineage.includes(qv)) lineageHit = true;
             else if (!isCategoryFiltered && fullHay.includes(qv)) directHit = true;
+          }
+          if (!directHit && !aliasHit && !lineageHit && lineageTerms.length > 0) {
+            const qStem = normQ.replace(/(系|インスパイア|一門|暖簾分け|出身|派生)$/, '');
+            if ((qStem && normLineage.includes(qStem)) || lineageTerms.some(t => normName.includes(t) || normLineage.includes(t))) {
+              lineageHit = true;
+            }
           }
 
           let fuzzyScore = 0;
@@ -2686,15 +2745,15 @@
             if (bestSim >= (catMatched ? 0.34 : 0.45)) fuzzyScore = bestSim;
           }
 
-          if (!directHit && !aliasHit && fuzzyScore === 0) return;
-          if (!inArea && !directHit && !aliasHit) return;
+          if (!directHit && !aliasHit && !lineageHit && fuzzyScore === 0) return;
+          if (!inArea && !directHit && !aliasHit && !lineageHit) return;
 
           const lat = Number(mp.lat), lng = Number(mp.lng);
           const inView = Boolean(viewBounds && lat >= viewBounds.s && lat <= viewBounds.n && lng >= viewBounds.w && lng <= viewBounds.e);
           const distKm = viewCenter ? haversineKm(viewCenter.lat, viewCenter.lng, lat, lng) : 999;
           const proximityBonus = (inArea ? 120 : 0) + (inView ? 90 : 0) + Math.max(0, 60 - Math.min(60, distKm * 2));
           const catBonus = catMatched ? 150 : 0;
-          const baseScore = (directHit ? 1000 : aliasHit ? 850 : Math.round(fuzzyScore * 500)) + catBonus + proximityBonus + (mp.isClosed ? -15 : 0);
+          const baseScore = (directHit ? 1000 : aliasHit ? 880 : lineageHit ? 820 : Math.round(fuzzyScore * 500)) + catBonus + proximityBonus + (mp.isClosed ? -15 : 0);
 
           const entry = {
             id: 'gray_db_' + idx + '_' + Date.now(),
@@ -2710,7 +2769,7 @@
             masterPlaceId: mp.masterPlaceId || undefined,
             _score: baseScore
           };
-          if (directHit || aliasHit) scoredExactHits.push(entry);
+          if (directHit || aliasHit || lineageHit) scoredExactHits.push(entry);
           else scoredFuzzyHits.push(entry);
         });
 
@@ -2755,7 +2814,7 @@
           showToast(selectedCats.length > 0 && !isPlaceLikeQuery ? '選択エリア・カテゴリーに該当する店舗が見つかりませんでした' : '該当する店舗・場所が見つかりませんでした');
           return;
         }
-        state.grayCandidates = results.slice(0, 12);
+        state.grayCandidates = results.slice(0, isLineageQuery ? 25 : 12);
         state.shouldFocusSearchResults = true;
         render();
       }
