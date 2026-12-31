@@ -4984,5 +4984,23 @@
     ],
     "source_url": "https://curry-hunter.jp/articles/kanda-jimbocho-recommended-curry-shops/",
     "note": "キッチン南海派生店"
+  },
+  {
+    "shop_name": "冨ちゃんラーメン",
+    "block": "kyushu_okinawa",
+    "prefecture": "福岡県",
+    "lineage": "福岡地域網羅補完(移転名店)",
+    "address": "福岡県福岡市早良区飯倉4-1-38",
+    "lat": 33.563998,
+    "lng": 130.354011,
+    "status": "open",
+    "first_seen_at": "",
+    "closed_at": "",
+    "category": "ラーメン",
+    "categories": [
+      "ラーメン"
+    ],
+    "source_url": "https://www.navitime.co.jp/poi?spot=01125-84686r",
+    "note": "城南区樋井川から移転の早良区人気豚骨"
   }
 ]

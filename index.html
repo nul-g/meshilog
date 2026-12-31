@@ -1502,6 +1502,8 @@
           showToast('編集中の内容があります。先に「キャンセル」または「保存」してください');
           return;
         }
+        state.userMovedMap = true;
+        captureCurrentMapView();
         const gray = {
           id: 'gray_tap_' + Date.now(),
           name: state.mapSearchQuery.trim() || '新しいお店',
@@ -1626,7 +1628,7 @@
             return;
           }
           const isDefaultArea = !state.mapAreaFilter || state.mapAreaFilter === 'all' || state.mapAreaFilter === 'nearby';
-          const shouldAutoCenter = firstFix && !state.userMovedMap && isDefaultArea;
+          const shouldAutoCenter = firstFix && !state.userMovedMap && !state.editingPost && isDefaultArea;
           if (manual || shouldAutoCenter) {
             if (manual) state.userMovedMap = true;
             centerMapOn(nextGeo.lat, nextGeo.lng, USER_LOC_ZOOM);
@@ -1685,14 +1687,20 @@
               fullscreenControl: false,
               styles: isDarkMode() ? GOOGLE_MAP_DARK_STYLES : []
             });
+            let gmapFirstIdle = true;
             googleMap.addListener('dragstart', () => {
               state.userMovedMap = true;
+            });
+            googleMap.addListener('zoom_changed', () => {
+              if (!gmapFirstIdle) {
+                state.userMovedMap = true;
+                captureCurrentMapView();
+              }
             });
             googleMap.addListener('click', (e) => {
               if (!e.latLng) return;
               handleMapTap(e.latLng.lat(), e.latLng.lng());
             });
-            let gmapFirstIdle = true;
             googleMap.addListener('idle', () => {
               captureCurrentMapView();
               refreshMapMarkers();
@@ -1726,7 +1734,7 @@
         markerLayer = L.layerGroup().addTo(leafletMap);
         refreshMapMarkers();
 
-        leafletMap.on('dragstart', () => {
+        leafletMap.on('dragstart zoomstart', () => {
           state.userMovedMap = true;
         });
         leafletMap.on('click', (e) => {
